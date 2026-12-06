@@ -3526,6 +3526,8 @@
     move-result-object v1
 
     .line 31
+    const-string v1, "http://patilweb.com"
+
     iput-object v1, v0, Lqc/a;->c:Ljava/lang/String;
 
     .line 32
@@ -3623,6 +3625,8 @@
     move-result-object v1
 
     .line 80
+    const-string v1, "http://patilweb.com"
+
     iput-object v1, v0, Lqc/a;->b:Ljava/lang/String;
 
     .line 81

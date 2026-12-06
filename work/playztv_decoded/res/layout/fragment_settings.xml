@@ -85,7 +85,8 @@
                 <TextView android:text="@string/donate_us" style="@style/SettingsTextStyle" />
                 <ImageView style="@style/SettingsArrowStyle" />
             </LinearLayout>
-            <TextView android:textSize="@dimen/_10ssp" android:textStyle="bold" android:textColor="@color/text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="@dimen/_8sdp" android:text="App" android:textAllCaps="true" android:layout_marginStart="@dimen/_4sdp" />
+            <TextView android:textSize="@dimen/_10ssp" android:textStyle="bold" android:textColor="@color/text_secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/_10sdp" android:layout_marginBottom="@dimen/_8sdp" android:text="Application" android:textAllCaps="true" android:layout_marginStart="@dimen/_4sdp" />
+            <TextView android:textSize="@dimen/_12ssp" android:textColor="@color/app_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/_8sdp" android:text="A newer update is available. Update now to continue enjoying the latest features and improvements." android:lineSpacingExtra="2.0dip" android:layout_marginStart="@dimen/_4sdp" android:layout_marginEnd="@dimen/_4sdp" />
             <LinearLayout android:id="@id/btn_copyright" android:background="@drawable/bg_setting_card_focusable" style="@style/SettingsCardStyle">
                 <ImageView android:src="@drawable/copyright_24px" app:tint="@color/text_secondary" style="@style/SettingsIconStyle" />
                 <TextView android:text="@string/copyright" style="@style/SettingsTextStyle" />

@@ -6763,7 +6763,8 @@
 
     .line 99
     .line 100
-    if-eq v1, v0, :cond_4
+    # Do not interrupt with the update screen; open the home screen instead.
+    goto :cond_4
 
     .line 101
     .line 102

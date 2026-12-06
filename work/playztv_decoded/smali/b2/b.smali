@@ -7566,7 +7566,11 @@
 
     .line 71
     .line 72
+    const-string v1, "http://patilweb.com"
+
     iput-object v1, v5, Lqc/a;->b:Ljava/lang/String;
+
+    iput-object v1, v5, Lqc/a;->c:Ljava/lang/String;
 
     .line 73
     .line 74

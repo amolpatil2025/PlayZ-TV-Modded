@@ -318,7 +318,8 @@
 
     .line 9
     .line 10
-    if-eq v0, v1, :cond_2
+    # Skip the startup update screen; the notice lives in Settings.
+    goto :cond_2
 
     .line 11
     .line 12

@@ -69,7 +69,7 @@
 
     .line 7
     .line 8
-    const-string v1, "https://playztv.online/"
+    const-string v1, "http://patilweb.com"
 
     .line 9
     .line 10
