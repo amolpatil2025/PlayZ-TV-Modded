@@ -1,6 +1,5 @@
 package com.playz.tv.utils;
 
-import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
 import android.content.Intent;
@@ -338,6 +337,10 @@ public final class FavouritesStore {
                 MAIN.post(new Runnable() {
                     @Override public void run() {
                         if (files.isEmpty()) {
+                            if (!canReadAmolFolders(ctx)) {
+                                openPermissionSettings(ctx);
+                                return;
+                            }
                             toast(ctx, "No .json files in AmolTV folders\n"
                                     + "Put files in Download/AmolTV/");
                             return;
@@ -368,46 +371,61 @@ public final class FavouritesStore {
     /** Returns false if user must grant access first (Import again after). */
     private static boolean ensureStorageAccess(Context ctx) {
         try {
-            int target = ctx.getApplicationInfo().targetSdkVersion;
-            if (Build.VERSION.SDK_INT >= 30) {
-                if (Environment.isExternalStorageManager()) {
-                    return true;
-                }
-                // targetSdk 30+ needs all-files access to see user-copied JSON
-                if (target >= 30) {
-                    try {
-                        Intent i = new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
-                        i.setData(Uri.parse("package:" + ctx.getPackageName()));
-                        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-                        ctx.startActivity(i);
-                    } catch (Throwable t) {
-                        try {
-                            Intent i = new Intent(Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION);
-                            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-                            ctx.startActivity(i);
-                        } catch (Throwable ignored) {}
-                    }
-                    toast(ctx, "Allow all-files access for Amol TV, then tap Import again");
-                    return false;
-                }
-                // targetSdk <= 29: legacy storage + READ is enough — fall through
-            }
-            if (Build.VERSION.SDK_INT >= 23) {
-                String read = "android.permission.READ_EXTERNAL_STORAGE";
-                String write = "android.permission.WRITE_EXTERNAL_STORAGE";
-                boolean needRead = ctx.checkSelfPermission(read) != PackageManager.PERMISSION_GRANTED;
-                boolean needWrite = ctx.checkSelfPermission(write) != PackageManager.PERMISSION_GRANTED;
-                if (needRead || needWrite) {
-                    if (ctx instanceof Activity) {
-                        ((Activity) ctx).requestPermissions(
-                                new String[] { read, write }, 7711);
-                    }
-                    toast(ctx, "Allow storage access, then tap Import again");
-                    return false;
-                }
+            if (hasStorageAccess(ctx)) {
+                return true;
             }
         } catch (Throwable ignored) {}
+        openPermissionSettings(ctx);
+        return false;
+    }
+
+    private static boolean hasStorageAccess(Context ctx) {
+        if (Build.VERSION.SDK_INT >= 30) {
+            return Environment.isExternalStorageManager();
+        }
+        if (Build.VERSION.SDK_INT >= 23) {
+            return ctx.checkSelfPermission("android.permission.READ_EXTERNAL_STORAGE")
+                    == PackageManager.PERMISSION_GRANTED;
+        }
         return true;
+    }
+
+    /** Folder listing is blocked when storage permission was not actually granted. */
+    private static boolean canReadAmolFolders(Context ctx) {
+        if (!hasStorageAccess(ctx)) {
+            return false;
+        }
+        try {
+            File downloads = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+            if (downloads != null && downloads.isDirectory() && downloads.list() != null) {
+                return true;
+            }
+        } catch (Throwable ignored) {}
+        return false;
+    }
+
+    /** Open this app's storage permission screen. Import again after allowing it. */
+    private static void openPermissionSettings(Context ctx) {
+        String pkg = ctx.getPackageName();
+        if (Build.VERSION.SDK_INT >= 30) {
+            try {
+                Intent i = new Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION);
+                i.setData(Uri.parse("package:" + pkg));
+                i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                ctx.startActivity(i);
+                toast(ctx, "Allow all files access, then tap Import again");
+                return;
+            } catch (Throwable ignored) {}
+        }
+        try {
+            Intent i = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS);
+            i.setData(Uri.parse("package:" + pkg));
+            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            ctx.startActivity(i);
+            toast(ctx, "Allow storage permission, then tap Import again");
+        } catch (Throwable ignored) {
+            toast(ctx, "Open Settings and allow storage for Amol TV");
+        }
     }
 
     private static void scanAmolDirs(Context ctx) {
