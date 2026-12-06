@@ -1,0 +1,2375 @@
+[
+  {
+    "name": "7X Music (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/7X_Music.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"7X Music (1080p)\",\"link\":\"https:\\\/\\\/7xshreeshyam.akamaized.net\\\/7XPunjabi\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "9X Jalwa (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_9X_JALWA\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"9X Jalwa (1080p)\",\"link\":\"https:\\\/\\\/wiselp.wiseplayout.com\\\/9X_Jalwa\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "9XM (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_9XM\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"9XM (1080p)\",\"link\":\"https:\\\/\\\/wiselp.wiseplayout.com\\\/9XM\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "&TV International (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SYMANDTV\/images\/LOGO_HD\/LOGO_HD_image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"&TV International (1080p)\",\"link\":\"https:\\\/\\\/3f56f997.wurl.com\\\/master\\\/f36d25e7e52f1ba8d7e56eb859c636563214f541\\\/U2Ftc3VuZy1nYl9BbmRUVl9ITFM\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aadinath TV (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_AADINATH_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aadinath TV (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/252\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aaj Ki Khabar (1080p)",
+    "image": "https:\/\/m.media-amazon.com\/images\/I\/71q8sOMPwHL.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aaj Ki Khabar (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/aajkikhabar\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aaj Tak (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_AAJ_TAK\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aaj Tak (720p)\",\"link\":\"https:\\\/\\\/d1rc86nwwc9fag.cloudfront.net\\\/vglive-sk-791258\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aaj Tak HD (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_AAJ_TAK\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aaj Tak HD (1080p)\",\"link\":\"https:\\\/\\\/feeds.intoday.in\\\/aajtak\\\/api\\\/aajtakhd\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aastha (576p)",
+    "image": "https:\/\/i.imgur.com\/IqgrV92.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aastha (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/1454\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aastha HD (720p)",
+    "image": "https:\/\/i.imgur.com\/IqgrV92.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aastha HD (720p)\",\"link\":\"https:\\\/\\\/aasthaott.akamaized.net\\\/110923\\\/smil:aasthatv.smil\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aastha UK (576p)",
+    "image": "https:\/\/i.imgur.com\/IqgrV92.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aastha UK (576p)\",\"link\":\"https:\\\/\\\/aasthaott.akamaized.net\\\/110923\\\/smil:aasthauk.smil\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aastha Bhajan (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142514_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aastha Bhajan (720p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/218f9e64bdce42369500e93cff50572f\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aastha International (576p)",
+    "image": "https:\/\/upload.wikimedia.org\/wikipedia\/en\/thumb\/8\/86\/Aastha_international.png\/960px-Aastha_international.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aastha International (576p)\",\"link\":\"https:\\\/\\\/aasthaott.akamaized.net\\\/110923\\\/smil:aasthausa.smil\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aastha Prime 1 (720p)",
+    "image": "https:\/\/i.imgur.com\/LyWSMJS.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aastha Prime 1 (720p)\",\"link\":\"https:\\\/\\\/aasthaott.akamaized.net\\\/110923\\\/smil:aasthaprime1.smil\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "ABC News (India) (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/ABC_News.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"ABC News (India) (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/abcnews\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "ABN TV India (540p)",
+    "image": "https:\/\/i.imgur.com\/VcZn60X.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"ABN TV India (540p)\",\"link\":\"https:\\\/\\\/mediaserver.abnvideos.com\\\/streams\\\/abntvindia.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "ABP Ganga (1080p)",
+    "image": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/thumb\/c\/cf\/ABP_Ganga.svg\/500px-ABP_Ganga.svg.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"ABP Ganga (1080p)\",\"link\":\"https:\\\/\\\/d2l4ar6y3mrs4k.cloudfront.net\\\/live-streaming\\\/ganga-livetv\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "ABP News (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s158138_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"ABP News (1080p)\",\"link\":\"https:\\\/\\\/abpmitv.akamaized.net\\\/hls\\\/live\\\/2042842\\\/abpnews\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Adhyatm TV (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Adhyatam_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Adhyatm TV (720p)\",\"link\":\"https:\\\/\\\/mumbai-edge.smartplaytv.in\\\/AdhyatmTV\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "All Time Movies (576p)",
+    "image": "https:\/\/yt3.googleusercontent.com\/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"All Time Movies (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/54\\\/54_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Alright! TV (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/alrght.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Alright! TV (1080p)\",\"link\":\"https:\\\/\\\/d3c7vdfq3tyeyw.cloudfront.net\\\/v1\\\/master\\\/071c0467fcd02420cdf0d8a1ca3524b96c27a151\\\/rusk_media\\\/v1\\\/channel\\\/ruskmedia\\\/germane.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Anand TV (India) (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Anand_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Anand TV (India) (1080p)\",\"link\":\"https:\\\/\\\/live.legitpro.co.in\\\/anandtv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Anand Wari TV (576p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/channels\/anandvari.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Anand Wari TV (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HANANDWARITV\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "ANB News (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_ANB_NEWS\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"ANB News (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/anb\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Andy Haryana (576p)",
+    "image": "https:\/\/i.imgur.com\/rmCBD3e.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Andy Haryana (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HANDYHARYANA\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Anjan TV (720p)",
+    "image": "https:\/\/i.imgur.com\/sh0yFSf.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Anjan TV (720p)\",\"link\":\"https:\\\/\\\/anjan.vstream.online\\\/anjanorg\\\/ngrp:anjan_hdall\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Anmol Cinema 2 (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA_2\/images\/LOGO_HD\/LOGO_HD_image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Anmol Cinema 2 (576p)\",\"link\":\"http:\\\/\\\/103.175.73.12:8080\\\/live\\\/257\\\/257_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/154.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Anmol Cinema (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG00260YG8.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Anmol Cinema (576p)\",\"link\":\"http:\\\/\\\/103.175.73.12:8080\\\/live\\\/271\\\/271_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/154.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "APN (576p)",
+    "image": "https:\/\/ltsk-cdn.s3.eu-west-1.amazonaws.com\/jumpstart\/Temp_Live\/cdn\/HLS\/Channel\/transparentImages\/APN.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"APN (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/apnnews\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Apna Punjab TV (Canada) (720p)",
+    "image": "https:\/\/i.imgur.com\/IM4D8Wz.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Apna Punjab TV (Canada) (720p)\",\"link\":\"https:\\\/\\\/plus.gigabitcdn.net\\\/live-stream\\\/apna-punjab-H3sE\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Aradana TV (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142649_ld_h9_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Aradana TV (576p)\",\"link\":\"https:\\\/\\\/yuppnimrestreammum.akamaized.net\\\/181224\\\/smil:aradanatv.smil\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Argus News (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_ARGUS\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Argus News (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/argusnews\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Asian News (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Asian_News.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Asian News (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/asiannews\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Astroscience (576p)",
+    "image": "https:\/\/d229kpbsb5jevy.cloudfront.net\/yupptvnew\/content\/common\/channel\/logos\/bvwquh.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Astroscience (576p)\",\"link\":\"https:\\\/\\\/yuppnimrestreammum.akamaized.net\\\/181224\\\/smil:astrotech.smil\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Awaaz India TV (720p) [Not 24\/7]",
+    "image": "https:\/\/i.imgur.com\/eKQs51V.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Awaaz India TV (720p) [Not 24\\\/7]\",\"link\":\"https:\\\/\\\/awaazindia.livebox.co.in\\\/AwaazIndaTVhls\\\/Live.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Awakening TV (576p)",
+    "image": "https:\/\/i.imgur.com\/p26iWOi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Awakening TV (576p)\",\"link\":\"https:\\\/\\\/d2gvyg6lvauoko.cloudfront.net\\\/230226\\\/awakeningtv\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Ayush Next Communication Network (576p)",
+    "image": "https:\/\/i.imgur.com\/g68oamL.jpeg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Ayush Next Communication Network (576p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/60ab07b02a2942498cdd81f045a625a1\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "B4U Kadak (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142695_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"B4U Kadak (1080p)\",\"link\":\"https:\\\/\\\/amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv\\\/b4ua001\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "B4U Movies (1080p)",
+    "image": "https:\/\/i.imgur.com\/M9kMFJl.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"B4U Movies (1080p)\",\"link\":\"https:\\\/\\\/amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv\\\/b4umo001\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "B4U Music (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s158141_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"B4U Music (576p)\",\"link\":\"http:\\\/\\\/66.102.126.10:8000\\\/play\\\/a01e\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Balle Balle (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Balle_Balle_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Balle Balle (1080p)\",\"link\":\"https:\\\/\\\/mcncdndigital.com\\\/worldpunjabitv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Balle Balle HD (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Balle_Balle_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Balle Balle HD (1080p)\",\"link\":\"https:\\\/\\\/mcncdndigital.com\\\/WorldPunjabiTV\\\/livestream\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bansal News (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_BANSAL_NEWS\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bansal News (1080p)\",\"link\":\"https:\\\/\\\/d3qs3d2rkhfqrt.cloudfront.net\\\/out\\\/v1\\\/4f8d92312b9a4783bbd706cf7ed86085\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bhakti Dhara (720p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/channels\/Bhakti_dhara1.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bhakti Dhara (720p)\",\"link\":\"https:\\\/\\\/newsliveindia.com:4433\\\/bhaktidhara\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bhakti Play (1080p)",
+    "image": "https:\/\/bhaktiplay.com\/images\/icons\/logo.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bhakti Play (1080p)\",\"link\":\"https:\\\/\\\/cc-pisq3rszc5kpz.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-pisq3rszc5kpz\\\/OTM\\\/OTM_BhaktiFlix-SCTE_SAMSUNG\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bhakti Sagar (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Bhaktisagar.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bhakti Sagar (576p)\",\"link\":\"https:\\\/\\\/mumt05.tangotv.in\\\/87NeALx2BHAKTISAGAR\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bharat24 (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142710_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bharat24 (1080p)\",\"link\":\"https:\\\/\\\/d3qs3d2rkhfqrt.cloudfront.net\\\/out\\\/v1\\\/2774c390ad884e06a7b0257c8489e23d\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bharat AtoZ (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Bharat_AtoZ.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bharat AtoZ (720p)\",\"link\":\"https:\\\/\\\/live.ekamraott.com\\\/4tv\\\/bharata2z\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bharat Samachar (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_BHARAT_SAMACHAR\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bharat Samachar (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HBHARATSAMACHAR\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Big Magic (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG002YJ850.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Big Magic (576p)\",\"link\":\"http:\\\/\\\/103.175.73.12:8080\\\/live\\\/13\\\/13_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/154.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bollygold (1080p)",
+    "image": "https:\/\/tvpnlogopus.samsungcloud.tv\/platform\/image\/sourcelogo\/vc\/00\/02\/34\/IN4000600Q_20260805T003941SQUARE.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bollygold (1080p)\",\"link\":\"https:\\\/\\\/jmp2.uk\\\/stvp-IN4000600Q\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bollywood Classic Romania (576p)",
+    "image": "https:\/\/i.imgur.com\/ugPo6ca.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bollywood Classic Romania (576p)\",\"link\":\"https:\\\/\\\/hls02ns.antenaplay.ro\\\/hls\\\/bollywood-sd\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bollywood HD Russia (576p)",
+    "image": "https:\/\/i.imgur.com\/scDKOLS.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bollywood HD Russia (576p)\",\"link\":\"https:\\\/\\\/xykt-fix.github.io\\\/cinerama_edge01\\\/hls\\\/BOLLYWOOD_RU\\\/Movie009.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Bollywood Masala (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/bollywoodmasala.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Bollywood Masala (1080p)\",\"link\":\"https:\\\/\\\/lamhas.net\\\/bollywoodmasala\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Boogle Bollywood (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Boogle_Bollywood.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Boogle Bollywood (720p)\",\"link\":\"https:\\\/\\\/yuppnimrestreammum.akamaized.net\\\/181224\\\/smil:bogglebollywood.smil\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "BSTV (India) (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/BSTV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"BSTV (India) (720p)\",\"link\":\"https:\\\/\\\/samitaorigin.tangotv.in\\\/BSTV\\\/SAMITAORIGIN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "BVG (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/BVG.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"BVG (576p)\",\"link\":\"https:\\\/\\\/mumt05.tangotv.in\\\/87NeALx2BVG\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "C-10 (576p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/channels\/C-10.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"C-10 (576p)\",\"link\":\"https:\\\/\\\/samitaorigin.tangotv.in\\\/C10\\\/SAMITAORIGIN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Channel Divya (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143010_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Channel Divya (1080p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/40f46fa036df45ee9d28b6eda42eb27c\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "CNBC Awaaz (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/CNBCAwaaz.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"CNBC Awaaz (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/CNBC_Awaaz_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Cnews Bharat (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/C_News_Bharat.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Cnews Bharat (720p)\",\"link\":\"https:\\\/\\\/legitpro.co.in\\\/cnews\\\/cnews\\\/index.fmp4.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Colors (576p)",
+    "image": "https:\/\/i.imgur.com\/M8uCJ0D.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors (576p)\",\"link\":\"https:\\\/\\\/raw.githubusercontent.com\\\/amazeyourself\\\/adaptive-streams\\\/refs\\\/heads\\\/main\\\/streams\\\/sg\\\/YuppTV\\\/ColorsAPAC.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Colors Cineplex (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Cineplex (576p)\",\"link\":\"https:\\\/\\\/raw.githubusercontent.com\\\/amazeyourself\\\/adaptive-streams\\\/refs\\\/heads\\\/main\\\/streams\\\/gb\\\/YuppTV\\\/ColorsCineplexUK.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Colors MENA HD (720p)",
+    "image": "https:\/\/i.imgur.com\/LjNFTdC.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors MENA HD (720p)\",\"link\":\"https:\\\/\\\/da86m1sqpm3o0.cloudfront.net\\\/28072023\\\/smil:colorsme.smil\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Colors Rishtey Americas (396p)",
+    "image": "https:\/\/i.imgur.com\/xkOunuW.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Rishtey Americas (396p)\",\"link\":\"https:\\\/\\\/manatv.akamaized.net\\\/090823\\\/smil:ristheyamerica.smil\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "CTV (India) (1080p)",
+    "image": "https:\/\/d3jnkp3lrs2hd5.cloudfront.net\/images\/320x180\/38fc08d3-8427-4330-b42e-23e92744c146.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"CTV (India) (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/ctv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Dangal 2 (720p)",
+    "image": "https:\/\/i.imgur.com\/BEr1r7L.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Dangal 2 (720p)\",\"link\":\"https:\\\/\\\/live-dangal2.akamaized.net\\\/liveabr\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Dangal TV (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_DANGAL\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Dangal TV (720p)\",\"link\":\"https:\\\/\\\/live-dangal.akamaized.net\\\/liveabr\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Darshan 24 (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Darshan_24.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Darshan 24 (576p)\",\"link\":\"https:\\\/\\\/mumt05.tangotv.in\\\/87NeALx2DARSHAN24\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Arun Prabha (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_DD_ARUNPRABHA\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Arun Prabha (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/32\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Bharati (720p)",
+    "image": "https:\/\/i.imgur.com\/4tfUIEo.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Bharati (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/10\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Bihar (720p)",
+    "image": "https:\/\/i.imgur.com\/C7KQiZI.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Bihar (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/35\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Chhattisgarh (720p)",
+    "image": "https:\/\/i.imgur.com\/zBg6Iuv.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Chhattisgarh (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/15\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Haryana (576p)",
+    "image": "https:\/\/ltsk-cdn.s3.eu-west-1.amazonaws.com\/jumpstart\/Temp_Live\/cdn\/HLS\/Channel\/transparentImages\/DD-Haryana-Logo_2000_X_1125_Transpharent.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Haryana (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/580\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Himachal Pradesh (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142785_ld_h9_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Himachal Pradesh (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/575\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Jharkhand (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142787_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Jharkhand (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/1617\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Kashir (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_DD_KASHIR\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Kashir (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/16\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Kisan (1080p)",
+    "image": "https:\/\/i.imgur.com\/x56WJEa.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Kisan (1080p)\",\"link\":\"https:\\\/\\\/mumbai-edge.smartplaytv.in\\\/DDKisan\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Madhya Pradesh (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142790_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Madhya Pradesh (720p)\",\"link\":\"https:\\\/\\\/mumbai-edge.smartplaytv.in\\\/ddmadhyapradesh\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Manipur (504p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_DD_IMPHAL\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Manipur (504p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/8b75afc6576f450e8f554b6c877681d2\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD National (576p)",
+    "image": "https:\/\/ltsk-cdn.s3.eu-west-1.amazonaws.com\/jumpstart\/Temp_Live\/cdn\/HLS\/Channel\/transparentImages\/DD%20National.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD National (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/11\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD National HD (1080p)",
+    "image": "https:\/\/ltsk-cdn.s3.eu-west-1.amazonaws.com\/jumpstart\/Temp_Live\/cdn\/HLS\/Channel\/transparentImages\/DD%20National.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD National HD (1080p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/15\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD News (1080p)",
+    "image": "https:\/\/ltsk-cdn.s3.eu-west-1.amazonaws.com\/jumpstart\/Temp_Live\/cdn\/HLS\/Channel\/transparentImages\/DD%20News%20HD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD News (1080p)\",\"link\":\"https:\\\/\\\/mumbai-edge.smartplaytv.in\\\/DDNews\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD News HD (1080p)",
+    "image": "https:\/\/ltsk-cdn.s3.eu-west-1.amazonaws.com\/jumpstart\/Temp_Live\/cdn\/HLS\/Channel\/transparentImages\/DD%20News%20HD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD News HD (1080p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/117\\\/117_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Rajasthan (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_DD_RAJASTHAN\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Rajasthan (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/34\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Sports (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s158255_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Sports (1080p)\",\"link\":\"https:\\\/\\\/d3qs3d2rkhfqrt.cloudfront.net\\\/out\\\/v1\\\/b17adfe543354fdd8d189b110617cddd\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Sports HD (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s158255_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Sports HD (1080p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/1161\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Urdu (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_DD_URDU\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Urdu (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/8\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Uttar Pradesh (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142807_ld_h9_ab.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Uttar Pradesh (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/36\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DD Uttarakhand (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142809_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DD Uttarakhand (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/17\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Dharm Sandesh (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Arihant_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Dharm Sandesh (720p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/aed713462c734923aac946a547265288\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Dheeran TV (576p)",
+    "image": "https:\/\/i.imgur.com\/jSedjXf.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Dheeran TV (576p)\",\"link\":\"https:\\\/\\\/live.we2live.in\\\/dheerantv\\\/dheerantv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Disha TV (396p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Disha_tv.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Disha TV (396p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/dishatv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Diya TV (1080p)",
+    "image": "https:\/\/i.imgur.com\/1fC7tqH.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Diya TV (1080p)\",\"link\":\"https:\\\/\\\/stream.diyatvinc.com\\\/diya.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "DNN (576p)",
+    "image": "https:\/\/i.imgur.com\/H5Kd0k6.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"DNN (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/592\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "E 24 (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_E24\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"E 24 (720p)\",\"link\":\"https:\\\/\\\/amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv\\\/ts-eu-w1-n2\\\/playlist\\\/amg13643-amg13643c2-amgplt0016\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Epic Bharat (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG0032BW6T.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Epic Bharat (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/471\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Epic Bharat Digital (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG0032BW6T.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Epic Bharat Digital (1080p)\",\"link\":\"https:\\\/\\\/dt4psgz92awc5.cloudfront.net\\\/v1\\\/master\\\/071c0467fcd02420cdf0d8a1ca3524b96c27a151\\\/naazara_tv\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Epic Crimes (1080p)",
+    "image": "https:\/\/i.imgur.com\/a5kaqDc.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Epic Crimes (1080p)\",\"link\":\"https:\\\/\\\/cc-wsuyg2uxeak04.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-wsuyg2uxeak04\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Epic Kids Digital (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_GUBBARE\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Epic Kids Digital (1080p)\",\"link\":\"https:\\\/\\\/cc-t8lqe1o99pszu.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-t8lqe1o99pszu\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Epic Music (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SHOWBOX\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Epic Music (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/469\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Epic Music Digital (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SHOWBOX\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Epic Music Digital (1080p)\",\"link\":\"https:\\\/\\\/cc-3cyxq80qusspd.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-3cyxq80qusspd\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Epic TV Digital (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_EPIC\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Epic TV Digital (1080p)\",\"link\":\"https:\\\/\\\/d1fodel5fjpe8b.cloudfront.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/pb-68r9vf9490xt2\\\/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Fateh TV (1080p)",
+    "image": "https:\/\/i.imgur.com\/c4ItNkB.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Fateh TV (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/fatehtv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "FGN Channel (360p)",
+    "image": "https:\/\/yt3.googleusercontent.com\/rDtVRwirMau7LnqmpkNHMrsqCQ7TtWTIbXePXFcY_GWDMs4z64A-w2XBG92t-IV4-C8UoEI=s900-c-k-c0x00ffffff-no-rj",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"FGN Channel (360p)\",\"link\":\"https:\\\/\\\/samitaorigin.tangotv.in\\\/FGNCHANNEL\\\/SAMITAORIGIN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "First India News (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"First India News (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/596\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Food Food (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Food_Food.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Food Food (1080p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/ffc601b3dc8d41c5b09115702538d75a\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Foodxp (1080p)",
+    "image": "https:\/\/i.imgur.com\/zOWog5j.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Foodxp (1080p)\",\"link\":\"https:\\\/\\\/techtraveleat.in\\\/stream.m3u8?id=foodxp|referer=https:\\\/\\\/bhoomtv.org\\\/&user-agent=Mozilla\\\/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit\\\/537.36 (KHTML like Gecko) Chrome\\\/154.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Gangaur TV (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Gangaur.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Gangaur TV (1080p)\",\"link\":\"https:\\\/\\\/pbgangaur.wiseplayout.com\\\/Gangaur\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Global India (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Global_India.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Global India (720p)\",\"link\":\"https:\\\/\\\/server.livelegitpro.in\\\/globalindiatv\\\/globalindiatv\\\/video.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "God Stands TV Hindi",
+    "image": "https:\/\/i.imgur.com\/EO6cYUI.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"God Stands TV Hindi\",\"link\":\"https:\\\/\\\/online.godstands.tv:5443\\\/WebRTCApp\\\/streams\\\/HindiStreaming.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Goldmines 2 (576p)",
+    "image": "",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Goldmines 2 (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HGOLDMINES2\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Goldmines (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_GOLDMINES\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Goldmines (576p)\",\"link\":\"https:\\\/\\\/mumt04.tangotv.in\\\/m18aqlK4GOLDMINES\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Goldmines Action (576p)",
+    "image": "https:\/\/yt3.googleusercontent.com\/_X6U6bMLF-pTu5wBMFwsSI6aubGrXk2B0kUKdGiLIMqFLyDIne4Ot4ro76BS1S8fX3pWcCwS=s900-c-k-c0x00ffffff-no-rj",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Goldmines Action (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/584\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Goldmines Bollywood (576p)",
+    "image": "https:\/\/i.imgur.com\/6mNQ9mM.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Goldmines Bollywood (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HGOLDMINESBOLLYWOOD\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Goldmines Movies (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142881_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Goldmines Movies (576p)\",\"link\":\"https:\\\/\\\/mumt04.tangotv.in\\\/m18aqlK4GOLDMINEMOVIES\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Good News Today (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Good News Today (1080p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/75f3183e143240a29fbddd502a6a3f8d\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Green Gold TV (1080p)",
+    "image": "https:\/\/i.ibb.co\/TDPsPVkT\/Greengoldtv.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Green Gold TV (1080p)\",\"link\":\"https:\\\/\\\/cc-szrmqvu8zkg16.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-szrmqvu8zkg16\\\/greengold\\\/stream\\\/grngld\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "GurSikh Sabha TV (720p) [Not 24\/7]",
+    "image": "https:\/\/i.imgur.com\/2EKCtQm.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"GurSikh Sabha TV (720p) [Not 24\\\/7]\",\"link\":\"http:\\\/\\\/cdn12.henico.net:8080\\\/live\\\/gsctv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Gyandarshan (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_GYANDARSHAN\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Gyandarshan (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/14\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Gyandarshan HD (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_GYANDARSHAN\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Gyandarshan HD (576p)\",\"link\":\"https:\\\/\\\/mumt05.tangotv.in\\\/87NeALx2GYANDARSHAN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Har Khabar (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_HARKHABAR\/images\/LOGO_HD\/LOGO_HD_image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Har Khabar (576p)\",\"link\":\"https:\\\/\\\/samitaorigin.tangotv.in\\\/HARKHABAR\\\/SAMITAORIGIN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Hare Krsna Music (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Hare_Krsna_music.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Hare Krsna Music (1080p)\",\"link\":\"https:\\\/\\\/d1y1fq5zo7b6pt.cloudfront.net\\\/v1\\\/master\\\/071c0467fcd02420cdf0d8a1ca3524b96c27a151\\\/hkmusic\\\/HKTV\\\/HKMusic\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Hare Krsna Pravachan (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Hare_Krsna_Pravachan.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Hare Krsna Pravachan (1080p)\",\"link\":\"https:\\\/\\\/dcn72a38509t.cloudfront.net\\\/v1\\\/master\\\/071c0467fcd02420cdf0d8a1ca3524b96c27a151\\\/hkpravachan\\\/HKTV\\\/HKPravachan\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Hare Krsna TV (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143102_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Hare Krsna TV (1080p)\",\"link\":\"https:\\\/\\\/de3osy3rc63bo.cloudfront.net\\\/v1\\\/master\\\/071c0467fcd02420cdf0d8a1ca3524b96c27a151\\\/hktv\\\/HKTV\\\/HKWebApp\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Hindi Hits SD (1080p)",
+    "image": "https:\/\/i.ibb.co\/SwWjbPSv\/hindi-hits-hd.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Hindi Hits SD (1080p)\",\"link\":\"http:\\\/\\\/146.59.253.52:8080\\\/hindihitshd\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Hindi Khabar (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_HINDI_KHABAR\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Hindi Khabar (1080p)\",\"link\":\"https:\\\/\\\/livingindiaottlive.akamaized.net\\\/hindikhabar\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "History TV18 HD (1080p) [Geo-blocked]",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143133_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"History TV18 HD (1080p) [Geo-blocked]\",\"link\":\"https:\\\/\\\/amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv\\\/playlist\\\/amg01448-samsungindia-historychannelenglish-samsungin\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "HNN 24x7 (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/HNN24x7.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"HNN 24x7 (576p)\",\"link\":\"https:\\\/\\\/mumt07.tangotv.in\\\/zHjX9OFlHNN24X7\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Hosanna TV Hindi",
+    "image": "https:\/\/i.imgur.com\/VYorU1L.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Hosanna TV Hindi\",\"link\":\"https:\\\/\\\/ktismaservers.in:3466\\\/live\\\/hosannattvhindhilive.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "HSTV (720p)",
+    "image": "https:\/\/ibb.co\/Ng5nkX6F",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"HSTV (720p)\",\"link\":\"https:\\\/\\\/live.castmaxcloud.com\\\/live\\\/hstv.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Hyder TV (720p)",
+    "image": "https:\/\/i.imgur.com\/reHjjRZ.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Hyder TV (720p)\",\"link\":\"https:\\\/\\\/cdn.live247stream.com\\\/hyder\\\/tv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "IBC 24 (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_IBC24\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"IBC 24 (1080p)\",\"link\":\"https:\\\/\\\/d3qs3d2rkhfqrt.cloudfront.net\\\/out\\\/v1\\\/0bfbd0b9de7f4407949202296560c0fe\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "IN 24 News (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/in24news.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"IN 24 News (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/in24news\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Ind 24 (720p)",
+    "image": "https:\/\/i.imgur.com\/exRpVmL.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Ind 24 (720p)\",\"link\":\"https:\\\/\\\/livestream.jswk.online\\\/ind24\\\/live\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India Daily Live (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/India_Daily_24x7.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India Daily Live (1080p)\",\"link\":\"https:\\\/\\\/indiadaily.ottlive.co.in\\\/indiadailylive\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India News (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143190_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India News (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/297\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India News Haryana (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143192_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India News Haryana (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/590\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India News Madhya Pradesh\/Chhattisgarh (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/India_News_MP.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India News Madhya Pradesh\\\/Chhattisgarh (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/600\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India News Rajasthan (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/India_News_Rajasthan.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India News Rajasthan (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/601\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India News Uttar Pradesh (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/India_News_UP.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India News Uttar Pradesh (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/304\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India TV (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_INDIA_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India TV (1080p)\",\"link\":\"https:\\\/\\\/vg-indiatv-waves.vgcdn.net\\\/vglive-sk-394591\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India TV Speed News (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India TV Speed News (1080p)\",\"link\":\"https:\\\/\\\/cc-lyf4c0hwzg5dd.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-lyf4c0hwzg5dd\\\/v1\\\/vglive-sk-479089\\\/main.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "India Voice (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/India_Voice.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India Voice (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/indiavoice\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "INH 24x7 (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_INH_24X7\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"INH 24x7 (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/99\\\/99_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Insync (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Insync.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Insync (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/insync\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Ishwar Bhakti TV (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_ISHWAR_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Ishwar Bhakti TV (576p)\",\"link\":\"https:\\\/\\\/mumt05.tangotv.in\\\/87NeALx2ISHWARBHAKTI\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Jan TV (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_JAN_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Jan TV (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/jantv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Janta TV (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_JANTA_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Janta TV (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/106\\\/106_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Jantantra TV (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Jantantra.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Jantantra TV (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/jantantratv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Jinvani Channel (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143230_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Jinvani Channel (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/989\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "JK 24x7 News (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143237_ld_h9_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"JK 24x7 News (576p)\",\"link\":\"https:\\\/\\\/samitaorigin.tangotv.in\\\/JKL24X7NEWS\\\/SAMITAORIGIN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Jus Hindi (1080p)",
+    "image": "https:\/\/i.imgur.com\/5GI7Nh7.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Jus Hindi (1080p)\",\"link\":\"http:\\\/\\\/103.154.3.101:5001\\\/live\\\/960.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Jus One (1080p)",
+    "image": "https:\/\/i.imgur.com\/8NutGr2.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Jus One (1080p)\",\"link\":\"http:\\\/\\\/103.154.3.101:5001\\\/live\\\/961.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "K News India (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/K_News_India.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"K News India (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/100\\\/100_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Kabaddi 24x7 (720p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/kabaddi_24x7.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Kabaddi 24x7 (720p)\",\"link\":\"https:\\\/\\\/samitaorigin.tangotv.in\\\/KABADDI24X7\\\/SAMITAORIGIN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Kadak (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Kadak.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Kadak (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/Kadak_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Kanshi TV (720p) [Not 24\/7]",
+    "image": "https:\/\/i.imgur.com\/w6uXMrK.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Kanshi TV (720p) [Not 24\\\/7]\",\"link\":\"https:\\\/\\\/live.kanshitv.co.uk\\\/mobile\\\/kanshitvkey.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Kashish News (576p)",
+    "image": "https:\/\/i.imgur.com\/qfINs2r.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Kashish News (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/kashishnews\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Kaumudy TV (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143259_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Kaumudy TV (720p)\",\"link\":\"https:\\\/\\\/oqgdrkxby4rm-hls-live.5centscdn.com\\\/kaumudytv\\\/live.stream\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "KBC News (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/kbcnews.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"KBC News (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/kbcnews\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "KBP Times (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/KBPTimes.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"KBP Times (1080p)\",\"link\":\"https:\\\/\\\/kbpnews.cloud\\\/Kbptimes\\\/Kbptimeslive\\\/video.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Khabar Fast (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Khabar_Fast.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Khabar Fast (576p)\",\"link\":\"https:\\\/\\\/d2gvyg6lvauoko.cloudfront.net\\\/230226\\\/khabarfast\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Khabrain Abhi Tak (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143262_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Khabrain Abhi Tak (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/308\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Live Times (720p)",
+    "image": "https:\/\/www.livetimes.news\/wp-content\/uploads\/2021\/11\/LT-logoConverted-01.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Live Times (720p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/livetimetv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "LLBN TV South Asia (480p)",
+    "image": "https:\/\/i.imgur.com\/WsOfy19.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"LLBN TV South Asia (480p)\",\"link\":\"https:\\\/\\\/brightstar-southasia-pull-secure.akamaized.net\\\/brightstarsouthasia\\\/stream.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Lokmat Bharat (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/lokmatbharat.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Lokmat Bharat (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/lokmatbharat\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Maha Movie (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Maha_Movies.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Maha Movie (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/48\\\/48_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Mahotsav TV (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Mahotsav_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Mahotsav TV (576p)\",\"link\":\"https:\\\/\\\/livetv.mahotsavtv.com\\\/mahotsavtv\\\/playout\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Mangalmay TV (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Mangalmaylive.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Mangalmay TV (576p)\",\"link\":\"https:\\\/\\\/yupplivegcpusa.yuppcdn.net\\\/100823\\\/mangalmay_1800\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Mango (India) (576p)",
+    "image": "https:\/\/i.imgur.com\/neZm4CY.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Mango (India) (576p)\",\"link\":\"https:\\\/\\\/stmv6.voxtvhd.com.br\\\/cinehindi\\\/cinehindi\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Manoranjan Grand (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143302_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Manoranjan Grand (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/1011\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Manoranjan TV (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_MANORANJAN_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Manoranjan TV (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/1013\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Mastiii (576p)",
+    "image": "https:\/\/i.imgur.com\/lxgXHx4.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Mastiii (576p)\",\"link\":\"https:\\\/\\\/mumbai-edge.smartplaytv.in\\\/MastiMusic\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "MBC Bollywood (1080p) [Geo-blocked]",
+    "image": "https:\/\/i.imgur.com\/TTAGFHG.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"MBC Bollywood (1080p) [Geo-blocked]\",\"link\":\"https:\\\/\\\/shd-gcp-live.edgenextcdn.net\\\/live\\\/bitmovin-mbc-bollywood\\\/546eb40d7dcf9a209255dd2496903764\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Media9 (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Media9.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Media9 (1080p)\",\"link\":\"https:\\\/\\\/media9news.akamaized.net\\\/media9\\\/hls\\\/media9tv.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Mercy TV (India) (1080p)",
+    "image": "https:\/\/i.imgur.com\/klNH4tV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Mercy TV (India) (1080p)\",\"link\":\"https:\\\/\\\/5dd3981940faa.streamlock.net\\\/mercytv\\\/mercytv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Mh 1 Prime (576p)",
+    "image": "",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Mh 1 Prime (576p)\",\"link\":\"https:\\\/\\\/mumt04.tangotv.in\\\/m18aqlK4MHONE\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "MH One Dil Se (576p)",
+    "image": "https:\/\/dilse.mhone.in\/wp-content\/uploads\/2022\/02\/MH-ONE-dil-se-LOGO-white-copy.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"MH One Dil Se (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/351\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "MH One Movies (576p)",
+    "image": "",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"MH One Movies (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/639\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "MH One Shraddha (576p)",
+    "image": "https:\/\/i.imgur.com\/Lrm8qTO.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"MH One Shraddha (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/344\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "MTA2 Europe (720p)",
+    "image": "https:\/\/i.imgur.com\/aVts0sz.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"MTA2 Europe (720p)\",\"link\":\"https:\\\/\\\/chlivemta1.akamaized.net\\\/hls\\\/live\\\/2008145\\\/mta2\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "MTA7 Asia (1080p)",
+    "image": "https:\/\/i.imgur.com\/3Nl8Tpu.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"MTA7 Asia (1080p)\",\"link\":\"https:\\\/\\\/livemtaasia.akamaized.net\\\/hls\\\/live\\\/2039224\\\/mtaasia2\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "MTV (India) (396p)",
+    "image": "https:\/\/static.wikia.nocookie.net\/logopedia\/images\/d\/d2\/MTV_2021_%283D%29_%28Print%29.svg\/revision\/latest?cb=20220218200449",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"MTV (India) (396p)\",\"link\":\"https:\\\/\\\/da86m1sqpm3o0.cloudfront.net\\\/28072023\\\/smil:mtvindia.smil\\\/playlist.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/130.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Music India (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143563_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Music India (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/158\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Nation News (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/nationnews.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Nation News (720p)\",\"link\":\"https:\\\/\\\/server.playontv.in\\\/nationnews\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Naxatra News Hindi (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Naxatra_News_Hindi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Naxatra News Hindi (576p)\",\"link\":\"https:\\\/\\\/d2gvyg6lvauoko.cloudfront.net\\\/230226\\\/naxatranewshindi\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "NDTV Good Times (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_GOOD_TIMES\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NDTV Good Times (1080p)\",\"link\":\"https:\\\/\\\/amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv\\\/playlist\\\/amg01448-samsungin-ndtvgoodtimes-samsungin\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "NDTV India (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NDTV_INDIA\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NDTV India (1080p)\",\"link\":\"https:\\\/\\\/backupndtvindiaelemarchana.akamaized.net\\\/hls\\\/live\\\/2004134\\\/ndtvindia\\\/master_1.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "NDTV Madhya Pradesh Chhattisgarh (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NDTV_MPCG\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NDTV Madhya Pradesh Chhattisgarh (1080p)\",\"link\":\"https:\\\/\\\/ndtvregional.akamaized.net\\\/hls\\\/live\\\/2102726-b\\\/ndtvmpcg\\\/master_1.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "NDTV Rajasthan (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NDTV_RAJASTHAN\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NDTV Rajasthan (1080p)\",\"link\":\"https:\\\/\\\/ndtvregional.akamaized.net\\\/hls\\\/live\\\/2102726-b\\\/ndtvraj\\\/master_1.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "NE News (576p)",
+    "image": "https:\/\/i.imgur.com\/L5GeJFb.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NE News (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/681\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Network 10 (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Network_10.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Network 10 (720p)\",\"link\":\"https:\\\/\\\/mumbai-edge.smartplaytv.in\\\/Network10\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News 1 India (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS_1_INDIA\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News 1 India (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/102\\\/102_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News 11 (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/News11.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News 11 (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/307\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News18 Bihar Jharkhand (1080p)",
+    "image": "https:\/\/i.imgur.com\/FQ3zDZE.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 Bihar Jharkhand (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/News18_Bihar_Jharkhand_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News18 Delhi NCR JK (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/News18JKLH.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 Delhi NCR JK (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/News18_JKLH_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News18 India (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS18_INDIA\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 India (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/News18_India_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News18 Madhya Pradesh\/Chhattisgarh (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS18_MADHYA_PRADESH_CHHATTISGARH\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 Madhya Pradesh\\\/Chhattisgarh (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/News18_MP_Chhattisgarh_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News18 Punjab\/Haryana\/Himachal (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 Punjab\\\/Haryana\\\/Himachal (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/News18_Punjab_Haryana_HP_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News18 Rajasthan (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS18_RAJASTHAN\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 Rajasthan (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/News18_Rajasthan_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News18 Uttar Pradesh Uttarakhand (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS18_UTTAR_PRADESH_UTTARAKHAND\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 Uttar Pradesh Uttarakhand (1080p)\",\"link\":\"https:\\\/\\\/n18syndication.akamaized.net\\\/bpk-tv\\\/News18_UP_Uttarakhand_NW18_MOB\\\/output01\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News 21 (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/News_21.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News 21 (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/news21\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News 24 (India) (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s90009_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News 24 (India) (720p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/news24\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News 24 MP & Chhattisgarh (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS24_MPCG\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News 24 MP & Chhattisgarh (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/303\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News Daily 24 (576p)",
+    "image": "https:\/\/i.imgur.com\/lT8rihP.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News Daily 24 (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/316\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News Hour (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/channel\/b83af98cdfd7d995b46178788a835bff.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News Hour (576p)\",\"link\":\"https:\\\/\\\/mumt07.tangotv.in\\\/zHjX9OFlNEWSHOUR\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News India 24x7 (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG002N1TXH.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News India 24x7 (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/273\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News Leader (576p)",
+    "image": "https:\/\/img-cdn.publive.online\/fit-in\/360x280\/filters:format(webp)\/newsleaderlive\/media\/agency_attachments\/2026\/04\/15\/2026-04-15t100517555z-news-leader-640-480-1-sarvajeet-singh-chauhan-2026-04-15-15-35-17.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News Leader (576p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/newsleader\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News Nation 81 (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/News_Nation_81.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News Nation 81 (1080p)\",\"link\":\"https:\\\/\\\/live.newsnation81.com\\\/newsnation81\\\/newsnation81\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News Nation (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143596_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News Nation (1080p)\",\"link\":\"https:\\\/\\\/cc-52950m0v2qv0p.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-52950m0v2qv0p\\\/nntv\\\/national\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News State MP & CHG (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News State MP & CHG (1080p)\",\"link\":\"https:\\\/\\\/jmp2.uk\\\/stvp-IN4000012ML\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News State Punjab Haryana Himachal (1080p)",
+    "image": "",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News State Punjab Haryana Himachal (1080p)\",\"link\":\"https:\\\/\\\/jmp2.uk\\\/stvp-IN300083R1\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News State UP & UK (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NEWS_STATE_UP_UK\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News State UP & UK (1080p)\",\"link\":\"https:\\\/\\\/jmp2.uk\\\/stvp-IN3000846P\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "News TV India (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/News_TV_India.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News TV India (720p)\",\"link\":\"https:\\\/\\\/streamlive.livebox.co.in\\\/NewsTVIndiahls\\\/live.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "NH BollyFlix (1080p)",
+    "image": "https:\/\/i.ibb.co\/yF9MPTDK\/blyflx.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NH BollyFlix (1080p)\",\"link\":\"https:\\\/\\\/jmp2.uk\\\/stvp-IN46000140Q\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "NH BollyRaga (1080p)",
+    "image": "https:\/\/i.ibb.co\/BKB9mv1K\/NH-Bolly-Raga.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NH BollyRaga (1080p)\",\"link\":\"https:\\\/\\\/jmp2.uk\\\/stvp-IN460001373\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Nickelodeon (India)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NICK\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Nickelodeon (India)\",\"link\":\"http:\\\/\\\/103.148.210.190:8000\\\/play\\\/a0zu\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Non Stop Bharat (576p)",
+    "image": "https:\/\/www.lyngsat.com\/logo\/tv\/nn\/nonstop-bharat-in.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Non Stop Bharat (576p)\",\"link\":\"https:\\\/\\\/mumt07.tangotv.in\\\/zHjX9OFlCHAUKASTV\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Northeast Live (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Northeast Live (720p)\",\"link\":\"https:\\\/\\\/server.thelegitpro.in\\\/northeastlive\\\/northeastlive\\\/index.fmp4.m3u8|referer=https:\\\/\\\/server.thelegitpro.in\\\/northeastlive\\\/northeastlive\\\/embed.html&user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/142.0.0.0 Safari\\\/537.36 Edg\\\/142.0.0.0\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "NSC9 News (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/nsc9.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NSC9 News (1080p)\",\"link\":\"https:\\\/\\\/legitpro.co.in\\\/nsc9\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Om Shanti",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Om_Shanti.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Om Shanti\",\"link\":\"https:\\\/\\\/webcastcdnbkwsu.b-cdn.net\\\/live\\\/godlywood_1\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Only Bharat (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_AMV_NETWORK\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Only Bharat (576p)\",\"link\":\"https:\\\/\\\/mumt07.tangotv.in\\\/zHjX9OFlONLYBHARAT\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Padharo SA (720p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/padharosa.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Padharo SA (720p)\",\"link\":\"https:\\\/\\\/samitaorigin.tangotv.in\\\/PADHAROSA\\\/SAMITAORIGIN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Paras Gold (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_PARAS_GOLD_ONE\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Paras Gold (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/167\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Parvasi TV (720p)",
+    "image": "https:\/\/d229kpbsb5jevy.cloudfront.net\/yupptvnew\/content\/common\/channel\/logos\/ajzsbi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Parvasi TV (720p)\",\"link\":\"https:\\\/\\\/yuppnimrestreammum.akamaized.net\\\/181224\\\/smil:pravasi.smil\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Peace of Mind TV (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_PEACE_OF_MIND\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Peace of Mind TV (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/170\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Pocket Films",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/p_pktflm.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Pocket Films\",\"link\":\"https:\\\/\\\/vglivessai.akamaized.net\\\/sg\\\/v1\\\/manifest\\\/611d79b11b77e2f571934fd80ca1413453772ac7\\\/b8ada260-bb81-472b-b7c1-3a79213a84b8\\\/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9\\\/0.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Prarthana Bhawan TV (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_PRARTHANA_BHAWAN\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Prarthana Bhawan TV (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/623\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Pratham News (576p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/channels\/Pratham_news.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Pratham News (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HPRATHAMNEWS\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Prime News (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Prime_News.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Prime News (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/primenews\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Public First (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Public_First.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Public First (576p)\",\"link\":\"http:\\\/\\\/103.175.73.12:8080\\\/live\\\/237\\\/237_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/154.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Pulse 24 (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Pulse_24.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Pulse 24 (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/pulse24news\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Q TV (576p)",
+    "image": "https:\/\/www.theq.tv\/wp-content\/uploads\/2023\/10\/The-Q-new-Logo.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Q TV (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/25\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Raftaar Media (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_RAFTAAR_MEDIA\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Raftaar Media (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/306\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Republic Bharat (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143724_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Republic Bharat (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/1053\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Rongeen TV (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Rongeen_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Rongeen TV (720p)\",\"link\":\"https:\\\/\\\/server.thelegitpro.in\\\/rongeentv\\\/rongeentv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Saam TV (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SAAM_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Saam TV (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/650\\\/master.m3u8|user-agent=#EXTVLCOPT:http-user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sach Bedhadak (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s158864_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sach Bedhadak (576p)\",\"link\":\"https:\\\/\\\/sbnews.nexcdn.online\\\/sbnews\\\/live\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sadhna (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SADHNA\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sadhna (720p)\",\"link\":\"https:\\\/\\\/6n3yow8pl9ok-hls-live.5centscdn.com\\\/sadhanalivetv\\\/live.stream\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sadhna News Madhya Pradesh\/Chhattisgarh (576p)",
+    "image": "https:\/\/i.imgur.com\/799WMit.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sadhna News Madhya Pradesh\\\/Chhattisgarh (576p)\",\"link\":\"https:\\\/\\\/mumt04.tangotv.in\\\/m18aqlK4SADHNEWSPMRAJ\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sadhna Plus News (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Sadhna_News_Plus.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sadhna Plus News (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HSADHNAPLUSNEWS\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sadhna TV (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143736_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sadhna TV (576p)\",\"link\":\"https:\\\/\\\/mumt05.tangotv.in\\\/87NeALx2SADHNATV\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sahana News (576p)",
+    "image": "https:\/\/i.imgur.com\/3odbJJq.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sahana News (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HSAHANANEWS\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Samachar Plus 24x7 (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Samachar_Plus.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Samachar Plus 24x7 (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/589\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sansad TV 1 HD (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SANSAD_TV_SYMHYP_1_HD\/images\/LOGO_HD\/LOGO_HD_image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sansad TV 1 HD (1080p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/fff8f20221d5456e8922e689d71dedc3\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sansad TV 2 (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143761_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sansad TV 2 (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/39\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sansad TV 2 HD (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143761_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sansad TV 2 HD (1080p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/e4182054dce340da9e0ff38b6b3658a4\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sanskar TV (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SANSKAR\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sanskar TV (1080p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/bc57af15b4df4200af5fa4c1d6ab0a72\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sanskar UK (1080p)",
+    "image": "https:\/\/i.imgur.com\/AU5vSPF.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sanskar UK (1080p)\",\"link\":\"https:\\\/\\\/d34z4embz0hjf6.cloudfront.net\\\/out\\\/v1\\\/7ac2789ff9a544a49337d1ffc54ce61c\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sanskar USA (1080p)",
+    "image": "https:\/\/i.imgur.com\/5WBWruX.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sanskar USA (1080p)\",\"link\":\"https:\\\/\\\/d2netiedy8cz3x.cloudfront.net\\\/out\\\/v1\\\/9bf6fa4ac8d6432cb98da13b121ba3c2\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Santvani Channel (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143763_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Santvani Channel (720p)\",\"link\":\"https:\\\/\\\/d1hyhsds9hb4o2.cloudfront.net\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sarv Dharm Sangam (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SARV_DHARAM_SANGAM\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sarv Dharm Sangam (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/sarvdharmsangam\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Satsang TV (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SATSANG\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Satsang TV (1080p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/e903e03c2b414ee0b74db68d7779ccad\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sharnam TV (576p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/channels\/SarnamTV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sharnam TV (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/sharanamtv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Shemaroo Filmi Gaane (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/channel\/0d5b07555b2d4415aa9f145273095ed7.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Shemaroo Filmi Gaane (1080p)\",\"link\":\"https:\\\/\\\/prod-runn.cdn.runn.tv\\\/shemaroo\\\/stream\\\/smrfgn\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Shemaroo Josh (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG00297P3E.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Shemaroo Josh (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/337\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Shemaroo TV (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SHEMAROO_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Shemaroo TV (720p)\",\"link\":\"https:\\\/\\\/airtelapp.shemaroo.com\\\/shemarootv\\\/smil:shemarootvadp.smil\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Shemaroo Umang (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s143779_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Shemaroo Umang (720p)\",\"link\":\"https:\\\/\\\/airtelapp.shemaroo.com\\\/shemarooumang\\\/smil:shemarooumangadp.smil\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Shin-chan (720p)",
+    "image": "https:\/\/image.tmdb.org\/t\/p\/original\/fIYWvHIeqc1A9D4PyayFkgjRxCh.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Shin-chan (720p)\",\"link\":\"https:\\\/\\\/live20.bozztv.com\\\/giatvplayout7\\\/giatv-210780\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Shubh Cinema TV (720p)",
+    "image": "https:\/\/i.imgur.com\/RQhorAG.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Shubh Cinema TV (720p)\",\"link\":\"https:\\\/\\\/d393sxaxig6bax.cloudfront.net\\\/out\\\/v1\\\/589cf2cf44bf42bb941e817a2240d62e\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Shubh TV (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SHUBH_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Shubh TV (1080p)\",\"link\":\"https:\\\/\\\/d2g1vdc6ozl2o8.cloudfront.net\\\/out\\\/v1\\\/0a0dc7d7911b4fddbb4dfc963fdd4b9e\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Shubhsandesh TV (576p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Shubhsandesh TV (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/457\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sindh TV (India) (720p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/Sindth_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sindh TV (India) (720p)\",\"link\":\"https:\\\/\\\/samitaorigin.tangotv.in\\\/SINDHTV\\\/SAMITAORIGIN\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Soham TV (576p)",
+    "image": "https:\/\/i.imgur.com\/cpedJ0L.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Soham TV (576p)\",\"link\":\"https:\\\/\\\/mumt03.tangotv.in\\\/Dsly5z3HSOHAMTV\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Songdew TV (396p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s142920_ld_h9_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Songdew TV (396p)\",\"link\":\"https:\\\/\\\/yuppnimrestreammum.akamaized.net\\\/181224\\\/smil:songdewtv.smil\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sony Entertainment Television HD (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s159096_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sony Entertainment Television HD (1080p)\",\"link\":\"http:\\\/\\\/38.96.178.205\\\/SONYHD\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sony KAL Hindi (1080p)",
+    "image": "https:\/\/i.imgur.com\/9Qq8DKh.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sony KAL Hindi (1080p)\",\"link\":\"https:\\\/\\\/wurlsonypicturestv.global.transmit.live\\\/hls\\\/68deeb1c0238cda82df543dd\\\/v1\\\/spt_sonykal_1\\\/lg_us\\\/latest\\\/main\\\/hls\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sony Max (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s157590_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sony Max (720p)\",\"link\":\"https:\\\/\\\/drk6xq0vhn.gpcdn.net\\\/hls\\\/set_max_m4fb8dz2wp6kr9s_720\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sony Sports Ten 3 Hindi (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG0025TCMR.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sony Sports Ten 3 Hindi (1080p)\",\"link\":\"https:\\\/\\\/r2.amml.in\\\/sony-ten-3-hd\\\/live.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "South Station (1080p)",
+    "image": "https:\/\/tvpnlogopus.samsungcloud.tv\/platform\/image\/sourcelogo\/vc\/00\/02\/34\/IN3800008CX_20260325T012316SQUARE.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"South Station (1080p)\",\"link\":\"https:\\\/\\\/cc-yw7ztecy8do3q.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-yw7ztecy8do3q\\\/SS_IN.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "SRK TV (1080p)",
+    "image": "https:\/\/asset.bioscopelive.com\/uploads\/images\/2025\/08\/11\/thumbnail_backgrounds_01b5b56aa2e80823f23cc9d708141d1a_goplay_srk_tv_landscape.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"SRK TV (1080p)\",\"link\":\"https:\\\/\\\/srknowapp.ncare.live\\\/srktvhlswodrm\\\/srktv.stream\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Star Bharat (576p)",
+    "image": "https:\/\/i.imgur.com\/Q8ajPij.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Star Bharat (576p)\",\"link\":\"https:\\\/\\\/raw.githubusercontent.com\\\/amazeyourself\\\/adaptive-streams\\\/refs\\\/heads\\\/main\\\/streams\\\/gb\\\/YuppTV\\\/UtsavBharat.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Star Sports Khel (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL\/images\/LOGO_HD\/LOGO_HD_image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Star Sports Khel (1080p)\",\"link\":\"http:\\\/\\\/103.175.73.12:8080\\\/live\\\/151\\\/151_0.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "StarPlus (576p)",
+    "image": "https:\/\/i.imgur.com\/xWxNy3L.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"StarPlus (576p)\",\"link\":\"https:\\\/\\\/d1rc86nwwc9fag.cloudfront.net\\\/260723\\\/starplusuk_2500\\\/chunks.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Steelbird Music (720p) [Not 24\/7]",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Steelbird_Music.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Steelbird Music (720p) [Not 24\\\/7]\",\"link\":\"https:\\\/\\\/cdn2.in\\\/SteelbirdMusicTVhls\\\/live.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "STV Haryana News (576p)",
+    "image": "https:\/\/i.imgur.com\/TJRZo9e.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"STV Haryana News (576p)\",\"link\":\"http:\\\/\\\/103.175.73.12:8080\\\/live\\\/607\\\/607_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/154.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Sudarshan News (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_SUDARSHAN_NEWS\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sudarshan News (1080p)\",\"link\":\"https:\\\/\\\/ott.livelegitpro.in\\\/sudarshannews\\\/sudarshannews\\\/tracks-v1\\\/index.fmp4.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Surya Samachar (576p)",
+    "image": "https:\/\/i.imgur.com\/vxs1kRB.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Surya Samachar (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/suryasamachar\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "SVBC 4 (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/SVBC4.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"SVBC 4 (1080p)\",\"link\":\"https:\\\/\\\/player.mslivestream.net\\\/mslive\\\/13a2927187b9700ae7ea82d7841d5b68.sdp\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Swadesh News (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Swadesh_News.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Swadesh News (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/465\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Swaraj Express SMBC (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/SMBC_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Swaraj Express SMBC (576p)\",\"link\":\"https:\\\/\\\/d1msejlow1t3l4.cloudfront.net\\\/fta\\\/swarajexpresssmbc\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Swastik Stories (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Swastik_Stories.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Swastik Stories (1080p)\",\"link\":\"https:\\\/\\\/amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv\\\/playout\\\/amg14122\\\/amg14122c1\\\/amgplt0835\\\/amgplt0835.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Taaza TV (720p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Taaza_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Taaza TV (720p)\",\"link\":\"https:\\\/\\\/live.we2live.in\\\/taazatv\\\/live\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TAG TV (1080p) [Not 24\/7]",
+    "image": "https:\/\/i.imgur.com\/4PA2adF.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TAG TV (1080p) [Not 24\\\/7]\",\"link\":\"http:\\\/\\\/cdn11.live247stream.com\\\/tag\\\/tv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Tehzeeb TV (720p)",
+    "image": "https:\/\/i.imgur.com\/PCVOdup.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Tehzeeb TV (720p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/239\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "The Bonus (1080p)",
+    "image": "https:\/\/cdn.neotvapp.com\/file\/quickfox\/top-tv\/channels\/bonus-1792417058870.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"The Bonus (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/thebonus\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "The Jungle Book (1080p)",
+    "image": "https:\/\/pash.ink\/storage\/uploads\/JungleBook_Logo.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"The Jungle Book (1080p)\",\"link\":\"https:\\\/\\\/cc-4bhi5osabejc9.akamaized.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/cc-4bhi5osabejc9\\\/junglebook.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "The Movie Club (1080p)",
+    "image": "https:\/\/tvpnlogopus.samsungcloud.tv\/platform\/image\/sourcelogo\/vc\/00\/02\/34\/IN38000072R_20260325T012318SQUARE.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"The Movie Club (1080p)\",\"link\":\"https:\\\/\\\/mumbai-edge.smartplaytv.in\\\/TheMovieClub\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "The Movie Club +2 (1080p)",
+    "image": "https:\/\/tvpnlogopus.samsungcloud.tv\/platform\/image\/sourcelogo\/vc\/00\/02\/34\/IN40000100Y_20260204T004058SQUARE.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"The Movie Club +2 (1080p)\",\"link\":\"https:\\\/\\\/d3gnyty2vddhsg.cloudfront.net\\\/v1\\\/master\\\/3722c60a815c199d9c0ef36c5b73da68a62b09d1\\\/pb-ytipwjqub3kf8\\\/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "The Q India (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s144002_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"The Q India (576p)\",\"link\":\"http:\\\/\\\/103.175.73.12:8080\\\/live\\\/25\\\/25_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "The Voice TV (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/thevoicetv.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"The Voice TV (1080p)\",\"link\":\"https:\\\/\\\/legitpro.co.in\\\/thevoicetv\\\/thevoicetv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Times Now (720p) [Geo-blocked]",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_TIMES_NOW\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Times Now (720p) [Geo-blocked]\",\"link\":\"https:\\\/\\\/dztlhgid9me95.cloudfront.net\\\/live-tv\\\/Vidgyor\\\/timesnow\\\/timesnow_master.m3u8|referer=https:\\\/\\\/www.timesnownews.com\\\/\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Times Now Navbharat (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Times Now Navbharat (1080p)\",\"link\":\"https:\\\/\\\/d3qs3d2rkhfqrt.cloudfront.net\\\/out\\\/v1\\\/a5ee7c4e7a2a4b15a22a3bcf523b9776\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Times Now Navbharat HD (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_TIMES_NOW_NAVBHARAT_HD\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Times Now Navbharat HD (1080p)\",\"link\":\"https:\\\/\\\/yupprestreamliveus.akamaized.net\\\/v1\\\/vglive-sk-717514\\\/main.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TNP News (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/TNP_News.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TNP News (1080p)\",\"link\":\"https:\\\/\\\/server.thelegitpro.in\\\/tnpnews\\\/tnpnews\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Total Bhakti (1080p)",
+    "image": "https:\/\/i.imgur.com\/LPwRdmF.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Total Bhakti (1080p)\",\"link\":\"https:\\\/\\\/d34z4embz0hjf6.cloudfront.net\\\/out\\\/v1\\\/d55b3323a9f142638f897378f0b526fe\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Total TV Haryana (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_TOTAL_TV\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Total TV Haryana (1080p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/4836fb71b5764f70ab1f3815e0295dfd\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Travelxp 4K HDR (2160p) [Geo-blocked]",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_TRAVELXP\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Travelxp 4K HDR (2160p) [Geo-blocked]\",\"link\":\"https:\\\/\\\/deltatesttatasky.akamaized.net\\\/out\\\/i\\\/968284.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Travelxp HD (1080p) [Geo-blocked]",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_TRAVELXP\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Travelxp HD (1080p) [Geo-blocked]\",\"link\":\"https:\\\/\\\/amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv\\\/playlist\\\/amg00416-travelxp-travelxphd-samsungin\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Trishul Broadcasting Network (720p) [Not 24\/7]",
+    "image": "https:\/\/i.imgur.com\/Fhl1dtY.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Trishul Broadcasting Network (720p) [Not 24\\\/7]\",\"link\":\"https:\\\/\\\/live.suricloud.com\\\/hls\\\/tbntv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TV2 (Malaysia) (1080p)",
+    "image": "https:\/\/i.imgur.com\/LGEdeyJ.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV2 (Malaysia) (1080p)\",\"link\":\"https:\\\/\\\/d25tgymtnqzu8s.cloudfront.net\\\/smil:tv2\\\/playlist.m3u8?id=2|referer=https:\\\/\\\/rtm-player.glueapi.io\\\/\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TV7 Bharat (1080p)",
+    "image": "https:\/\/tv7bharat.tv\/wp-content\/uploads\/2023\/07\/Logo-Bharat.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV7 Bharat (1080p)\",\"link\":\"https:\\\/\\\/vglivessai.akamaized.net\\\/sg\\\/v1\\\/master\\\/611d79b11b77e2f571934fd80ca1413453772ac7\\\/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TV7 National (1080p)",
+    "image": "https:\/\/d3jnkp3lrs2hd5.cloudfront.net\/images\/100x100\/52ac91e7-2c9d-415b-a63f-fb41413105ff.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV7 National (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/tv7national\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TV9 Bharatvarsh (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_TV9_BHARATVARSH\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV9 Bharatvarsh (1080p)\",\"link\":\"https:\\\/\\\/amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv\\\/amg01106c2\\\/hls.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TV27 News (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/TV27_News.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV27 News (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/tv27\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TV30 India (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/TV30India.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV30 India (1080p)\",\"link\":\"https:\\\/\\\/stream.tv30bharat.com\\\/hls\\\/shree\\\/bhattji.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TV45 (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/TV45.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV45 (1080p)\",\"link\":\"https:\\\/\\\/server.livelegitpro.in\\\/bnews24\\\/bnews24\\\/video.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TV 100 (India) (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/TV_100.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV 100 (India) (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/310\\\/master.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "TVN News (576p)",
+    "image": "https:\/\/www.vivalivetv.com\/public\/files\/shows\/0\/1\/4037-800x450-FFFFFF.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TVN News (576p)\",\"link\":\"https:\\\/\\\/cdn.pishow.tv\\\/ott\\\/live\\\/10010\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Unique TV (576p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Unique_Tv.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Unique TV (576p)\",\"link\":\"https:\\\/\\\/fta.ektv.in\\\/live\\\/688\\\/master.m3u8|user-agent=#EXTVLCOPT:http-user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/147.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "UP NOW (720p)",
+    "image": "https:\/\/papaji.freetvindia.com\/media\/channels\/Upnow.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"UP NOW (720p)\",\"link\":\"http:\\\/\\\/45.122.122.61:8080\\\/UPNOW\\\/video.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Utsav Bharat (720p)",
+    "image": "https:\/\/i.imgur.com\/IQ2n0WY.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Utsav Bharat (720p)\",\"link\":\"https:\\\/\\\/d1taaads3ztvmu.cloudfront.net\\\/120723\\\/smil:lifeokuk.smil\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Utsav Plus (720p)",
+    "image": "https:\/\/i.imgur.com\/TERVtWT.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Utsav Plus (720p)\",\"link\":\"https:\\\/\\\/raw.githubusercontent.com\\\/amazeyourself\\\/adaptive-streams\\\/refs\\\/heads\\\/main\\\/streams\\\/gb\\\/YuppTV\\\/UtsavPlus.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Vande Bharat News (1080p)",
+    "image": "https:\/\/jiotvimages.cdn.jio.com\/dare_images\/images\/Vande_Bharat.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Vande Bharat News (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/vandebharatnews\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Vedic (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/s144069_ld_h15_aa.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Vedic (720p)\",\"link\":\"https:\\\/\\\/d2lk5u59tns74c.cloudfront.net\\\/out\\\/v1\\\/5812b1a12b62482f83c38f9c8d34cb5a\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Vii MEDIA (1080p)",
+    "image": "https:\/\/yt3.googleusercontent.com\/UYTVPDOHTs9b-v1h2pAUHC_e8I_QRTUITTutft_5hOGC2YLL2-jtgD0xaSWZGOfWjmXKjL3AexE=s1200",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Vii MEDIA (1080p)\",\"link\":\"https:\\\/\\\/viimedia.akamaized.net\\\/viimedia\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Vision Beats (720p)",
+    "image": "https:\/\/i.imgur.com\/lxR5FKh.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Vision Beats (720p)\",\"link\":\"http:\\\/\\\/a-edge.bliscdn.com\\\/Visionbeats\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Vistaar News (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_VISTAAR_NEWS\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Vistaar News (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/vistaartv\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "WeatherSpy (India) (720p)",
+    "image": "https:\/\/i.imgur.com\/KIEKOt1.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"WeatherSpy (India) (720p)\",\"link\":\"https:\\\/\\\/jukin-weatherspy-2-in.samsung.wurl.tv\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "WOW Kidz (720p)",
+    "image": "https:\/\/d229kpbsb5jevy.cloudfront.net\/yupptvnew\/content\/common\/channel\/logos\/mjvezt.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"WOW Kidz (720p)\",\"link\":\"https:\\\/\\\/yuppparoriglin.akamaized.net\\\/181224\\\/smil:wowkidzhindi.smil\\\/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "YRF Music (1080p)",
+    "image": "https:\/\/i.imgur.com\/pKj3F4M.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"YRF Music (1080p)\",\"link\":\"https:\\\/\\\/cdn-uw2-prod.tsv2.amagi.tv\\\/linear\\\/amg01412-xiaomiasia-yrfmusic-xiaomi\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "YRF Music Nepal",
+    "image": "https:\/\/i.imgur.com\/mxx05Z9.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"YRF Music Nepal\",\"link\":\"https:\\\/\\\/vidaa.kableone.com\\\/hls\\\/live\\\/2111218\\\/YrfMusic\\\/1.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Action (576p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG0022K5ZV.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Action (576p)\",\"link\":\"http:\\\/\\\/103.175.73.12:8080\\\/live\\\/270\\\/270_0.m3u8|user-agent=Mozilla\\\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\\\/537.36 (KHTML, like Gecko) Chrome\\\/154.0.0.0 Safari\\\/537.36\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Bharat (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG00230QBL.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Bharat (720p)\",\"link\":\"https:\\\/\\\/vg-zeefta.akamaized.net\\\/ptnr-yupptv\\\/title-zeehindustan\\\/v1\\\/master\\\/611d79b11b77e2f571934fd80ca1413453772ac7\\\/96bbab12-582e-4540-af70-510ab6824581\\\/main.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Business (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG00230YYJ.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Business (1080p)\",\"link\":\"https:\\\/\\\/vg-zeefta.akamaized.net\\\/ptnr-yupptv\\\/title-zee_business\\\/v1\\\/master\\\/611d79b11b77e2f571934fd80ca1413453772ac7\\\/af1b3fa3-f56d-4741-9c63-78409a798988\\\/main.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Cine Classic (1080p)",
+    "image": "https:\/\/i.imgur.com\/QCRhS1n.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Cine Classic (1080p)\",\"link\":\"https:\\\/\\\/amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv\\\/playlist\\\/amg00862-amg00862c8-amgplt0173\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Cinema HD (1080p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_ZEE_CINEMA\/images\/LOGO_HD\/LOGO_HD_image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Cinema HD (1080p)\",\"link\":\"https:\\\/\\\/j6nfugukcl.gpcdn.net\\\/tile_5\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Comedy Nation (1080p)",
+    "image": "https:\/\/tvpnlogopus.samsungcloud.tv\/platform\/image\/sourcelogo\/vc\/00\/02\/34\/IN2100002GD_20260325T012327SQUARE.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Comedy Nation (1080p)\",\"link\":\"https:\\\/\\\/amg00862-amg00862c5-amgplt0173.playout.now3.amagi.tv\\\/playlist\\\/amg00862-amg00862c5-amgplt0173\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Delhi NCR Haryana (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG0023166M.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Delhi NCR Haryana (720p)\",\"link\":\"https:\\\/\\\/vg-zeefta.akamaized.net\\\/ptnr-yupptv\\\/title-zeedelhincr\\\/v1\\\/master\\\/611d79b11b77e2f571934fd80ca1413453772ac7\\\/cc483a15-1b39-4642-872d-5d08d362ed01\\\/main.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Dil Se (1080p)",
+    "image": "https:\/\/d2mxb63djushzm.cloudfront.net\/images\/Zee_Dil_Se.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Dil Se (1080p)\",\"link\":\"https:\\\/\\\/amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv\\\/playlist\\\/amg00862-amg00862c6-amgplt0173\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Horror Nights (1080p)",
+    "image": "https:\/\/d3bd0tgyk368z1.cloudfront.net\/zeelg\/LG%20logo%20artwork\/400x200\/zhornights.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Horror Nights (1080p)\",\"link\":\"https:\\\/\\\/amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv\\\/playlist\\\/amg00862-amg00862c7-amgplt0173\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Madhya Pradesh Chhattisgarh (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG002316X5.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Madhya Pradesh Chhattisgarh (720p)\",\"link\":\"https:\\\/\\\/vg-zeefta.akamaized.net\\\/ptnr-yupptv\\\/title-zeemadhyachhattisgarh\\\/v1\\\/master\\\/611d79b11b77e2f571934fd80ca1413453772ac7\\\/2ab17056-6187-4f0e-a34d-f436ac479d6c\\\/main.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee News (1080p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG0023VWYC.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee News (1080p)\",\"link\":\"https:\\\/\\\/dknttpxmr0dwf.cloudfront.net\\\/index_57.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Rajasthan (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG00231732.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Rajasthan (720p)\",\"link\":\"https:\\\/\\\/vg-zeefta.akamaized.net\\\/ptnr-yupptv\\\/title-zeerajashthannews\\\/v1\\\/master\\\/611d79b11b77e2f571934fd80ca1413453772ac7\\\/8e864b9a-1681-41a0-99a6-387490bc5b24\\\/main.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee South Flix (1080p)",
+    "image": "https:\/\/d3bd0tgyk368z1.cloudfront.net\/zeelg\/LG%20logo%20artwork\/400x200\/zsouthflix.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee South Flix (1080p)\",\"link\":\"https:\\\/\\\/amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv\\\/playlist\\\/amg00862-amg00862c9-amgplt0173\\\/playlist.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zee Uttar Pradesh\/Uttarakhand (720p)",
+    "image": "https:\/\/dtil.tmsimg.com\/assets\/GNLZZGG002317GQ.png?lock=720x540",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Uttar Pradesh\\\/Uttarakhand (720p)\",\"link\":\"https:\\\/\\\/duw35ict5q7th.cloudfront.net\\\/index_3.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zingabad (1080p)",
+    "image": "https:\/\/d229kpbsb5jevy.cloudfront.net\/yupptvnew\/content\/common\/logos\/channel\/logos\/zingabad.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zingabad (1080p)\",\"link\":\"https:\\\/\\\/stream.ottlive.co.in\\\/zingabad\\\/index.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  },
+  {
+    "name": "Zoom (India) (720p)",
+    "image": "https:\/\/xstreamcp-assets-msp.streamready.in\/assets\/LIVETV\/LIVECHANNEL\/LIVETV_LIVETVCHANNEL_ZOOM\/images\/LOGO_HD\/image.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zoom (India) (720p)\",\"link\":\"https:\\\/\\\/dai.google.com\\\/linear\\\/hls\\\/event\\\/JCAm25qkRXiKcK1AJMlvKQ\\\/master.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u",
+    "type": "m3u"
+  }
+]

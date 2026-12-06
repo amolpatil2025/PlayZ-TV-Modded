@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Sun Marathi",
+    "image": "https:\/\/sund-images.sunnxt.com\/194387\/640x360_SunMarathi_194387_441db2e2-0fa1-48ca-be59-7f5dd70f66cb.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sun Marathi\",\"link\":\"https:\\\/\\\/livestream9.sunnxt.com\\\/b0aacde03b744564870634ecb10e8a31\\\/SunMarathiB_IN_index.mpd\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"5ea90a1f3b1e4a0a9b72c8e0f4a9bf31:30899fda5ca4dfb5a4535ce10c4d7341\"}]",
+    "playlist": "https:\/\/playlists-by-playztv.pages.dev\/snxt"
+  },
+  {
+    "name": "Colors HD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ColorsHD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors HD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=144\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Colors Cineplex",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Colors_Cineplex.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Cineplex\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=482\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Nick Hindi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Nick_Hindi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Nick Hindi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=545\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Pogo Hindi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Pogo_Hindi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Pogo Hindi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=559\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Colors (576p)",
+    "image": "https:\/\/i.imgur.com\/M8uCJ0D.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors (576p)\",\"link\":\"https:\\\/\\\/raw.githubusercontent.com\\\/amazeyourself\\\/adaptive-streams\\\/refs\\\/heads\\\/main\\\/streams\\\/sg\\\/YuppTV\\\/ColorsAPAC.m3u8\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/iptv-org.github.io\/iptv\/languages\/hin.m3u"
+  },
+  {
+    "name": "Colors Rishtey",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ColorsRishtey.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Rishtey\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=279\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "India TV",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/India_TV.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"India TV\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=235\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "TV9 Maharashtra",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/TV9_Maharashtra.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"TV9 Maharashtra\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=617\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Sangeet Marathi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Sangeet_Marathi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sangeet Marathi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=735\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Fakt Marathi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Fakt_Marathi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Fakt Marathi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=738\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Sony Marathi SD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/SonyMarathi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sony Marathi SD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1146\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "NDTV Marathi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/NDTV_Marathi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"NDTV Marathi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3095\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Cartoon Network Hindi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/CNHindi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Cartoon Network Hindi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=816\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Zee Talkies",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ZeeTalkies.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Talkies\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=153\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Star Gold HD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Star_Gold_HD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Star Gold HD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=156\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Zee TV HD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ZeeTVHD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee TV HD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=167\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "SET HD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Sony_HD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"SET HD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=291\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "News18 Marathi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/News18Lokmat.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 Marathi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=232\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Zee Marathi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ZeeMarathi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Marathi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=445\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "9X Jalwa",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/9XJalwa.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"9X Jalwa\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=440\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Zee 24 Taas",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Zee_24_Taas.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee 24 Taas\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=442\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Zee Yuva",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ZeeYuva.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Yuva\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=414\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Nickelodeon Jr.",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Nickelodeon_Jr.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Nickelodeon Jr.\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=548\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Animal Planet Hindi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/AnimalPlanetHin.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Animal Planet Hindi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=566\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Discovery Hindi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Discovery_Channel_Hindi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Discovery Hindi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=575\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Zee Business",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Zee_Business.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Business\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=657\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Colors Super",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ColorsSuper.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Super\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=785\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Cartoon Network HD+ English",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/CNHDEnglish.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Cartoon Network HD+ English\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1079\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Lokshahi News",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Lokshahi_News.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Lokshahi News\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1293\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Colors Infinity SD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Colors_Infinity_SD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Infinity SD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1325\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Colors Marathi SD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Colors_Marathi_SD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Marathi SD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1326\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Zee Cafe HD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ZeeCafeHD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Cafe HD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1319\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Big Magic",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/BigMagic.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Big Magic\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1359\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Colors SD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Colors_SD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors SD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1368\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Hungama",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Hungama.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Hungama\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1391\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "History TV18",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/History_TV18_SD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"History TV18\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1471\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Samachar Today",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Samachar_Today.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Samachar Today\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1538\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Zee Classic",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/ZeeClassicSD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Zee Classic\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=1691\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Jio Specials HD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Jio_Specials_HD.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Jio Specials HD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=2230\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Pudhari News",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Pudhari_News.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Pudhari News\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=2935\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Pogo Marathi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Pogo_Mar.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Pogo Marathi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3034\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Taajya Baatmya on JioNews",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/Taajya_Baatmya_JioNews.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Taajya Baatmya on JioNews\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3209\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Sony MAX1",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/SonyMAX1.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sony MAX1\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3418\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Investigation Discovery HD Hindi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/IDHDHindi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Investigation Discovery HD Hindi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3434\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Cartoon Network HD+ Hindi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/CNHDHindi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Cartoon Network HD+ Hindi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3436\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Animal Planet HD Hindi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/AnimalPlanetHDHin.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Animal Planet HD Hindi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3451\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Cartoon Network Marathi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/CNMarathi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Cartoon Network Marathi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3454\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Cartoon Network HD+ Marathi",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/CNHDMarathi.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Cartoon Network HD+ Marathi\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3457\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Times of Maharashtra",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/TimesofMaharashtra.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Times of Maharashtra\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3463\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Jio Home",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/JioHome.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Jio Home\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=3473\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Sony Pix HD",
+    "image": "https:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/SonyPIX.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sony Pix HD\",\"link\":\"https:\\\/\\\/s1.raspberryip.com\\\/4\\\/live.php?id=762\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":true,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/jji0-tt.p-szsk.workers.dev\/jstar.m3u[jtvf]"
+  },
+  {
+    "name": "Colors Marathi HD",
+    "image": "https:\/\/v3img.voot.com\/resizeMedium,w_450,h_253\/v3Storage\/assets\/colors-marathi-live-channels-16x9-4-6-apr-1649257093359.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Marathi HD\",\"link\":\"https:\\\/\\\/jcevents.hotstar.com\\\/bpk-tv\\\/JS_ColorsMarathiHD\\\/JioHotstar\\\/JS_ColorsMarathiHD.m3u8|cookie=hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0&origin=https:\\\/\\\/www.hotstar.com&referer=https:\\\/\\\/www.hotstar.com\\\/&user-agent=Hotstar;in.startv.hotstar\\\/25.01.27.5.3788 (Android\\\/13)\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/alex4528.site\/playlist\/jcinema.m3u"
+  },
+  {
+    "name": "Colors Infinity HD",
+    "image": "https:\/\/v3img.voot.com\/resizeMedium,w_450,h_253\/v3Storage\/assets\/colors-infinity-live-channels-16x9-1642496946057.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Colors Infinity HD\",\"link\":\"https:\\\/\\\/jcevents.hotstar.com\\\/bpk-tv\\\/JS_ColorsInfinityHD\\\/JioHotstar\\\/JS_ColorsInfinityHD.m3u8|cookie=hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0&origin=https:\\\/\\\/www.hotstar.com&referer=https:\\\/\\\/www.hotstar.com\\\/&user-agent=Hotstar;in.startv.hotstar\\\/25.01.27.5.3788 (Android\\\/13)\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/alex4528.site\/playlist\/jcinema.m3u"
+  },
+  {
+    "name": "Nick",
+    "image": "https:\/\/v3img.voot.com\/resizeMedium,w_450,h_253\/v3Storage\/assets\/\/16x9-1719554242246.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Nick\",\"link\":\"https:\\\/\\\/jcevents.hotstar.com\\\/bpk-tv\\\/JS_NickSD\\\/JioHotstar\\\/JS_NickSD.m3u8|cookie=hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0&origin=https:\\\/\\\/www.hotstar.com&referer=https:\\\/\\\/www.hotstar.com\\\/&user-agent=Hotstar;in.startv.hotstar\\\/25.01.27.5.3788 (Android\\\/13)\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/alex4528.site\/playlist\/jcinema.m3u"
+  },
+  {
+    "name": "Sonic",
+    "image": "https:\/\/v3img.voot.com\/resizeMedium,w_450,h_253\/v3Storage\/assets\/sonic-16x9-2-1626707025539.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Sonic\",\"link\":\"https:\\\/\\\/jcevents.hotstar.com\\\/bpk-tv\\\/JS_SonicNick\\\/JioHotstar\\\/JS_SonicNick.m3u8|cookie=hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0&origin=https:\\\/\\\/www.hotstar.com&referer=https:\\\/\\\/www.hotstar.com\\\/&user-agent=Hotstar;in.startv.hotstar\\\/25.01.27.5.3788 (Android\\\/13)\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/alex4528.site\/playlist\/jcinema.m3u"
+  },
+  {
+    "name": "Nick HD+",
+    "image": "https:\/\/v3img.voot.com\/resizeMedium,w_1090,h_613\/v3Storage\/assets\/nick-hd-plus-live-channels-16x9-4-1642585145139.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Nick HD+\",\"link\":\"https:\\\/\\\/jcevents.hotstar.com\\\/bpk-tv\\\/JS_NickHD\\\/JioHotstar\\\/JS_NickHD.m3u8|cookie=hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0&origin=https:\\\/\\\/www.hotstar.com&referer=https:\\\/\\\/www.hotstar.com\\\/&user-agent=Hotstar;in.startv.hotstar\\\/25.01.27.5.3788 (Android\\\/13)\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/alex4528.site\/playlist\/jcinema.m3u"
+  },
+  {
+    "name": "Nick Jr",
+    "image": "https:\/\/v3img.voot.com\/resizeMedium,w_450,h_253\/v3Storage\/assets\/nick-jr-16x9-2-1626708077243.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"Nick Jr\",\"link\":\"https:\\\/\\\/jcevents.hotstar.com\\\/bpk-tv\\\/JS_NickJr\\\/JioHotstar\\\/JS_NickJr.m3u8|cookie=hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0&origin=https:\\\/\\\/www.hotstar.com&referer=https:\\\/\\\/www.hotstar.com\\\/&user-agent=Hotstar;in.startv.hotstar\\\/25.01.27.5.3788 (Android\\\/13)\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/alex4528.site\/playlist\/jcinema.m3u"
+  },
+  {
+    "name": "MTV HD",
+    "image": "https:\/\/v3img.voot.com\/resizeMedium,w_450,h_253\/v3Storage\/assets\/mtv-16x9-1714316345624.jpg",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"MTV HD\",\"link\":\"https:\\\/\\\/jcevents.hotstar.com\\\/bpk-tv\\\/JS_MTVHD\\\/JioHotstar\\\/JS_MTVHD.m3u8|cookie=hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0&origin=https:\\\/\\\/www.hotstar.com&referer=https:\\\/\\\/www.hotstar.com\\\/&user-agent=Hotstar;in.startv.hotstar\\\/25.01.27.5.3788 (Android\\\/13)\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/alex4528.site\/playlist\/jcinema.m3u"
+  },
+  {
+    "name": "News18 Lokmat",
+    "image": "http:\/\/jiotv.catchup.cdn.jio.com\/dare_images\/images\/IBN_Lokmat.png",
+    "link": "[{\"name\":\"Link 1\",\"channel\":\"News18 Lokmat\",\"link\":\"https:\\\/\\\/jcevents.hotstar.com\\\/bpk-tv\\\/JS_News18Lokmat\\\/JioHotstar\\\/JS_News18Lokmat.m3u8|cookie=hdntl=exp=1796601665~acl=%2f*~id=439ad266bc7e43c38adecd598a4170b1~data=hdntl~hmac=027ca8fa77246afa01af90c35365bc8413946c6ef0374e546b69a7ec7cb76ec0&origin=https:\\\/\\\/www.hotstar.com&referer=https:\\\/\\\/www.hotstar.com\\\/&user-agent=Hotstar;in.startv.hotstar\\\/25.01.27.5.3788 (Android\\\/13)\",\"scheme\":0,\"hasVpnDetection\":false,\"hasHeader\":false,\"customUa\":false,\"api\":\"\"}]",
+    "playlist": "https:\/\/alex4528.site\/playlist\/jcinema.m3u"
+  }
+]
