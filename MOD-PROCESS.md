@@ -184,6 +184,8 @@ invoke-static {p0}, Lcom/playz/tv/utils/FavouritesStore;->bindHost(Ljava/lang/Ob
 
 `attachToolbar` adds Export / Import / Clear all. It only attaches to a `RelativeLayout`.
 
+Channel list page (`Luc/i;->v`, layout `fragment_channel.xml`): after the view binding is stored, call `CategoryPage.bind(root, fragment)`. That adds **Export** and **Open JSON** on the current category page. Export writes the channels on screen to `Download/AmolTV/<category>.json` in the favourites shape (`name`, `image`, `link`, `playlist`, plus `type`). Open JSON lists `.json` files in the AmolTV folders and replaces the current channel list so those channels can be played. Do not set channel `i`.
+
 Long-click listener: if channel flag `g` is true, call `FavouritesStore.onFavouriteLongPress(activityContext, channelName)` and goto the method’s return label. Skip the stock add-to-favourites executor for that case. The activity context on 2.5 is `Loc/g;->e` (`Lh/i`). The name is `Lyc/c;->a`. `g` is already set only by the favourites list builder. Do not use `i`. `i` is VPN detection. A click on a channel with `i` set shows “Access blocked while a vpn connected” whenever `ProApplication.O` is true. That flag is true on this TV because a down `tunl0` interface still matches the name check, so forcing `i` makes every favourite fail while the same channel still plays from the category.
 
 In the channel row binder, immediately after `StreamStatus.checkChannelJson`, call `FavouritesStore.markSelection(rowView, channelName)` so selected favourites show a green title. On 2.5 the row view is the register passed to `checkChannelJson` and the name is `Lyc/c;->a`.

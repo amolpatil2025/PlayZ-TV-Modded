@@ -451,6 +451,58 @@ public final class FavouritesStore {
         });
     }
 
+    public static boolean requestStorage(Context ctx) {
+        return ensureStorageAccess(ctx);
+    }
+
+    public static void scanJsonFolders(Context ctx) {
+        scanAmolDirs(ctx);
+    }
+
+    public static List<File> findJsonFiles(Context ctx) {
+        return listJsonFiles(ctx);
+    }
+
+    public static boolean storageCanList(Context ctx) {
+        return canReadAmolFolders(ctx);
+    }
+
+    public static void showStorageSettings(Context ctx) {
+        openPermissionSettings(ctx);
+    }
+
+    public static JSONArray loadJson(File file) throws Exception {
+        return readJson(file);
+    }
+
+    public static void saveJson(File file, JSONArray arr) throws Exception {
+        writeJson(file, arr);
+    }
+
+    public static File amolFolder(Context ctx) throws Exception {
+        File dir = preferredDir(ctx, true);
+        if (!dir.exists() && !dir.mkdirs()) {
+            throw new Exception("Cannot create " + dir.getAbsolutePath());
+        }
+        return dir;
+    }
+
+    public static void showToast(Context ctx, String msg) {
+        toast(ctx, msg);
+    }
+
+    public static void background(Runnable r) {
+        EXEC.execute(r);
+    }
+
+    public static void foreground(Runnable r) {
+        MAIN.post(r);
+    }
+
+    public static String fileSize(long bytes) {
+        return readableSize(bytes);
+    }
+
     public static void exportAsync(final Context ctx) {
         EXEC.execute(new Runnable() {
             @Override public void run() {

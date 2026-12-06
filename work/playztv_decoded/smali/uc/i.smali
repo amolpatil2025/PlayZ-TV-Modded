@@ -2859,6 +2859,8 @@
 
     .line 106
     .line 107
+    invoke-static {v2, p0}, Lcom/playz/tv/utils/CategoryPage;->bind(Landroid/view/View;Ljava/lang/Object;)V
+
     return-object v2
 
     .line 108
