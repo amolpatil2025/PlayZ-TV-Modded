@@ -1,10 +1,10 @@
 .class public abstract Lcom/google/android/gms/internal/measurement/c4;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static a:Lc2/f;
+.field public static a:Lcom/google/android/gms/internal/measurement/d4;
 
 .field public static final synthetic b:[I
 
@@ -274,7 +274,7 @@
 
     .line 33
     .line 34
-    invoke-static {v1, p0}, Ll4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, Lo4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 35
     .line 36
@@ -390,7 +390,7 @@
 
     .line 45
     :goto_0
-    invoke-virtual {p0}, Lcom/google/android/gms/internal/measurement/e;->t()I
+    invoke-virtual {p0}, Lcom/google/android/gms/internal/measurement/e;->s()I
 
     .line 46
     .line 47
@@ -402,7 +402,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {p0}, Lcom/google/android/gms/internal/measurement/e;->t()I
+    invoke-virtual {p0}, Lcom/google/android/gms/internal/measurement/e;->s()I
 
     .line 52
     .line 53
@@ -418,7 +418,7 @@
 
     .line 58
     .line 59
-    invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/measurement/e;->r(I)Lcom/google/android/gms/internal/measurement/n;
+    invoke-virtual {p0, v1}, Lcom/google/android/gms/internal/measurement/e;->q(I)Lcom/google/android/gms/internal/measurement/n;
 
     .line 60
     .line 61
@@ -463,7 +463,7 @@
 
     .line 79
     .line 80
-    invoke-static {v0, v1}, Lef/b;->m(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1}, Li7/c;->j(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 81
     .line 82
@@ -484,7 +484,7 @@
 
     .line 89
     :cond_6
-    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->n()Ljava/lang/Double;
+    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->m()Ljava/lang/Double;
 
     .line 90
     .line 91
@@ -504,7 +504,7 @@
 
     .line 98
     .line 99
-    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->n()Ljava/lang/Double;
+    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->m()Ljava/lang/Double;
 
     .line 100
     .line 101
@@ -631,7 +631,128 @@
     return-object v0
 .end method
 
-.method public static declared-synchronized g(Lc2/f;)V
+.method public static g(Lac/b0;)V
+    .locals 5
+
+    .line 1
+    const-string v0, "runtime.counter"
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Lac/b0;->L(Ljava/lang/String;)Lcom/google/android/gms/internal/measurement/n;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-interface {v1}, Lcom/google/android/gms/internal/measurement/n;->m()Ljava/lang/Double;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/Double;->doubleValue()D
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-wide v1
+
+    .line 15
+    const-wide/high16 v3, 0x3ff0000000000000L    # 1.0
+
+    .line 16
+    .line 17
+    add-double/2addr v1, v3
+
+    .line 18
+    invoke-static {v1, v2}, Lcom/google/android/gms/internal/measurement/c4;->m(D)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    const v2, 0xf4240
+
+    .line 23
+    .line 24
+    .line 25
+    if-gt v1, v2, :cond_0
+
+    .line 26
+    .line 27
+    new-instance v2, Lcom/google/android/gms/internal/measurement/g;
+
+    .line 28
+    .line 29
+    int-to-double v3, v1
+
+    .line 30
+    invoke-static {v3, v4}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v1
+
+    .line 34
+    invoke-direct {v2, v1}, Lcom/google/android/gms/internal/measurement/g;-><init>(Ljava/lang/Double;)V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {p0, v0, v2}, Lac/b0;->P(Ljava/lang/String;Lcom/google/android/gms/internal/measurement/n;)V
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+
+    .line 41
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    .line 42
+    .line 43
+    const-string v0, "Instructions allowed exceeded"
+
+    .line 44
+    .line 45
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 46
+    .line 47
+    .line 48
+    throw p0
+.end method
+
+.method public static h(Lcom/google/android/gms/internal/measurement/g0;ILjava/util/List;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-static {p0, p1, p2}, Lcom/google/android/gms/internal/measurement/c4;->j(Ljava/lang/String;ILjava/util/List;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public static declared-synchronized i(Lcom/google/android/gms/internal/measurement/d4;)V
     .locals 2
 
     .line 1
@@ -643,7 +764,7 @@
 
     .line 4
     :try_start_0
-    sget-object v1, Lcom/google/android/gms/internal/measurement/c4;->a:Lc2/f;
+    sget-object v1, Lcom/google/android/gms/internal/measurement/c4;->a:Lcom/google/android/gms/internal/measurement/d4;
 
     .line 5
     .line 6
@@ -651,7 +772,7 @@
 
     .line 7
     .line 8
-    sput-object p0, Lcom/google/android/gms/internal/measurement/c4;->a:Lc2/f;
+    sput-object p0, Lcom/google/android/gms/internal/measurement/c4;->a:Lcom/google/android/gms/internal/measurement/d4;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -697,27 +818,7 @@
     throw p0
 .end method
 
-.method public static h(Lcom/google/android/gms/internal/measurement/g0;ILjava/util/List;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Ljava/lang/Enum;->name()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    invoke-static {p0, p1, p2}, Lcom/google/android/gms/internal/measurement/c4;->i(Ljava/lang/String;ILjava/util/List;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public static i(Ljava/lang/String;ILjava/util/List;)V
+.method public static j(Ljava/lang/String;ILjava/util/List;)V
     .locals 2
 
     .line 1
@@ -805,107 +906,6 @@
     .line 44
     .line 45
     throw v0
-.end method
-
-.method public static j(Lub/o;)V
-    .locals 5
-
-    .line 1
-    const-string v0, "runtime.counter"
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0}, Lub/o;->V(Ljava/lang/String;)Lcom/google/android/gms/internal/measurement/n;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    invoke-interface {v1}, Lcom/google/android/gms/internal/measurement/n;->n()Ljava/lang/Double;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v1
-
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/Double;->doubleValue()D
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-wide v1
-
-    .line 15
-    const-wide/high16 v3, 0x3ff0000000000000L    # 1.0
-
-    .line 16
-    .line 17
-    add-double/2addr v1, v3
-
-    .line 18
-    invoke-static {v1, v2}, Lcom/google/android/gms/internal/measurement/c4;->m(D)I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v1
-
-    .line 22
-    const v2, 0xf4240
-
-    .line 23
-    .line 24
-    .line 25
-    if-gt v1, v2, :cond_0
-
-    .line 26
-    .line 27
-    new-instance v2, Lcom/google/android/gms/internal/measurement/g;
-
-    .line 28
-    .line 29
-    int-to-double v3, v1
-
-    .line 30
-    invoke-static {v3, v4}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v1
-
-    .line 34
-    invoke-direct {v2, v1}, Lcom/google/android/gms/internal/measurement/g;-><init>(Ljava/lang/Double;)V
-
-    .line 35
-    .line 36
-    .line 37
-    invoke-virtual {p0, v0, v2}, Lub/o;->b0(Ljava/lang/String;Lcom/google/android/gms/internal/measurement/n;)V
-
-    .line 38
-    .line 39
-    .line 40
-    return-void
-
-    .line 41
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    .line 42
-    .line 43
-    const-string v0, "Instructions allowed exceeded"
-
-    .line 44
-    .line 45
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 46
-    .line 47
-    .line 48
-    throw p0
 .end method
 
 .method public static k(B)Z
@@ -1003,7 +1003,7 @@
 
     .line 30
     .line 31
-    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->n()Ljava/lang/Double;
+    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->m()Ljava/lang/Double;
 
     .line 32
     .line 33
@@ -1031,7 +1031,7 @@
 
     .line 44
     .line 45
-    invoke-interface {p1}, Lcom/google/android/gms/internal/measurement/n;->n()Ljava/lang/Double;
+    invoke-interface {p1}, Lcom/google/android/gms/internal/measurement/n;->m()Ljava/lang/Double;
 
     .line 46
     .line 47
@@ -1063,7 +1063,7 @@
 
     .line 60
     :cond_2
-    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->n()Ljava/lang/Double;
+    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->m()Ljava/lang/Double;
 
     .line 61
     .line 62
@@ -1071,7 +1071,7 @@
     move-result-object p0
 
     .line 64
-    invoke-interface {p1}, Lcom/google/android/gms/internal/measurement/n;->n()Ljava/lang/Double;
+    invoke-interface {p1}, Lcom/google/android/gms/internal/measurement/n;->m()Ljava/lang/Double;
 
     .line 65
     .line 66
@@ -1414,7 +1414,7 @@
 
     .line 5
     :cond_0
-    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->n()Ljava/lang/Double;
+    invoke-interface {p0}, Lcom/google/android/gms/internal/measurement/n;->m()Ljava/lang/Double;
 
     .line 6
     .line 7

@@ -1,6 +1,6 @@
 .class public final Landroidx/datastore/preferences/protobuf/g0;
 .super Landroidx/datastore/preferences/protobuf/h0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # virtual methods
@@ -112,7 +112,7 @@
     add-int/2addr v2, v0
 
     .line 35
-    invoke-interface {v1, v2}, Landroidx/datastore/preferences/protobuf/y;->k(I)Landroidx/datastore/preferences/protobuf/y;
+    invoke-interface {v1, v2}, Landroidx/datastore/preferences/protobuf/y;->h(I)Landroidx/datastore/preferences/protobuf/y;
 
     .line 36
     .line 37
@@ -203,7 +203,7 @@
     .line 26
     .line 27
     :goto_0
-    invoke-interface {v0, v1}, Landroidx/datastore/preferences/protobuf/y;->k(I)Landroidx/datastore/preferences/protobuf/y;
+    invoke-interface {v0, v1}, Landroidx/datastore/preferences/protobuf/y;->h(I)Landroidx/datastore/preferences/protobuf/y;
 
     .line 28
     .line 29

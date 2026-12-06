@@ -1,15 +1,15 @@
 .class public final Li0/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Li0/d;
 
 
 # instance fields
-.field public final a:Lo0/e;
+.field public final a:Lo0/d;
 
-.field public final b:Lo0/e;
+.field public final b:Lo0/d;
 
 .field public final c:I
 
@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lo0/e;Lo0/e;IILjava/lang/String;)V
+.method public constructor <init>(Lo0/d;Lo0/d;IILjava/lang/String;)V
     .locals 0
 
     .line 1
@@ -28,11 +28,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Li0/g;->a:Lo0/e;
+    iput-object p1, p0, Li0/g;->a:Lo0/d;
 
     .line 5
     .line 6
-    iput-object p2, p0, Li0/g;->b:Lo0/e;
+    iput-object p2, p0, Li0/g;->b:Lo0/d;
 
     .line 7
     .line 8

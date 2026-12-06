@@ -1,445 +1,357 @@
 .class public final Lab/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:D
+.field public final a:Lab/c;
 
-.field public final b:D
+.field public final b:Lab/c;
 
-.field public final c:J
-
-.field public final d:J
-
-.field public final e:I
-
-.field public final f:Ljava/util/concurrent/ArrayBlockingQueue;
-
-.field public final g:Ljava/util/concurrent/ThreadPoolExecutor;
-
-.field public final h:Lcd/c;
-
-.field public final i:Lob/b;
-
-.field public j:I
-
-.field public k:J
+.field public final c:Lab/c;
 
 
 # direct methods
-.method public constructor <init>(Lcd/c;Lbb/b;Lob/b;)V
-    .locals 8
+.method static constructor <clinit>()V
+    .locals 0
 
     .line 1
-    iget-wide v0, p2, Lbb/b;->d:D
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/util/concurrent/ExecutorService;Ljava/util/concurrent/ExecutorService;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "backgroundExecutorService"
 
     .line 2
     .line 3
-    iget-wide v2, p2, Lbb/b;->e:D
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    iget p2, p2, Lbb/b;->f:I
-
     .line 6
-    .line 7
-    int-to-long v4, p2
+    const-string v0, "blockingExecutorService"
 
+    .line 7
     .line 8
-    const-wide/16 v6, 0x3e8
+    invoke-static {p2, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
-    mul-long/2addr v4, v6
-
     .line 11
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 12
     .line 13
     .line 14
-    iput-wide v0, p0, Lab/d;->a:D
+    new-instance v0, Lab/c;
 
     .line 15
     .line 16
-    iput-wide v2, p0, Lab/d;->b:D
+    invoke-direct {v0, p1}, Lab/c;-><init>(Ljava/util/concurrent/ExecutorService;)V
 
     .line 17
     .line 18
-    iput-wide v4, p0, Lab/d;->c:J
-
     .line 19
+    iput-object v0, p0, Lab/d;->a:Lab/c;
+
     .line 20
-    iput-object p1, p0, Lab/d;->h:Lcd/c;
-
     .line 21
+    new-instance v0, Lab/c;
+
     .line 22
-    iput-object p3, p0, Lab/d;->i:Lob/b;
-
     .line 23
-    .line 24
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+    invoke-direct {v0, p1}, Lab/c;-><init>(Ljava/util/concurrent/ExecutorService;)V
 
+    .line 24
     .line 25
     .line 26
+    iput-object v0, p0, Lab/d;->b:Lab/c;
+
     .line 27
-    move-result-wide p1
-
     .line 28
-    iput-wide p1, p0, Lab/d;->d:J
-
-    .line 29
-    .line 30
-    double-to-int p1, v0
-
-    .line 31
-    iput p1, p0, Lab/d;->e:I
-
-    .line 32
-    .line 33
-    new-instance v6, Ljava/util/concurrent/ArrayBlockingQueue;
-
-    .line 34
-    .line 35
-    invoke-direct {v6, p1}, Ljava/util/concurrent/ArrayBlockingQueue;-><init>(I)V
-
-    .line 36
-    .line 37
-    .line 38
-    iput-object v6, p0, Lab/d;->f:Ljava/util/concurrent/ArrayBlockingQueue;
-
-    .line 39
-    .line 40
-    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 41
-    .line 42
-    const-wide/16 v3, 0x0
-
-    .line 43
-    .line 44
-    sget-object v5, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
-
-    .line 45
-    .line 46
-    const/4 v1, 0x1
-
-    .line 47
-    const/4 v2, 0x1
-
-    .line 48
-    invoke-direct/range {v0 .. v6}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;)V
-
-    .line 49
-    .line 50
-    .line 51
-    iput-object v0, p0, Lab/d;->g:Ljava/util/concurrent/ThreadPoolExecutor;
-
-    .line 52
-    .line 53
     const/4 p1, 0x0
 
-    .line 54
-    iput p1, p0, Lab/d;->j:I
+    .line 29
+    invoke-static {p1}, Lcom/bumptech/glide/c;->r(Ljava/lang/Object;)Lt8/n;
 
-    .line 55
-    .line 56
-    const-wide/16 p1, 0x0
+    .line 30
+    .line 31
+    .line 32
+    new-instance p1, Lab/c;
 
-    .line 57
-    .line 58
-    iput-wide p1, p0, Lab/d;->k:J
+    .line 33
+    .line 34
+    invoke-direct {p1, p2}, Lab/c;-><init>(Ljava/util/concurrent/ExecutorService;)V
 
-    .line 59
-    .line 60
+    .line 35
+    .line 36
+    .line 37
+    iput-object p1, p0, Lab/d;->c:Lab/c;
+
+    .line 38
+    .line 39
     return-void
 .end method
 
-
-# virtual methods
-.method public final a()I
-    .locals 4
+.method public static final a()V
+    .locals 3
 
     .line 1
-    iget-wide v0, p0, Lab/d;->k:J
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
     .line 2
     .line 3
-    const-wide/16 v2, 0x0
-
     .line 4
-    .line 5
-    cmp-long v0, v0, v2
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-wide v0
-
-    .line 13
-    iput-wide v0, p0, Lab/d;->k:J
-
-    .line 14
-    .line 15
-    :cond_0
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-wide v0
-
-    .line 19
-    iget-wide v2, p0, Lab/d;->k:J
-
-    .line 20
-    .line 21
-    sub-long/2addr v0, v2
-
-    .line 22
-    iget-wide v2, p0, Lab/d;->c:J
-
-    .line 23
-    .line 24
-    div-long/2addr v0, v2
-
-    .line 25
-    long-to-int v0, v0
-
-    .line 26
-    iget-object v1, p0, Lab/d;->f:Ljava/util/concurrent/ArrayBlockingQueue;
-
-    .line 27
-    .line 28
-    invoke-virtual {v1}, Ljava/util/concurrent/ArrayBlockingQueue;->size()I
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v1
-
-    .line 32
-    iget v2, p0, Lab/d;->e:I
-
-    .line 33
-    .line 34
-    if-ne v1, v2, :cond_1
-
-    .line 35
-    .line 36
-    iget v1, p0, Lab/d;->j:I
-
-    .line 37
-    .line 38
-    add-int/2addr v1, v0
-
-    .line 39
-    const/16 v0, 0x64
-
-    .line 40
-    .line 41
-    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
-
-    .line 42
-    .line 43
-    .line 44
-    move-result v0
-
-    .line 45
-    goto :goto_0
-
-    .line 46
-    :cond_1
-    iget v1, p0, Lab/d;->j:I
-
-    .line 47
-    .line 48
-    sub-int/2addr v1, v0
-
-    .line 49
-    const/4 v0, 0x0
-
-    .line 50
-    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
-
-    .line 51
-    .line 52
-    .line 53
-    move-result v0
-
-    .line 54
-    :goto_0
-    iget v1, p0, Lab/d;->j:I
-
-    .line 55
-    .line 56
-    if-eq v1, v0, :cond_2
-
-    .line 57
-    .line 58
-    iput v0, p0, Lab/d;->j:I
-
-    .line 59
-    .line 60
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-wide v1
-
-    .line 64
-    iput-wide v1, p0, Lab/d;->k:J
-
-    .line 65
-    .line 66
-    :cond_2
-    return v0
-.end method
-
-.method public final b(Lta/a;Lo8/i;)V
-    .locals 6
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Sending report through Google DataTransport: "
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p1, Lta/a;->b:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 14
-    .line 15
-    .line 16
     move-result-object v0
 
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    const-string v1, "threadName"
+
+    .line 10
+    .line 11
+    invoke-static {v0, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const-string v1, "Firebase Background Thread #"
+
+    .line 15
+    .line 16
+    const/4 v2, 0x0
+
     .line 17
-    const-string v1, "FirebaseCrashlytics"
+    invoke-static {v0, v1, v2}, Lve/e;->j0(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     .line 18
     .line 19
-    const/4 v2, 0x3
-
     .line 20
-    invoke-static {v1, v2}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    move-result v0
 
     .line 21
+    if-nez v0, :cond_0
+
     .line 22
     .line 23
-    move-result v2
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 24
-    const/4 v3, 0x0
-
     .line 25
-    if-eqz v2, :cond_0
+    const-string v1, "Must be called on a background thread, was called on "
 
     .line 26
     .line 27
-    invoke-static {v1, v0, v3}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 28
     .line 29
     .line 30
-    :cond_0
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
     .line 31
     .line 32
     .line 33
-    move-result-wide v0
+    move-result-object v1
 
     .line 34
-    iget-wide v4, p0, Lab/d;->d:J
+    invoke-virtual {v1}, Ljava/lang/Thread;->getName()Ljava/lang/String;
 
     .line 35
     .line 36
-    sub-long/2addr v0, v4
-
     .line 37
-    const-wide/16 v4, 0x7d0
+    move-result-object v1
 
     .line 38
-    .line 39
-    cmp-long v0, v0, v4
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 39
     .line 40
     .line 41
-    if-gez v0, :cond_1
+    const/16 v1, 0x2e
 
     .line 42
     .line 43
-    const/4 v0, 0x1
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 44
-    goto :goto_0
-
     .line 45
-    :cond_1
-    const/4 v0, 0x0
-
     .line 46
-    :goto_0
-    iget-object v1, p1, Lta/a;->a:Lwa/b0;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 47
     .line 48
-    new-instance v2, Lz6/a;
-
     .line 49
+    move-result-object v0
+
     .line 50
-    sget-object v4, Lz6/d;->w:Lz6/d;
+    const/4 v1, 0x3
 
     .line 51
-    .line 52
-    invoke-direct {v2, v1, v4, v3}, Lz6/a;-><init>(Ljava/lang/Object;Lz6/d;Lz6/b;)V
+    const-string v2, "FirebaseCrashlytics"
 
+    .line 52
     .line 53
+    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
     .line 54
     .line 55
-    new-instance v1, Lab/b;
-
     .line 56
+    move-result v1
+
     .line 57
-    invoke-direct {v1, p0, p2, v0, p1}, Lab/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZLjava/lang/Object;)V
+    if-eqz v1, :cond_0
 
     .line 58
     .line 59
+    const/4 v1, 0x0
+
     .line 60
-    iget-object p1, p0, Lab/d;->h:Lcd/c;
+    invoke-static {v2, v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     .line 61
     .line 62
-    invoke-virtual {p1, v2, v1}, Lcd/c;->t(Lz6/a;Lz6/g;)V
-
     .line 63
-    .line 64
-    .line 65
+    :cond_0
+    return-void
+.end method
+
+.method public static final b()V
+    .locals 3
+
+    .line 1
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    const-string v1, "threadName"
+
+    .line 10
+    .line 11
+    invoke-static {v0, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const-string v1, "Firebase Blocking Thread #"
+
+    .line 15
+    .line 16
+    const/4 v2, 0x0
+
+    .line 17
+    invoke-static {v0, v1, v2}, Lve/e;->j0(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    if-nez v0, :cond_0
+
+    .line 22
+    .line 23
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 24
+    .line 25
+    const-string v1, "Must be called on a blocking thread, was called on "
+
+    .line 26
+    .line 27
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v1
+
+    .line 34
+    invoke-virtual {v1}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v1
+
+    .line 38
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 39
+    .line 40
+    .line 41
+    const/16 v1, 0x2e
+
+    .line 42
+    .line 43
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v0
+
+    .line 50
+    const/4 v1, 0x3
+
+    .line 51
+    const-string v2, "FirebaseCrashlytics"
+
+    .line 52
+    .line 53
+    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 54
+    .line 55
+    .line 56
+    move-result v1
+
+    .line 57
+    if-eqz v1, :cond_0
+
+    .line 58
+    .line 59
+    const/4 v1, 0x0
+
+    .line 60
+    invoke-static {v2, v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 61
+    .line 62
+    .line 63
+    :cond_0
     return-void
 .end method

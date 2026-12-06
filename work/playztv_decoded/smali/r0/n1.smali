@@ -1,209 +1,452 @@
-.class public abstract Lr0/n1;
+.class public abstract synthetic Lr0/n1;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public static a(I)I
-    .locals 4
+.method public static bridge synthetic A(Landroid/view/WindowInsetsController;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    invoke-interface {p0, v0}, Landroid/view/WindowInsetsController;->setSystemBarsBehavior(I)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static bridge synthetic B()I
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroid/view/WindowInsets$Type;->tappableElement()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    return v0
+.end method
+
+.method public static bridge synthetic C()I
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroid/view/WindowInsets$Type;->displayCutout()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    return v0
+.end method
+
+.method public static bridge synthetic D()I
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroid/os/IBinder;->getSuggestedMaxIpcSizeBytes()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    return v0
+.end method
+
+.method public static bridge synthetic a()I
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroid/view/WindowInsets$Type;->statusBars()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    return v0
+.end method
+
+.method public static bridge synthetic b(Landroid/app/ApplicationExitInfo;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getReason()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic c(Landroid/telephony/TelephonyDisplayInfo;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/telephony/TelephonyDisplayInfo;->getOverrideNetworkType()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic d(Landroid/app/ApplicationExitInfo;)J
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getTimestamp()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    return-wide v0
+.end method
+
+.method public static bridge synthetic e(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/app/ApplicationExitInfo;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic f(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic g()Landroid/view/WindowInsets;
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroid/view/WindowInsets;->CONSUMED:Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static bridge synthetic h(Landroid/view/Window;)Landroid/view/WindowInsetsController;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic i()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_PRESS_AND_HOLD:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static bridge synthetic j(Landroid/app/ApplicationExitInfo;)Ljava/io/InputStream;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getTraceInputStream()Ljava/io/InputStream;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic k(Landroid/app/ApplicationExitInfo;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->toString()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic l(Landroid/content/Context;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/Context;->getAttributionTag()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic m(Landroid/app/ActivityManager;)Ljava/util/List;
+    .locals 2
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    const/4 v1, 0x1
+    const/4 v1, 0x0
 
     .line 3
-    move v2, v1
+    invoke-virtual {p0, v0, v1, v1}, Landroid/app/ActivityManager;->getHistoricalProcessExitReasons(Ljava/lang/String;II)Ljava/util/List;
 
     .line 4
-    :goto_0
-    const/16 v3, 0x200
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public static bridge synthetic n(Landroid/view/Surface;FI)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/view/Surface;->setFrameRate(FI)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic o(Landroid/view/WindowInsetsController;)V
+    .locals 1
+
+    .line 1
+    const/16 v0, 0x8
+
+    .line 2
+    .line 3
+    invoke-interface {p0, v0, v0}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static bridge synthetic p()I
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroid/view/WindowInsets$Type;->navigationBars()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    return v0
+.end method
+
+.method public static bridge synthetic q(Landroid/app/ApplicationExitInfo;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getImportance()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic r(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/WindowInsets;->getInsetsIgnoringVisibility(I)Landroid/graphics/Insets;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic s()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_IME_ENTER:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static bridge synthetic t(Landroid/app/ApplicationExitInfo;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getProcessName()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic u(Landroid/view/WindowInsetsController;)V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    const/16 v1, 0x8
+
+    .line 3
+    .line 4
+    invoke-interface {p0, v0, v1}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
 
     .line 5
     .line 6
-    if-gt v2, v3, :cond_9
-
     .line 7
-    .line 8
-    and-int v3, p0, v2
+    return-void
+.end method
 
-    .line 9
-    .line 10
-    if-eqz v3, :cond_8
+.method public static bridge synthetic v()I
+    .locals 1
 
-    .line 11
-    .line 12
-    if-eq v2, v1, :cond_7
+    .line 1
+    invoke-static {}, Landroid/view/WindowInsets$Type;->captionBar()I
 
-    .line 13
-    .line 14
-    const/4 v3, 0x2
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
 
-    .line 15
-    if-eq v2, v3, :cond_6
+    .line 5
+    return v0
+.end method
 
-    .line 16
-    .line 17
-    const/4 v3, 0x4
+.method public static bridge synthetic w(Landroid/view/WindowInsetsController;)V
+    .locals 1
 
-    .line 18
-    if-eq v2, v3, :cond_5
+    .line 1
+    const/16 v0, 0x10
 
-    .line 19
-    .line 20
-    const/16 v3, 0x8
+    .line 2
+    .line 3
+    invoke-interface {p0, v0, v0}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
 
-    .line 21
-    .line 22
-    if-eq v2, v3, :cond_4
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 23
-    .line 24
-    const/16 v3, 0x10
+.method public static bridge synthetic x()I
+    .locals 1
 
-    .line 25
-    .line 26
-    if-eq v2, v3, :cond_3
+    .line 1
+    invoke-static {}, Landroid/view/WindowInsets$Type;->systemGestures()I
 
-    .line 27
-    .line 28
-    const/16 v3, 0x20
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
 
-    .line 29
-    .line 30
-    if-eq v2, v3, :cond_2
+    .line 5
+    return v0
+.end method
 
-    .line 31
-    .line 32
-    const/16 v3, 0x40
+.method public static bridge synthetic y(Landroid/view/WindowInsetsController;)V
+    .locals 2
 
-    .line 33
-    .line 34
-    if-eq v2, v3, :cond_1
+    .line 1
+    const/4 v0, 0x0
 
-    .line 35
-    .line 36
-    const/16 v3, 0x80
+    .line 2
+    const/16 v1, 0x10
 
-    .line 37
-    .line 38
-    if-eq v2, v3, :cond_0
+    .line 3
+    .line 4
+    invoke-interface {p0, v0, v1}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
 
-    .line 39
-    .line 40
-    goto :goto_2
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
 
-    .line 41
-    :cond_0
-    invoke-static {}, Lr0/c1;->D()I
+.method public static bridge synthetic z()I
+    .locals 1
 
-    .line 42
-    .line 43
-    .line 44
-    move-result v3
+    .line 1
+    invoke-static {}, Landroid/view/WindowInsets$Type;->mandatorySystemGestures()I
 
-    .line 45
-    :goto_1
-    or-int/2addr v0, v3
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
 
-    .line 46
-    goto :goto_2
-
-    .line 47
-    :cond_1
-    invoke-static {}, Lr0/c1;->C()I
-
-    .line 48
-    .line 49
-    .line 50
-    move-result v3
-
-    .line 51
-    goto :goto_1
-
-    .line 52
-    :cond_2
-    invoke-static {}, Lr0/c1;->A()I
-
-    .line 53
-    .line 54
-    .line 55
-    move-result v3
-
-    .line 56
-    goto :goto_1
-
-    .line 57
-    :cond_3
-    invoke-static {}, Lr0/c1;->y()I
-
-    .line 58
-    .line 59
-    .line 60
-    move-result v3
-
-    .line 61
-    goto :goto_1
-
-    .line 62
-    :cond_4
-    invoke-static {}, La2/o;->D()I
-
-    .line 63
-    .line 64
-    .line 65
-    move-result v3
-
-    .line 66
-    goto :goto_1
-
-    .line 67
-    :cond_5
-    invoke-static {}, Lr0/c1;->v()I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result v3
-
-    .line 71
-    goto :goto_1
-
-    .line 72
-    :cond_6
-    invoke-static {}, Lr0/c1;->p()I
-
-    .line 73
-    .line 74
-    .line 75
-    move-result v3
-
-    .line 76
-    goto :goto_1
-
-    .line 77
-    :cond_7
-    invoke-static {}, Lr0/c1;->a()I
-
-    .line 78
-    .line 79
-    .line 80
-    move-result v3
-
-    .line 81
-    goto :goto_1
-
-    .line 82
-    :cond_8
-    :goto_2
-    shl-int/lit8 v2, v2, 0x1
-
-    .line 83
-    .line 84
-    goto :goto_0
-
-    .line 85
-    :cond_9
+    .line 5
     return v0
 .end method

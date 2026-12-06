@@ -1,357 +1,177 @@
-.class public final Lua/c;
+.class public final synthetic Lua/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lua/f;
 
 
 # instance fields
-.field public final a:Lua/b;
+.field public final synthetic u:I
 
-.field public final b:Lua/b;
+.field public final synthetic v:Lua/e;
 
-.field public final c:Lua/b;
+.field public final synthetic w:Ljava/lang/Runnable;
+
+.field public final synthetic x:J
+
+.field public final synthetic y:J
+
+.field public final synthetic z:Ljava/util/concurrent/TimeUnit;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public synthetic constructor <init>(Lua/e;Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;I)V
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/util/concurrent/ExecutorService;Ljava/util/concurrent/ExecutorService;)V
-    .locals 1
-
-    .line 1
-    const-string v0, "backgroundExecutorService"
+    iput p8, p0, Lua/c;->u:I
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p1, p0, Lua/c;->v:Lua/e;
 
     .line 4
     .line 5
+    iput-object p2, p0, Lua/c;->w:Ljava/lang/Runnable;
+
     .line 6
-    const-string v0, "blockingExecutorService"
-
     .line 7
-    .line 8
-    invoke-static {p2, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-wide p3, p0, Lua/c;->x:J
 
+    .line 8
     .line 9
+    iput-wide p5, p0, Lua/c;->y:J
+
     .line 10
     .line 11
+    iput-object p7, p0, Lua/c;->z:Ljava/util/concurrent/TimeUnit;
+
+    .line 12
+    .line 13
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 12
-    .line 13
     .line 14
-    new-instance v0, Lua/b;
-
     .line 15
     .line 16
-    invoke-direct {v0, p1}, Lua/b;-><init>(Ljava/util/concurrent/ExecutorService;)V
-
-    .line 17
-    .line 18
-    .line 19
-    iput-object v0, p0, Lua/c;->a:Lua/b;
-
-    .line 20
-    .line 21
-    new-instance v0, Lua/b;
-
-    .line 22
-    .line 23
-    invoke-direct {v0, p1}, Lua/b;-><init>(Ljava/util/concurrent/ExecutorService;)V
-
-    .line 24
-    .line 25
-    .line 26
-    iput-object v0, p0, Lua/c;->b:Lua/b;
-
-    .line 27
-    .line 28
-    const/4 p1, 0x0
-
-    .line 29
-    invoke-static {p1}, Lff/l;->m(Ljava/lang/Object;)Lo8/q;
-
-    .line 30
-    .line 31
-    .line 32
-    new-instance p1, Lua/b;
-
-    .line 33
-    .line 34
-    invoke-direct {p1, p2}, Lua/b;-><init>(Ljava/util/concurrent/ExecutorService;)V
-
-    .line 35
-    .line 36
-    .line 37
-    iput-object p1, p0, Lua/c;->c:Lua/b;
-
-    .line 38
-    .line 39
     return-void
 .end method
 
-.method public static final a()V
-    .locals 3
+
+# virtual methods
+.method public final a(Lmf/o;)Ljava/util/concurrent/ScheduledFuture;
+    .locals 8
 
     .line 1
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+    iget v0, p0, Lua/c;->u:I
 
     .line 2
     .line 3
+    packed-switch v0, :pswitch_data_0
+
     .line 4
-    move-result-object v0
-
     .line 5
-    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
-
     .line 6
+    iget-object v0, p0, Lua/c;->v:Lua/e;
+
     .line 7
     .line 8
-    move-result-object v0
+    iget-object v1, v0, Lua/e;->v:Ljava/util/concurrent/ScheduledExecutorService;
 
     .line 9
-    const-string v1, "threadName"
-
     .line 10
+    new-instance v2, Lua/d;
+
     .line 11
-    invoke-static {v0, v1}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 12
+    const/4 v3, 0x2
+
     .line 13
+    iget-object v4, p0, Lua/c;->w:Ljava/lang/Runnable;
+
     .line 14
-    const-string v1, "Firebase Background Thread #"
-
     .line 15
+    invoke-direct {v2, v0, v4, p1, v3}, Lua/d;-><init>(Lua/e;Ljava/lang/Runnable;Lmf/o;I)V
+
     .line 16
-    const/4 v2, 0x0
-
     .line 17
-    invoke-static {v0, v1, v2}, Lle/e;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
-
     .line 18
+    iget-wide v3, p0, Lua/c;->x:J
+
     .line 19
     .line 20
-    move-result v0
+    iget-wide v5, p0, Lua/c;->y:J
 
     .line 21
-    if-nez v0, :cond_0
-
     .line 22
+    iget-object v7, p0, Lua/c;->z:Ljava/util/concurrent/TimeUnit;
+
     .line 23
-    new-instance v0, Ljava/lang/StringBuilder;
-
     .line 24
-    .line 25
-    const-string v1, "Must be called on a background thread, was called on "
+    invoke-interface/range {v1 .. v7}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleWithFixedDelay(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
 
+    .line 25
     .line 26
     .line 27
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result-object p1
 
     .line 28
-    .line 29
-    .line 30
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+    return-object p1
 
+    .line 29
+    :pswitch_0
+    iget-object v0, p0, Lua/c;->v:Lua/e;
+
+    .line 30
     .line 31
+    iget-object v1, v0, Lua/e;->v:Ljava/util/concurrent/ScheduledExecutorService;
+
     .line 32
     .line 33
-    move-result-object v1
+    new-instance v2, Lua/d;
 
     .line 34
-    invoke-virtual {v1}, Ljava/lang/Thread;->getName()Ljava/lang/String;
-
     .line 35
-    .line 36
-    .line 37
-    move-result-object v1
+    const/4 v3, 0x0
 
+    .line 36
+    iget-object v4, p0, Lua/c;->w:Ljava/lang/Runnable;
+
+    .line 37
     .line 38
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v2, v0, v4, p1, v3}, Lua/d;-><init>(Lua/e;Ljava/lang/Runnable;Lmf/o;I)V
 
     .line 39
     .line 40
     .line 41
-    const/16 v1, 0x2e
+    iget-wide v3, p0, Lua/c;->x:J
 
     .line 42
     .line 43
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    iget-wide v5, p0, Lua/c;->y:J
 
     .line 44
     .line 45
-    .line 46
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object v7, p0, Lua/c;->z:Ljava/util/concurrent/TimeUnit;
 
+    .line 46
     .line 47
+    invoke-interface/range {v1 .. v7}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleAtFixedRate(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+
     .line 48
     .line 49
-    move-result-object v0
-
     .line 50
-    const/4 v1, 0x3
+    move-result-object p1
 
     .line 51
-    const-string v2, "FirebaseCrashlytics"
+    return-object p1
 
     .line 52
+    nop
+
     .line 53
-    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 54
-    .line 55
-    .line 56
-    move-result v1
-
-    .line 57
-    if-eqz v1, :cond_0
-
-    .line 58
-    .line 59
-    const/4 v1, 0x0
-
-    .line 60
-    invoke-static {v2, v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    .line 61
-    .line 62
-    .line 63
-    :cond_0
-    return-void
-.end method
-
-.method public static final b()V
-    .locals 3
-
-    .line 1
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    const-string v1, "threadName"
-
-    .line 10
-    .line 11
-    invoke-static {v0, v1}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-string v1, "Firebase Blocking Thread #"
-
-    .line 15
-    .line 16
-    const/4 v2, 0x0
-
-    .line 17
-    invoke-static {v0, v1, v2}, Lle/e;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v0
-
-    .line 21
-    if-nez v0, :cond_0
-
-    .line 22
-    .line 23
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 24
-    .line 25
-    const-string v1, "Must be called on a blocking thread, was called on "
-
-    .line 26
-    .line 27
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 28
-    .line 29
-    .line 30
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v1
-
-    .line 34
-    invoke-virtual {v1}, Ljava/lang/Thread;->getName()Ljava/lang/String;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v1
-
-    .line 38
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 39
-    .line 40
-    .line 41
-    const/16 v1, 0x2e
-
-    .line 42
-    .line 43
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v0
-
-    .line 50
-    const/4 v1, 0x3
-
-    .line 51
-    const-string v2, "FirebaseCrashlytics"
-
-    .line 52
-    .line 53
-    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 54
-    .line 55
-    .line 56
-    move-result v1
-
-    .line 57
-    if-eqz v1, :cond_0
-
-    .line 58
-    .line 59
-    const/4 v1, 0x0
-
-    .line 60
-    invoke-static {v2, v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    .line 61
-    .line 62
-    .line 63
-    :cond_0
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

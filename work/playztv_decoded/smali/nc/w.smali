@@ -1,200 +1,396 @@
-.class public final synthetic Lnc/w;
+.class public final Lnc/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+.implements Landroid/text/TextWatcher;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic u:I
+
+.field public final synthetic v:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lnc/w;->a:I
+    iput p1, p0, Lnc/w;->u:I
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lnc/w;->v:Ljava/lang/Object;
 
     .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method private final a(Landroid/text/Editable;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final b(Landroid/text/Editable;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final c(Landroid/text/Editable;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final d(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final e(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final f(IIILjava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
-    .locals 1
+.method public final afterTextChanged(Landroid/text/Editable;)V
+    .locals 0
 
     .line 1
-    iget v0, p0, Lnc/w;->a:I
+    iget p1, p0, Lnc/w;->u:I
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    return-void
+.end method
+
+.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
+
+    .line 1
+    iget p1, p0, Lnc/w;->u:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 2
+
+    .line 1
+    iget p2, p0, Lnc/w;->u:I
+
+    .line 2
+    .line 3
+    const/4 p3, 0x0
 
     .line 4
+    iget-object p4, p0, Lnc/w;->v:Ljava/lang/Object;
+
     .line 5
     .line 6
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    packed-switch p2, :pswitch_data_0
 
     .line 7
     .line 8
     .line 9
-    move-result-object p1
+    check-cast p4, Lsc/e;
 
     .line 10
-    invoke-static {p1}, Lwc/d;->j(Landroid/content/Context;)Landroid/content/SharedPreferences$Editor;
-
     .line 11
+    invoke-virtual {p4}, Landroid/widget/ArrayAdapter;->getFilter()Landroid/widget/Filter;
+
     .line 12
     .line 13
-    move-result-object p1
-
     .line 14
-    const-string v0, "time_base_ads"
+    move-result-object p2
 
     .line 15
-    .line 16
-    invoke-interface {p1, v0, p2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+    invoke-virtual {p2, p1}, Landroid/widget/Filter;->filter(Ljava/lang/CharSequence;)V
 
+    .line 16
     .line 17
     .line 18
-    .line 19
-    move-result-object p1
-
-    .line 20
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    .line 21
-    .line 22
-    .line 23
     return-void
 
-    .line 24
+    .line 19
     :pswitch_0
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    check-cast p4, Landroidx/appcompat/widget/SearchView;
 
+    .line 20
+    .line 21
+    iget-object p2, p4, Landroidx/appcompat/widget/SearchView;->J:Landroidx/appcompat/widget/SearchView$SearchAutoComplete;
+
+    .line 22
+    .line 23
+    invoke-virtual {p2}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 24
     .line 25
     .line 26
+    move-result-object p2
+
     .line 27
-    move-result-object p1
+    iput-object p2, p4, Landroidx/appcompat/widget/SearchView;->u0:Ljava/lang/CharSequence;
 
     .line 28
-    invoke-static {p1}, Lwc/d;->j(Landroid/content/Context;)Landroid/content/SharedPreferences$Editor;
-
     .line 29
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
     .line 30
     .line 31
-    move-result-object p1
-
     .line 32
-    const-string v0, "auto_play"
+    move-result p2
 
     .line 33
-    .line 34
-    invoke-interface {p1, v0, p2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+    xor-int/lit8 v0, p2, 0x1
 
+    .line 34
     .line 35
+    invoke-virtual {p4, v0}, Landroidx/appcompat/widget/SearchView;->v(Z)V
+
     .line 36
     .line 37
-    move-result-object p1
-
     .line 38
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+    iget-boolean v0, p4, Landroidx/appcompat/widget/SearchView;->s0:Z
 
     .line 39
     .line 40
-    .line 41
-    return-void
+    const/16 v1, 0x8
 
+    .line 41
     .line 42
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    if-eqz v0, :cond_0
 
     .line 43
     .line 44
-    .line 45
-    move-result-object p1
+    iget-boolean v0, p4, Landroidx/appcompat/widget/SearchView;->l0:Z
 
+    .line 45
     .line 46
-    invoke-static {p1}, Lwc/d;->j(Landroid/content/Context;)Landroid/content/SharedPreferences$Editor;
+    if-nez v0, :cond_0
 
     .line 47
     .line 48
-    .line 49
-    move-result-object p1
+    if-eqz p2, :cond_0
 
+    .line 49
     .line 50
-    const-string v0, "fullscreen"
+    iget-object p2, p4, Landroidx/appcompat/widget/SearchView;->O:Landroid/widget/ImageView;
 
     .line 51
     .line 52
-    invoke-interface {p1, v0, p2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+    invoke-virtual {p2, v1}, Landroid/widget/ImageView;->setVisibility(I)V
 
     .line 53
     .line 54
     .line 55
-    move-result-object p1
+    goto :goto_0
 
     .line 56
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+    :cond_0
+    move p3, v1
 
     .line 57
+    :goto_0
+    iget-object p2, p4, Landroidx/appcompat/widget/SearchView;->Q:Landroid/widget/ImageView;
+
     .line 58
     .line 59
-    return-void
+    invoke-virtual {p2, p3}, Landroid/widget/ImageView;->setVisibility(I)V
 
     .line 60
-    :pswitch_2
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 61
     .line 62
+    invoke-virtual {p4}, Landroidx/appcompat/widget/SearchView;->r()V
+
     .line 63
-    move-result-object p1
-
     .line 64
-    invoke-static {p1}, Lwc/d;->j(Landroid/content/Context;)Landroid/content/SharedPreferences$Editor;
-
     .line 65
+    invoke-virtual {p4}, Landroidx/appcompat/widget/SearchView;->u()V
+
     .line 66
     .line 67
-    move-result-object p1
-
     .line 68
-    const-string v0, "video_setting"
+    iget-object p2, p4, Landroidx/appcompat/widget/SearchView;->h0:Lo/q2;
 
     .line 69
     .line 70
-    invoke-interface {p1, v0, p2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+    if-eqz p2, :cond_1
 
     .line 71
     .line 72
-    .line 73
-    move-result-object p1
+    iget-object p2, p4, Landroidx/appcompat/widget/SearchView;->t0:Ljava/lang/String;
 
+    .line 73
     .line 74
-    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+    invoke-static {p1, p2}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
     .line 75
     .line 76
     .line 77
-    return-void
+    move-result p2
 
     .line 78
-    nop
+    if-nez p2, :cond_1
 
     .line 79
+    .line 80
+    iget-object p2, p4, Landroidx/appcompat/widget/SearchView;->h0:Lo/q2;
+
+    .line 81
+    .line 82
+    invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-object p3
+
+    .line 86
+    check-cast p2, Lcc/c;
+
+    .line 87
+    .line 88
+    iget-object p2, p2, Lcc/c;->u:Ljava/lang/Object;
+
+    .line 89
+    .line 90
+    check-cast p2, Lcom/playz/tv/activities/MainActivity;
+
+    .line 91
+    .line 92
+    invoke-static {p2, p3}, Lcom/playz/tv/activities/MainActivity;->v(Lcom/playz/tv/activities/MainActivity;Ljava/lang/String;)V
+
+    .line 93
+    .line 94
+    .line 95
+    :cond_1
+    invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object p1
+
+    .line 99
+    iput-object p1, p4, Landroidx/appcompat/widget/SearchView;->t0:Ljava/lang/String;
+
+    .line 100
+    .line 101
+    return-void
+
+    .line 102
+    :pswitch_1
+    check-cast p4, Lcom/playz/tv/activities/TvActivity;
+
+    .line 103
+    .line 104
+    invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object p1
+
+    .line 108
+    if-nez p1, :cond_2
+
+    .line 109
+    .line 110
+    iput p3, p4, Lcom/playz/tv/activities/TvActivity;->Y:I
+
+    .line 111
+    .line 112
+    goto :goto_2
+
+    .line 113
+    :cond_2
+    sget p2, Lcom/playz/tv/activities/TvActivity;->e0:I
+
+    .line 114
+    .line 115
+    invoke-virtual {p1}, Ljava/lang/String;->isEmpty()Z
+
+    .line 116
+    .line 117
+    .line 118
+    move-result p2
+
+    .line 119
+    if-eqz p2, :cond_3
+
+    .line 120
+    .line 121
+    goto :goto_1
+
+    .line 122
+    :cond_3
+    const/4 p3, 0x2
+
+    .line 123
+    :goto_1
+    iput p3, p4, Lcom/playz/tv/activities/TvActivity;->Y:I
+
+    .line 124
+    .line 125
+    iget-object p2, p4, Lcom/playz/tv/activities/TvActivity;->a0:Lvc/c;
+
+    .line 126
+    .line 127
+    iget-object p2, p2, Lvc/c;->g:Lk1/t;
+
+    .line 128
+    .line 129
+    instance-of p3, p2, Luc/c;
+
+    .line 130
+    .line 131
+    if-eqz p3, :cond_4
+
+    .line 132
+    .line 133
+    check-cast p2, Luc/c;
+
+    .line 134
+    .line 135
+    invoke-virtual {p2, p1}, Luc/c;->W(Ljava/lang/String;)V
+
+    .line 136
+    .line 137
+    .line 138
+    :cond_4
+    :goto_2
+    return-void
+
+    .line 139
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

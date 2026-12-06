@@ -1,230 +1,201 @@
-.class public final Lbc/b;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final enum Lbc/b;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lpb/c;
+
+
+# static fields
+.field public static final enum v:Lbc/b;
+
+.field public static final enum w:Lbc/b;
+
+.field public static final synthetic x:[Lbc/b;
 
 
 # instance fields
-.field public a:Ljava/lang/String;
-
-.field public b:Ljava/lang/String;
-
-.field public c:Ljava/lang/String;
-
-.field public d:Ljava/lang/String;
-
-.field public e:J
-
-.field public f:B
+.field public final u:I
 
 
-# virtual methods
-.method public final a()Lbc/c;
+# direct methods
+.method static constructor <clinit>()V
     .locals 9
 
     .line 1
-    iget-byte v0, p0, Lbc/b;->f:B
+    new-instance v0, Lbc/b;
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    const/4 v1, 0x0
 
     .line 4
-    if-ne v0, v1, :cond_1
+    const-string v2, "UNKNOWN"
 
     .line 5
     .line 6
-    iget-object v0, p0, Lbc/b;->a:Ljava/lang/String;
+    invoke-direct {v0, v1, v1, v2}, Lbc/b;-><init>(IILjava/lang/String;)V
 
     .line 7
     .line 8
-    if-eqz v0, :cond_1
-
     .line 9
-    .line 10
-    iget-object v0, p0, Lbc/b;->b:Ljava/lang/String;
+    new-instance v2, Lbc/b;
 
+    .line 10
     .line 11
+    const/4 v3, 0x1
+
     .line 12
-    if-eqz v0, :cond_1
+    const-string v4, "DATA_MESSAGE"
 
     .line 13
     .line 14
-    iget-object v0, p0, Lbc/b;->c:Ljava/lang/String;
+    invoke-direct {v2, v3, v3, v4}, Lbc/b;-><init>(IILjava/lang/String;)V
 
     .line 15
     .line 16
-    if-eqz v0, :cond_1
-
     .line 17
+    sput-object v2, Lbc/b;->v:Lbc/b;
+
     .line 18
-    iget-object v0, p0, Lbc/b;->d:Ljava/lang/String;
-
     .line 19
-    .line 20
-    if-nez v0, :cond_0
+    new-instance v4, Lbc/b;
 
+    .line 20
     .line 21
+    const/4 v5, 0x2
+
     .line 22
-    goto :goto_0
+    const-string v6, "TOPIC"
 
     .line 23
-    :cond_0
-    new-instance v2, Lbc/c;
-
     .line 24
-    .line 25
-    iget-object v3, p0, Lbc/b;->a:Ljava/lang/String;
+    invoke-direct {v4, v5, v5, v6}, Lbc/b;-><init>(IILjava/lang/String;)V
 
+    .line 25
     .line 26
     .line 27
-    iget-object v4, p0, Lbc/b;->b:Ljava/lang/String;
+    new-instance v6, Lbc/b;
 
     .line 28
     .line 29
-    iget-object v5, p0, Lbc/b;->c:Ljava/lang/String;
+    const/4 v7, 0x3
 
     .line 30
+    const-string v8, "DISPLAY_NOTIFICATION"
+
     .line 31
-    iget-object v6, p0, Lbc/b;->d:Ljava/lang/String;
-
     .line 32
-    .line 33
-    iget-wide v7, p0, Lbc/b;->e:J
+    invoke-direct {v6, v7, v7, v8}, Lbc/b;-><init>(IILjava/lang/String;)V
 
+    .line 33
     .line 34
     .line 35
-    invoke-direct/range {v2 .. v8}, Lbc/c;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)V
+    sput-object v6, Lbc/b;->w:Lbc/b;
 
     .line 36
     .line 37
+    const/4 v8, 0x4
+
     .line 38
-    return-object v2
+    new-array v8, v8, [Lbc/b;
 
     .line 39
-    :cond_1
-    :goto_0
-    new-instance v0, Ljava/lang/StringBuilder;
-
     .line 40
-    .line 41
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    aput-object v0, v8, v1
 
+    .line 41
     .line 42
+    aput-object v2, v8, v3
+
     .line 43
     .line 44
-    iget-object v2, p0, Lbc/b;->a:Ljava/lang/String;
+    aput-object v4, v8, v5
 
     .line 45
     .line 46
-    if-nez v2, :cond_2
+    aput-object v6, v8, v7
 
     .line 47
     .line 48
-    const-string v2, " rolloutId"
+    sput-object v8, Lbc/b;->x:[Lbc/b;
 
     .line 49
     .line 50
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return-void
+.end method
 
-    .line 51
-    .line 52
-    .line 53
-    :cond_2
-    iget-object v2, p0, Lbc/b;->b:Ljava/lang/String;
+.method public constructor <init>(IILjava/lang/String;)V
+    .locals 0
 
-    .line 54
-    .line 55
-    if-nez v2, :cond_3
+    .line 1
+    invoke-direct {p0, p3, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    .line 56
-    .line 57
-    const-string v2, " variantId"
+    .line 2
+    .line 3
+    .line 4
+    iput p2, p0, Lbc/b;->u:I
 
-    .line 58
-    .line 59
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 60
-    .line 61
-    .line 62
-    :cond_3
-    iget-object v2, p0, Lbc/b;->c:Ljava/lang/String;
+.method public static valueOf(Ljava/lang/String;)Lbc/b;
+    .locals 1
 
-    .line 63
-    .line 64
-    if-nez v2, :cond_4
+    .line 1
+    const-class v0, Lbc/b;
 
-    .line 65
-    .line 66
-    const-string v2, " parameterKey"
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 67
-    .line 68
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 69
-    .line 70
-    .line 71
-    :cond_4
-    iget-object v2, p0, Lbc/b;->d:Ljava/lang/String;
+    .line 7
+    check-cast p0, Lbc/b;
 
-    .line 72
-    .line 73
-    if-nez v2, :cond_5
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 74
-    .line 75
-    const-string v2, " parameterValue"
+.method public static values()[Lbc/b;
+    .locals 1
 
-    .line 76
-    .line 77
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    .line 1
+    sget-object v0, Lbc/b;->x:[Lbc/b;
 
-    .line 78
-    .line 79
-    .line 80
-    :cond_5
-    iget-byte v2, p0, Lbc/b;->f:B
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lbc/b;->clone()Ljava/lang/Object;
 
-    .line 81
-    .line 82
-    and-int/2addr v1, v2
-
-    .line 83
-    if-nez v1, :cond_6
-
-    .line 84
-    .line 85
-    const-string v1, " templateVersion"
-
-    .line 86
-    .line 87
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 88
-    .line 89
-    .line 90
-    :cond_6
-    new-instance v1, Ljava/lang/IllegalStateException;
-
-    .line 91
-    .line 92
-    const-string v2, "Missing required properties:"
-
-    .line 93
-    .line 94
-    invoke-static {v2, v0}, Lef/b;->p(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
-
-    .line 95
-    .line 96
-    .line 97
+    .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
-    .line 98
-    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    .line 7
+    check-cast v0, [Lbc/b;
 
-    .line 99
-    .line 100
-    .line 101
-    throw v1
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final a()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lbc/b;->u:I
+
+    .line 2
+    .line 3
+    return v0
 .end method

@@ -1,12 +1,12 @@
 .class public final Lj/a;
-.super La/a;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ll5/a;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic v:I
+.field public final synthetic a:I
 
-.field public final w:Landroid/graphics/drawable/Animatable;
+.field public final b:Landroid/graphics/drawable/Animatable;
 
 
 # direct methods
@@ -14,11 +14,11 @@
     .locals 0
 
     .line 1
-    iput p2, p0, Lj/a;->v:I
+    iput p2, p0, Lj/a;->a:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lj/a;->w:Landroid/graphics/drawable/Animatable;
+    iput-object p1, p0, Lj/a;->b:Landroid/graphics/drawable/Animatable;
 
     .line 4
     .line 5
@@ -32,11 +32,11 @@
 
 
 # virtual methods
-.method public final G()V
+.method public final R()V
     .locals 1
 
     .line 1
-    iget v0, p0, Lj/a;->v:I
+    iget v0, p0, Lj/a;->a:I
 
     .line 2
     .line 3
@@ -45,15 +45,15 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lj/a;->w:Landroid/graphics/drawable/Animatable;
+    iget-object v0, p0, Lj/a;->b:Landroid/graphics/drawable/Animatable;
 
     .line 7
     .line 8
-    check-cast v0, Lh5/e;
+    check-cast v0, Lk5/e;
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Lh5/e;->start()V
+    invoke-virtual {v0}, Lk5/e;->start()V
 
     .line 11
     .line 12
@@ -62,7 +62,7 @@
 
     .line 14
     :pswitch_0
-    iget-object v0, p0, Lj/a;->w:Landroid/graphics/drawable/Animatable;
+    iget-object v0, p0, Lj/a;->b:Landroid/graphics/drawable/Animatable;
 
     .line 15
     .line 16
@@ -83,11 +83,11 @@
     .end packed-switch
 .end method
 
-.method public final H()V
+.method public final S()V
     .locals 1
 
     .line 1
-    iget v0, p0, Lj/a;->v:I
+    iget v0, p0, Lj/a;->a:I
 
     .line 2
     .line 3
@@ -96,15 +96,15 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lj/a;->w:Landroid/graphics/drawable/Animatable;
+    iget-object v0, p0, Lj/a;->b:Landroid/graphics/drawable/Animatable;
 
     .line 7
     .line 8
-    check-cast v0, Lh5/e;
+    check-cast v0, Lk5/e;
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Lh5/e;->stop()V
+    invoke-virtual {v0}, Lk5/e;->stop()V
 
     .line 11
     .line 12
@@ -113,7 +113,7 @@
 
     .line 14
     :pswitch_0
-    iget-object v0, p0, Lj/a;->w:Landroid/graphics/drawable/Animatable;
+    iget-object v0, p0, Lj/a;->b:Landroid/graphics/drawable/Animatable;
 
     .line 15
     .line 16

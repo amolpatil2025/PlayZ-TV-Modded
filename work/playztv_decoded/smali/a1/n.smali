@@ -1,6 +1,6 @@
 .class public final La1/n;
 .super Ljava/io/OutputStream;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -65,7 +65,7 @@
 
     const-string v0, "b"
 
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     iget-object v0, p0, La1/n;->u:Ljava/io/FileOutputStream;
@@ -80,7 +80,7 @@
 
     const-string v0, "bytes"
 
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 3
     iget-object v0, p0, La1/n;->u:Ljava/io/FileOutputStream;

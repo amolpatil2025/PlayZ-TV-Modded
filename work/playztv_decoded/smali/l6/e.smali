@@ -1,178 +1,237 @@
-.class public abstract Ll6/e;
+.class public final Ll6/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lc6/m;
+.implements Ll6/s;
 
 
-# virtual methods
-.method public final a(Landroid/content/Context;Le6/a0;II)Le6/a0;
-    .locals 2
+# instance fields
+.field public final synthetic a:I
+
+.field public final b:Landroid/content/Context;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/content/Context;I)V
+    .locals 0
 
     .line 1
-    invoke-static {p3, p4}, Lx6/m;->i(II)Z
+    iput p2, p0, Ll6/e;->a:I
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    iput-object p1, p0, Ll6/e;->b:Landroid/content/Context;
 
+    .line 4
     .line 5
-    if-eqz v0, :cond_3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    invoke-static {p1}, Lcom/bumptech/glide/b;->a(Landroid/content/Context;)Lcom/bumptech/glide/b;
-
     .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ll6/x;)Ll6/r;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Ll6/e;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p1, Ll6/n;
+
+    .line 7
+    .line 8
+    iget-object v0, p0, Ll6/e;->b:Landroid/content/Context;
+
     .line 9
     .line 10
-    move-result-object p1
+    const/4 v1, 0x2
 
     .line 11
-    iget-object p1, p1, Lcom/bumptech/glide/b;->u:Lf6/a;
+    invoke-direct {p1, v0, v1}, Ll6/n;-><init>(Landroid/content/Context;I)V
 
     .line 12
     .line 13
-    invoke-interface {p2}, Le6/a0;->get()Ljava/lang/Object;
-
     .line 14
-    .line 15
-    .line 16
-    move-result-object v0
+    return-object p1
 
+    .line 15
+    :pswitch_0
+    new-instance p1, Ll6/n;
+
+    .line 16
     .line 17
-    check-cast v0, Landroid/graphics/Bitmap;
+    iget-object v0, p0, Ll6/e;->b:Landroid/content/Context;
 
     .line 18
     .line 19
-    const/high16 v1, -0x80000000
+    const/4 v1, 0x1
 
     .line 20
-    .line 21
-    if-ne p3, v1, :cond_0
+    invoke-direct {p1, v0, v1}, Ll6/n;-><init>(Landroid/content/Context;I)V
 
+    .line 21
     .line 22
     .line 23
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
+    return-object p1
 
     .line 24
+    :pswitch_1
+    new-instance v0, Ll6/b;
+
     .line 25
     .line 26
-    move-result p3
+    const-class v1, Ljava/lang/Integer;
 
     .line 27
-    :cond_0
-    if-ne p4, v1, :cond_1
-
     .line 28
-    .line 29
-    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
+    const-class v2, Ljava/io/InputStream;
 
+    .line 29
     .line 30
+    invoke-virtual {p1, v1, v2}, Ll6/x;->c(Ljava/lang/Class;Ljava/lang/Class;)Ll6/r;
+
     .line 31
     .line 32
-    move-result p4
-
     .line 33
-    :cond_1
-    invoke-virtual {p0, p1, v0, p3, p4}, Ll6/e;->c(Lf6/a;Landroid/graphics/Bitmap;II)Landroid/graphics/Bitmap;
+    move-result-object p1
 
     .line 34
+    iget-object v1, p0, Ll6/e;->b:Landroid/content/Context;
+
     .line 35
     .line 36
-    move-result-object p3
+    invoke-direct {v0, v1, p1}, Ll6/b;-><init>(Landroid/content/Context;Ll6/r;)V
 
     .line 37
-    invoke-virtual {v0, p3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
     .line 38
     .line 39
+    return-object v0
+
     .line 40
-    move-result p4
+    :pswitch_2
+    new-instance v0, Ll6/b;
 
     .line 41
-    if-eqz p4, :cond_2
-
     .line 42
-    .line 43
-    return-object p2
+    const-class v1, Ljava/lang/Integer;
 
+    .line 43
     .line 44
-    :cond_2
-    invoke-static {p3, p1}, Ll6/d;->e(Landroid/graphics/Bitmap;Lf6/a;)Ll6/d;
+    const-class v2, Landroid/content/res/AssetFileDescriptor;
 
     .line 45
     .line 46
+    invoke-virtual {p1, v1, v2}, Ll6/x;->c(Ljava/lang/Class;Ljava/lang/Class;)Ll6/r;
+
     .line 47
+    .line 48
+    .line 49
     move-result-object p1
 
-    .line 48
-    return-object p1
-
-    .line 49
-    :cond_3
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
     .line 50
+    iget-object v1, p0, Ll6/e;->b:Landroid/content/Context;
+
     .line 51
-    new-instance p2, Ljava/lang/StringBuilder;
-
     .line 52
-    .line 53
-    const-string v0, "Cannot apply transformation on width: "
+    invoke-direct {v0, v1, p1}, Ll6/b;-><init>(Landroid/content/Context;Ll6/r;)V
 
+    .line 53
     .line 54
     .line 55
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    return-object v0
 
     .line 56
+    :pswitch_3
+    new-instance p1, Ll6/n;
+
     .line 57
     .line 58
-    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iget-object v0, p0, Ll6/e;->b:Landroid/content/Context;
 
     .line 59
     .line 60
+    const/4 v1, 0x0
+
     .line 61
-    const-string p3, " or height: "
+    invoke-direct {p1, v0, v1}, Ll6/n;-><init>(Landroid/content/Context;I)V
 
     .line 62
     .line 63
-    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 64
-    .line 65
-    .line 66
-    invoke-virtual {p2, p4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    return-object p1
 
+    .line 65
+    :pswitch_4
+    new-instance p1, Ll6/b;
+
+    .line 66
     .line 67
+    iget-object v0, p0, Ll6/e;->b:Landroid/content/Context;
+
     .line 68
     .line 69
-    const-string p3, " less than or equal to zero and not Target.SIZE_ORIGINAL"
+    invoke-direct {p1, v0, p0}, Ll6/b;-><init>(Landroid/content/Context;Ll6/e;)V
 
     .line 70
     .line 71
-    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 72
-    .line 73
-    .line 74
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    return-object p1
 
+    .line 73
+    :pswitch_5
+    new-instance p1, Ll6/b;
+
+    .line 74
     .line 75
+    iget-object v0, p0, Ll6/e;->b:Landroid/content/Context;
+
     .line 76
     .line 77
-    move-result-object p2
+    invoke-direct {p1, v0, p0}, Ll6/b;-><init>(Landroid/content/Context;Ll6/e;)V
 
     .line 78
-    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
     .line 79
     .line 80
-    .line 81
-    throw p1
-.end method
+    return-object p1
 
-.method public abstract c(Lf6/a;Landroid/graphics/Bitmap;II)Landroid/graphics/Bitmap;
+    .line 81
+    :pswitch_6
+    new-instance p1, Ll6/b;
+
+    .line 82
+    .line 83
+    iget-object v0, p0, Ll6/e;->b:Landroid/content/Context;
+
+    .line 84
+    .line 85
+    invoke-direct {p1, v0, p0}, Ll6/b;-><init>(Landroid/content/Context;Ll6/e;)V
+
+    .line 86
+    .line 87
+    .line 88
+    return-object p1
+
+    .line 89
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

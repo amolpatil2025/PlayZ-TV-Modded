@@ -1,27 +1,27 @@
-.class public final synthetic Lnc/l;
+.class public final Lnc/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroidx/lifecycle/a0;
+.implements Landroid/view/MenuItem$OnActionExpandListener;
 
 
 # instance fields
-.field public final synthetic u:Lnc/m;
+.field public final synthetic a:Lcom/playz/tv/activities/MainActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lnc/m;)V
+.method public constructor <init>(Lcom/playz/tv/activities/MainActivity;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lnc/l;->u:Lnc/m;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lnc/l;->a:Lcom/playz/tv/activities/MainActivity;
+
     .line 5
     .line 6
     return-void
@@ -29,166 +29,183 @@
 
 
 # virtual methods
-.method public g(Ljava/lang/Object;)V
-    .locals 4
+.method public final onMenuItemActionCollapse(Landroid/view/MenuItem;)Z
+    .locals 3
 
     .line 1
-    check-cast p1, Ljava/util/List;
+    iget-object p1, p0, Lnc/l;->a:Lcom/playz/tv/activities/MainActivity;
 
     .line 2
     .line 3
-    iget-object v0, p0, Lnc/l;->u:Lnc/m;
+    iget-boolean v0, p1, Lcom/playz/tv/activities/MainActivity;->d0:Z
 
     .line 4
     .line 5
-    iget-object v1, v0, Lnc/m;->v0:Lh4/z;
+    const/4 v1, 0x0
 
     .line 6
+    if-nez v0, :cond_1
+
     .line 7
-    if-eqz v1, :cond_4
-
     .line 8
-    .line 9
-    invoke-virtual {v0}, Landroidx/fragment/app/t;->j()Landroid/content/Context;
+    iget-object v0, p1, Lcom/playz/tv/activities/MainActivity;->f0:Landroidx/appcompat/widget/SearchView;
 
+    .line 9
     .line 10
+    if-eqz v0, :cond_1
+
     .line 11
     .line 12
-    move-result-object v1
+    invoke-virtual {v0}, Landroid/view/View;->hasFocus()Z
 
     .line 13
-    if-nez v1, :cond_0
-
     .line 14
     .line 15
-    goto :goto_1
+    move-result v0
 
     .line 16
-    :cond_0
-    if-eqz p1, :cond_2
+    if-eqz v0, :cond_1
 
     .line 17
     .line 18
-    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+    iget-object v0, p1, Lcom/playz/tv/activities/MainActivity;->f0:Landroidx/appcompat/widget/SearchView;
 
     .line 19
     .line 20
+    invoke-virtual {v0}, Landroidx/appcompat/widget/SearchView;->getQuery()Ljava/lang/CharSequence;
+
     .line 21
-    move-result v1
-
     .line 22
-    if-eqz v1, :cond_1
-
     .line 23
+    move-result-object v0
+
     .line 24
-    goto :goto_0
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     .line 25
-    :cond_1
-    new-instance v1, Lnc/l;
-
     .line 26
     .line 27
-    invoke-direct {v1, v0}, Lnc/l;-><init>(Lnc/m;)V
+    move-result v0
 
     .line 28
+    if-nez v0, :cond_1
+
     .line 29
     .line 30
-    sget-object v0, Lqc/c;->k:Ljava/util/concurrent/ExecutorService;
+    const-string v0, "input_method"
 
     .line 31
     .line 32
-    new-instance v2, Lnc/b0;
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 33
     .line 34
-    const/16 v3, 0x8
-
     .line 35
+    move-result-object v0
+
     .line 36
-    invoke-direct {v2, p1, v3, v1}, Lnc/b0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    check-cast v0, Landroid/view/inputmethod/InputMethodManager;
 
     .line 37
     .line 38
-    .line 39
-    invoke-interface {v0, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    invoke-virtual {p1}, Landroid/app/Activity;->getCurrentFocus()Landroid/view/View;
 
+    .line 39
     .line 40
     .line 41
+    move-result-object v2
+
     .line 42
-    return-void
+    if-eqz v2, :cond_0
 
     .line 43
-    :cond_2
-    :goto_0
-    new-instance p1, Ljava/util/ArrayList;
-
     .line 44
-    .line 45
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+    if-eqz v0, :cond_0
 
+    .line 45
     .line 46
+    invoke-virtual {v2}, Landroid/view/View;->getWindowToken()Landroid/os/IBinder;
+
     .line 47
     .line 48
-    iput-object p1, v0, Lnc/m;->x0:Ljava/util/List;
-
     .line 49
+    move-result-object v2
+
     .line 50
-    iget-object v1, v0, Lnc/m;->y0:Lcom/playz/tv/app/ProApplication;
+    invoke-virtual {v0, v2, v1}, Landroid/view/inputmethod/InputMethodManager;->hideSoftInputFromWindow(Landroid/os/IBinder;I)Z
 
     .line 51
     .line 52
-    if-eqz v1, :cond_3
-
     .line 53
+    :cond_0
+    iget-object p1, p1, Lcom/playz/tv/activities/MainActivity;->f0:Landroidx/appcompat/widget/SearchView;
+
     .line 54
-    iput-object p1, v1, Lcom/playz/tv/app/ProApplication;->H:Ljava/util/List;
-
     .line 55
-    .line 56
-    :cond_3
-    iget-object p1, v0, Lnc/m;->v0:Lh4/z;
+    invoke-virtual {p1}, Landroidx/appcompat/widget/SearchView;->clearFocus()V
 
+    .line 56
     .line 57
     .line 58
-    iget-object p1, p1, Lh4/z;->v:Ljava/lang/Object;
+    return v1
 
     .line 59
+    :cond_1
+    iput-boolean v1, p1, Lcom/playz/tv/activities/MainActivity;->d0:Z
+
     .line 60
-    check-cast p1, Landroid/widget/TextView;
-
     .line 61
-    .line 62
-    const/4 v1, 0x0
+    new-instance p1, Landroid/os/Handler;
 
+    .line 62
     .line 63
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     .line 64
     .line 65
     .line 66
-    iget-object p1, v0, Lnc/m;->v0:Lh4/z;
+    move-result-object v0
 
     .line 67
-    .line 68
-    iget-object p1, p1, Lh4/z;->w:Ljava/lang/Object;
+    invoke-direct {p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
+    .line 68
     .line 69
     .line 70
-    check-cast p1, Landroidx/recyclerview/widget/RecyclerView;
+    new-instance v0, Laa/d;
 
     .line 71
     .line 72
-    const/16 v0, 0x8
+    const/16 v1, 0x1d
 
     .line 73
     .line 74
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+    invoke-direct {v0, v1, p0}, Laa/d;-><init>(ILjava/lang/Object;)V
 
     .line 75
     .line 76
     .line 77
-    :cond_4
-    :goto_1
-    return-void
+    const-wide/16 v1, 0x64
+
+    .line 78
+    .line 79
+    invoke-virtual {p1, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 80
+    .line 81
+    .line 82
+    const/4 p1, 0x1
+
+    .line 83
+    return p1
+.end method
+
+.method public final onMenuItemActionExpand(Landroid/view/MenuItem;)Z
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x1
+
+    .line 2
+    return p1
 .end method

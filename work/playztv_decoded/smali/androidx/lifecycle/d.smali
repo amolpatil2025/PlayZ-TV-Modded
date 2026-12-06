@@ -1,6 +1,6 @@
 .class public final Landroidx/lifecycle/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -467,7 +467,7 @@
 
     .line 111
     .line 112
-    const-class v7, Landroidx/lifecycle/b0;
+    const-class v7, Landroidx/lifecycle/c0;
 
     .line 113
     .line 114
@@ -479,7 +479,7 @@
     move-result-object v7
 
     .line 118
-    check-cast v7, Landroidx/lifecycle/b0;
+    check-cast v7, Landroidx/lifecycle/c0;
 
     .line 119
     .line 120
@@ -557,7 +557,7 @@
 
     .line 152
     :goto_6
-    invoke-interface {v7}, Landroidx/lifecycle/b0;->value()Landroidx/lifecycle/m;
+    invoke-interface {v7}, Landroidx/lifecycle/c0;->value()Landroidx/lifecycle/m;
 
     .line 153
     .line 154

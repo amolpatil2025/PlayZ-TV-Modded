@@ -1,56 +1,118 @@
-.class public abstract Lv5/e;
+.class public final Lv5/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lv5/b;
 
 
-# static fields
-.field public static final a:Lq4/g1;
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:I
+
+.field public final c:Lu5/a;
+
+.field public final d:Lu5/a;
+
+.field public final e:Lu5/a;
+
+.field public final f:Lu5/a;
+
+.field public final g:Lu5/b;
+
+.field public final h:I
+
+.field public final i:I
+
+.field public final j:F
+
+.field public final k:Ljava/util/ArrayList;
+
+.field public final l:Lu5/b;
+
+.field public final m:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Ljava/lang/String;ILu5/a;Lu5/a;Lu5/a;Lu5/a;Lu5/b;IIFLjava/util/ArrayList;Lu5/b;Z)V
+    .locals 0
 
     .line 1
-    const-string v0, "hd"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "d"
+    .line 4
+    iput-object p1, p0, Lv5/e;->a:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput p2, p0, Lv5/e;->b:I
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lv5/e;->c:Lu5/a;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lv5/e;->d:Lu5/a;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lv5/e;->e:Lu5/a;
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Lv5/e;->f:Lu5/a;
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lv5/e;->g:Lu5/b;
+
+    .line 17
+    .line 18
+    iput p8, p0, Lv5/e;->h:I
+
+    .line 19
+    .line 20
+    iput p9, p0, Lv5/e;->i:I
+
+    .line 21
+    .line 22
+    iput p10, p0, Lv5/e;->j:F
+
+    .line 23
+    .line 24
+    iput-object p11, p0, Lv5/e;->k:Ljava/util/ArrayList;
+
+    .line 25
+    .line 26
+    iput-object p12, p0, Lv5/e;->l:Lu5/b;
+
+    .line 27
+    .line 28
+    iput-boolean p13, p0, Lv5/e;->m:Z
+
+    .line 29
+    .line 30
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lo5/v;Lo5/i;Lw5/b;)Lq5/c;
+    .locals 0
+
+    .line 1
+    new-instance p2, Lq5/i;
+
+    .line 2
+    .line 3
+    invoke-direct {p2, p1, p3, p0}, Lq5/i;-><init>(Lo5/v;Lw5/b;Lv5/e;)V
 
     .line 4
     .line 5
-    const-string v2, "nm"
-
     .line 6
-    .line 7
-    const-string v3, "p"
-
-    .line 8
-    .line 9
-    const-string v4, "s"
-
-    .line 10
-    .line 11
-    filled-new-array {v2, v3, v4, v0, v1}, [Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    invoke-static {v0}, Lq4/g1;->n([Ljava/lang/String;)Lq4/g1;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    sput-object v0, Lv5/e;->a:Lq4/g1;
-
-    .line 20
-    .line 21
-    return-void
+    return-object p2
 .end method

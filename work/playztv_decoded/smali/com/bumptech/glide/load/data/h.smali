@@ -1,6 +1,6 @@
 .class public final Lcom/bumptech/glide/load/data/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lcom/bumptech/glide/load/data/f;
@@ -85,7 +85,7 @@
 .end method
 
 .method public final b(Ljava/lang/Object;)Lcom/bumptech/glide/load/data/g;
-    .locals 2
+    .locals 1
 
     .line 1
     iget v0, p0, Lcom/bumptech/glide/load/data/h;->a:I
@@ -101,49 +101,49 @@
 
     .line 7
     .line 8
-    new-instance v0, Ll6/j;
+    new-instance v0, Ln9/c;
 
     .line 9
     .line 10
-    const/4 v1, 0x1
+    invoke-direct {v0, p1}, Ln9/c;-><init>(Ljava/lang/Object;)V
 
     .line 11
-    invoke-direct {v0, v1, p1}, Ll6/j;-><init>(ILjava/nio/ByteBuffer;)V
-
     .line 12
     .line 13
-    .line 14
     return-object v0
 
-    .line 15
+    .line 14
     :pswitch_0
     check-cast p1, Landroid/os/ParcelFileDescriptor;
 
+    .line 15
     .line 16
-    .line 17
     new-instance v0, Lcom/bumptech/glide/load/data/i;
 
+    .line 17
     .line 18
-    .line 19
     invoke-direct {v0, p1}, Lcom/bumptech/glide/load/data/i;-><init>(Landroid/os/ParcelFileDescriptor;)V
 
+    .line 19
     .line 20
     .line 21
-    .line 22
     return-object v0
 
-    .line 23
+    .line 22
     :pswitch_1
     new-instance v0, Lcom/bumptech/glide/load/data/i;
 
+    .line 23
     .line 24
-    .line 25
     invoke-direct {v0, p1}, Lcom/bumptech/glide/load/data/i;-><init>(Ljava/lang/Object;)V
 
+    .line 25
     .line 26
     .line 27
-    .line 28
     return-object v0
+
+    .line 28
+    nop
 
     .line 29
     :pswitch_data_0

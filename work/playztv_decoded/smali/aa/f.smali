@@ -1,847 +1,818 @@
 .class public final Laa/f;
-.super Laa/i;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ljava/util/NavigableMap;
+.super Laa/u;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic A:Laa/x0;
+.field public final e:I
+
+.field public final f:I
+
+.field public final g:Landroid/animation/TimeInterpolator;
+
+.field public final h:Landroid/animation/TimeInterpolator;
+
+.field public i:Landroid/widget/EditText;
+
+.field public final j:Laa/a;
+
+.field public final k:Laa/b;
+
+.field public l:Landroid/animation/AnimatorSet;
+
+.field public m:Landroid/animation/ValueAnimator;
 
 
 # direct methods
-.method public constructor <init>(Laa/x0;Ljava/util/NavigableMap;)V
-    .locals 0
+.method public constructor <init>(Laa/t;)V
+    .locals 3
 
     .line 1
-    iput-object p1, p0, Laa/f;->A:Laa/x0;
+    invoke-direct {p0, p1}, Laa/u;-><init>(Laa/t;)V
 
     .line 2
     .line 3
-    invoke-direct {p0, p1, p2}, Laa/i;-><init>(Laa/x0;Ljava/util/SortedMap;)V
-
     .line 4
+    new-instance v0, Laa/a;
+
     .line 5
     .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    invoke-direct {v0, v1, p0}, Laa/a;-><init>(ILjava/lang/Object;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object v0, p0, Laa/f;->j:Laa/a;
+
+    .line 11
+    .line 12
+    new-instance v0, Laa/b;
+
+    .line 13
+    .line 14
+    invoke-direct {v0, p0, v1}, Laa/b;-><init>(Laa/u;I)V
+
+    .line 15
+    .line 16
+    .line 17
+    iput-object v0, p0, Laa/f;->k:Laa/b;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    sget v1, Lu8/c;->motionDurationShort3:I
+
+    .line 24
+    .line 25
+    const/16 v2, 0x64
+
+    .line 26
+    .line 27
+    invoke-static {v0, v1, v2}, Le8/a;->y(Landroid/content/Context;II)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v0
+
+    .line 31
+    iput v0, p0, Laa/f;->e:I
+
+    .line 32
+    .line 33
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    sget v1, Lu8/c;->motionDurationShort3:I
+
+    .line 38
+    .line 39
+    const/16 v2, 0x96
+
+    .line 40
+    .line 41
+    invoke-static {v0, v1, v2}, Le8/a;->y(Landroid/content/Context;II)I
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v0
+
+    .line 45
+    iput v0, p0, Laa/f;->f:I
+
+    .line 46
+    .line 47
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v0
+
+    .line 51
+    sget v1, Lu8/c;->motionEasingLinearInterpolator:I
+
+    .line 52
+    .line 53
+    sget-object v2, Lv8/a;->a:Landroid/view/animation/LinearInterpolator;
+
+    .line 54
+    .line 55
+    invoke-static {v0, v1, v2}, Le8/a;->z(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v0
+
+    .line 59
+    iput-object v0, p0, Laa/f;->g:Landroid/animation/TimeInterpolator;
+
+    .line 60
+    .line 61
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p1
+
+    .line 65
+    sget v0, Lu8/c;->motionEasingEmphasizedInterpolator:I
+
+    .line 66
+    .line 67
+    sget-object v1, Lv8/a;->d:Lm1/a;
+
+    .line 68
+    .line 69
+    invoke-static {p1, v0, v1}, Le8/a;->z(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object p1
+
+    .line 73
+    iput-object p1, p0, Laa/f;->h:Landroid/animation/TimeInterpolator;
+
+    .line 74
+    .line 75
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()Ljava/util/SortedSet;
-    .locals 3
-
-    .line 1
-    new-instance v0, Laa/g;
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Laa/f;->A:Laa/x0;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v2
-
-    .line 9
-    invoke-direct {v0, v1, v2}, Laa/g;-><init>(Laa/x0;Ljava/util/NavigableMap;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-object v0
-.end method
-
-.method public final c()Ljava/util/SortedSet;
+.method public final a()V
     .locals 1
 
     .line 1
-    invoke-super {p0}, Laa/i;->c()Ljava/util/SortedSet;
+    iget-object v0, p0, Laa/u;->b:Laa/t;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    iget-object v0, v0, Laa/t;->J:Ljava/lang/CharSequence;
 
+    .line 4
     .line 5
-    check-cast v0, Ljava/util/NavigableSet;
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    return-object v0
-.end method
+    return-void
 
-.method public final ceilingEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-interface {v0, p1}, Ljava/util/NavigableMap;->ceilingEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
-
-    .line 6
-    .line 7
     .line 8
-    move-result-object p1
-
-    .line 9
-    if-nez p1, :cond_0
-
-    .line 10
-    .line 11
-    const/4 p1, 0x0
-
-    .line 12
-    return-object p1
-
-    .line 13
     :cond_0
-    invoke-virtual {p0, p1}, Laa/d;->a(Ljava/util/Map$Entry;)Laa/f0;
+    invoke-virtual {p0}, Laa/f;->t()Z
 
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
-
-    .line 17
-    return-object p1
-.end method
-
-.method public final ceilingKey(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-interface {v0, p1}, Ljava/util/NavigableMap;->ceilingKey(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    return-object p1
-.end method
-
-.method public final bridge synthetic d()Ljava/util/SortedMap;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    return-object v0
-.end method
-
-.method public final descendingKeySet()Ljava/util/NavigableSet;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->descendingMap()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    check-cast v0, Laa/f;
-
-    .line 6
-    .line 7
-    invoke-super {v0}, Laa/i;->c()Ljava/util/SortedSet;
-
-    .line 8
     .line 9
     .line 10
-    move-result-object v0
-
     .line 11
-    check-cast v0, Ljava/util/NavigableSet;
-
-    .line 12
-    .line 13
-    return-object v0
-.end method
-
-.method public final descendingMap()Ljava/util/NavigableMap;
-    .locals 3
-
-    .line 1
-    new-instance v0, Laa/f;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    invoke-interface {v1}, Ljava/util/NavigableMap;->descendingMap()Ljava/util/NavigableMap;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v1
-
-    .line 11
-    iget-object v2, p0, Laa/f;->A:Laa/x0;
-
-    .line 12
-    .line 13
-    invoke-direct {v0, v2, v1}, Laa/f;-><init>(Laa/x0;Ljava/util/NavigableMap;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-object v0
-.end method
-
-.method public final e(Ljava/util/Iterator;)Laa/f0;
-    .locals 3
-
-    .line 1
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 2
-    .line 3
-    .line 4
     move-result v0
 
+    .line 12
+    invoke-virtual {p0, v0}, Laa/f;->s(Z)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final c()I
+    .locals 1
+
+    .line 1
+    sget v0, Lu8/k;->clear_text_end_icon_content_description:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final d()I
+    .locals 1
+
+    .line 1
+    sget v0, Lu8/f;->mtrl_ic_cancel:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final e()Landroid/view/View$OnFocusChangeListener;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Laa/f;->k:Laa/b;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final f()Landroid/view/View$OnClickListener;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Laa/f;->j:Laa/a;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final g()Landroid/view/View$OnFocusChangeListener;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Laa/f;->k:Laa/b;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final l(Landroid/widget/EditText;)V
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Laa/f;->i:Landroid/widget/EditText;
+
+    .line 2
+    .line 3
+    iget-object p1, p0, Laa/u;->a:Lcom/google/android/material/textfield/TextInputLayout;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Laa/f;->t()Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    invoke-virtual {p1, v0}, Lcom/google/android/material/textfield/TextInputLayout;->setEndIconVisible(Z)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final o(Z)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Laa/u;->b:Laa/t;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Laa/t;->J:Ljava/lang/CharSequence;
+
+    .line 4
     .line 5
     if-nez v0, :cond_0
 
     .line 6
     .line 7
-    const/4 p1, 0x0
+    return-void
 
     .line 8
-    return-object p1
+    :cond_0
+    invoke-virtual {p0, p1}, Laa/f;->s(Z)V
 
     .line 9
-    :cond_0
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
     .line 10
     .line 11
-    .line 12
-    move-result-object v0
+    return-void
+.end method
 
+.method public final q()V
+    .locals 9
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    new-array v1, v0, [F
+
+    .line 3
+    .line 4
+    fill-array-data v1, :array_0
+
+    .line 5
+    .line 6
+    .line 7
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    iget-object v2, p0, Laa/f;->h:Landroid/animation/TimeInterpolator;
+
+    .line 12
     .line 13
-    check-cast v0, Ljava/util/Map$Entry;
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
     .line 14
     .line 15
-    iget-object v1, p0, Laa/f;->A:Laa/x0;
-
     .line 16
+    iget v2, p0, Laa/f;->f:I
+
     .line 17
-    invoke-virtual {v1}, Laa/x0;->c()Ljava/util/Collection;
-
     .line 18
+    int-to-long v2, v2
+
     .line 19
+    invoke-virtual {v1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
     .line 20
-    move-result-object v1
-
     .line 21
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
     .line 22
+    new-instance v2, Laa/c;
+
     .line 23
     .line 24
-    move-result-object v2
+    const/4 v3, 0x1
 
     .line 25
-    check-cast v2, Ljava/util/Collection;
+    invoke-direct {v2, p0, v3}, Laa/c;-><init>(Laa/f;I)V
 
     .line 26
     .line 27
-    invoke-interface {v1, v2}, Ljava/util/Collection;->addAll(Ljava/util/Collection;)Z
-
     .line 28
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
     .line 29
     .line 30
-    invoke-interface {p1}, Ljava/util/Iterator;->remove()V
-
     .line 31
+    new-array v2, v0, [F
+
     .line 32
     .line 33
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    fill-array-data v2, :array_1
 
     .line 34
     .line 35
     .line 36
-    move-result-object p1
+    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
     .line 37
-    check-cast v1, Ljava/util/List;
-
     .line 38
     .line 39
-    invoke-static {v1}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+    move-result-object v2
 
     .line 40
+    iget-object v4, p0, Laa/f;->g:Landroid/animation/TimeInterpolator;
+
     .line 41
     .line 42
-    move-result-object v0
+    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
     .line 43
-    new-instance v1, Laa/f0;
-
     .line 44
     .line 45
-    invoke-direct {v1, p1, v0}, Laa/f0;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    iget v5, p0, Laa/f;->e:I
 
     .line 46
     .line 47
+    int-to-long v6, v5
+
     .line 48
-    return-object v1
-.end method
+    invoke-virtual {v2, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-.method public final f()Ljava/util/NavigableMap;
-    .locals 1
+    .line 49
+    .line 50
+    .line 51
+    new-instance v6, Laa/c;
 
-    .line 1
-    iget-object v0, p0, Laa/d;->w:Ljava/util/Map;
+    .line 52
+    .line 53
+    const/4 v7, 0x0
 
-    .line 2
-    .line 3
-    check-cast v0, Ljava/util/SortedMap;
+    .line 54
+    invoke-direct {v6, p0, v7}, Laa/c;-><init>(Laa/f;I)V
 
-    .line 4
-    .line 5
-    check-cast v0, Ljava/util/NavigableMap;
+    .line 55
+    .line 56
+    .line 57
+    invoke-virtual {v2, v6}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    .line 6
-    .line 7
-    return-object v0
-.end method
+    .line 58
+    .line 59
+    .line 60
+    new-instance v6, Landroid/animation/AnimatorSet;
 
-.method public final firstEntry()Ljava/util/Map$Entry;
-    .locals 1
+    .line 61
+    .line 62
+    invoke-direct {v6}, Landroid/animation/AnimatorSet;-><init>()V
 
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
+    .line 63
+    .line 64
+    .line 65
+    iput-object v6, p0, Laa/f;->l:Landroid/animation/AnimatorSet;
 
-    .line 2
-    .line 3
-    .line 4
+    .line 66
+    .line 67
+    new-array v8, v0, [Landroid/animation/Animator;
+
+    .line 68
+    .line 69
+    aput-object v1, v8, v7
+
+    .line 70
+    .line 71
+    aput-object v2, v8, v3
+
+    .line 72
+    .line 73
+    invoke-virtual {v6, v8}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
+
+    .line 74
+    .line 75
+    .line 76
+    iget-object v1, p0, Laa/f;->l:Landroid/animation/AnimatorSet;
+
+    .line 77
+    .line 78
+    new-instance v2, Laa/e;
+
+    .line 79
+    .line 80
+    invoke-direct {v2, p0, v7}, Laa/e;-><init>(Laa/f;I)V
+
+    .line 81
+    .line 82
+    .line 83
+    invoke-virtual {v1, v2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    .line 84
+    .line 85
+    .line 86
+    new-array v0, v0, [F
+
+    .line 87
+    .line 88
+    fill-array-data v0, :array_2
+
+    .line 89
+    .line 90
+    .line 91
+    invoke-static {v0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    .line 92
+    .line 93
+    .line 94
     move-result-object v0
 
+    .line 95
+    invoke-virtual {v0, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    .line 96
+    .line 97
+    .line 98
+    int-to-long v1, v5
+
+    .line 99
+    invoke-virtual {v0, v1, v2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    .line 100
+    .line 101
+    .line 102
+    new-instance v1, Laa/c;
+
+    .line 103
+    .line 104
+    invoke-direct {v1, p0, v7}, Laa/c;-><init>(Laa/f;I)V
+
+    .line 105
+    .line 106
+    .line 107
+    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    .line 108
+    .line 109
+    .line 110
+    iput-object v0, p0, Laa/f;->m:Landroid/animation/ValueAnimator;
+
+    .line 111
+    .line 112
+    new-instance v1, Laa/e;
+
+    .line 113
+    .line 114
+    invoke-direct {v1, p0, v3}, Laa/e;-><init>(Laa/f;I)V
+
+    .line 115
+    .line 116
+    .line 117
+    invoke-virtual {v0, v1}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    .line 118
+    .line 119
+    .line 120
+    return-void
+
+    .line 121
+    :array_0
+    .array-data 4
+        0x3f4ccccd    # 0.8f
+        0x3f800000    # 1.0f
+    .end array-data
+
+    .line 122
+    .line 123
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    :array_1
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x3f800000    # 1.0f
+        0x0
+    .end array-data
+.end method
+
+.method public final r()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Laa/f;->i:Landroid/widget/EditText;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
     .line 5
-    invoke-interface {v0}, Ljava/util/NavigableMap;->firstEntry()Ljava/util/Map$Entry;
+    new-instance v1, Laa/d;
 
     .line 6
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    move-result-object v0
+    invoke-direct {v1, v2, p0}, Laa/d;-><init>(ILjava/lang/Object;)V
 
     .line 9
-    if-nez v0, :cond_0
-
     .line 10
     .line 11
-    const/4 v0, 0x0
+    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     .line 12
-    return-object v0
-
     .line 13
-    :cond_0
-    invoke-virtual {p0, v0}, Laa/d;->a(Ljava/util/Map$Entry;)Laa/f0;
-
     .line 14
-    .line 15
-    .line 16
-    move-result-object v0
-
-    .line 17
-    return-object v0
-.end method
-
-.method public final floorEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-interface {v0, p1}, Ljava/util/NavigableMap;->floorEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    if-nez p1, :cond_0
-
-    .line 10
-    .line 11
-    const/4 p1, 0x0
-
-    .line 12
-    return-object p1
-
-    .line 13
     :cond_0
-    invoke-virtual {p0, p1}, Laa/d;->a(Ljava/util/Map$Entry;)Laa/f0;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
-
-    .line 17
-    return-object p1
+    return-void
 .end method
 
-.method public final floorKey(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-interface {v0, p1}, Ljava/util/NavigableMap;->floorKey(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    return-object p1
-.end method
-
-.method public final headMap(Ljava/lang/Object;Z)Ljava/util/NavigableMap;
+.method public final s(Z)V
     .locals 2
 
-    .line 2
-    new-instance v0, Laa/f;
-
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    move-result-object v1
-
-    invoke-interface {v1, p1, p2}, Ljava/util/NavigableMap;->headMap(Ljava/lang/Object;Z)Ljava/util/NavigableMap;
-
-    move-result-object p1
-
-    iget-object p2, p0, Laa/f;->A:Laa/x0;
-
-    invoke-direct {v0, p2, p1}, Laa/f;-><init>(Laa/x0;Ljava/util/NavigableMap;)V
-
-    return-object v0
-.end method
-
-.method public final headMap(Ljava/lang/Object;)Ljava/util/SortedMap;
-    .locals 1
-
-    const/4 v0, 0x0
-
     .line 1
-    invoke-virtual {p0, p1, v0}, Laa/f;->headMap(Ljava/lang/Object;Z)Ljava/util/NavigableMap;
-
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final higherEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
+    iget-object v0, p0, Laa/u;->b:Laa/t;
 
     .line 2
     .line 3
+    invoke-virtual {v0}, Laa/t;->d()Z
+
     .line 4
-    move-result-object v0
-
     .line 5
-    invoke-interface {v0, p1}, Ljava/util/NavigableMap;->higherEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
-
     .line 6
-    .line 7
-    .line 8
-    move-result-object p1
+    move-result v0
 
+    .line 7
+    if-ne v0, p1, :cond_0
+
+    .line 8
     .line 9
-    if-nez p1, :cond_0
+    const/4 v0, 0x1
 
     .line 10
+    goto :goto_0
+
     .line 11
-    const/4 p1, 0x0
+    :cond_0
+    const/4 v0, 0x0
 
     .line 12
-    return-object p1
+    :goto_0
+    if-eqz p1, :cond_1
 
     .line 13
-    :cond_0
-    invoke-virtual {p0, p1}, Laa/d;->a(Ljava/util/Map$Entry;)Laa/f0;
-
     .line 14
+    iget-object v1, p0, Laa/f;->l:Landroid/animation/AnimatorSet;
+
     .line 15
     .line 16
-    move-result-object p1
+    invoke-virtual {v1}, Landroid/animation/AnimatorSet;->isRunning()Z
 
     .line 17
-    return-object p1
+    .line 18
+    .line 19
+    move-result v1
+
+    .line 20
+    if-nez v1, :cond_1
+
+    .line 21
+    .line 22
+    iget-object p1, p0, Laa/f;->m:Landroid/animation/ValueAnimator;
+
+    .line 23
+    .line 24
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->cancel()V
+
+    .line 25
+    .line 26
+    .line 27
+    iget-object p1, p0, Laa/f;->l:Landroid/animation/AnimatorSet;
+
+    .line 28
+    .line 29
+    invoke-virtual {p1}, Landroid/animation/AnimatorSet;->start()V
+
+    .line 30
+    .line 31
+    .line 32
+    if-eqz v0, :cond_2
+
+    .line 33
+    .line 34
+    iget-object p1, p0, Laa/f;->l:Landroid/animation/AnimatorSet;
+
+    .line 35
+    .line 36
+    invoke-virtual {p1}, Landroid/animation/AnimatorSet;->end()V
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+
+    .line 40
+    :cond_1
+    if-nez p1, :cond_2
+
+    .line 41
+    .line 42
+    iget-object p1, p0, Laa/f;->l:Landroid/animation/AnimatorSet;
+
+    .line 43
+    .line 44
+    invoke-virtual {p1}, Landroid/animation/AnimatorSet;->cancel()V
+
+    .line 45
+    .line 46
+    .line 47
+    iget-object p1, p0, Laa/f;->m:Landroid/animation/ValueAnimator;
+
+    .line 48
+    .line 49
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
+
+    .line 50
+    .line 51
+    .line 52
+    if-eqz v0, :cond_2
+
+    .line 53
+    .line 54
+    iget-object p1, p0, Laa/f;->m:Landroid/animation/ValueAnimator;
+
+    .line 55
+    .line 56
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->end()V
+
+    .line 57
+    .line 58
+    .line 59
+    :cond_2
+    return-void
 .end method
 
-.method public final higherKey(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final t()Z
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
+    iget-object v0, p0, Laa/f;->i:Landroid/widget/EditText;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    if-eqz v0, :cond_1
 
+    .line 4
     .line 5
-    invoke-interface {v0, p1}, Ljava/util/NavigableMap;->higherKey(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0}, Landroid/view/View;->hasFocus()Z
 
     .line 6
     .line 7
     .line 8
-    move-result-object p1
-
-    .line 9
-    return-object p1
-.end method
-
-.method public final keySet()Ljava/util/Set;
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Laa/i;->c()Ljava/util/SortedSet;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    check-cast v0, Ljava/util/NavigableSet;
-
-    .line 6
-    .line 7
-    return-object v0
-.end method
-
-.method public final lastEntry()Ljava/util/Map$Entry;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-interface {v0}, Ljava/util/NavigableMap;->lastEntry()Ljava/util/Map$Entry;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
+    move-result v0
 
     .line 9
     if-nez v0, :cond_0
 
     .line 10
     .line 11
-    const/4 v0, 0x0
+    iget-object v0, p0, Laa/u;->d:Lcom/google/android/material/internal/CheckableImageButton;
 
     .line 12
-    return-object v0
-
     .line 13
-    :cond_0
-    invoke-virtual {p0, v0}, Laa/d;->a(Ljava/util/Map$Entry;)Laa/f0;
+    invoke-virtual {v0}, Landroid/view/View;->hasFocus()Z
 
     .line 14
     .line 15
     .line 16
-    move-result-object v0
+    move-result v0
 
     .line 17
-    return-object v0
-.end method
-
-.method public final lowerEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-interface {v0, p1}, Ljava/util/NavigableMap;->lowerEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    if-nez p1, :cond_0
-
-    .line 10
-    .line 11
-    const/4 p1, 0x0
-
-    .line 12
-    return-object p1
-
-    .line 13
-    :cond_0
-    invoke-virtual {p0, p1}, Laa/d;->a(Ljava/util/Map$Entry;)Laa/f0;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
-
-    .line 17
-    return-object p1
-.end method
-
-.method public final lowerKey(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-interface {v0, p1}, Ljava/util/NavigableMap;->lowerKey(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    return-object p1
-.end method
-
-.method public final navigableKeySet()Ljava/util/NavigableSet;
-    .locals 1
-
-    .line 1
-    invoke-super {p0}, Laa/i;->c()Ljava/util/SortedSet;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    check-cast v0, Ljava/util/NavigableSet;
-
-    .line 6
-    .line 7
-    return-object v0
-.end method
-
-.method public final pollFirstEntry()Ljava/util/Map$Entry;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/d;->entrySet()Ljava/util/Set;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    check-cast v0, Laa/b;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Laa/b;->iterator()Ljava/util/Iterator;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    invoke-virtual {p0, v0}, Laa/f;->e(Ljava/util/Iterator;)Laa/f0;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    return-object v0
-.end method
-
-.method public final pollLastEntry()Ljava/util/Map$Entry;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Laa/f;->descendingMap()Ljava/util/NavigableMap;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    check-cast v0, Laa/d;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0}, Laa/d;->entrySet()Ljava/util/Set;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    check-cast v0, Laa/b;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0}, Laa/b;->iterator()Ljava/util/Iterator;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v0
-
-    .line 17
-    invoke-virtual {p0, v0}, Laa/f;->e(Ljava/util/Iterator;)Laa/f0;
+    if-eqz v0, :cond_1
 
     .line 18
     .line 19
+    :cond_0
+    iget-object v0, p0, Laa/f;->i:Landroid/widget/EditText;
+
     .line 20
+    .line 21
+    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 22
+    .line 23
+    .line 24
     move-result-object v0
 
-    .line 21
-    return-object v0
-.end method
+    .line 25
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
-.method public final subMap(Ljava/lang/Object;ZLjava/lang/Object;Z)Ljava/util/NavigableMap;
-    .locals 2
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
 
-    .line 2
-    new-instance v0, Laa/f;
+    .line 29
+    if-lez v0, :cond_1
 
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    move-result-object v1
-
-    invoke-interface {v1, p1, p2, p3, p4}, Ljava/util/NavigableMap;->subMap(Ljava/lang/Object;ZLjava/lang/Object;Z)Ljava/util/NavigableMap;
-
-    move-result-object p1
-
-    iget-object p2, p0, Laa/f;->A:Laa/x0;
-
-    invoke-direct {v0, p2, p1}, Laa/f;-><init>(Laa/x0;Ljava/util/NavigableMap;)V
-
-    return-object v0
-.end method
-
-.method public final subMap(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/SortedMap;
-    .locals 2
-
+    .line 30
+    .line 31
     const/4 v0, 0x1
 
-    const/4 v1, 0x0
+    .line 32
+    return v0
 
-    .line 1
-    invoke-virtual {p0, p1, v0, p2, v1}, Laa/f;->subMap(Ljava/lang/Object;ZLjava/lang/Object;Z)Ljava/util/NavigableMap;
+    .line 33
+    :cond_1
+    const/4 v0, 0x0
 
-    move-result-object p1
-
-    return-object p1
-.end method
-
-.method public final tailMap(Ljava/lang/Object;Z)Ljava/util/NavigableMap;
-    .locals 2
-
-    .line 2
-    new-instance v0, Laa/f;
-
-    invoke-virtual {p0}, Laa/f;->f()Ljava/util/NavigableMap;
-
-    move-result-object v1
-
-    invoke-interface {v1, p1, p2}, Ljava/util/NavigableMap;->tailMap(Ljava/lang/Object;Z)Ljava/util/NavigableMap;
-
-    move-result-object p1
-
-    iget-object p2, p0, Laa/f;->A:Laa/x0;
-
-    invoke-direct {v0, p2, p1}, Laa/f;-><init>(Laa/x0;Ljava/util/NavigableMap;)V
-
-    return-object v0
-.end method
-
-.method public final tailMap(Ljava/lang/Object;)Ljava/util/SortedMap;
-    .locals 1
-
-    const/4 v0, 0x1
-
-    .line 1
-    invoke-virtual {p0, p1, v0}, Laa/f;->tailMap(Ljava/lang/Object;Z)Ljava/util/NavigableMap;
-
-    move-result-object p1
-
-    return-object p1
+    .line 34
+    return v0
 .end method

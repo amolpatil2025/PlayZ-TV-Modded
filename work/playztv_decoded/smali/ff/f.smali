@@ -1,102 +1,91 @@
-.class public abstract Lff/f;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final synthetic Lff/f;
+.super Loe/f;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lne/p;
+
+
+# static fields
+.field public static final C:Lff/f;
 
 
 # direct methods
-.method public static a()Z
-    .locals 4
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    invoke-static {}, Lorg/conscrypt/Conscrypt;->version()Lorg/conscrypt/Conscrypt$Version;
+    new-instance v0, Lff/f;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
 
+    .line 4
     .line 5
-    invoke-virtual {v0}, Lorg/conscrypt/Conscrypt$Version;->major()I
+    const/4 v5, 0x1
 
     .line 6
-    .line 7
-    .line 8
-    move-result v1
+    const/4 v1, 0x2
 
+    .line 7
+    const-class v2, Lff/j;
+
+    .line 8
     .line 9
-    const/4 v2, 0x2
+    const-string v3, "createSegment"
 
     .line 10
-    const/4 v3, 0x1
-
     .line 11
-    if-eq v1, v2, :cond_0
+    invoke-direct/range {v0 .. v5}, Loe/f;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 12
     .line 13
-    invoke-virtual {v0}, Lorg/conscrypt/Conscrypt$Version;->major()I
-
     .line 14
+    sput-object v0, Lff/f;->C:Lff/f;
+
     .line 15
     .line 16
-    move-result v0
+    return-void
+.end method
 
+
+# virtual methods
+.method public final i(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    check-cast p2, Lff/k;
+
+    .line 8
+    .line 9
+    sget p1, Lff/j;->a:I
+
+    .line 10
+    .line 11
+    new-instance p1, Lff/k;
+
+    .line 12
+    .line 13
+    const/4 v2, 0x0
+
+    .line 14
+    invoke-direct {p1, v0, v1, p2, v2}, Lff/k;-><init>(JLff/k;I)V
+
+    .line 15
+    .line 16
     .line 17
-    if-le v0, v2, :cond_2
-
-    .line 18
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_0
-    invoke-virtual {v0}, Lorg/conscrypt/Conscrypt$Version;->minor()I
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v1
-
-    .line 24
-    if-eq v1, v3, :cond_1
-
-    .line 25
-    .line 26
-    invoke-virtual {v0}, Lorg/conscrypt/Conscrypt$Version;->minor()I
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    if-le v0, v3, :cond_2
-
-    .line 31
-    .line 32
-    goto :goto_0
-
-    .line 33
-    :cond_1
-    invoke-virtual {v0}, Lorg/conscrypt/Conscrypt$Version;->patch()I
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v0
-
-    .line 37
-    if-ltz v0, :cond_2
-
-    .line 38
-    .line 39
-    :goto_0
-    return v3
-
-    .line 40
-    :cond_2
-    const/4 v0, 0x0
-
-    .line 41
-    return v0
+    return-object p1
 .end method

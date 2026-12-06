@@ -1,203 +1,112 @@
-.class public final enum Lue/b;
-.super Ljava/lang/Enum;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lue/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lue/e;
 
 
-# static fields
-.field public static final enum u:Lue/b;
+# instance fields
+.field public final a:Lue/e;
 
-.field public static final enum v:Lue/b;
-
-.field public static final enum w:Lue/b;
-
-.field public static final enum x:Lue/b;
-
-.field public static final enum y:Lue/b;
-
-.field public static final synthetic z:[Lue/b;
+.field public final b:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 11
+.method public constructor <init>(Lue/e;I)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lue/b;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "CPU_ACQUIRED"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iput-object p1, p0, Lue/b;->a:Lue/e;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput p2, p0, Lue/b;->b:I
 
     .line 7
     .line 8
-    .line 9
-    sput-object v0, Lue/b;->u:Lue/b;
+    if-ltz p2, :cond_0
 
+    .line 9
     .line 10
+    return-void
+
     .line 11
-    new-instance v1, Lue/b;
+    :cond_0
+    new-instance p1, Ljava/lang/StringBuilder;
 
     .line 12
     .line 13
-    const-string v3, "BLOCKING"
+    const-string v0, "count must be non-negative, but was "
 
     .line 14
     .line 15
-    const/4 v4, 0x1
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 16
-    invoke-direct {v1, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 17
     .line 18
-    .line 19
-    sput-object v1, Lue/b;->v:Lue/b;
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 19
     .line 20
     .line 21
-    new-instance v3, Lue/b;
+    const/16 p2, 0x2e
 
     .line 22
     .line 23
-    const-string v5, "PARKING"
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 24
     .line 25
-    const/4 v6, 0x2
-
     .line 26
-    invoke-direct {v3, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 27
     .line 28
     .line 29
-    sput-object v3, Lue/b;->w:Lue/b;
+    move-result-object p1
 
     .line 30
+    new-instance p2, Ljava/lang/IllegalArgumentException;
+
     .line 31
-    new-instance v5, Lue/b;
-
     .line 32
-    .line 33
-    const-string v7, "DORMANT"
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
+    .line 33
     .line 34
     .line 35
-    const/4 v8, 0x3
+    move-result-object p1
 
     .line 36
-    invoke-direct {v5, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p2, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     .line 37
     .line 38
     .line 39
-    sput-object v5, Lue/b;->x:Lue/b;
-
-    .line 40
-    .line 41
-    new-instance v7, Lue/b;
-
-    .line 42
-    .line 43
-    const-string v9, "TERMINATED"
-
-    .line 44
-    .line 45
-    const/4 v10, 0x4
-
-    .line 46
-    invoke-direct {v7, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    sput-object v7, Lue/b;->y:Lue/b;
-
-    .line 50
-    .line 51
-    const/4 v9, 0x5
-
-    .line 52
-    new-array v9, v9, [Lue/b;
-
-    .line 53
-    .line 54
-    aput-object v0, v9, v2
-
-    .line 55
-    .line 56
-    aput-object v1, v9, v4
-
-    .line 57
-    .line 58
-    aput-object v3, v9, v6
-
-    .line 59
-    .line 60
-    aput-object v5, v9, v8
-
-    .line 61
-    .line 62
-    aput-object v7, v9, v10
-
-    .line 63
-    .line 64
-    sput-object v9, Lue/b;->z:[Lue/b;
-
-    .line 65
-    .line 66
-    return-void
+    throw p2
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lue/b;
+
+# virtual methods
+.method public final iterator()Ljava/util/Iterator;
     .locals 1
 
     .line 1
-    const-class v0, Lue/b;
+    new-instance v0, Lbe/b;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    invoke-direct {v0, p0}, Lbe/b;-><init>(Lue/b;)V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lue/b;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lue/b;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lue/b;->z:[Lue/b;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lue/b;
-
-    .line 8
-    .line 9
     return-object v0
 .end method

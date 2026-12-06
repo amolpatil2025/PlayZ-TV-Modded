@@ -1,58 +1,186 @@
 .class public final Lc4/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# static fields
-.field public static final c:Lc4/d;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Lc4/f;
+.field public a:I
 
-.field public final b:I
+.field public b:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lc4/d;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1}, Lc4/d;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lc4/e;->c:Lc4/d;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Lc4/f;I)V
+.method public synthetic constructor <init>(II)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lc4/e;->a:I
 
     .line 2
     .line 3
+    iput p2, p0, Lc4/e;->b:I
+
     .line 4
-    iput-object p1, p0, Lc4/e;->a:Lc4/f;
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()I
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lc4/e;->b:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    if-eq v0, v1, :cond_5
 
     .line 5
     .line 6
-    iput p2, p0, Lc4/e;->b:I
+    const/4 v1, 0x5
 
     .line 7
+    if-eq v0, v1, :cond_4
+
     .line 8
+    .line 9
+    const/16 v1, 0x1d
+
+    .line 10
+    .line 11
+    if-eq v0, v1, :cond_3
+
+    .line 12
+    .line 13
+    const/16 v1, 0x2a
+
+    .line 14
+    .line 15
+    if-eq v0, v1, :cond_2
+
+    .line 16
+    .line 17
+    const/16 v1, 0x16
+
+    .line 18
+    .line 19
+    if-eq v0, v1, :cond_1
+
+    .line 20
+    .line 21
+    const/16 v1, 0x17
+
+    .line 22
+    .line 23
+    if-eq v0, v1, :cond_0
+
+    .line 24
+    .line 25
+    const/4 v0, 0x0
+
+    .line 26
+    return v0
+
+    .line 27
+    :cond_0
+    const/16 v0, 0xf
+
+    .line 28
+    .line 29
+    return v0
+
+    .line 30
+    :cond_1
+    const/high16 v0, 0x40000000    # 2.0f
+
+    .line 31
+    .line 32
+    return v0
+
+    .line 33
+    :cond_2
+    const/16 v0, 0x10
+
+    .line 34
+    .line 35
+    return v0
+
+    .line 36
+    :cond_3
+    const/16 v0, 0xc
+
+    .line 37
+    .line 38
+    return v0
+
+    .line 39
+    :cond_4
+    const/16 v0, 0xb
+
+    .line 40
+    .line 41
+    return v0
+
+    .line 42
+    :cond_5
+    const/16 v0, 0xa
+
+    .line 43
+    .line 44
+    return v0
+.end method
+
+.method public b(Lt4/w0;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p1, Lt4/w0;->a:Landroid/view/View;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    iput v0, p0, Lc4/e;->a:I
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    iput v0, p0, Lc4/e;->b:I
+
+    .line 14
+    .line 15
+    invoke-virtual {p1}, Landroid/view/View;->getRight()I
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Landroid/view/View;->getBottom()I
+
+    .line 19
+    .line 20
+    .line 21
     return-void
 .end method

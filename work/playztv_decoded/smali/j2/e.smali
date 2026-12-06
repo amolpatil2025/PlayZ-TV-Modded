@@ -1,440 +1,292 @@
-.class public abstract synthetic Lj2/e;
+.class public final Lj2/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:I
+
+.field public final c:D
+
+.field public final d:Ljava/lang/String;
 
 
 # direct methods
-.method public static bridge synthetic A()Ljava/util/Locale;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ljava/util/Locale$Category;->FORMAT:Ljava/util/Locale$Category;
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/util/Locale;->getDefault(Ljava/util/Locale$Category;)Ljava/util/Locale;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    return-object v0
-.end method
-
-.method public static bridge synthetic a(Landroid/os/LocaleList;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/os/LocaleList;->size()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic b(Landroid/content/Context;)Landroid/content/Context;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/content/Context;->createDeviceProtectedStorageContext()Landroid/content/Context;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static synthetic c()Landroid/media/MediaCodec$CryptoInfo$Pattern;
+.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
     .locals 2
 
-    .line 1
-    new-instance v0, Landroid/media/MediaCodec$CryptoInfo$Pattern;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1, v1}, Landroid/media/MediaCodec$CryptoInfo$Pattern;-><init>(II)V
-
-    .line 5
     .line 6
-    .line 7
-    return-object v0
-.end method
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.method public static synthetic d(II)Landroid/media/MediaCodec$CryptoInfo$Pattern;
-    .locals 1
+    const/4 v0, 0x1
 
-    .line 1
-    new-instance v0, Landroid/media/MediaCodec$CryptoInfo$Pattern;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0, p1}, Landroid/media/MediaCodec$CryptoInfo$Pattern;-><init>(II)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
-
-.method public static bridge synthetic e(Landroid/text/TextPaint;)Landroid/os/LocaleList;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/text/TextPaint;->getTextLocales()Landroid/os/LocaleList;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic f(Ljava/lang/Object;)Landroid/os/LocaleList;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/os/LocaleList;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic g(Landroid/view/Display;)Landroid/view/Display$HdrCapabilities;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/Display;->getHdrCapabilities()Landroid/view/Display$HdrCapabilities;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic h(Ljava/lang/Object;)Landroid/view/PointerIcon;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/view/PointerIcon;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic i()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
-    .locals 1
-
-    .line 1
-    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_SET_PROGRESS:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public static bridge synthetic j(Landroid/os/LocaleList;)Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/os/LocaleList;->toString()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic k(Lk8/c2;Ld0/i;)Ljava/util/Comparator;
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Ljava/util/Comparator;->comparing(Ljava/util/function/Function;Ljava/util/Comparator;)Ljava/util/Comparator;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic l()Ljava/util/Locale$Category;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ljava/util/Locale$Category;->DISPLAY:Ljava/util/Locale$Category;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public static bridge synthetic m()Ljava/util/Locale;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ljava/util/Locale$Category;->DISPLAY:Ljava/util/Locale$Category;
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/util/Locale;->getDefault(Ljava/util/Locale$Category;)Ljava/util/Locale;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    if-ne p1, v0, :cond_1
 
     .line 7
-    return-object v0
-.end method
+    const-string v1, "0x"
 
-.method public static bridge synthetic n(Landroid/os/LocaleList;I)Ljava/util/Locale;
-    .locals 0
+    invoke-virtual {p3, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/os/LocaleList;->get(I)Ljava/util/Locale;
+    move-result v1
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    if-nez v1, :cond_1
 
-    .line 5
-    return-object p0
-.end method
+    const-string v1, "0X"
 
-.method public static synthetic o(Ljava/util/Comparator;)Ljava/util/PriorityQueue;
-    .locals 1
+    invoke-virtual {p3, v1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
-    .line 1
-    new-instance v0, Ljava/util/PriorityQueue;
+    move-result v1
 
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Ljava/util/PriorityQueue;-><init>(Ljava/util/Comparator;)V
+    if-eqz v1, :cond_0
 
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
+    goto :goto_0
 
-.method public static synthetic p()V
-    .locals 1
+    :cond_0
+    const/4 v0, 0x0
 
-    .line 1
-    new-instance v0, Landroid/media/MediaCodec$CryptoInfo$Pattern;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public static bridge synthetic q(Landroid/media/MediaCodec$CryptoInfo$Pattern;II)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/MediaCodec$CryptoInfo$Pattern;->set(II)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic r(Landroid/media/MediaCodec$CryptoInfo;Landroid/media/MediaCodec$CryptoInfo$Pattern;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaCodec$CryptoInfo;->setPattern(Landroid/media/MediaCodec$CryptoInfo$Pattern;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic s(Landroid/net/ConnectivityManager;Lcom/bumptech/glide/manager/q;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/net/ConnectivityManager;->registerDefaultNetworkCallback(Landroid/net/ConnectivityManager$NetworkCallback;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static t(Loa/e;)V
-    .locals 2
-
-    .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 2
-    .line 3
-    const/16 v1, 0x17
-
-    .line 4
-    .line 5
-    if-le v0, v1, :cond_0
-
-    .line 6
-    .line 7
-    invoke-static {}, Ljava/util/concurrent/ForkJoinPool;->commonPool()Ljava/util/concurrent/ForkJoinPool;
+    :cond_1
+    :goto_0
+    invoke-static {v0}, Lma/b;->s(Z)V
 
     .line 8
+    iput-object p2, p0, Lj2/e;->a:Ljava/lang/String;
+
     .line 9
+    iput p1, p0, Lj2/e;->b:I
+
     .line 10
-    move-result-object v0
+    iput-object p3, p0, Lj2/e;->d:Ljava/lang/String;
+
+    const-wide/16 p1, 0x0
 
     .line 11
-    if-ne p0, v0, :cond_0
+    iput-wide p1, p0, Lj2/e;->c:D
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;D)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p1, p0, Lj2/e;->a:Ljava/lang/String;
+
+    const/4 p1, 0x2
+
+    .line 3
+    iput p1, p0, Lj2/e;->b:I
+
+    .line 4
+    iput-wide p2, p0, Lj2/e;->c:D
+
+    const/4 p1, 0x0
+
+    .line 5
+    iput-object p1, p0, Lj2/e;->d:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    if-ne p0, p1, :cond_0
+
+    .line 2
+    .line 3
+    goto :goto_0
+
+    .line 4
+    :cond_0
+    instance-of v0, p1, Lj2/e;
+
+    .line 5
+    .line 6
+    if-nez v0, :cond_1
+
+    .line 7
+    .line 8
+    goto :goto_1
+
+    .line 9
+    :cond_1
+    check-cast p1, Lj2/e;
+
+    .line 10
+    .line 11
+    iget v0, p0, Lj2/e;->b:I
 
     .line 12
     .line 13
-    goto :goto_0
+    iget v1, p1, Lj2/e;->b:I
 
     .line 14
-    :cond_0
-    iget-object v0, p0, Loa/e;->u:Ljava/util/concurrent/ExecutorService;
+    .line 15
+    if-ne v0, v1, :cond_2
+
+    .line 16
+    .line 17
+    iget-wide v0, p0, Lj2/e;->c:D
+
+    .line 18
+    .line 19
+    iget-wide v2, p1, Lj2/e;->c:D
+
+    .line 20
+    .line 21
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Double;->compare(DD)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v0
+
+    .line 25
+    if-nez v0, :cond_2
+
+    .line 26
+    .line 27
+    iget-object v0, p0, Lj2/e;->a:Ljava/lang/String;
+
+    .line 28
+    .line 29
+    iget-object v1, p1, Lj2/e;->a:Ljava/lang/String;
+
+    .line 30
+    .line 31
+    invoke-static {v0, v1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v0
+
+    .line 35
+    if-eqz v0, :cond_2
+
+    .line 36
+    .line 37
+    iget-object v0, p0, Lj2/e;->d:Ljava/lang/String;
+
+    .line 38
+    .line 39
+    iget-object p1, p1, Lj2/e;->d:Ljava/lang/String;
+
+    .line 40
+    .line 41
+    invoke-static {v0, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 42
+    .line 43
+    .line 44
+    move-result p1
+
+    .line 45
+    if-eqz p1, :cond_2
+
+    .line 46
+    .line 47
+    :goto_0
+    const/4 p1, 0x1
+
+    .line 48
+    return p1
+
+    .line 49
+    :cond_2
+    :goto_1
+    const/4 p1, 0x0
+
+    .line 50
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 5
+
+    .line 1
+    iget v0, p0, Lj2/e;->b:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget-wide v1, p0, Lj2/e;->c:D
+
+    .line 8
+    .line 9
+    invoke-static {v1, v2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    const/4 v2, 0x4
+
+    .line 14
+    new-array v2, v2, [Ljava/lang/Object;
 
     .line 15
     .line 16
-    invoke-interface {v0}, Ljava/util/concurrent/ExecutorService;->isTerminated()Z
+    const/4 v3, 0x0
 
     .line 17
+    iget-object v4, p0, Lj2/e;->a:Ljava/lang/String;
+
     .line 18
     .line 19
-    move-result v0
+    aput-object v4, v2, v3
 
     .line 20
-    if-eqz v0, :cond_1
-
     .line 21
+    const/4 v3, 0x1
+
     .line 22
-    :goto_0
-    return-void
+    aput-object v0, v2, v3
 
     .line 23
-    :cond_1
-    invoke-virtual {p0}, Loa/e;->shutdown()V
-
     .line 24
+    const/4 v0, 0x2
+
     .line 25
+    aput-object v1, v2, v0
+
     .line 26
-    const/4 p0, 0x0
-
     .line 27
-    throw p0
-.end method
+    const/4 v0, 0x3
 
-.method public static bridge synthetic u(Landroid/os/LocaleList;)Z
-    .locals 0
+    .line 28
+    iget-object v1, p0, Lj2/e;->d:Ljava/lang/String;
 
-    .line 1
-    invoke-virtual {p0}, Landroid/os/LocaleList;->isEmpty()Z
+    .line 29
+    .line 30
+    aput-object v1, v2, v0
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 31
+    .line 32
+    invoke-static {v2}, Ljava/util/Objects;->hash([Ljava/lang/Object;)I
 
-    .line 5
-    return p0
-.end method
+    .line 33
+    .line 34
+    .line 35
+    move-result v0
 
-.method public static bridge synthetic v(Landroid/view/accessibility/AccessibilityNodeInfo;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isImportantForAccessibility()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic w(Lh/i;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/app/Activity;->isInMultiWindowMode()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic x(Landroid/view/Display$HdrCapabilities;)[I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/Display$HdrCapabilities;->getSupportedHdrTypes()[I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic y(Landroid/os/LocaleList;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/os/LocaleList;->hashCode()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic z()Ljava/util/Locale$Category;
-    .locals 1
-
-    .line 1
-    sget-object v0, Ljava/util/Locale$Category;->FORMAT:Ljava/util/Locale$Category;
-
-    .line 2
-    .line 3
-    return-object v0
+    .line 36
+    return v0
 .end method

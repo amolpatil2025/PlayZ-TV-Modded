@@ -1,86 +1,162 @@
-.class public final synthetic Lg4/w;
+.class public final Lg4/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lg4/a0;
+.implements Lz2/b0;
 
 
 # instance fields
-.field public final synthetic u:Lg4/r1;
+.field public final synthetic u:I
 
-.field public final synthetic v:Z
+.field public v:I
 
-.field public final synthetic w:Z
+.field public w:J
 
-.field public final synthetic x:Lg4/s;
+.field public x:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg4/r1;ZZLg4/s;)V
-    .locals 0
+.method public synthetic constructor <init>()V
+    .locals 1
 
     .line 1
+    const/4 v0, 0x0
+
+    iput v0, p0, Lg4/w;->u:I
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    return-void
+.end method
+
+.method public constructor <init>(IJI)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Lg4/w;->u:I
+
     .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 3
+    iput p1, p0, Lg4/w;->v:I
+
     .line 4
-    iput-object p1, p0, Lg4/w;->u:Lg4/r1;
+    iput-wide p2, p0, Lg4/w;->w:J
 
     .line 5
-    .line 6
-    iput-boolean p2, p0, Lg4/w;->v:Z
+    iput p4, p0, Lg4/w;->x:I
 
-    .line 7
-    .line 8
-    iput-boolean p3, p0, Lg4/w;->w:Z
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lg4/w;->x:Lg4/s;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Lg4/r;I)V
-    .locals 7
+.method public toString()Ljava/lang/String;
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lg4/w;->x:Lg4/s;
+    iget v0, p0, Lg4/w;->u:I
 
     .line 2
     .line 3
-    iget v6, v0, Lg4/s;->c:I
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-object v3, p0, Lg4/w;->u:Lg4/r1;
-
     .line 6
-    .line 7
-    iget-boolean v4, p0, Lg4/w;->v:Z
+    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
+    .line 7
     .line 8
     .line 9
-    iget-boolean v5, p0, Lg4/w;->w:Z
+    move-result-object v0
 
     .line 10
+    return-object v0
+
     .line 11
-    move-object v1, p1
+    :pswitch_0
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 12
-    move v2, p2
-
     .line 13
-    invoke-interface/range {v1 .. v6}, Lg4/r;->d(ILg4/r1;ZZI)V
+    const-string v1, "AtomSizeTooSmall{type="
 
     .line 14
     .line 15
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 16
-    return-void
+    .line 17
+    .line 18
+    iget v1, p0, Lg4/w;->v:I
+
+    .line 19
+    .line 20
+    invoke-static {v1}, Lv1/m0;->f0(I)Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v1
+
+    .line 24
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 25
+    .line 26
+    .line 27
+    const-string v1, ", size="
+
+    .line 28
+    .line 29
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    .line 32
+    iget-wide v1, p0, Lg4/w;->w:J
+
+    .line 33
+    .line 34
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 35
+    .line 36
+    .line 37
+    const-string v1, ", minHeaderSize="
+
+    .line 38
+    .line 39
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 40
+    .line 41
+    .line 42
+    iget v1, p0, Lg4/w;->x:I
+
+    .line 43
+    .line 44
+    const-string v2, "}"
+
+    .line 45
+    .line 46
+    invoke-static {v0, v1, v2}, Ly/d;->g(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v0
+
+    .line 50
+    return-object v0
+
+    .line 51
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
 .end method

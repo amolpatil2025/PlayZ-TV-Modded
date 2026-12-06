@@ -1,11 +1,58 @@
-.class public interface abstract Lea/s;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final enum Lea/s;
+.super Lea/t;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 1
+    const-string v0, "NOT_NULL"
+
+    .line 2
+    .line 3
+    const/4 v1, 0x3
+
+    .line 4
+    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract a(Ljava/lang/Object;)V
+.method public final apply(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p1, 0x1
+
+    .line 4
+    return p1
+
+    .line 5
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 6
+    return p1
 .end method
 
-.method public abstract k(Ljava/lang/Throwable;)V
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string v0, "Predicates.notNull()"
+
+    .line 2
+    .line 3
+    return-object v0
 .end method

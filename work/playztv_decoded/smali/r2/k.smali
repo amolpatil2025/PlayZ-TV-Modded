@@ -1,70 +1,29 @@
-.class public final Lr2/k;
+.class public interface abstract Lr2/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Landroid/media/Spatializer$OnSpatializerStateChangedListener;
-
-
-# instance fields
-.field public final synthetic a:Lr2/p;
-
-
-# direct methods
-.method public constructor <init>(Lr2/p;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lr2/k;->a:Lr2/p;
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # virtual methods
-.method public final onSpatializerAvailableChanged(Landroid/media/Spatializer;Z)V
-    .locals 0
-
-    .line 1
-    sget-object p1, Lr2/p;->k:Laa/a1;
-
-    .line 2
-    .line 3
-    iget-object p1, p0, Lr2/k;->a:Lr2/p;
-
-    .line 4
-    .line 5
-    invoke-virtual {p1}, Lr2/p;->f()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
+.method public abstract a(JLc2/v1;)J
 .end method
 
-.method public final onSpatializerEnabledChanged(Landroid/media/Spatializer;Z)V
-    .locals 0
+.method public abstract b()V
+.end method
 
-    .line 1
-    sget-object p1, Lr2/p;->k:Laa/a1;
+.method public abstract c(Lr2/g;ZLa9/f;Lp8/a0;)Z
+.end method
 
-    .line 2
-    .line 3
-    iget-object p1, p0, Lr2/k;->a:Lr2/p;
+.method public abstract d(Lr2/g;)V
+.end method
 
-    .line 4
-    .line 5
-    invoke-virtual {p1}, Lr2/p;->f()V
+.method public abstract e(JLjava/util/List;)I
+.end method
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
+.method public abstract f(JLr2/g;Ljava/util/List;)Z
+.end method
+
+.method public abstract g(Lc2/w0;JLjava/util/List;La9/d;)V
+.end method
+
+.method public abstract release()V
 .end method

@@ -1,6 +1,6 @@
 .class public final Lcom/bumptech/glide/load/data/c;
 .super Ljava/io/OutputStream;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -8,13 +8,13 @@
 
 .field public v:[B
 
-.field public final w:Lf6/f;
+.field public final w:Li6/f;
 
 .field public x:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/io/FileOutputStream;Lf6/f;)V
+.method public constructor <init>(Ljava/io/FileOutputStream;Li6/f;)V
     .locals 1
 
     .line 1
@@ -27,7 +27,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lcom/bumptech/glide/load/data/c;->w:Lf6/f;
+    iput-object p2, p0, Lcom/bumptech/glide/load/data/c;->w:Li6/f;
 
     .line 7
     .line 8
@@ -39,7 +39,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p2, v0, p1}, Lf6/f;->d(ILjava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p2, v0, p1}, Li6/f;->d(ILjava/lang/Class;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -89,11 +89,11 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Lcom/bumptech/glide/load/data/c;->w:Lf6/f;
+    iget-object v1, p0, Lcom/bumptech/glide/load/data/c;->w:Li6/f;
 
     .line 14
     .line 15
-    invoke-virtual {v1, v0}, Lf6/f;->h(Ljava/lang/Object;)V
+    invoke-virtual {v1, v0}, Li6/f;->k(Ljava/lang/Object;)V
 
     .line 16
     .line 17

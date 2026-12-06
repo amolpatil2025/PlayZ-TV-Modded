@@ -1,6 +1,6 @@
 .class public final Lj/e;
 .super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Landroid/graphics/drawable/Drawable$Callback;
@@ -15,13 +15,13 @@
 
 .field public B:Z
 
-.field public C:Laf/d;
+.field public C:La9/i;
 
 .field public D:J
 
 .field public E:J
 
-.field public F:Lh5/c;
+.field public F:Lj/f;
 
 .field public G:Lj/b;
 
@@ -29,7 +29,7 @@
 
 .field public I:Lj/b;
 
-.field public J:La/a;
+.field public J:Ll5/a;
 
 .field public K:I
 
@@ -536,7 +536,7 @@
 
     .line 200
     .line 201
-    invoke-static {}, Lo/j2;->d()Lo/j2;
+    invoke-static {}, Lo/h2;->d()Lo/h2;
 
     .line 202
     .line 203
@@ -544,7 +544,7 @@
     move-result-object v15
 
     .line 205
-    invoke-virtual {v15, v0, v13}, Lo/j2;->f(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v15, v0, v13}, Lo/h2;->f(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 206
     .line 207
@@ -728,16 +728,16 @@
 
     .line 287
     .line 288
-    new-instance v13, Lh5/p;
+    new-instance v13, Lk5/q;
 
     .line 289
     .line 290
-    invoke-direct {v13}, Lh5/p;-><init>()V
+    invoke-direct {v13}, Lk5/q;-><init>()V
 
     .line 291
     .line 292
     .line 293
-    invoke-virtual {v13, v1, v2, v3, v4}, Lh5/p;->inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+    invoke-virtual {v13, v1, v2, v3, v4}, Lk5/q;->inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
 
     .line 294
     .line 295
@@ -831,7 +831,7 @@
 
     .line 338
     .line 339
-    iget-object v6, v8, Lj/b;->J:Lt/j;
+    iget-object v6, v8, Lj/b;->J:Lt/k;
 
     .line 340
     .line 341
@@ -843,7 +843,7 @@
     move-result-object v8
 
     .line 345
-    invoke-virtual {v6, v9, v8}, Lt/j;->d(ILjava/lang/Object;)V
+    invoke-virtual {v6, v9, v8}, Lt/k;->d(ILjava/lang/Object;)V
 
     .line 346
     .line 347
@@ -984,7 +984,7 @@
 
     .line 414
     .line 415
-    invoke-static {}, Lo/j2;->d()Lo/j2;
+    invoke-static {}, Lo/h2;->d()Lo/h2;
 
     .line 416
     .line 417
@@ -992,7 +992,7 @@
     move-result-object v12
 
     .line 419
-    invoke-virtual {v12, v0, v11}, Lo/j2;->f(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v0, v11}, Lo/h2;->f(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 420
     .line 421
@@ -1084,16 +1084,16 @@
 
     .line 460
     .line 461
-    new-instance v11, Lh5/e;
+    new-instance v11, Lk5/e;
 
     .line 462
     .line 463
-    invoke-direct {v11, v0, v10}, Lh5/e;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v11, v0, v10}, Lk5/e;-><init>(Landroid/content/Context;I)V
 
     .line 464
     .line 465
     .line 466
-    invoke-virtual {v11, v1, v2, v3, v4}, Lh5/e;->inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+    invoke-virtual {v11, v1, v2, v3, v4}, Lk5/e;->inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
 
     .line 467
     .line 468
@@ -1764,7 +1764,7 @@
 
     .line 104
     .line 105
-    iget-object p1, p0, Lj/e;->C:Laf/d;
+    iget-object p1, p0, Lj/e;->C:La9/i;
 
     .line 106
     .line 107
@@ -1999,7 +1999,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lj/e;->F:Lh5/c;
+    iget-object v0, p0, Lj/e;->F:Lj/f;
 
     .line 2
     .line 3
@@ -2007,21 +2007,21 @@
 
     .line 4
     .line 5
-    new-instance v0, Lh5/c;
+    new-instance v0, Lj/f;
 
     .line 6
     .line 7
-    invoke-direct {v0}, Lh5/c;-><init>()V
+    invoke-direct {v0}, Lj/f;-><init>()V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lj/e;->F:Lh5/c;
+    iput-object v0, p0, Lj/e;->F:Lj/f;
 
     .line 11
     .line 12
     :cond_0
-    iget-object v0, p0, Lj/e;->F:Lh5/c;
+    iget-object v0, p0, Lj/e;->F:Lj/f;
 
     .line 13
     .line 14
@@ -2033,7 +2033,7 @@
     move-result-object v1
 
     .line 18
-    iput-object v1, v0, Lh5/c;->v:Ljava/lang/Object;
+    iput-object v1, v0, Lj/f;->v:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -2279,11 +2279,11 @@
     .line 138
     .line 139
     :cond_5
-    iget-object v1, p0, Lj/e;->F:Lh5/c;
+    iget-object v1, p0, Lj/e;->F:Lj/f;
 
     .line 140
     .line 141
-    iget-object v2, v1, Lh5/c;->v:Ljava/lang/Object;
+    iget-object v2, v1, Lj/f;->v:Ljava/lang/Object;
 
     .line 142
     .line 143
@@ -2291,7 +2291,7 @@
 
     .line 144
     .line 145
-    iput-object v0, v1, Lh5/c;->v:Ljava/lang/Object;
+    iput-object v0, v1, Lj/f;->v:Ljava/lang/Object;
 
     .line 146
     .line 147
@@ -2304,11 +2304,11 @@
 
     .line 151
     :goto_2
-    iget-object v2, p0, Lj/e;->F:Lh5/c;
+    iget-object v2, p0, Lj/e;->F:Lj/f;
 
     .line 152
     .line 153
-    iget-object v3, v2, Lh5/c;->v:Ljava/lang/Object;
+    iget-object v3, v2, Lj/f;->v:Ljava/lang/Object;
 
     .line 154
     .line 155
@@ -2316,7 +2316,7 @@
 
     .line 156
     .line 157
-    iput-object v0, v2, Lh5/c;->v:Ljava/lang/Object;
+    iput-object v0, v2, Lj/f;->v:Ljava/lang/Object;
 
     .line 158
     .line 159
@@ -2553,11 +2553,11 @@
 
     .line 26
     .line 27
-    iget-object v1, v0, Lj/b;->J:Lt/j;
+    iget-object v1, v0, Lj/b;->J:Lt/k;
 
     .line 28
     .line 29
-    invoke-virtual {v1}, Lt/j;->b()Lt/j;
+    invoke-virtual {v1}, Lt/k;->b()Lt/k;
 
     .line 30
     .line 31
@@ -2565,7 +2565,7 @@
     move-result-object v1
 
     .line 33
-    iput-object v1, v0, Lj/b;->J:Lt/j;
+    iput-object v1, v0, Lj/b;->J:Lt/k;
 
     .line 34
     .line 35
@@ -2622,11 +2622,11 @@
 
     .line 17
     .line 18
-    iget-object v1, v0, Lj/b;->J:Lt/j;
+    iget-object v1, v0, Lj/b;->J:Lt/k;
 
     .line 19
     .line 20
-    invoke-virtual {v1}, Lt/j;->b()Lt/j;
+    invoke-virtual {v1}, Lt/k;->b()Lt/k;
 
     .line 21
     .line 22
@@ -2634,7 +2634,7 @@
     move-result-object v1
 
     .line 24
-    iput-object v1, v0, Lj/b;->J:Lt/j;
+    iput-object v1, v0, Lj/b;->J:Lt/k;
 
     .line 25
     .line 26
@@ -3826,7 +3826,7 @@
     .line 103
     .line 104
     :cond_8
-    iget-object p1, p0, Lj/e;->C:Laf/d;
+    iget-object p1, p0, Lj/e;->C:La9/i;
 
     .line 105
     .line 106
@@ -3834,44 +3834,43 @@
 
     .line 107
     .line 108
-    new-instance p1, Laf/d;
+    new-instance p1, La9/i;
 
     .line 109
     .line 110
-    const/16 v1, 0x8
+    const/4 v1, 0x7
 
     .line 111
-    .line 112
-    invoke-direct {p1, v1, p0}, Laf/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v1, p0}, La9/i;-><init>(ILjava/lang/Object;)V
 
+    .line 112
     .line 113
     .line 114
-    .line 115
-    iput-object p1, p0, Lj/e;->C:Laf/d;
+    iput-object p1, p0, Lj/e;->C:La9/i;
 
+    .line 115
     .line 116
-    .line 117
     goto :goto_2
 
-    .line 118
+    .line 117
     :cond_9
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->unscheduleSelf(Ljava/lang/Runnable;)V
 
+    .line 118
     .line 119
     .line 120
-    .line 121
     :goto_2
     invoke-virtual {p0, v0}, Lj/e;->a(Z)V
 
+    .line 121
     .line 122
     .line 123
-    .line 124
     :cond_a
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
+    .line 124
     .line 125
     .line 126
-    .line 127
     return v0
 .end method
 
@@ -4069,7 +4068,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lj/e;->J:La/a;
+    iget-object v0, p0, Lj/e;->J:Ll5/a;
 
     .line 5
     .line 6
@@ -4077,7 +4076,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {v0}, La/a;->H()V
+    invoke-virtual {v0}, Ll5/a;->S()V
 
     .line 9
     .line 10
@@ -4085,7 +4084,7 @@
     const/4 v0, 0x0
 
     .line 12
-    iput-object v0, p0, Lj/e;->J:La/a;
+    iput-object v0, p0, Lj/e;->J:Ll5/a;
 
     .line 13
     .line 14
@@ -4150,11 +4149,11 @@
 
     .line 17
     .line 18
-    iget-object v1, v0, Lj/b;->J:Lt/j;
+    iget-object v1, v0, Lj/b;->J:Lt/k;
 
     .line 19
     .line 20
-    invoke-virtual {v1}, Lt/j;->b()Lt/j;
+    invoke-virtual {v1}, Lt/k;->b()Lt/k;
 
     .line 21
     .line 22
@@ -4162,7 +4161,7 @@
     move-result-object v1
 
     .line 24
-    iput-object v1, v0, Lj/b;->J:Lt/j;
+    iput-object v1, v0, Lj/b;->J:Lt/k;
 
     .line 25
     .line 26
@@ -4380,7 +4379,7 @@
 
     .line 20
     .line 21
-    iget-object v3, p0, Lj/e;->J:La/a;
+    iget-object v3, p0, Lj/e;->J:Ll5/a;
 
     .line 22
     .line 23
@@ -4412,7 +4411,7 @@
 
     .line 35
     .line 36
-    invoke-virtual {v3}, La/a;->h()Z
+    invoke-virtual {v3}, Ll5/a;->d()Z
 
     .line 37
     .line 38
@@ -4424,7 +4423,7 @@
 
     .line 41
     .line 42
-    invoke-virtual {v3}, La/a;->B()V
+    invoke-virtual {v3}, Ll5/a;->N()V
 
     .line 43
     .line 44
@@ -4450,7 +4449,7 @@
 
     .line 54
     .line 55
-    invoke-virtual {v3}, La/a;->H()V
+    invoke-virtual {v3}, Ll5/a;->S()V
 
     .line 56
     .line 57
@@ -4459,7 +4458,7 @@
     const/4 v3, 0x0
 
     .line 59
-    iput-object v3, p0, Lj/e;->J:La/a;
+    iput-object v3, p0, Lj/e;->J:Ll5/a;
 
     .line 60
     .line 61
@@ -4695,7 +4694,7 @@
 
     .line 171
     :cond_8
-    instance-of v3, v7, Lh5/e;
+    instance-of v3, v7, Lk5/e;
 
     .line 172
     .line 173
@@ -4707,7 +4706,7 @@
 
     .line 176
     .line 177
-    check-cast v7, Lh5/e;
+    check-cast v7, Lk5/e;
 
     .line 178
     .line 179
@@ -4748,12 +4747,12 @@
     .line 195
     .line 196
     :goto_2
-    invoke-virtual {v3}, La/a;->G()V
+    invoke-virtual {v3}, Ll5/a;->R()V
 
     .line 197
     .line 198
     .line 199
-    iput-object v3, p0, Lj/e;->J:La/a;
+    iput-object v3, p0, Lj/e;->J:Ll5/a;
 
     .line 200
     .line 201
@@ -5234,7 +5233,7 @@
     move-result v0
 
     .line 5
-    iget-object v1, p0, Lj/e;->J:La/a;
+    iget-object v1, p0, Lj/e;->J:Ll5/a;
 
     .line 6
     .line 7
@@ -5255,7 +5254,7 @@
 
     .line 14
     .line 15
-    invoke-virtual {v1}, La/a;->G()V
+    invoke-virtual {v1}, Ll5/a;->R()V
 
     .line 16
     .line 17

@@ -1,72 +1,494 @@
-.class public abstract Lp8/b;
+.class public final Lp8/b;
 .super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static design_appbar_state_list_animator:I = 0x7f020000
+# instance fields
+.field public final synthetic u:I
 
-.field public static design_fab_hide_motion_spec:I = 0x7f020001
+.field public final synthetic v:Ljava/lang/String;
 
-.field public static design_fab_show_motion_spec:I = 0x7f020002
+.field public final synthetic w:J
 
-.field public static fragment_close_enter:I = 0x7f020003
+.field public final synthetic x:Lp8/p;
 
-.field public static fragment_close_exit:I = 0x7f020004
 
-.field public static fragment_fade_enter:I = 0x7f020005
+# direct methods
+.method public synthetic constructor <init>(Lp8/p;Ljava/lang/String;JI)V
+    .locals 0
 
-.field public static fragment_fade_exit:I = 0x7f020006
+    .line 1
+    iput p5, p0, Lp8/b;->u:I
 
-.field public static fragment_open_enter:I = 0x7f020007
+    .line 2
+    .line 3
+    iput-object p2, p0, Lp8/b;->v:Ljava/lang/String;
 
-.field public static fragment_open_exit:I = 0x7f020008
+    .line 4
+    .line 5
+    iput-wide p3, p0, Lp8/b;->w:J
 
-.field public static m3_appbar_state_list_animator:I = 0x7f020009
+    .line 6
+    .line 7
+    iput-object p1, p0, Lp8/b;->x:Lp8/p;
 
-.field public static m3_btn_elevated_btn_state_list_anim:I = 0x7f02000a
+    .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public static m3_btn_state_list_anim:I = 0x7f02000b
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
 
-.field public static m3_card_elevated_state_list_anim:I = 0x7f02000c
 
-.field public static m3_card_state_list_anim:I = 0x7f02000d
+# virtual methods
+.method public final run()V
+    .locals 10
 
-.field public static m3_chip_state_list_anim:I = 0x7f02000e
+    .line 1
+    iget v0, p0, Lp8/b;->u:I
 
-.field public static m3_elevated_chip_state_list_anim:I = 0x7f02000f
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
 
-.field public static m3_extended_fab_change_size_collapse_motion_spec:I = 0x7f020010
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lp8/b;->x:Lp8/p;
 
-.field public static m3_extended_fab_change_size_expand_motion_spec:I = 0x7f020011
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Lp8/c0;->t1()V
 
-.field public static m3_extended_fab_hide_motion_spec:I = 0x7f020012
+    .line 9
+    .line 10
+    .line 11
+    iget-object v1, v0, Lp8/p;->w:Lt/e;
 
-.field public static m3_extended_fab_show_motion_spec:I = 0x7f020013
+    .line 12
+    .line 13
+    iget-object v2, p0, Lp8/b;->v:Ljava/lang/String;
 
-.field public static m3_extended_fab_state_list_animator:I = 0x7f020014
+    .line 14
+    .line 15
+    invoke-static {v2}, Ly7/w;->d(Ljava/lang/String;)V
 
-.field public static mtrl_btn_state_list_anim:I = 0x7f020015
+    .line 16
+    .line 17
+    .line 18
+    iget-object v3, v0, Lp8/p;->x:Lt/e;
 
-.field public static mtrl_btn_unelevated_state_list_anim:I = 0x7f020016
+    .line 19
+    .line 20
+    invoke-virtual {v3, v2}, Lt/j;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-.field public static mtrl_card_state_list_anim:I = 0x7f020017
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v4
 
-.field public static mtrl_chip_state_list_anim:I = 0x7f020018
+    .line 24
+    check-cast v4, Ljava/lang/Integer;
 
-.field public static mtrl_extended_fab_change_size_collapse_motion_spec:I = 0x7f020019
+    .line 25
+    .line 26
+    if-eqz v4, :cond_3
 
-.field public static mtrl_extended_fab_change_size_expand_motion_spec:I = 0x7f02001a
+    .line 27
+    .line 28
+    invoke-virtual {v0}, Lp8/c0;->v1()Lp8/o2;
 
-.field public static mtrl_extended_fab_hide_motion_spec:I = 0x7f02001b
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v5
 
-.field public static mtrl_extended_fab_show_motion_spec:I = 0x7f02001c
+    .line 32
+    const/4 v6, 0x0
 
-.field public static mtrl_extended_fab_state_list_animator:I = 0x7f02001d
+    .line 33
+    invoke-virtual {v5, v6}, Lp8/o2;->B1(Z)Lp8/p2;
 
-.field public static mtrl_fab_hide_motion_spec:I = 0x7f02001e
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v5
 
-.field public static mtrl_fab_show_motion_spec:I = 0x7f02001f
+    .line 37
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
 
-.field public static mtrl_fab_transformation_sheet_collapse_spec:I = 0x7f020020
+    .line 38
+    .line 39
+    .line 40
+    move-result v4
 
-.field public static mtrl_fab_transformation_sheet_expand_spec:I = 0x7f020021
+    .line 41
+    add-int/lit8 v4, v4, -0x1
+
+    .line 42
+    .line 43
+    if-nez v4, :cond_2
+
+    .line 44
+    .line 45
+    invoke-virtual {v3, v2}, Lt/j;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v1, v2}, Lt/j;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v4
+
+    .line 52
+    check-cast v4, Ljava/lang/Long;
+
+    .line 53
+    .line 54
+    iget-wide v6, p0, Lp8/b;->w:J
+
+    .line 55
+    .line 56
+    if-nez v4, :cond_0
+
+    .line 57
+    .line 58
+    invoke-virtual {v0}, Lf0/n;->h()Lp8/o0;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v1
+
+    .line 62
+    iget-object v1, v1, Lp8/o0;->A:Lmf/b;
+
+    .line 63
+    .line 64
+    const-string v2, "First ad unit exposure time was never set"
+
+    .line 65
+    .line 66
+    invoke-virtual {v1, v2}, Lmf/b;->d(Ljava/lang/String;)V
+
+    .line 67
+    .line 68
+    .line 69
+    goto :goto_0
+
+    .line 70
+    :cond_0
+    invoke-virtual {v4}, Ljava/lang/Long;->longValue()J
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-wide v8
+
+    .line 74
+    sub-long v8, v6, v8
+
+    .line 75
+    .line 76
+    invoke-virtual {v1, v2}, Lt/j;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 77
+    .line 78
+    .line 79
+    invoke-virtual {v0, v2, v8, v9, v5}, Lp8/p;->A1(Ljava/lang/String;JLp8/p2;)V
+
+    .line 80
+    .line 81
+    .line 82
+    :goto_0
+    invoke-virtual {v3}, Lt/j;->isEmpty()Z
+
+    .line 83
+    .line 84
+    .line 85
+    move-result v1
+
+    .line 86
+    if-eqz v1, :cond_4
+
+    .line 87
+    .line 88
+    iget-wide v1, v0, Lp8/p;->y:J
+
+    .line 89
+    .line 90
+    const-wide/16 v3, 0x0
+
+    .line 91
+    .line 92
+    cmp-long v8, v1, v3
+
+    .line 93
+    .line 94
+    if-nez v8, :cond_1
+
+    .line 95
+    .line 96
+    invoke-virtual {v0}, Lf0/n;->h()Lp8/o0;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object v0
+
+    .line 100
+    iget-object v0, v0, Lp8/o0;->A:Lmf/b;
+
+    .line 101
+    .line 102
+    const-string v1, "First ad exposure time was never set"
+
+    .line 103
+    .line 104
+    invoke-virtual {v0, v1}, Lmf/b;->d(Ljava/lang/String;)V
+
+    .line 105
+    .line 106
+    .line 107
+    goto :goto_1
+
+    .line 108
+    :cond_1
+    sub-long/2addr v6, v1
+
+    .line 109
+    invoke-virtual {v0, v6, v7, v5}, Lp8/p;->y1(JLp8/p2;)V
+
+    .line 110
+    .line 111
+    .line 112
+    iput-wide v3, v0, Lp8/p;->y:J
+
+    .line 113
+    .line 114
+    goto :goto_1
+
+    .line 115
+    :cond_2
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 116
+    .line 117
+    .line 118
+    move-result-object v0
+
+    .line 119
+    invoke-virtual {v3, v2, v0}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 120
+    .line 121
+    .line 122
+    goto :goto_1
+
+    .line 123
+    :cond_3
+    invoke-virtual {v0}, Lf0/n;->h()Lp8/o0;
+
+    .line 124
+    .line 125
+    .line 126
+    move-result-object v0
+
+    .line 127
+    iget-object v0, v0, Lp8/o0;->A:Lmf/b;
+
+    .line 128
+    .line 129
+    const-string v1, "Call to endAdUnitExposure for unknown ad unit id"
+
+    .line 130
+    .line 131
+    invoke-virtual {v0, v2, v1}, Lmf/b;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 132
+    .line 133
+    .line 134
+    :cond_4
+    :goto_1
+    return-void
+
+    .line 135
+    :pswitch_0
+    iget-object v0, p0, Lp8/b;->x:Lp8/p;
+
+    .line 136
+    .line 137
+    invoke-virtual {v0}, Lp8/c0;->t1()V
+
+    .line 138
+    .line 139
+    .line 140
+    iget-object v1, p0, Lp8/b;->v:Ljava/lang/String;
+
+    .line 141
+    .line 142
+    invoke-static {v1}, Ly7/w;->d(Ljava/lang/String;)V
+
+    .line 143
+    .line 144
+    .line 145
+    iget-object v2, v0, Lp8/p;->x:Lt/e;
+
+    .line 146
+    .line 147
+    invoke-virtual {v2}, Lt/j;->isEmpty()Z
+
+    .line 148
+    .line 149
+    .line 150
+    move-result v3
+
+    .line 151
+    iget-wide v4, p0, Lp8/b;->w:J
+
+    .line 152
+    .line 153
+    if-eqz v3, :cond_5
+
+    .line 154
+    .line 155
+    iput-wide v4, v0, Lp8/p;->y:J
+
+    .line 156
+    .line 157
+    :cond_5
+    invoke-virtual {v2, v1}, Lt/j;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 158
+    .line 159
+    .line 160
+    move-result-object v3
+
+    .line 161
+    check-cast v3, Ljava/lang/Integer;
+
+    .line 162
+    .line 163
+    const/4 v6, 0x1
+
+    .line 164
+    if-eqz v3, :cond_6
+
+    .line 165
+    .line 166
+    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
+
+    .line 167
+    .line 168
+    .line 169
+    move-result v0
+
+    .line 170
+    add-int/2addr v0, v6
+
+    .line 171
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 172
+    .line 173
+    .line 174
+    move-result-object v0
+
+    .line 175
+    invoke-virtual {v2, v1, v0}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 176
+    .line 177
+    .line 178
+    goto :goto_2
+
+    .line 179
+    :cond_6
+    iget v3, v2, Lt/j;->w:I
+
+    .line 180
+    .line 181
+    const/16 v7, 0x64
+
+    .line 182
+    .line 183
+    if-lt v3, v7, :cond_7
+
+    .line 184
+    .line 185
+    invoke-virtual {v0}, Lf0/n;->h()Lp8/o0;
+
+    .line 186
+    .line 187
+    .line 188
+    move-result-object v0
+
+    .line 189
+    iget-object v0, v0, Lp8/o0;->D:Lmf/b;
+
+    .line 190
+    .line 191
+    const-string v1, "Too many ads visible"
+
+    .line 192
+    .line 193
+    invoke-virtual {v0, v1}, Lmf/b;->d(Ljava/lang/String;)V
+
+    .line 194
+    .line 195
+    .line 196
+    goto :goto_2
+
+    .line 197
+    :cond_7
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 198
+    .line 199
+    .line 200
+    move-result-object v3
+
+    .line 201
+    invoke-virtual {v2, v1, v3}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 202
+    .line 203
+    .line 204
+    iget-object v0, v0, Lp8/p;->w:Lt/e;
+
+    .line 205
+    .line 206
+    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 207
+    .line 208
+    .line 209
+    move-result-object v2
+
+    .line 210
+    invoke-virtual {v0, v1, v2}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 211
+    .line 212
+    .line 213
+    :goto_2
+    return-void
+
+    .line 214
+    nop
+
+    .line 215
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

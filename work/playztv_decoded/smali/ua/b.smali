@@ -1,204 +1,191 @@
-.class public final Lua/b;
+.class public final synthetic Lua/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ljava/util/concurrent/Executor;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final u:Ljava/util/concurrent/ExecutorService;
+.field public final synthetic u:I
 
-.field public final v:Ljava/lang/Object;
+.field public final synthetic v:Ljava/lang/Runnable;
 
-.field public w:Lo8/q;
+.field public final synthetic w:Lmf/o;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/concurrent/ExecutorService;)V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/Runnable;Lmf/o;I)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, Lua/b;->u:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lua/b;->v:Ljava/lang/Runnable;
+
     .line 4
-    new-instance v0, Ljava/lang/Object;
-
     .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lua/b;->w:Lmf/o;
 
+    .line 6
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
     .line 9
-    iput-object v0, p0, Lua/b;->v:Ljava/lang/Object;
-
     .line 10
-    .line 11
-    const/4 v0, 0x0
-
-    .line 12
-    invoke-static {v0}, Lff/l;->m(Ljava/lang/Object;)Lo8/q;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
-    iput-object v0, p0, Lua/b;->w:Lo8/q;
-
-    .line 17
-    .line 18
-    iput-object p1, p0, Lua/b;->u:Ljava/util/concurrent/ExecutorService;
-
-    .line 19
-    .line 20
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Runnable;)Lo8/q;
-    .locals 5
+.method public final run()V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lua/b;->v:Ljava/lang/Object;
+    iget v0, p0, Lua/b;->u:I
 
     .line 2
     .line 3
-    monitor-enter v0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    :try_start_0
-    iget-object v1, p0, Lua/b;->w:Lo8/q;
-
     .line 5
     .line 6
-    iget-object v2, p0, Lua/b;->u:Ljava/util/concurrent/ExecutorService;
+    iget-object v0, p0, Lua/b;->v:Ljava/lang/Runnable;
 
     .line 7
     .line 8
-    new-instance v3, Llc/k;
+    iget-object v1, p0, Lua/b;->w:Lmf/o;
 
     .line 9
     .line 10
-    const/16 v4, 0xf
+    iget-object v1, v1, Lmf/o;->u:Ljava/lang/Object;
 
     .line 11
     .line 12
-    invoke-direct {v3, v4, p1}, Llc/k;-><init>(ILjava/lang/Object;)V
+    check-cast v1, Lua/g;
 
     .line 13
     .line 14
-    .line 15
-    invoke-virtual {v1, v2, v3}, Lo8/q;->f(Ljava/util/concurrent/Executor;Lo8/a;)Lo8/q;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object p1
-
-    .line 19
-    iput-object p1, p0, Lua/b;->w:Lo8/q;
-
-    .line 20
-    .line 21
-    monitor-exit v0
-
-    .line 22
-    return-object p1
-
-    .line 23
-    :catchall_0
-    move-exception p1
-
-    .line 24
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 25
-    throw p1
-.end method
-
-.method public final b(Lta/j;)Lo8/q;
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lua/b;->v:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
     :try_start_0
-    iget-object v1, p0, Lua/b;->w:Lo8/q;
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
 
-    .line 5
-    .line 6
-    iget-object v2, p0, Lua/b;->u:Ljava/util/concurrent/ExecutorService;
-
-    .line 7
-    .line 8
-    new-instance v3, Llc/k;
-
-    .line 9
-    .line 10
-    const/16 v4, 0xe
-
-    .line 11
-    .line 12
-    invoke-direct {v3, v4, p1}, Llc/k;-><init>(ILjava/lang/Object;)V
-
-    .line 13
-    .line 14
     .line 15
-    invoke-virtual {v1, v2, v3}, Lo8/q;->f(Ljava/util/concurrent/Executor;Lo8/a;)Lo8/q;
-
     .line 16
     .line 17
+    const/4 v0, 0x0
+
     .line 18
-    move-result-object p1
+    invoke-virtual {v1, v0}, Lv/h;->j(Ljava/lang/Object;)Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 19
-    iput-object p1, p0, Lua/b;->w:Lo8/q;
-
     .line 20
     .line 21
-    monitor-exit v0
+    goto :goto_0
 
     .line 22
-    return-object p1
+    :catch_0
+    move-exception v0
 
     .line 23
-    :catchall_0
-    move-exception p1
+    invoke-virtual {v1, v0}, Lv/h;->k(Ljava/lang/Throwable;)Z
 
     .line 24
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 25
-    throw p1
-.end method
-
-.method public final execute(Ljava/lang/Runnable;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lua/b;->u:Ljava/util/concurrent/ExecutorService;
-
-    .line 2
-    .line 3
-    invoke-interface {v0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-
-    .line 4
-    .line 5
-    .line 6
+    .line 26
+    :goto_0
     return-void
+
+    .line 27
+    :pswitch_0
+    iget-object v0, p0, Lua/b;->v:Ljava/lang/Runnable;
+
+    .line 28
+    .line 29
+    :try_start_1
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 30
+    .line 31
+    .line 32
+    goto :goto_1
+
+    .line 33
+    :catch_1
+    move-exception v0
+
+    .line 34
+    iget-object v1, p0, Lua/b;->w:Lmf/o;
+
+    .line 35
+    .line 36
+    iget-object v1, v1, Lmf/o;->u:Ljava/lang/Object;
+
+    .line 37
+    .line 38
+    check-cast v1, Lua/g;
+
+    .line 39
+    .line 40
+    invoke-virtual {v1, v0}, Lv/h;->k(Ljava/lang/Throwable;)Z
+
+    .line 41
+    .line 42
+    .line 43
+    :goto_1
+    return-void
+
+    .line 44
+    :pswitch_1
+    iget-object v0, p0, Lua/b;->v:Ljava/lang/Runnable;
+
+    .line 45
+    .line 46
+    :try_start_2
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 47
+    .line 48
+    .line 49
+    return-void
+
+    .line 50
+    :catch_2
+    move-exception v0
+
+    .line 51
+    iget-object v1, p0, Lua/b;->w:Lmf/o;
+
+    .line 52
+    .line 53
+    iget-object v1, v1, Lmf/o;->u:Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    check-cast v1, Lua/g;
+
+    .line 56
+    .line 57
+    invoke-virtual {v1, v0}, Lv/h;->k(Ljava/lang/Throwable;)Z
+
+    .line 58
+    .line 59
+    .line 60
+    throw v0
+
+    .line 61
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

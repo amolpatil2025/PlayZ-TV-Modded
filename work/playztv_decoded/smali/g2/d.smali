@@ -1,37 +1,63 @@
 .class public final Lg2/d;
-.super Ljava/util/LinkedHashMap;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# virtual methods
-.method public final removeEldestEntry(Ljava/util/Map$Entry;)Z
-    .locals 1
+# instance fields
+.field public final a:Ls1/t;
+
+.field public final b:Lfa/n0;
+
+.field public final c:Lg2/t;
+
+.field public final d:Ljava/lang/String;
+
+.field public final e:Ljava/util/ArrayList;
+
+.field public final f:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public constructor <init>(Ls1/t;Ljava/util/ArrayList;Lg2/t;Ljava/lang/String;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Ljava/util/AbstractMap;->size()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result p1
+    iput-object p1, p0, Lg2/d;->a:Ls1/t;
 
     .line 5
-    const/4 v0, 0x4
-
     .line 6
-    if-le p1, v0, :cond_0
+    invoke-static {p2}, Lfa/n0;->r(Ljava/util/Collection;)Lfa/n0;
 
     .line 7
     .line 8
-    const/4 p1, 0x1
-
     .line 9
-    return p1
+    move-result-object p1
 
     .line 10
-    :cond_0
-    const/4 p1, 0x0
+    iput-object p1, p0, Lg2/d;->b:Lfa/n0;
 
     .line 11
-    return p1
+    .line 12
+    iput-object p3, p0, Lg2/d;->c:Lg2/t;
+
+    .line 13
+    .line 14
+    iput-object p4, p0, Lg2/d;->d:Ljava/lang/String;
+
+    .line 15
+    .line 16
+    iput-object p5, p0, Lg2/d;->e:Ljava/util/ArrayList;
+
+    .line 17
+    .line 18
+    iput-object p6, p0, Lg2/d;->f:Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    return-void
 .end method

@@ -1,209 +1,104 @@
 .class public final Ltd/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ljava/util/Comparator;
-
-
-# static fields
-.field public static final v:Ltd/a;
-
-.field public static final w:Ltd/a;
-
-
-# instance fields
-.field public final synthetic u:I
-
-
-# direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ltd/a;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1}, Ltd/a;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Ltd/a;->v:Ltd/a;
-
-    .line 8
-    .line 9
-    new-instance v0, Ltd/a;
-
-    .line 10
-    .line 11
-    const/4 v1, 0x1
-
-    .line 12
-    invoke-direct {v0, v1}, Ltd/a;-><init>(I)V
-
-    .line 13
-    .line 14
-    .line 15
-    sput-object v0, Ltd/a;->w:Ltd/a;
-
-    .line 16
-    .line 17
-    return-void
-.end method
-
-.method public synthetic constructor <init>(I)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Ltd/a;->u:I
-
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.implements Landroid/os/Parcelable$Creator;
 
 
 # virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 1
+.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget v0, p0, Ltd/a;->u:I
+    const-string v0, "source"
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    check-cast p1, Ljava/lang/Comparable;
+    new-instance v0, Ltd/b;
 
     .line 7
     .line 8
-    check-cast p2, Ljava/lang/Comparable;
+    invoke-direct {v0}, Ltd/b;-><init>()V
 
     .line 9
     .line 10
-    const-string v0, "a"
-
     .line 11
-    .line 12
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
+    .line 12
     .line 13
     .line 14
+    move-result v1
+
     .line 15
-    const-string v0, "b"
+    iput v1, v0, Ltd/b;->u:I
 
     .line 16
     .line 17
-    invoke-static {p2, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     .line 18
     .line 19
     .line 20
-    invoke-interface {p2, p1}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+    move-result v1
 
     .line 21
+    iput v1, v0, Ltd/b;->v:I
+
     .line 22
     .line 23
-    move-result p1
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
 
     .line 24
-    return p1
-
     .line 25
-    :pswitch_0
-    check-cast p1, Ljava/lang/Comparable;
-
     .line 26
+    move-result-wide v1
+
     .line 27
-    check-cast p2, Ljava/lang/Comparable;
+    iput-wide v1, v0, Ltd/b;->w:J
 
     .line 28
     .line 29
-    const-string v0, "a"
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
 
     .line 30
     .line 31
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 32
+    move-result-wide v1
+
     .line 33
+    iput-wide v1, v0, Ltd/b;->x:J
+
     .line 34
-    const-string v0, "b"
-
     .line 35
-    .line 36
-    invoke-static {p2, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
 
+    .line 36
     .line 37
     .line 38
+    move-result-wide v1
+
     .line 39
-    invoke-interface {p1, p2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+    iput-wide v1, v0, Ltd/b;->y:J
 
     .line 40
     .line 41
-    .line 42
-    move-result p1
-
-    .line 43
-    return p1
-
-    .line 44
-    nop
-
-    .line 45
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method
 
-.method public final reversed()Ljava/util/Comparator;
-    .locals 1
+.method public final newArray(I)[Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iget v0, p0, Ltd/a;->u:I
+    new-array p1, p1, [Ltd/b;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object v0, Ltd/a;->v:Ltd/a;
-
-    .line 7
-    .line 8
-    return-object v0
-
-    .line 9
-    :pswitch_0
-    sget-object v0, Ltd/a;->w:Ltd/a;
-
-    .line 10
-    .line 11
-    return-object v0
-
-    .line 12
-    nop
-
-    .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p1
 .end method

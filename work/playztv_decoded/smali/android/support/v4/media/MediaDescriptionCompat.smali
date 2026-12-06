@@ -1,6 +1,6 @@
 .class public final Landroid/support/v4/media/MediaDescriptionCompat;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -51,14 +51,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, Landroid/support/v4/media/a;
+    new-instance v0, Lac/z;
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    const/4 v1, 0x2
 
     .line 4
-    invoke-direct {v0, v1}, Landroid/support/v4/media/a;-><init>(I)V
+    invoke-direct {v0, v1}, Lac/z;-><init>(I)V
 
     .line 5
     .line 6
@@ -203,7 +203,7 @@
 
     .line 4
     .line 5
-    invoke-static {}, Landroid/support/v4/media/b;->b()Landroid/media/MediaDescription$Builder;
+    invoke-static {}, Landroid/support/v4/media/a;->b()Landroid/media/MediaDescription$Builder;
 
     .line 6
     .line 7
@@ -215,7 +215,7 @@
 
     .line 10
     .line 11
-    invoke-static {v0, v1}, Landroid/support/v4/media/b;->n(Landroid/media/MediaDescription$Builder;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Landroid/support/v4/media/a;->n(Landroid/media/MediaDescription$Builder;Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -224,7 +224,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0, v1}, Landroid/support/v4/media/b;->p(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
+    invoke-static {v0, v1}, Landroid/support/v4/media/a;->p(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
 
     .line 17
     .line 18
@@ -233,7 +233,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0, v1}, Landroid/support/v4/media/b;->o(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
+    invoke-static {v0, v1}, Landroid/support/v4/media/a;->o(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
 
     .line 22
     .line 23
@@ -242,7 +242,7 @@
 
     .line 25
     .line 26
-    invoke-static {v0, v1}, Landroid/support/v4/media/b;->j(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
+    invoke-static {v0, v1}, Landroid/support/v4/media/a;->j(Landroid/media/MediaDescription$Builder;Ljava/lang/CharSequence;)V
 
     .line 27
     .line 28
@@ -251,7 +251,7 @@
 
     .line 30
     .line 31
-    invoke-static {v0, v1}, Landroid/support/v4/media/b;->l(Landroid/media/MediaDescription$Builder;Landroid/graphics/Bitmap;)V
+    invoke-static {v0, v1}, Landroid/support/v4/media/a;->l(Landroid/media/MediaDescription$Builder;Landroid/graphics/Bitmap;)V
 
     .line 32
     .line 33
@@ -260,7 +260,7 @@
 
     .line 35
     .line 36
-    invoke-static {v0, v1}, Landroid/support/v4/media/b;->m(Landroid/media/MediaDescription$Builder;Landroid/net/Uri;)V
+    invoke-static {v0, v1}, Landroid/support/v4/media/a;->m(Landroid/media/MediaDescription$Builder;Landroid/net/Uri;)V
 
     .line 37
     .line 38
@@ -269,7 +269,7 @@
 
     .line 40
     .line 41
-    invoke-static {v0, v1}, Landroid/support/v4/media/b;->k(Landroid/media/MediaDescription$Builder;Landroid/os/Bundle;)V
+    invoke-static {v0, v1}, Landroid/support/v4/media/a;->k(Landroid/media/MediaDescription$Builder;Landroid/os/Bundle;)V
 
     .line 42
     .line 43
@@ -278,12 +278,12 @@
 
     .line 45
     .line 46
-    invoke-static {v0, v1}, Landroid/support/v4/media/c;->b(Landroid/media/MediaDescription$Builder;Landroid/net/Uri;)V
+    invoke-static {v0, v1}, Landroid/support/v4/media/b;->b(Landroid/media/MediaDescription$Builder;Landroid/net/Uri;)V
 
     .line 47
     .line 48
     .line 49
-    invoke-static {v0}, Landroid/support/v4/media/b;->a(Landroid/media/MediaDescription$Builder;)Landroid/media/MediaDescription;
+    invoke-static {v0}, Landroid/support/v4/media/a;->a(Landroid/media/MediaDescription$Builder;)Landroid/media/MediaDescription;
 
     .line 50
     .line 51

@@ -1,40 +1,45 @@
-.class public final Lo5/p;
-.super Lq4/g1;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final synthetic Lo5/p;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lo5/u;
 
 
 # instance fields
-.field public final synthetic x:Lq9/s;
+.field public final synthetic a:Lo5/v;
 
-.field public final synthetic y:Lq4/g1;
+.field public final synthetic b:Lt5/e;
 
-.field public final synthetic z:Lq5/b;
+.field public final synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Lk4/v;
 
 
 # direct methods
-.method public constructor <init>(Lq9/s;Lq4/g1;Lq5/b;)V
+.method public synthetic constructor <init>(Lo5/v;Lt5/e;Ljava/lang/Object;Lk4/v;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lo5/p;->x:Lq9/s;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lo5/p;->y:Lq4/g1;
-
     .line 4
+    iput-object p1, p0, Lo5/p;->a:Lo5/v;
+
     .line 5
-    iput-object p3, p0, Lo5/p;->z:Lq5/b;
-
     .line 6
+    iput-object p2, p0, Lo5/p;->b:Lt5/e;
+
     .line 7
-    const/16 p1, 0x14
-
     .line 8
-    .line 9
-    invoke-direct {p0, p1}, Lq4/g1;-><init>(I)V
+    iput-object p3, p0, Lo5/p;->c:Ljava/lang/Object;
 
+    .line 9
     .line 10
+    iput-object p4, p0, Lo5/p;->d:Lk4/v;
+
     .line 11
     .line 12
     return-void
@@ -42,242 +47,30 @@
 
 
 # virtual methods
-.method public final l(Lq9/s;)Ljava/lang/Object;
-    .locals 13
+.method public final run()V
+    .locals 4
 
     .line 1
-    iget v0, p1, Lq9/s;->a:F
+    iget-object v0, p0, Lo5/p;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget v1, p1, Lq9/s;->b:F
+    iget-object v1, p0, Lo5/p;->d:Lk4/v;
 
     .line 4
     .line 5
-    iget-object v2, p1, Lq9/s;->f:Ljava/lang/Object;
+    iget-object v2, p0, Lo5/p;->a:Lo5/v;
 
     .line 6
     .line 7
-    check-cast v2, Lq5/b;
+    iget-object v3, p0, Lo5/p;->b:Lt5/e;
 
     .line 8
     .line 9
-    iget-object v2, v2, Lq5/b;->a:Ljava/lang/String;
+    invoke-virtual {v2, v3, v0, v1}, Lo5/v;->a(Lt5/e;Ljava/lang/Object;Lk4/v;)V
 
     .line 10
     .line 11
-    iget-object v3, p1, Lq9/s;->g:Ljava/lang/Object;
-
     .line 12
-    .line 13
-    check-cast v3, Lq5/b;
-
-    .line 14
-    .line 15
-    iget-object v3, v3, Lq5/b;->a:Ljava/lang/String;
-
-    .line 16
-    .line 17
-    iget v4, p1, Lq9/s;->c:F
-
-    .line 18
-    .line 19
-    iget v5, p1, Lq9/s;->d:F
-
-    .line 20
-    .line 21
-    iget v6, p1, Lq9/s;->e:F
-
-    .line 22
-    .line 23
-    iget-object v7, p0, Lo5/p;->x:Lq9/s;
-
-    .line 24
-    .line 25
-    iput v0, v7, Lq9/s;->a:F
-
-    .line 26
-    .line 27
-    iput v1, v7, Lq9/s;->b:F
-
-    .line 28
-    .line 29
-    iput-object v2, v7, Lq9/s;->f:Ljava/lang/Object;
-
-    .line 30
-    .line 31
-    iput-object v3, v7, Lq9/s;->g:Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    iput v4, v7, Lq9/s;->c:F
-
-    .line 34
-    .line 35
-    iput v5, v7, Lq9/s;->d:F
-
-    .line 36
-    .line 37
-    iput v6, v7, Lq9/s;->e:F
-
-    .line 38
-    .line 39
-    iget-object v0, p0, Lo5/p;->y:Lq4/g1;
-
-    .line 40
-    .line 41
-    iget-object v0, v0, Lq4/g1;->w:Ljava/lang/Object;
-
-    .line 42
-    .line 43
-    check-cast v0, Ll5/h0;
-
-    .line 44
-    .line 45
-    check-cast v0, Ljava/lang/String;
-
-    .line 46
-    .line 47
-    iget v1, p1, Lq9/s;->d:F
-
-    .line 48
-    .line 49
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    .line 50
-    .line 51
-    cmpl-float v1, v1, v2
-
-    .line 52
-    .line 53
-    if-nez v1, :cond_0
-
-    .line 54
-    .line 55
-    iget-object p1, p1, Lq9/s;->g:Ljava/lang/Object;
-
-    .line 56
-    .line 57
-    :goto_0
-    check-cast p1, Lq5/b;
-
-    .line 58
-    .line 59
-    goto :goto_1
-
-    .line 60
-    :cond_0
-    iget-object p1, p1, Lq9/s;->f:Ljava/lang/Object;
-
-    .line 61
-    .line 62
-    goto :goto_0
-
-    .line 63
-    :goto_1
-    iget-object v1, p1, Lq5/b;->b:Ljava/lang/String;
-
-    .line 64
-    .line 65
-    iget v2, p1, Lq5/b;->c:F
-
-    .line 66
-    .line 67
-    iget v3, p1, Lq5/b;->d:I
-
-    .line 68
-    .line 69
-    iget v4, p1, Lq5/b;->e:I
-
-    .line 70
-    .line 71
-    iget v5, p1, Lq5/b;->f:F
-
-    .line 72
-    .line 73
-    iget v6, p1, Lq5/b;->g:F
-
-    .line 74
-    .line 75
-    iget v7, p1, Lq5/b;->h:I
-
-    .line 76
-    .line 77
-    iget v8, p1, Lq5/b;->i:I
-
-    .line 78
-    .line 79
-    iget v9, p1, Lq5/b;->j:F
-
-    .line 80
-    .line 81
-    iget-boolean v10, p1, Lq5/b;->k:Z
-
-    .line 82
-    .line 83
-    iget-object v11, p1, Lq5/b;->l:Landroid/graphics/PointF;
-
-    .line 84
-    .line 85
-    iget-object p1, p1, Lq5/b;->m:Landroid/graphics/PointF;
-
-    .line 86
-    .line 87
-    iget-object v12, p0, Lo5/p;->z:Lq5/b;
-
-    .line 88
-    .line 89
-    iput-object v0, v12, Lq5/b;->a:Ljava/lang/String;
-
-    .line 90
-    .line 91
-    iput-object v1, v12, Lq5/b;->b:Ljava/lang/String;
-
-    .line 92
-    .line 93
-    iput v2, v12, Lq5/b;->c:F
-
-    .line 94
-    .line 95
-    iput v3, v12, Lq5/b;->d:I
-
-    .line 96
-    .line 97
-    iput v4, v12, Lq5/b;->e:I
-
-    .line 98
-    .line 99
-    iput v5, v12, Lq5/b;->f:F
-
-    .line 100
-    .line 101
-    iput v6, v12, Lq5/b;->g:F
-
-    .line 102
-    .line 103
-    iput v7, v12, Lq5/b;->h:I
-
-    .line 104
-    .line 105
-    iput v8, v12, Lq5/b;->i:I
-
-    .line 106
-    .line 107
-    iput v9, v12, Lq5/b;->j:F
-
-    .line 108
-    .line 109
-    iput-boolean v10, v12, Lq5/b;->k:Z
-
-    .line 110
-    .line 111
-    iput-object v11, v12, Lq5/b;->l:Landroid/graphics/PointF;
-
-    .line 112
-    .line 113
-    iput-object p1, v12, Lq5/b;->m:Landroid/graphics/PointF;
-
-    .line 114
-    .line 115
-    return-object v12
+    return-void
 .end method

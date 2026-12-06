@@ -1,102 +1,177 @@
-.class public final Lcom/bumptech/glide/f;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final enum Lcom/bumptech/glide/f;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final a:Ljava/util/HashMap;
+# static fields
+.field public static final enum u:Lcom/bumptech/glide/f;
+
+.field public static final enum v:Lcom/bumptech/glide/f;
+
+.field public static final enum w:Lcom/bumptech/glide/f;
+
+.field public static final enum x:Lcom/bumptech/glide/f;
+
+.field public static final synthetic y:[Lcom/bumptech/glide/f;
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 9
 
     .line 1
-    packed-switch p1, :pswitch_data_0
+    new-instance v0, Lcom/bumptech/glide/f;
 
     .line 2
     .line 3
+    const-string v1, "IMMEDIATE"
+
     .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 5
-    .line 6
-    .line 7
-    new-instance p1, Ljava/util/HashMap;
+    const/4 v2, 0x0
 
+    .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 7
     .line 8
     .line 9
-    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+    sput-object v0, Lcom/bumptech/glide/f;->u:Lcom/bumptech/glide/f;
 
     .line 10
     .line 11
+    new-instance v1, Lcom/bumptech/glide/f;
+
     .line 12
-    iput-object p1, p0, Lcom/bumptech/glide/f;->a:Ljava/util/HashMap;
-
     .line 13
-    .line 14
-    return-void
+    const-string v3, "HIGH"
 
+    .line 14
     .line 15
-    :pswitch_0
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v4, 0x1
 
     .line 16
+    invoke-direct {v1, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 17
     .line 18
-    new-instance p1, Ljava/util/HashMap;
-
     .line 19
-    .line 20
-    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+    sput-object v1, Lcom/bumptech/glide/f;->v:Lcom/bumptech/glide/f;
 
+    .line 20
     .line 21
+    new-instance v3, Lcom/bumptech/glide/f;
+
     .line 22
     .line 23
-    iput-object p1, p0, Lcom/bumptech/glide/f;->a:Ljava/util/HashMap;
+    const-string v5, "NORMAL"
 
     .line 24
     .line 25
-    return-void
+    const/4 v6, 0x2
 
     .line 26
-    :pswitch_1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v3, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
     .line 29
-    new-instance p1, Ljava/util/HashMap;
+    sput-object v3, Lcom/bumptech/glide/f;->w:Lcom/bumptech/glide/f;
 
     .line 30
     .line 31
-    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+    new-instance v5, Lcom/bumptech/glide/f;
 
     .line 32
     .line 33
-    .line 34
-    iput-object p1, p0, Lcom/bumptech/glide/f;->a:Ljava/util/HashMap;
+    const-string v7, "LOW"
 
+    .line 34
     .line 35
+    const/4 v8, 0x3
+
     .line 36
-    new-instance p1, Ljava/util/HashMap;
+    invoke-direct {v5, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
-
     .line 39
+    sput-object v5, Lcom/bumptech/glide/f;->x:Lcom/bumptech/glide/f;
+
     .line 40
     .line 41
-    return-void
+    const/4 v7, 0x4
 
     .line 42
-    nop
+    new-array v7, v7, [Lcom/bumptech/glide/f;
 
     .line 43
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 44
+    aput-object v0, v7, v2
+
+    .line 45
+    .line 46
+    aput-object v1, v7, v4
+
+    .line 47
+    .line 48
+    aput-object v3, v7, v6
+
+    .line 49
+    .line 50
+    aput-object v5, v7, v8
+
+    .line 51
+    .line 52
+    sput-object v7, Lcom/bumptech/glide/f;->y:[Lcom/bumptech/glide/f;
+
+    .line 53
+    .line 54
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lcom/bumptech/glide/f;
+    .locals 1
+
+    .line 1
+    const-class v0, Lcom/bumptech/glide/f;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lcom/bumptech/glide/f;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lcom/bumptech/glide/f;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lcom/bumptech/glide/f;->y:[Lcom/bumptech/glide/f;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lcom/bumptech/glide/f;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lcom/bumptech/glide/f;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

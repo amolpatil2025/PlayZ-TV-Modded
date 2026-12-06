@@ -1,145 +1,147 @@
-.class public final synthetic Lta/g;
+.class public final Lta/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ljava/io/FilenameFilter;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:Lta/p;
+
+.field public final b:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public constructor <init>(Lta/p;Z)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lta/g;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lta/g;->a:Lta/p;
+
     .line 5
     .line 6
+    iput-boolean p2, p0, Lta/g;->b:Z
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/io/File;Ljava/lang/String;)Z
-    .locals 0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    iget p1, p0, Lta/g;->a:I
+    instance-of v0, p1, Lta/g;
 
     .line 2
     .line 3
-    packed-switch p1, :pswitch_data_0
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    check-cast p1, Lta/g;
+
+    .line 7
+    .line 8
+    iget-object v0, p1, Lta/g;->a:Lta/p;
+
+    .line 9
+    .line 10
+    iget-object v2, p0, Lta/g;->a:Lta/p;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, v2}, Lta/p;->equals(Ljava/lang/Object;)Z
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    if-eqz v0, :cond_0
+
+    .line 17
+    .line 18
+    iget-boolean p1, p1, Lta/g;->b:Z
+
+    .line 19
+    .line 20
+    iget-boolean v0, p0, Lta/g;->b:Z
+
+    .line 21
+    .line 22
+    if-ne p1, v0, :cond_0
+
+    .line 23
+    .line 24
+    const/4 p1, 0x1
+
+    .line 25
+    return p1
+
+    .line 26
+    :cond_0
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lta/g;->a:Lta/p;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lta/p;->hashCode()I
 
     .line 4
     .line 5
     .line 6
-    const-string p1, "event"
+    move-result v0
 
     .line 7
-    .line 8
-    invoke-virtual {p2, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    const v1, 0xf4243
 
+    .line 8
     .line 9
     .line 10
+    xor-int/2addr v0, v1
+
     .line 11
-    move-result p1
+    mul-int/2addr v0, v1
 
     .line 12
-    if-eqz p1, :cond_0
+    iget-boolean v1, p0, Lta/g;->b:Z
 
     .line 13
     .line 14
-    const-string p1, "_"
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 15
     .line 16
-    invoke-virtual {p2, p1}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
-
     .line 17
+    move-result-object v1
+
     .line 18
+    invoke-virtual {v1}, Ljava/lang/Boolean;->hashCode()I
+
     .line 19
-    move-result p1
-
     .line 20
-    if-nez p1, :cond_0
-
     .line 21
+    move-result v1
+
     .line 22
-    const/4 p1, 0x1
+    xor-int/2addr v0, v1
 
     .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 25
-    :goto_0
-    return p1
-
-    .line 26
-    :pswitch_0
-    const-string p1, "event"
-
-    .line 27
-    .line 28
-    invoke-virtual {p2, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p1
-
-    .line 32
-    return p1
-
-    .line 33
-    :pswitch_1
-    const-string p1, ".ae"
-
-    .line 34
-    .line 35
-    invoke-virtual {p2, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    .line 36
-    .line 37
-    .line 38
-    move-result p1
-
-    .line 39
-    return p1
-
-    .line 40
-    :pswitch_2
-    const-string p1, "aqs."
-
-    .line 41
-    .line 42
-    invoke-virtual {p2, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
-
-    .line 43
-    .line 44
-    .line 45
-    move-result p1
-
-    .line 46
-    return p1
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return v0
 .end method

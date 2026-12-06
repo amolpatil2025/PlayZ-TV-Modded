@@ -1,197 +1,481 @@
-.class public final Lk5/h;
-.super Ly0/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "Lk5/h;",
-            ">;"
-        }
-    .end annotation
-.end field
+.class public abstract Lk5/h;
+.super Landroid/graphics/drawable/Drawable;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public w:I
-
-.field public x:Landroid/os/Parcelable;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Ld0/g;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x2
-
-    .line 4
-    invoke-direct {v0, v1}, Ld0/g;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lk5/h;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ly0/b;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    .line 2
-    .line 3
-    .line 4
-    if-nez p2, :cond_0
-
-    .line 5
-    .line 6
-    const-class p2, Lk5/h;
-
-    .line 7
-    .line 8
-    invoke-virtual {p2}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p2
-
-    .line 12
-    :cond_0
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    iput v0, p0, Lk5/h;->w:I
-
-    .line 17
-    .line 18
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readParcelable(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p1
-
-    .line 22
-    iput-object p1, p0, Lk5/h;->x:Landroid/os/Parcelable;
-
-    .line 23
-    .line 24
-    return-void
-.end method
+.field public u:Landroid/graphics/drawable/Drawable;
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "FragmentPager.SavedState{"
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-static {p0}, Ljava/lang/System;->identityHashCode(Ljava/lang/Object;)I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result v1
-
-    .line 12
-    invoke-static {v1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v1
-
-    .line 16
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 17
-    .line 18
-    .line 19
-    const-string v1, " position="
-
-    .line 20
-    .line 21
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 22
-    .line 23
-    .line 24
-    iget v1, p0, Lk5/h;->w:I
-
-    .line 25
-    .line 26
-    const-string v2, "}"
-
-    .line 27
-    .line 28
-    invoke-static {v0, v1, v2}, Lw5/a;->b(Ljava/lang/StringBuilder;ILjava/lang/String;)Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v0
-
-    .line 32
-    return-object v0
-.end method
-
-.method public final writeToParcel(Landroid/os/Parcel;I)V
+.method public applyTheme(Landroid/content/res/Resources$Theme;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1, p2}, Ly0/b;->writeToParcel(Landroid/os/Parcel;I)V
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
+    if-eqz v0, :cond_0
+
     .line 4
-    iget v0, p0, Lk5/h;->w:I
-
     .line 5
-    .line 6
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->applyTheme(Landroid/content/res/Resources$Theme;)V
 
+    .line 6
     .line 7
     .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public final clearColorFilter()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->clearColorFilter()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
     .line 9
-    iget-object v0, p0, Lk5/h;->x:Landroid/os/Parcelable;
+    :cond_0
+    invoke-super {p0}, Landroid/graphics/drawable/Drawable;->clearColorFilter()V
 
     .line 10
     .line 11
-    invoke-virtual {p1, v0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    .line 12
+    return-void
+.end method
 
+.method public final getCurrent()Landroid/graphics/drawable/Drawable;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getCurrent()Landroid/graphics/drawable/Drawable;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    invoke-super {p0}, Landroid/graphics/drawable/Drawable;->getCurrent()Landroid/graphics/drawable/Drawable;
+
+    .line 11
     .line 12
     .line 13
+    move-result-object v0
+
     .line 14
+    return-object v0
+.end method
+
+.method public final getMinimumHeight()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getMinimumHeight()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    invoke-super {p0}, Landroid/graphics/drawable/Drawable;->getMinimumHeight()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    return v0
+.end method
+
+.method public final getMinimumWidth()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getMinimumWidth()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+
+    .line 10
+    :cond_0
+    invoke-super {p0}, Landroid/graphics/drawable/Drawable;->getMinimumWidth()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    return v0
+.end method
+
+.method public final getPadding(Landroid/graphics/Rect;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->getPadding(Landroid/graphics/Rect;)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    return p1
+
+    .line 10
+    :cond_0
+    invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->getPadding(Landroid/graphics/Rect;)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    return p1
+.end method
+
+.method public final getState()[I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getState()[I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    invoke-super {p0}, Landroid/graphics/drawable/Drawable;->getState()[I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    return-object v0
+.end method
+
+.method public final getTransparentRegion()Landroid/graphics/Region;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->getTransparentRegion()Landroid/graphics/Region;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+
+    .line 10
+    :cond_0
+    invoke-super {p0}, Landroid/graphics/drawable/Drawable;->getTransparentRegion()Landroid/graphics/Region;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    return-object v0
+.end method
+
+.method public final jumpToCurrentState()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->jumpToCurrentState()V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
     return-void
+.end method
+
+.method public onLevelChange(I)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setLevel(I)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    return p1
+
+    .line 10
+    :cond_0
+    invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->onLevelChange(I)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    return p1
+.end method
+
+.method public final setChangingConfigurations(I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setChangingConfigurations(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->setChangingConfigurations(I)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final setColorFilter(ILandroid/graphics/PorterDuff$Mode;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/drawable/Drawable;->setColorFilter(ILandroid/graphics/PorterDuff$Mode;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :cond_0
+    invoke-super {p0, p1, p2}, Landroid/graphics/drawable/Drawable;->setColorFilter(ILandroid/graphics/PorterDuff$Mode;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final setFilterBitmap(Z)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setFilterBitmap(Z)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public final setHotspot(FF)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/drawable/Drawable;->setHotspot(FF)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public final setHotspotBounds(IIII)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->setHotspotBounds(IIII)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public final setState([I)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lk5/h;->u:Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    return p1
+
+    .line 10
+    :cond_0
+    invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    return p1
 .end method

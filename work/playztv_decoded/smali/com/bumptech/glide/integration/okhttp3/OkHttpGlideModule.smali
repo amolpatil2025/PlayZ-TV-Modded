@@ -1,6 +1,6 @@
 .class public Lcom/bumptech/glide/integration/okhttp3/OkHttpGlideModule;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -23,23 +23,23 @@
 
 
 # virtual methods
-.method public final a(Lcom/bumptech/glide/j;)V
+.method public final a(Lcom/bumptech/glide/i;)V
     .locals 4
 
     .line 1
-    new-instance v0, Lb6/b;
+    new-instance v0, Le6/b;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lb6/b;-><init>(I)V
+    invoke-direct {v0, v1}, Le6/b;-><init>(I)V
 
     .line 5
     .line 6
     .line 7
-    iget-object p1, p1, Lcom/bumptech/glide/j;->a:Li6/u;
+    iget-object p1, p1, Lcom/bumptech/glide/i;->a:Ll6/u;
 
     .line 8
     .line 9
@@ -47,11 +47,11 @@
 
     .line 10
     :try_start_0
-    iget-object v1, p1, Li6/u;->a:Li6/x;
+    iget-object v1, p1, Ll6/u;->a:Ll6/x;
 
     .line 11
     .line 12
-    invoke-virtual {v1, v0}, Li6/x;->f(Lb6/b;)Ljava/util/ArrayList;
+    invoke-virtual {v1, v0}, Ll6/x;->f(Le6/b;)Ljava/util/ArrayList;
 
     .line 13
     .line 14
@@ -87,7 +87,7 @@
 
     .line 28
     .line 29
-    check-cast v3, Li6/s;
+    check-cast v3, Ll6/s;
 
     .line 30
     .line 31
@@ -100,11 +100,11 @@
 
     .line 35
     :cond_0
-    iget-object v0, p1, Li6/u;->b:Lcom/bumptech/glide/f;
+    iget-object v0, p1, Ll6/u;->b:Lh6/x;
 
     .line 36
     .line 37
-    iget-object v0, v0, Lcom/bumptech/glide/f;->a:Ljava/util/HashMap;
+    iget-object v0, v0, Lh6/x;->a:Ljava/util/HashMap;
 
     .line 38
     .line 39

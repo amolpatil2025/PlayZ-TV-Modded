@@ -1,97 +1,206 @@
-.class public final synthetic Lta/m;
+.class public final Lta/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ltb/b;
 
 
 # instance fields
-.field public final synthetic u:I
+.field public volatile a:Ljava/util/Set;
 
-.field public final synthetic v:Lta/p;
-
-.field public final synthetic w:Lb7/s;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lta/p;Lb7/s;I)V
-    .locals 0
-
-    .line 1
-    iput p3, p0, Lta/m;->u:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Lta/m;->v:Lta/p;
-
-    .line 4
-    .line 5
-    iput-object p2, p0, Lta/m;->w:Lb7/s;
-
-    .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+.field public volatile b:Ljava/util/Set;
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final declared-synchronized a()V
+    .locals 3
 
     .line 1
-    iget v0, p0, Lta/m;->u:I
+    monitor-enter p0
 
     .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    :try_start_0
+    iget-object v0, p0, Lta/m;->a:Ljava/util/Set;
 
+    .line 3
     .line 4
+    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
     .line 5
     .line 6
-    iget-object v0, p0, Lta/m;->v:Lta/p;
-
     .line 7
+    move-result-object v0
+
     .line 8
-    iget-object v1, p0, Lta/m;->w:Lb7/s;
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Lta/p;->a(Lb7/s;)V
-
     .line 11
-    .line 12
-    .line 13
-    return-void
+    move-result v1
 
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
     .line 14
-    :pswitch_0
-    iget-object v0, p0, Lta/m;->v:Lta/p;
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 15
     .line 16
-    iget-object v1, p0, Lta/m;->w:Lb7/s;
-
     .line 17
+    move-result-object v1
+
     .line 18
-    invoke-virtual {v0, v1}, Lta/p;->a(Lb7/s;)V
+    check-cast v1, Ltb/b;
 
     .line 19
     .line 20
-    .line 21
-    return-void
+    iget-object v2, p0, Lta/m;->b:Ljava/util/Set;
 
+    .line 21
     .line 22
-    nop
+    invoke-interface {v1}, Ltb/b;->get()Ljava/lang/Object;
 
     .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 24
+    .line 25
+    move-result-object v1
+
+    .line 26
+    invoke-interface {v2, v1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    .line 27
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :catchall_0
+    move-exception v0
+
+    .line 31
+    goto :goto_1
+
+    .line 32
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 33
+    iput-object v0, p0, Lta/m;->a:Ljava/util/Set;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 34
+    .line 35
+    monitor-exit p0
+
+    .line 36
+    return-void
+
+    .line 37
+    :goto_1
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 38
+    throw v0
+.end method
+
+.method public final get()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lta/m;->b:Ljava/util/Set;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_1
+
+    .line 4
+    .line 5
+    monitor-enter p0
+
+    .line 6
+    :try_start_0
+    iget-object v0, p0, Lta/m;->b:Ljava/util/Set;
+
+    .line 7
+    .line 8
+    if-nez v0, :cond_0
+
+    .line 9
+    .line 10
+    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
+
+    .line 11
+    .line 12
+    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-static {v0}, Ljava/util/Collections;->newSetFromMap(Ljava/util/Map;)Ljava/util/Set;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    iput-object v0, p0, Lta/m;->b:Ljava/util/Set;
+
+    .line 20
+    .line 21
+    invoke-virtual {p0}, Lta/m;->a()V
+
+    .line 22
+    .line 23
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :catchall_0
+    move-exception v0
+
+    .line 26
+    goto :goto_1
+
+    .line 27
+    :cond_0
+    :goto_0
+    monitor-exit p0
+
+    .line 28
+    goto :goto_2
+
+    .line 29
+    :goto_1
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 30
+    throw v0
+
+    .line 31
+    :cond_1
+    :goto_2
+    iget-object v0, p0, Lta/m;->b:Ljava/util/Set;
+
+    .line 32
+    .line 33
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    return-object v0
 .end method

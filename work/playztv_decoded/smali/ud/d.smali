@@ -1,32 +1,134 @@
 .class public final Lud/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lud/g;
+.implements Landroid/os/Parcelable$Creator;
 
 
-# static fields
-.field public static final synthetic u:Lud/d;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+# virtual methods
+.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    .locals 11
 
     .line 1
-    new-instance v0, Lud/d;
+    const-string v0, "source"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lud/d;->u:Lud/d;
+    new-instance v1, Lud/e;
 
     .line 7
     .line 8
-    return-void
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v2
+
+    .line 12
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v3
+
+    .line 16
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v4
+
+    .line 20
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-wide v5
+
+    .line 24
+    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-wide v7
+
+    .line 28
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    const-string v9, ""
+
+    .line 33
+    .line 34
+    if-nez v0, :cond_0
+
+    .line 35
+    .line 36
+    move-object v0, v9
+
+    .line 37
+    :cond_0
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p1
+
+    .line 41
+    if-nez p1, :cond_1
+
+    .line 42
+    .line 43
+    move-object v10, v9
+
+    .line 44
+    :goto_0
+    move-object v9, v0
+
+    .line 45
+    goto :goto_1
+
+    .line 46
+    :cond_1
+    move-object v10, p1
+
+    .line 47
+    goto :goto_0
+
+    .line 48
+    :goto_1
+    invoke-direct/range {v1 .. v10}, Lud/e;-><init>(IIIJJLjava/lang/String;Ljava/lang/String;)V
+
+    .line 49
+    .line 50
+    .line 51
+    return-object v1
+.end method
+
+.method public final newArray(I)[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    new-array p1, p1, [Lud/e;
+
+    .line 2
+    .line 3
+    return-object p1
 .end method

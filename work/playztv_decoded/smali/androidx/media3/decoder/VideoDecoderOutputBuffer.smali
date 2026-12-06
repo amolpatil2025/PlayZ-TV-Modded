@@ -1,6 +1,6 @@
 .class public Landroidx/media3/decoder/VideoDecoderOutputBuffer;
-.super Ly1/h;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lb2/j;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -20,16 +20,16 @@
 
 .field public decoderPrivate:J
 
-.field public format:Lp1/q;
+.field public format:Ls1/t;
 
 .field public height:I
 
 .field public mode:I
 
-.field private final owner:Ly1/g;
+.field private final owner:Lb2/i;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ly1/g;"
+            "Lb2/i;"
         }
     .end annotation
 .end field
@@ -48,12 +48,12 @@
 
 
 # direct methods
-.method public constructor <init>(Ly1/g;)V
+.method public constructor <init>(Lb2/i;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ly1/g;",
+            "Lb2/i;",
             ")V"
         }
     .end annotation
@@ -64,7 +64,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/media3/decoder/VideoDecoderOutputBuffer;->owner:Ly1/g;
+    iput-object p1, p0, Landroidx/media3/decoder/VideoDecoderOutputBuffer;->owner:Lb2/i;
 
     .line 5
     .line 6
@@ -119,7 +119,7 @@
     .locals 0
 
     .line 1
-    iput-wide p1, p0, Ly1/h;->timeUs:J
+    iput-wide p1, p0, Lb2/j;->timeUs:J
 
     .line 2
     .line 3
@@ -147,7 +147,7 @@
 
     .line 14
     .line 15
-    invoke-virtual {p0, p1}, Ly1/a;->addFlag(I)V
+    invoke-virtual {p0, p1}, Lb2/a;->addFlag(I)V
 
     .line 16
     .line 17
@@ -770,11 +770,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/VideoDecoderOutputBuffer;->owner:Ly1/g;
+    iget-object v0, p0, Landroidx/media3/decoder/VideoDecoderOutputBuffer;->owner:Lb2/i;
 
     .line 2
     .line 3
-    invoke-interface {v0, p0}, Ly1/g;->a(Ly1/h;)V
+    invoke-interface {v0, p0}, Lb2/i;->b(Lb2/j;)V
 
     .line 4
     .line 5

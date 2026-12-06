@@ -1,85 +1,73 @@
 .class public final Lkc/a;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lge/c;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Landroid/widget/LinearLayout;
+.field public final synthetic A:Lkc/d;
 
-.field public final b:Landroid/widget/ImageButton;
+.field public B:I
 
-.field public final c:Landroid/view/View;
+.field public x:Ljava/lang/Object;
 
-.field public final d:Landroid/widget/ImageButton;
+.field public y:Lff/a;
 
-.field public final e:Landroid/widget/TextView;
-
-.field public final f:Landroid/widget/ImageButton;
-
-.field public final g:Landroid/widget/ProgressBar;
-
-.field public final h:Landroid/widget/ImageButton;
-
-.field public final i:Landroid/widget/TextView;
-
-.field public final j:Landroid/webkit/WebView;
-
-.field public final k:Landroid/view/View;
+.field public synthetic z:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/LinearLayout;Landroid/widget/ImageButton;Landroid/view/View;Landroid/widget/ImageButton;Landroid/widget/TextView;Landroid/widget/ImageButton;Landroid/widget/ProgressBar;Landroid/widget/ImageButton;Landroid/widget/TextView;Landroid/webkit/WebView;Landroid/view/View;)V
+.method public constructor <init>(Lkc/d;Lge/c;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lkc/a;->A:Lkc/d;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lkc/a;->a:Landroid/widget/LinearLayout;
+    invoke-direct {p0, p2}, Lge/c;-><init>(Lee/c;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lkc/a;->b:Landroid/widget/ImageButton;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final o(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Lkc/a;->z:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Lkc/a;->B:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    iput-object p3, p0, Lkc/a;->c:Landroid/view/View;
+    iput p1, p0, Lkc/a;->B:I
 
     .line 9
     .line 10
-    iput-object p4, p0, Lkc/a;->d:Landroid/widget/ImageButton;
+    iget-object p1, p0, Lkc/a;->A:Lkc/d;
 
     .line 11
     .line 12
-    iput-object p5, p0, Lkc/a;->e:Landroid/widget/TextView;
+    invoke-virtual {p1, p0}, Lkc/d;->d(Lee/c;)Ljava/lang/Object;
 
     .line 13
     .line 14
-    iput-object p6, p0, Lkc/a;->f:Landroid/widget/ImageButton;
-
     .line 15
+    move-result-object p1
+
     .line 16
-    iput-object p7, p0, Lkc/a;->g:Landroid/widget/ProgressBar;
-
-    .line 17
-    .line 18
-    iput-object p8, p0, Lkc/a;->h:Landroid/widget/ImageButton;
-
-    .line 19
-    .line 20
-    iput-object p9, p0, Lkc/a;->i:Landroid/widget/TextView;
-
-    .line 21
-    .line 22
-    iput-object p10, p0, Lkc/a;->j:Landroid/webkit/WebView;
-
-    .line 23
-    .line 24
-    iput-object p11, p0, Lkc/a;->k:Landroid/view/View;
-
-    .line 25
-    .line 26
-    return-void
+    return-object p1
 .end method

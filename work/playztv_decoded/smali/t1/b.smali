@@ -1,17 +1,17 @@
-.class public final Lt1/b;
+.class public final synthetic Lt1/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lp1/k0;
+.implements Landroid/media/AudioManager$OnAudioFocusChangeListener;
 
 
 # instance fields
-.field public final a:I
+.field public final synthetic a:Lt1/c;
 
 
 # direct methods
-.method public constructor <init>(I)V
+.method public synthetic constructor <init>(Lt1/c;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lt1/b;->a:I
+    iput-object p1, p0, Lt1/b;->a:Lt1/c;
 
     .line 5
     .line 6
@@ -29,130 +29,152 @@
 
 
 # virtual methods
-.method public final synthetic a(Lp1/i0;)V
-    .locals 0
+.method public final onAudioFocusChange(I)V
+    .locals 4
 
     .line 1
-    return-void
-.end method
-
-.method public final synthetic b()Lp1/q;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
+    iget-object v0, p0, Lt1/b;->a:Lt1/c;
 
     .line 2
-    return-object v0
-.end method
-
-.method public final synthetic c()[B
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    return-object v0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 4
-    return v0
-
     .line 5
-    :cond_0
-    instance-of v1, p1, Lt1/b;
-
     .line 6
+    const/4 v1, -0x3
+
     .line 7
-    const/4 v2, 0x0
+    const/4 v2, -0x2
 
     .line 8
-    if-nez v1, :cond_1
+    const/4 v3, 0x1
 
     .line 9
-    .line 10
-    return v2
+    if-eq p1, v1, :cond_2
 
+    .line 10
     .line 11
-    :cond_1
-    check-cast p1, Lt1/b;
+    if-eq p1, v2, :cond_2
 
     .line 12
     .line 13
-    iget v1, p0, Lt1/b;->a:I
+    const/4 v1, -0x1
 
     .line 14
+    if-eq p1, v1, :cond_1
+
     .line 15
-    iget p1, p1, Lt1/b;->a:I
-
     .line 16
-    .line 17
-    if-ne v1, p1, :cond_2
+    if-eq p1, v3, :cond_0
 
+    .line 17
     .line 18
+    const-string v0, "AudioFocusManager"
+
     .line 19
-    return v0
-
     .line 20
+    const-string v1, "Unknown focus change type: "
+
+    .line 21
+    .line 22
+    invoke-static {p1, v1, v0}, Li7/c;->n(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    return-void
+
+    .line 26
+    :cond_0
+    const/4 p1, 0x2
+
+    .line 27
+    invoke-virtual {v0, p1}, Lt1/c;->c(I)V
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-virtual {v0, v3}, Lt1/c;->b(I)V
+
+    .line 31
+    .line 32
+    .line 33
+    return-void
+
+    .line 34
+    :cond_1
+    invoke-virtual {v0, v1}, Lt1/c;->b(I)V
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v0}, Lt1/c;->a()V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {v0, v3}, Lt1/c;->c(I)V
+
+    .line 41
+    .line 42
+    .line 43
+    return-void
+
+    .line 44
     :cond_2
-    return v2
-.end method
+    if-eq p1, v2, :cond_4
 
-.method public final hashCode()I
-    .locals 1
+    .line 45
+    .line 46
+    iget-object p1, v0, Lt1/c;->d:Ls1/d;
 
-    .line 1
-    iget v0, p0, Lt1/b;->a:I
+    .line 47
+    .line 48
+    if-eqz p1, :cond_3
 
-    .line 2
-    .line 3
-    return v0
-.end method
+    .line 49
+    .line 50
+    iget p1, p1, Ls1/d;->a:I
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    .line 51
+    .line 52
+    if-ne p1, v3, :cond_3
 
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    .line 53
+    .line 54
+    goto :goto_0
 
-    .line 2
-    .line 3
-    const-string v1, "Mp4AlternateGroup: "
+    .line 55
+    :cond_3
+    const/4 p1, 0x4
 
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    .line 56
+    invoke-virtual {v0, p1}, Lt1/c;->c(I)V
 
-    .line 6
-    .line 7
-    .line 8
-    iget v1, p0, Lt1/b;->a:I
+    .line 57
+    .line 58
+    .line 59
+    return-void
 
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    .line 60
+    :cond_4
+    :goto_0
+    const/4 p1, 0x0
 
-    .line 11
-    .line 12
-    .line 13
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 61
+    invoke-virtual {v0, p1}, Lt1/c;->b(I)V
 
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v0
+    .line 62
+    .line 63
+    .line 64
+    const/4 p1, 0x3
 
-    .line 17
-    return-object v0
+    .line 65
+    invoke-virtual {v0, p1}, Lt1/c;->c(I)V
+
+    .line 66
+    .line 67
+    .line 68
+    return-void
 .end method

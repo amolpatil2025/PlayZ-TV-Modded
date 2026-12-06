@@ -1,6 +1,6 @@
 .class public Landroidx/media/AudioAttributesImplApi21Parcelizer;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
@@ -16,7 +16,7 @@
     return-void
 .end method
 
-.method public static read(Li5/b;)Landroidx/media/AudioAttributesImplApi21;
+.method public static read(Ll5/b;)Landroidx/media/AudioAttributesImplApi21;
     .locals 3
 
     .line 1
@@ -36,7 +36,7 @@
     const/4 v2, 0x1
 
     .line 9
-    invoke-virtual {p0, v1, v2}, Li5/b;->g(Landroid/os/Parcelable;I)Landroid/os/Parcelable;
+    invoke-virtual {p0, v1, v2}, Ll5/b;->g(Landroid/os/Parcelable;I)Landroid/os/Parcelable;
 
     .line 10
     .line 11
@@ -59,7 +59,7 @@
     const/4 v2, 0x2
 
     .line 20
-    invoke-virtual {p0, v1, v2}, Li5/b;->f(II)I
+    invoke-virtual {p0, v1, v2}, Ll5/b;->f(II)I
 
     .line 21
     .line 22
@@ -74,7 +74,7 @@
     return-object v0
 .end method
 
-.method public static write(Landroidx/media/AudioAttributesImplApi21;Li5/b;)V
+.method public static write(Landroidx/media/AudioAttributesImplApi21;Ll5/b;)V
     .locals 2
 
     .line 1
@@ -90,7 +90,7 @@
     const/4 v1, 0x1
 
     .line 7
-    invoke-virtual {p1, v0, v1}, Li5/b;->k(Landroid/os/Parcelable;I)V
+    invoke-virtual {p1, v0, v1}, Ll5/b;->k(Landroid/os/Parcelable;I)V
 
     .line 8
     .line 9
@@ -102,7 +102,7 @@
     const/4 v0, 0x2
 
     .line 13
-    invoke-virtual {p1, p0, v0}, Li5/b;->j(II)V
+    invoke-virtual {p1, p0, v0}, Ll5/b;->j(II)V
 
     .line 14
     .line 15

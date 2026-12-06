@@ -1,265 +1,873 @@
-.class public abstract Lmf/b;
+.class public final Lmf/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final a:[C
+# instance fields
+.field public a:I
+
+.field public b:Z
+
+.field public c:Z
+
+.field public d:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Lp8/o0;IZZ)V
+    .locals 0
 
     .line 1
-    const/16 v0, 0x10
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    new-array v0, v0, [C
-
     .line 4
-    .line 5
-    fill-array-data v0, :array_0
+    iput-object p1, p0, Lmf/b;->d:Ljava/lang/Object;
 
+    .line 5
     .line 6
+    iput p2, p0, Lmf/b;->a:I
+
     .line 7
     .line 8
-    sput-object v0, Lmf/b;->a:[C
+    iput-boolean p3, p0, Lmf/b;->b:Z
 
     .line 9
     .line 10
-    return-void
+    iput-boolean p4, p0, Lmf/b;->c:Z
 
     .line 11
-    :array_0
-    .array-data 2
-        0x30s
-        0x31s
-        0x32s
-        0x33s
-        0x34s
-        0x35s
-        0x36s
-        0x37s
-        0x38s
-        0x39s
-        0x61s
-        0x62s
-        0x63s
-        0x64s
-        0x65s
-        0x66s
-    .end array-data
+    .line 12
+    return-void
 .end method
 
-.method public static final a(C)I
-    .locals 3
+
+# virtual methods
+.method public a(Ljavax/net/ssl/SSLSocket;)Lhf/j;
+    .locals 14
 
     .line 1
-    const/16 v0, 0x30
+    iget v0, p0, Lmf/b;->a:I
 
     .line 2
     .line 3
-    if-gt v0, p0, :cond_0
+    iget-object v1, p0, Lmf/b;->d:Ljava/lang/Object;
 
     .line 4
     .line 5
-    const/16 v1, 0x3a
+    check-cast v1, Ljava/util/List;
 
     .line 6
     .line 7
-    if-ge p0, v1, :cond_0
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
     .line 8
     .line 9
-    sub-int/2addr p0, v0
-
     .line 10
-    return p0
+    move-result v2
 
     .line 11
-    :cond_0
-    const/16 v0, 0x61
+    :goto_0
+    const/4 v3, 0x1
 
     .line 12
+    if-ge v0, v2, :cond_1
+
     .line 13
-    if-gt v0, p0, :cond_1
-
     .line 14
-    .line 15
-    const/16 v0, 0x67
+    invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
+    .line 15
     .line 16
     .line 17
-    if-ge p0, v0, :cond_1
+    move-result-object v4
 
     .line 18
+    check-cast v4, Lhf/j;
+
     .line 19
-    add-int/lit8 p0, p0, -0x57
-
     .line 20
+    invoke-virtual {v4, p1}, Lhf/j;->b(Ljavax/net/ssl/SSLSocket;)Z
+
     .line 21
-    return p0
-
     .line 22
-    :cond_1
-    const/16 v0, 0x41
-
     .line 23
+    move-result v5
+
     .line 24
-    if-gt v0, p0, :cond_2
+    if-eqz v5, :cond_0
 
     .line 25
     .line 26
-    const/16 v0, 0x47
+    add-int/2addr v0, v3
 
     .line 27
-    .line 28
-    if-ge p0, v0, :cond_2
+    iput v0, p0, Lmf/b;->a:I
 
+    .line 28
     .line 29
+    goto :goto_1
+
     .line 30
-    add-int/lit8 p0, p0, -0x37
+    :cond_0
+    add-int/lit8 v0, v0, 0x1
 
     .line 31
     .line 32
-    return p0
+    goto :goto_0
 
     .line 33
-    :cond_2
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    :cond_1
+    const/4 v4, 0x0
 
     .line 34
+    :goto_1
+    if-eqz v4, :cond_b
+
     .line 35
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 36
+    iget v0, p0, Lmf/b;->a:I
+
     .line 37
-    const-string v2, "Unexpected hex digit: "
-
     .line 38
-    .line 39
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
+    .line 39
     .line 40
     .line 41
+    move-result v2
+
     .line 42
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    :goto_2
+    const/4 v5, 0x0
 
     .line 43
+    if-ge v0, v2, :cond_3
+
     .line 44
     .line 45
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 46
     .line 47
     .line 48
-    move-result-object p0
+    move-result-object v6
 
     .line 49
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    check-cast v6, Lhf/j;
 
     .line 50
     .line 51
+    invoke-virtual {v6, p1}, Lhf/j;->b(Ljavax/net/ssl/SSLSocket;)Z
+
     .line 52
+    .line 53
+    .line 54
+    move-result v6
+
+    .line 55
+    if-eqz v6, :cond_2
+
+    .line 56
+    .line 57
+    move v0, v3
+
+    .line 58
+    goto :goto_3
+
+    .line 59
+    :cond_2
+    add-int/lit8 v0, v0, 0x1
+
+    .line 60
+    .line 61
+    goto :goto_2
+
+    .line 62
+    :cond_3
+    move v0, v5
+
+    .line 63
+    :goto_3
+    iput-boolean v0, p0, Lmf/b;->b:Z
+
+    .line 64
+    .line 65
+    iget-boolean v0, p0, Lmf/b;->c:Z
+
+    .line 66
+    .line 67
+    iget-object v1, v4, Lhf/j;->d:[Ljava/lang/String;
+
+    .line 68
+    .line 69
+    iget-object v2, v4, Lhf/j;->c:[Ljava/lang/String;
+
+    .line 70
+    .line 71
+    if-eqz v2, :cond_4
+
+    .line 72
+    .line 73
+    invoke-virtual {p1}, Ljavax/net/ssl/SSLSocket;->getEnabledCipherSuites()[Ljava/lang/String;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v6
+
+    .line 77
+    const-string v7, "sslSocket.enabledCipherSuites"
+
+    .line 78
+    .line 79
+    invoke-static {v6, v7}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 80
+    .line 81
+    .line 82
+    sget-object v7, Lhf/h;->c:Lhf/g;
+
+    .line 83
+    .line 84
+    invoke-static {v6, v2, v7}, Ljf/b;->n([Ljava/lang/String;[Ljava/lang/String;Ljava/util/Comparator;)[Ljava/lang/String;
+
+    .line 85
+    .line 86
+    .line 87
+    move-result-object v6
+
+    .line 88
+    goto :goto_4
+
+    .line 89
+    :cond_4
+    invoke-virtual {p1}, Ljavax/net/ssl/SSLSocket;->getEnabledCipherSuites()[Ljava/lang/String;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v6
+
+    .line 93
+    :goto_4
+    if-eqz v1, :cond_5
+
+    .line 94
+    .line 95
+    invoke-virtual {p1}, Ljavax/net/ssl/SSLSocket;->getEnabledProtocols()[Ljava/lang/String;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object v7
+
+    .line 99
+    const-string v8, "sslSocket.enabledProtocols"
+
+    .line 100
+    .line 101
+    invoke-static {v7, v8}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 102
+    .line 103
+    .line 104
+    sget-object v8, Lde/a;->v:Lde/a;
+
+    .line 105
+    .line 106
+    invoke-static {v7, v1, v8}, Ljf/b;->n([Ljava/lang/String;[Ljava/lang/String;Ljava/util/Comparator;)[Ljava/lang/String;
+
+    .line 107
+    .line 108
+    .line 109
+    move-result-object v7
+
+    .line 110
+    goto :goto_5
+
+    .line 111
+    :cond_5
+    invoke-virtual {p1}, Ljavax/net/ssl/SSLSocket;->getEnabledProtocols()[Ljava/lang/String;
+
+    .line 112
+    .line 113
+    .line 114
+    move-result-object v7
+
+    .line 115
+    :goto_5
+    invoke-virtual {p1}, Ljavax/net/ssl/SSLSocket;->getSupportedCipherSuites()[Ljava/lang/String;
+
+    .line 116
+    .line 117
+    .line 118
+    move-result-object v8
+
+    .line 119
+    const-string v9, "supportedCipherSuites"
+
+    .line 120
+    .line 121
+    invoke-static {v8, v9}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 122
+    .line 123
+    .line 124
+    sget-object v9, Lhf/h;->c:Lhf/g;
+
+    .line 125
+    .line 126
+    sget-object v10, Ljf/b;->a:[B
+
+    .line 127
+    .line 128
+    array-length v10, v8
+
+    .line 129
+    :goto_6
+    const/4 v11, -0x1
+
+    .line 130
+    if-ge v5, v10, :cond_7
+
+    .line 131
+    .line 132
+    aget-object v12, v8, v5
+
+    .line 133
+    .line 134
+    const-string v13, "TLS_FALLBACK_SCSV"
+
+    .line 135
+    .line 136
+    invoke-virtual {v9, v12, v13}, Lhf/g;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
+
+    .line 137
+    .line 138
+    .line 139
+    move-result v12
+
+    .line 140
+    if-nez v12, :cond_6
+
+    .line 141
+    .line 142
+    goto :goto_7
+
+    .line 143
+    :cond_6
+    add-int/lit8 v5, v5, 0x1
+
+    .line 144
+    .line 145
+    goto :goto_6
+
+    .line 146
+    :cond_7
+    move v5, v11
+
+    .line 147
+    :goto_7
+    const-string v9, "cipherSuitesIntersection"
+
+    .line 148
+    .line 149
+    if-eqz v0, :cond_8
+
+    .line 150
+    .line 151
+    if-eq v5, v11, :cond_8
+
+    .line 152
+    .line 153
+    invoke-static {v6, v9}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 154
+    .line 155
+    .line 156
+    aget-object v0, v8, v5
+
+    .line 157
+    .line 158
+    const-string v5, "supportedCipherSuites[indexOfFallbackScsv]"
+
+    .line 159
+    .line 160
+    invoke-static {v0, v5}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 161
+    .line 162
+    .line 163
+    array-length v5, v6
+
+    .line 164
+    add-int/2addr v5, v3
+
+    .line 165
+    invoke-static {v6, v5}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 166
+    .line 167
+    .line 168
+    move-result-object v5
+
+    .line 169
+    const-string v6, "copyOf(this, newSize)"
+
+    .line 170
+    .line 171
+    invoke-static {v5, v6}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 172
+    .line 173
+    .line 174
+    move-object v6, v5
+
+    .line 175
+    check-cast v6, [Ljava/lang/String;
+
+    .line 176
+    .line 177
+    array-length v5, v6
+
+    .line 178
+    sub-int/2addr v5, v3
+
+    .line 179
+    aput-object v0, v6, v5
+
+    .line 180
+    .line 181
+    :cond_8
+    new-instance v0, Lhf/i;
+
+    .line 182
+    .line 183
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 184
+    .line 185
+    .line 186
+    iget-boolean v3, v4, Lhf/j;->a:Z
+
+    .line 187
+    .line 188
+    iput-boolean v3, v0, Lhf/i;->u:Z
+
+    .line 189
+    .line 190
+    iput-object v2, v0, Lhf/i;->w:Ljava/lang/Object;
+
+    .line 191
+    .line 192
+    iput-object v1, v0, Lhf/i;->x:Ljava/lang/Object;
+
+    .line 193
+    .line 194
+    iget-boolean v1, v4, Lhf/j;->b:Z
+
+    .line 195
+    .line 196
+    iput-boolean v1, v0, Lhf/i;->v:Z
+
+    .line 197
+    .line 198
+    invoke-static {v6, v9}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 199
+    .line 200
+    .line 201
+    array-length v1, v6
+
+    .line 202
+    invoke-static {v6, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 203
+    .line 204
+    .line 205
+    move-result-object v1
+
+    .line 206
+    check-cast v1, [Ljava/lang/String;
+
+    .line 207
+    .line 208
+    invoke-virtual {v0, v1}, Lhf/i;->d([Ljava/lang/String;)V
+
+    .line 209
+    .line 210
+    .line 211
+    const-string v1, "tlsVersionsIntersection"
+
+    .line 212
+    .line 213
+    invoke-static {v7, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 214
+    .line 215
+    .line 216
+    array-length v1, v7
+
+    .line 217
+    invoke-static {v7, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 218
+    .line 219
+    .line 220
+    move-result-object v1
+
+    .line 221
+    check-cast v1, [Ljava/lang/String;
+
+    .line 222
+    .line 223
+    invoke-virtual {v0, v1}, Lhf/i;->f([Ljava/lang/String;)V
+
+    .line 224
+    .line 225
+    .line 226
+    invoke-virtual {v0}, Lhf/i;->a()Lhf/j;
+
+    .line 227
+    .line 228
+    .line 229
+    move-result-object v0
+
+    .line 230
+    invoke-virtual {v0}, Lhf/j;->c()Ljava/util/List;
+
+    .line 231
+    .line 232
+    .line 233
+    move-result-object v1
+
+    .line 234
+    if-eqz v1, :cond_9
+
+    .line 235
+    .line 236
+    iget-object v1, v0, Lhf/j;->d:[Ljava/lang/String;
+
+    .line 237
+    .line 238
+    invoke-virtual {p1, v1}, Ljavax/net/ssl/SSLSocket;->setEnabledProtocols([Ljava/lang/String;)V
+
+    .line 239
+    .line 240
+    .line 241
+    :cond_9
+    invoke-virtual {v0}, Lhf/j;->a()Ljava/util/List;
+
+    .line 242
+    .line 243
+    .line 244
+    move-result-object v1
+
+    .line 245
+    if-eqz v1, :cond_a
+
+    .line 246
+    .line 247
+    iget-object v0, v0, Lhf/j;->c:[Ljava/lang/String;
+
+    .line 248
+    .line 249
+    invoke-virtual {p1, v0}, Ljavax/net/ssl/SSLSocket;->setEnabledCipherSuites([Ljava/lang/String;)V
+
+    .line 250
+    .line 251
+    .line 252
+    :cond_a
+    return-object v4
+
+    .line 253
+    :cond_b
+    new-instance v0, Ljava/net/UnknownServiceException;
+
+    .line 254
+    .line 255
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 256
+    .line 257
+    const-string v3, "Unable to find acceptable protocols. isFallback="
+
+    .line 258
+    .line 259
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 260
+    .line 261
+    .line 262
+    iget-boolean v3, p0, Lmf/b;->c:Z
+
+    .line 263
+    .line 264
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 265
+    .line 266
+    .line 267
+    const-string v3, ", modes="
+
+    .line 268
+    .line 269
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 270
+    .line 271
+    .line 272
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 273
+    .line 274
+    .line 275
+    const-string v1, ", supported protocols="
+
+    .line 276
+    .line 277
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 278
+    .line 279
+    .line 280
+    invoke-virtual {p1}, Ljavax/net/ssl/SSLSocket;->getEnabledProtocols()[Ljava/lang/String;
+
+    .line 281
+    .line 282
+    .line 283
+    move-result-object p1
+
+    .line 284
+    invoke-static {p1}, Loe/g;->b(Ljava/lang/Object;)V
+
+    .line 285
+    .line 286
+    .line 287
+    invoke-static {p1}, Ljava/util/Arrays;->toString([Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 288
+    .line 289
+    .line 290
+    move-result-object p1
+
+    .line 291
+    const-string v1, "toString(this)"
+
+    .line 292
+    .line 293
+    invoke-static {p1, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 294
+    .line 295
+    .line 296
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 297
+    .line 298
+    .line 299
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 300
+    .line 301
+    .line 302
+    move-result-object p1
+
+    .line 303
+    invoke-direct {v0, p1}, Ljava/net/UnknownServiceException;-><init>(Ljava/lang/String;)V
+
+    .line 304
+    .line 305
+    .line 306
     throw v0
 .end method
 
-.method public static final b(Llf/t;I)I
-    .locals 4
+.method public b(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 9
 
     .line 1
-    iget-object v0, p0, Llf/t;->z:[I
+    iget-object v0, p0, Lmf/b;->d:Ljava/lang/Object;
 
     .line 2
     .line 3
-    add-int/lit8 p1, p1, 0x1
+    move-object v1, v0
 
     .line 4
+    check-cast v1, Lp8/o0;
+
     .line 5
-    iget-object p0, p0, Llf/t;->y:[[B
-
     .line 6
-    .line 7
-    array-length p0, p0
+    iget v2, p0, Lmf/b;->a:I
 
+    .line 7
     .line 8
-    const-string v1, "<this>"
+    iget-boolean v3, p0, Lmf/b;->b:Z
 
     .line 9
     .line 10
-    invoke-static {v0, v1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-boolean v4, p0, Lmf/b;->c:Z
 
     .line 11
     .line 12
+    const/4 v8, 0x0
+
     .line 13
-    add-int/lit8 p0, p0, -0x1
+    move-object v6, p1
 
     .line 14
+    move-object v7, p2
+
     .line 15
-    const/4 v1, 0x0
+    move-object v5, p3
 
     .line 16
-    :goto_0
-    if-gt v1, p0, :cond_1
+    invoke-virtual/range {v1 .. v8}, Lp8/o0;->A1(IZZLjava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 17
     .line 18
-    add-int v2, v1, p0
-
     .line 19
-    .line 20
-    ushr-int/lit8 v2, v2, 0x1
+    return-void
+.end method
 
-    .line 21
-    .line 22
-    aget v3, v0, v2
+.method public c(Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 9
 
-    .line 23
-    .line 24
-    if-ge v3, p1, :cond_0
+    .line 1
+    iget-object v0, p0, Lmf/b;->d:Ljava/lang/Object;
 
-    .line 25
-    .line 26
-    add-int/lit8 v1, v2, 0x1
+    .line 2
+    .line 3
+    move-object v1, v0
 
-    .line 27
-    .line 28
-    goto :goto_0
+    .line 4
+    check-cast v1, Lp8/o0;
 
-    .line 29
-    :cond_0
-    if-le v3, p1, :cond_2
+    .line 5
+    .line 6
+    iget v2, p0, Lmf/b;->a:I
 
-    .line 30
-    .line 31
-    add-int/lit8 p0, v2, -0x1
+    .line 7
+    .line 8
+    iget-boolean v3, p0, Lmf/b;->b:Z
 
-    .line 32
-    .line 33
-    goto :goto_0
+    .line 9
+    .line 10
+    iget-boolean v4, p0, Lmf/b;->c:Z
 
-    .line 34
-    :cond_1
-    neg-int p0, v1
+    .line 11
+    .line 12
+    const/4 v7, 0x0
 
-    .line 35
-    add-int/lit8 v2, p0, -0x1
+    .line 13
+    const/4 v8, 0x0
 
-    .line 36
-    .line 37
-    :cond_2
-    if-ltz v2, :cond_3
+    .line 14
+    move-object v6, p1
 
-    .line 38
-    .line 39
-    return v2
+    .line 15
+    move-object v5, p2
 
-    .line 40
-    :cond_3
-    not-int p0, v2
+    .line 16
+    invoke-virtual/range {v1 .. v8}, Lp8/o0;->A1(IZZLjava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    .line 41
-    return p0
+    .line 17
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public d(Ljava/lang/String;)V
+    .locals 9
+
+    .line 1
+    iget-object v0, p0, Lmf/b;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    move-object v1, v0
+
+    .line 4
+    check-cast v1, Lp8/o0;
+
+    .line 5
+    .line 6
+    iget v2, p0, Lmf/b;->a:I
+
+    .line 7
+    .line 8
+    iget-boolean v3, p0, Lmf/b;->b:Z
+
+    .line 9
+    .line 10
+    iget-boolean v4, p0, Lmf/b;->c:Z
+
+    .line 11
+    .line 12
+    const/4 v7, 0x0
+
+    .line 13
+    const/4 v8, 0x0
+
+    .line 14
+    const/4 v6, 0x0
+
+    .line 15
+    move-object v5, p1
+
+    .line 16
+    invoke-virtual/range {v1 .. v8}, Lp8/o0;->A1(IZZLjava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public e(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 9
+
+    .line 1
+    iget-object v0, p0, Lmf/b;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    move-object v1, v0
+
+    .line 4
+    check-cast v1, Lp8/o0;
+
+    .line 5
+    .line 6
+    iget v2, p0, Lmf/b;->a:I
+
+    .line 7
+    .line 8
+    iget-boolean v3, p0, Lmf/b;->b:Z
+
+    .line 9
+    .line 10
+    iget-boolean v4, p0, Lmf/b;->c:Z
+
+    .line 11
+    .line 12
+    move-object v5, p1
+
+    .line 13
+    move-object v6, p2
+
+    .line 14
+    move-object v7, p3
+
+    .line 15
+    move-object v8, p4
+
+    .line 16
+    invoke-virtual/range {v1 .. v8}, Lp8/o0;->A1(IZZLjava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
 .end method

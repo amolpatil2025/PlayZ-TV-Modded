@@ -1,219 +1,248 @@
-.class public final Lha/b;
+.class public abstract synthetic Lha/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final g:[Ljava/lang/String;
-
-.field public static final h:Ljava/text/SimpleDateFormat;
-
-
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Ljava/lang/String;
-
-.field public final c:Ljava/lang/String;
-
-.field public final d:Ljava/util/Date;
-
-.field public final e:J
-
-.field public final f:J
+.field public static final synthetic a:[I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
-
-    .line 1
-    const-string v0, "triggerTimeoutMillis"
-
-    .line 2
-    .line 3
-    const-string v1, "variantId"
-
-    .line 4
-    .line 5
-    const-string v2, "experimentId"
-
-    .line 6
-    .line 7
-    const-string v3, "experimentStartTime"
-
-    .line 8
-    .line 9
-    const-string v4, "timeToLiveMillis"
-
-    .line 10
-    .line 11
-    filled-new-array {v2, v3, v4, v0, v1}, [Ljava/lang/String;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    sput-object v0, Lha/b;->g:[Ljava/lang/String;
-
-    .line 16
-    .line 17
-    new-instance v0, Ljava/text/SimpleDateFormat;
-
-    .line 18
-    .line 19
-    const-string v1, "yyyy-MM-dd\'T\'HH:mm:ss"
-
-    .line 20
-    .line 21
-    sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    .line 22
-    .line 23
-    invoke-direct {v0, v1, v2}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
-
-    .line 24
-    .line 25
-    .line 26
-    sput-object v0, Lha/b;->h:Ljava/text/SimpleDateFormat;
-
-    .line 27
-    .line 28
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Date;JJ)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lha/b;->a:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lha/b;->b:Ljava/lang/String;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lha/b;->c:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lha/b;->d:Ljava/util/Date;
-
-    .line 11
-    .line 12
-    iput-wide p5, p0, Lha/b;->e:J
-
-    .line 13
-    .line 14
-    iput-wide p7, p0, Lha/b;->f:J
-
-    .line 15
-    .line 16
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()Lka/a;
     .locals 3
 
     .line 1
-    new-instance v0, Lka/a;
+    invoke-static {}, Ljava/math/RoundingMode;->values()[Ljava/math/RoundingMode;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    move-result-object v0
+
     .line 5
+    array-length v0, v0
+
     .line 6
-    const-string v1, "frc"
+    new-array v0, v0, [I
 
     .line 7
     .line 8
-    iput-object v1, v0, Lka/a;->a:Ljava/lang/String;
+    sput-object v0, Lha/b;->a:[I
 
     .line 9
     .line 10
-    iget-object v1, p0, Lha/b;->d:Ljava/util/Date;
+    :try_start_0
+    sget-object v1, Ljava/math/RoundingMode;->UNNECESSARY:Ljava/math/RoundingMode;
 
     .line 11
     .line 12
-    invoke-virtual {v1}, Ljava/util/Date;->getTime()J
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 13
     .line 14
     .line 15
-    move-result-wide v1
+    move-result v1
 
     .line 16
-    iput-wide v1, v0, Lka/a;->m:J
+    const/4 v2, 0x1
 
     .line 17
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 18
-    iget-object v1, p0, Lha/b;->a:Ljava/lang/String;
-
     .line 19
+    :catch_0
+    :try_start_1
+    sget-object v0, Lha/b;->a:[I
+
     .line 20
-    iput-object v1, v0, Lka/a;->b:Ljava/lang/String;
-
     .line 21
+    sget-object v1, Ljava/math/RoundingMode;->FLOOR:Ljava/math/RoundingMode;
+
     .line 22
-    iget-object v1, p0, Lha/b;->b:Ljava/lang/String;
-
     .line 23
-    .line 24
-    iput-object v1, v0, Lka/a;->c:Ljava/lang/Object;
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
+    .line 24
     .line 25
     .line 26
-    iget-object v1, p0, Lha/b;->c:Ljava/lang/String;
+    move-result v1
 
     .line 27
+    const/4 v2, 0x2
+
     .line 28
-    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 29
     .line 30
-    .line 31
-    move-result v2
+    :catch_1
+    :try_start_2
+    sget-object v0, Lha/b;->a:[I
 
+    .line 31
     .line 32
-    if-eqz v2, :cond_0
+    sget-object v1, Ljava/math/RoundingMode;->CEILING:Ljava/math/RoundingMode;
 
     .line 33
     .line 34
-    const/4 v1, 0x0
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 35
-    :cond_0
-    iput-object v1, v0, Lka/a;->d:Ljava/lang/String;
-
     .line 36
     .line 37
-    iget-wide v1, p0, Lha/b;->e:J
+    move-result v1
 
     .line 38
+    const/4 v2, 0x3
+
     .line 39
-    iput-wide v1, v0, Lka/a;->e:J
+    aput v2, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
 
     .line 40
     .line 41
-    iget-wide v1, p0, Lha/b;->f:J
+    :catch_2
+    :try_start_3
+    sget-object v0, Lha/b;->a:[I
 
     .line 42
     .line 43
-    iput-wide v1, v0, Lka/a;->j:J
+    sget-object v1, Ljava/math/RoundingMode;->DOWN:Ljava/math/RoundingMode;
 
     .line 44
     .line 45
-    return-object v0
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
+
+    .line 49
+    const/4 v2, 0x4
+
+    .line 50
+    aput v2, v0, v1
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 51
+    .line 52
+    :catch_3
+    :try_start_4
+    sget-object v0, Lha/b;->a:[I
+
+    .line 53
+    .line 54
+    sget-object v1, Ljava/math/RoundingMode;->UP:Ljava/math/RoundingMode;
+
+    .line 55
+    .line 56
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 57
+    .line 58
+    .line 59
+    move-result v1
+
+    .line 60
+    const/4 v2, 0x5
+
+    .line 61
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    .line 62
+    .line 63
+    :catch_4
+    :try_start_5
+    sget-object v0, Lha/b;->a:[I
+
+    .line 64
+    .line 65
+    sget-object v1, Ljava/math/RoundingMode;->HALF_EVEN:Ljava/math/RoundingMode;
+
+    .line 66
+    .line 67
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v1
+
+    .line 71
+    const/4 v2, 0x6
+
+    .line 72
+    aput v2, v0, v1
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+
+    .line 73
+    .line 74
+    :catch_5
+    :try_start_6
+    sget-object v0, Lha/b;->a:[I
+
+    .line 75
+    .line 76
+    sget-object v1, Ljava/math/RoundingMode;->HALF_UP:Ljava/math/RoundingMode;
+
+    .line 77
+    .line 78
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 79
+    .line 80
+    .line 81
+    move-result v1
+
+    .line 82
+    const/4 v2, 0x7
+
+    .line 83
+    aput v2, v0, v1
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+
+    .line 84
+    .line 85
+    :catch_6
+    :try_start_7
+    sget-object v0, Lha/b;->a:[I
+
+    .line 86
+    .line 87
+    sget-object v1, Ljava/math/RoundingMode;->HALF_DOWN:Ljava/math/RoundingMode;
+
+    .line 88
+    .line 89
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 90
+    .line 91
+    .line 92
+    move-result v1
+
+    .line 93
+    const/16 v2, 0x8
+
+    .line 94
+    .line 95
+    aput v2, v0, v1
+    :try_end_7
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_7 .. :try_end_7} :catch_7
+
+    .line 96
+    .line 97
+    :catch_7
+    return-void
 .end method

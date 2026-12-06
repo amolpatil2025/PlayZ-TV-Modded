@@ -1,712 +1,447 @@
-.class public Ly5/a;
+.class public abstract Ly5/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final a:Ll5/j;
-
-.field public final b:Ljava/lang/Object;
-
-.field public c:Ljava/lang/Object;
-
-.field public final d:Landroid/view/animation/Interpolator;
-
-.field public final e:Landroid/view/animation/Interpolator;
-
-.field public final f:Landroid/view/animation/Interpolator;
-
-.field public final g:F
-
-.field public h:Ljava/lang/Float;
-
-.field public i:F
-
-.field public j:F
-
-.field public k:I
-
-.field public l:I
-
-.field public m:F
-
-.field public n:F
-
-.field public o:Landroid/graphics/PointF;
-
-.field public p:Landroid/graphics/PointF;
+# static fields
+.field public static final a:Lo7/h;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
-    .locals 2
-
-    .line 52
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const v0, -0x358c9d09
-
-    .line 53
-    iput v0, p0, Ly5/a;->i:F
-
-    .line 54
-    iput v0, p0, Ly5/a;->j:F
-
-    const v0, 0x2ec8fb09
-
-    .line 55
-    iput v0, p0, Ly5/a;->k:I
-
-    .line 56
-    iput v0, p0, Ly5/a;->l:I
-
-    const/4 v0, 0x1
-
-    .line 57
-    iput v0, p0, Ly5/a;->m:F
-
-    .line 58
-    iput v0, p0, Ly5/a;->n:F
-
-    const/4 v1, 0x0
-
-    .line 59
-    iput-object v1, p0, Ly5/a;->o:Landroid/graphics/PointF;
-
-    .line 60
-    iput-object v1, p0, Ly5/a;->p:Landroid/graphics/PointF;
-
-    .line 61
-    iput-object v1, p0, Ly5/a;->a:Ll5/j;
-
-    .line 62
-    iput-object p1, p0, Ly5/a;->b:Ljava/lang/Object;
-
-    .line 63
-    iput-object p1, p0, Ly5/a;->c:Ljava/lang/Object;
-
-    .line 64
-    iput-object v1, p0, Ly5/a;->d:Landroid/view/animation/Interpolator;
-
-    .line 65
-    iput-object v1, p0, Ly5/a;->e:Landroid/view/animation/Interpolator;
-
-    .line 66
-    iput-object v1, p0, Ly5/a;->f:Landroid/view/animation/Interpolator;
-
-    .line 67
-    iput v0, p0, Ly5/a;->g:F
-
-    const p1, 0x7f7fffff    # Float.MAX_VALUE
-
-    .line 68
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p1
-
-    iput-object p1, p0, Ly5/a;->h:Ljava/lang/Float;
-
-    return-void
-.end method
-
-.method public constructor <init>(Ll5/j;Ljava/lang/Object;Ljava/lang/Object;Landroid/view/animation/BaseInterpolator;FLjava/lang/Float;)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const v0, -0x358c9d09
-
-    .line 2
-    iput v0, p0, Ly5/a;->i:F
-
-    .line 3
-    iput v0, p0, Ly5/a;->j:F
-
-    const v0, 0x2ec8fb09
-
-    .line 4
-    iput v0, p0, Ly5/a;->k:I
-
-    .line 5
-    iput v0, p0, Ly5/a;->l:I
-
-    const/4 v0, 0x1
-
-    .line 6
-    iput v0, p0, Ly5/a;->m:F
-
-    .line 7
-    iput v0, p0, Ly5/a;->n:F
-
-    const/4 v0, 0x0
-
-    .line 8
-    iput-object v0, p0, Ly5/a;->o:Landroid/graphics/PointF;
-
-    .line 9
-    iput-object v0, p0, Ly5/a;->p:Landroid/graphics/PointF;
-
-    .line 10
-    iput-object p1, p0, Ly5/a;->a:Ll5/j;
-
-    .line 11
-    iput-object p2, p0, Ly5/a;->b:Ljava/lang/Object;
-
-    .line 12
-    iput-object p3, p0, Ly5/a;->c:Ljava/lang/Object;
-
-    .line 13
-    iput-object p4, p0, Ly5/a;->d:Landroid/view/animation/Interpolator;
-
-    .line 14
-    iput-object v0, p0, Ly5/a;->e:Landroid/view/animation/Interpolator;
-
-    .line 15
-    iput-object v0, p0, Ly5/a;->f:Landroid/view/animation/Interpolator;
-
-    .line 16
-    iput p5, p0, Ly5/a;->g:F
-
-    .line 17
-    iput-object p6, p0, Ly5/a;->h:Ljava/lang/Float;
-
-    return-void
-.end method
-
-.method public constructor <init>(Ll5/j;Ljava/lang/Object;Ljava/lang/Object;Landroid/view/animation/BaseInterpolator;Landroid/view/animation/BaseInterpolator;F)V
-    .locals 1
-
-    .line 18
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const v0, -0x358c9d09
-
-    .line 19
-    iput v0, p0, Ly5/a;->i:F
-
-    .line 20
-    iput v0, p0, Ly5/a;->j:F
-
-    const v0, 0x2ec8fb09
-
-    .line 21
-    iput v0, p0, Ly5/a;->k:I
-
-    .line 22
-    iput v0, p0, Ly5/a;->l:I
-
-    const/4 v0, 0x1
-
-    .line 23
-    iput v0, p0, Ly5/a;->m:F
-
-    .line 24
-    iput v0, p0, Ly5/a;->n:F
-
-    const/4 v0, 0x0
-
-    .line 25
-    iput-object v0, p0, Ly5/a;->o:Landroid/graphics/PointF;
-
-    .line 26
-    iput-object v0, p0, Ly5/a;->p:Landroid/graphics/PointF;
-
-    .line 27
-    iput-object p1, p0, Ly5/a;->a:Ll5/j;
-
-    .line 28
-    iput-object p2, p0, Ly5/a;->b:Ljava/lang/Object;
-
-    .line 29
-    iput-object p3, p0, Ly5/a;->c:Ljava/lang/Object;
-
-    .line 30
-    iput-object v0, p0, Ly5/a;->d:Landroid/view/animation/Interpolator;
-
-    .line 31
-    iput-object p4, p0, Ly5/a;->e:Landroid/view/animation/Interpolator;
-
-    .line 32
-    iput-object p5, p0, Ly5/a;->f:Landroid/view/animation/Interpolator;
-
-    .line 33
-    iput p6, p0, Ly5/a;->g:F
-
-    .line 34
-    iput-object v0, p0, Ly5/a;->h:Ljava/lang/Float;
-
-    return-void
-.end method
-
-.method public constructor <init>(Ll5/j;Ljava/lang/Object;Ljava/lang/Object;Landroid/view/animation/Interpolator;Landroid/view/animation/Interpolator;Landroid/view/animation/Interpolator;FLjava/lang/Float;)V
-    .locals 1
-
-    .line 35
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const v0, -0x358c9d09
-
-    .line 36
-    iput v0, p0, Ly5/a;->i:F
-
-    .line 37
-    iput v0, p0, Ly5/a;->j:F
-
-    const v0, 0x2ec8fb09
-
-    .line 38
-    iput v0, p0, Ly5/a;->k:I
-
-    .line 39
-    iput v0, p0, Ly5/a;->l:I
-
-    const/4 v0, 0x1
-
-    .line 40
-    iput v0, p0, Ly5/a;->m:F
-
-    .line 41
-    iput v0, p0, Ly5/a;->n:F
-
-    const/4 v0, 0x0
-
-    .line 42
-    iput-object v0, p0, Ly5/a;->o:Landroid/graphics/PointF;
-
-    .line 43
-    iput-object v0, p0, Ly5/a;->p:Landroid/graphics/PointF;
-
-    .line 44
-    iput-object p1, p0, Ly5/a;->a:Ll5/j;
-
-    .line 45
-    iput-object p2, p0, Ly5/a;->b:Ljava/lang/Object;
-
-    .line 46
-    iput-object p3, p0, Ly5/a;->c:Ljava/lang/Object;
-
-    .line 47
-    iput-object p4, p0, Ly5/a;->d:Landroid/view/animation/Interpolator;
-
-    .line 48
-    iput-object p5, p0, Ly5/a;->e:Landroid/view/animation/Interpolator;
-
-    .line 49
-    iput-object p6, p0, Ly5/a;->f:Landroid/view/animation/Interpolator;
-
-    .line 50
-    iput p7, p0, Ly5/a;->g:F
-
-    .line 51
-    iput-object p8, p0, Ly5/a;->h:Ljava/lang/Float;
-
-    return-void
-.end method
-
-.method public constructor <init>(Ls5/c;Ls5/c;)V
-    .locals 2
-
-    .line 69
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const v0, -0x358c9d09
-
-    .line 70
-    iput v0, p0, Ly5/a;->i:F
-
-    .line 71
-    iput v0, p0, Ly5/a;->j:F
-
-    const v0, 0x2ec8fb09
-
-    .line 72
-    iput v0, p0, Ly5/a;->k:I
-
-    .line 73
-    iput v0, p0, Ly5/a;->l:I
-
-    const/4 v0, 0x1
-
-    .line 74
-    iput v0, p0, Ly5/a;->m:F
-
-    .line 75
-    iput v0, p0, Ly5/a;->n:F
-
-    const/4 v1, 0x0
-
-    .line 76
-    iput-object v1, p0, Ly5/a;->o:Landroid/graphics/PointF;
-
-    .line 77
-    iput-object v1, p0, Ly5/a;->p:Landroid/graphics/PointF;
-
-    .line 78
-    iput-object v1, p0, Ly5/a;->a:Ll5/j;
-
-    .line 79
-    iput-object p1, p0, Ly5/a;->b:Ljava/lang/Object;
-
-    .line 80
-    iput-object p2, p0, Ly5/a;->c:Ljava/lang/Object;
-
-    .line 81
-    iput-object v1, p0, Ly5/a;->d:Landroid/view/animation/Interpolator;
-
-    .line 82
-    iput-object v1, p0, Ly5/a;->e:Landroid/view/animation/Interpolator;
-
-    .line 83
-    iput-object v1, p0, Ly5/a;->f:Landroid/view/animation/Interpolator;
-
-    .line 84
-    iput v0, p0, Ly5/a;->g:F
-
-    const p1, 0x7f7fffff    # Float.MAX_VALUE
-
-    .line 85
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p1
-
-    iput-object p1, p0, Ly5/a;->h:Ljava/lang/Float;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()F
-    .locals 4
-
-    .line 1
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Ly5/a;->a:Ll5/j;
-
-    .line 4
-    .line 5
-    if-nez v1, :cond_0
-
-    .line 6
-    .line 7
-    return v0
-
-    .line 8
-    :cond_0
-    iget v2, p0, Ly5/a;->n:F
-
-    .line 9
-    .line 10
-    const/4 v3, 0x1
-
-    .line 11
-    cmpl-float v2, v2, v3
-
-    .line 12
-    .line 13
-    if-nez v2, :cond_2
-
-    .line 14
-    .line 15
-    iget-object v2, p0, Ly5/a;->h:Ljava/lang/Float;
-
-    .line 16
-    .line 17
-    if-nez v2, :cond_1
-
-    .line 18
-    .line 19
-    iput v0, p0, Ly5/a;->n:F
-
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_1
-    invoke-virtual {p0}, Ly5/a;->b()F
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v0
-
-    .line 26
-    iget-object v2, p0, Ly5/a;->h:Ljava/lang/Float;
-
-    .line 27
-    .line 28
-    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v2
-
-    .line 32
-    iget v3, p0, Ly5/a;->g:F
-
-    .line 33
-    .line 34
-    sub-float/2addr v2, v3
-
-    .line 35
-    iget v3, v1, Ll5/j;->m:F
-
-    .line 36
-    .line 37
-    iget v1, v1, Ll5/j;->l:F
-
-    .line 38
-    .line 39
-    sub-float/2addr v3, v1
-
-    .line 40
-    div-float/2addr v2, v3
-
-    .line 41
-    add-float/2addr v2, v0
-
-    .line 42
-    iput v2, p0, Ly5/a;->n:F
-
-    .line 43
-    .line 44
-    :cond_2
-    :goto_0
-    iget v0, p0, Ly5/a;->n:F
-
-    .line 45
-    .line 46
-    return v0
-.end method
-
-.method public final b()F
+.method static constructor <clinit>()V
     .locals 3
 
     .line 1
-    iget-object v0, p0, Ly5/a;->a:Ll5/j;
+    const-string v0, "x"
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    const-string v1, "y"
 
     .line 4
     .line 5
-    const/4 v0, 0x0
+    const-string v2, "k"
 
     .line 6
-    return v0
-
     .line 7
-    :cond_0
-    iget v1, p0, Ly5/a;->m:F
+    filled-new-array {v2, v0, v1}, [Ljava/lang/String;
 
     .line 8
     .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    invoke-static {v0}, Lo7/h;->s([Ljava/lang/String;)Lo7/h;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    sput-object v0, Ly5/a;->a:Lo7/h;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public static a(Lz5/b;Lo5/i;)Lhf/n;
+    .locals 9
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lz5/b;->g0()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v1
+
+    .line 10
     const/4 v2, 0x1
 
-    .line 10
-    cmpl-float v1, v1, v2
-
     .line 11
+    if-ne v1, v2, :cond_2
+
     .line 12
-    if-nez v1, :cond_1
-
     .line 13
-    .line 14
-    iget v1, v0, Ll5/j;->l:F
+    invoke-virtual {p0}, Lz5/b;->a()V
 
+    .line 14
     .line 15
     .line 16
-    iget v2, p0, Ly5/a;->g:F
+    :goto_0
+    invoke-virtual {p0}, Lz5/b;->A()Z
 
     .line 17
     .line 18
-    sub-float/2addr v2, v1
-
     .line 19
-    iget v0, v0, Ll5/j;->m:F
+    move-result v1
 
     .line 20
-    .line 21
-    sub-float/2addr v0, v1
-
-    .line 22
-    div-float/2addr v2, v0
-
-    .line 23
-    iput v2, p0, Ly5/a;->m:F
-
-    .line 24
-    .line 25
-    :cond_1
-    iget v0, p0, Ly5/a;->m:F
-
-    .line 26
-    .line 27
-    return v0
-.end method
-
-.method public final c()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Ly5/a;->d:Landroid/view/animation/Interpolator;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Ly5/a;->e:Landroid/view/animation/Interpolator;
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Ly5/a;->f:Landroid/view/animation/Interpolator;
-
-    .line 10
-    .line 11
-    if-nez v0, :cond_0
-
-    .line 12
-    .line 13
-    const/4 v0, 0x1
-
-    .line 14
-    return v0
-
-    .line 15
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 16
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Keyframe{startValue="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Ly5/a;->b:Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", endValue="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object v1, p0, Ly5/a;->c:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    if-eqz v1, :cond_1
 
     .line 21
     .line 22
-    .line 23
-    const-string v1, ", startFrame="
+    invoke-virtual {p0}, Lz5/b;->g0()I
 
+    .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result v1
 
     .line 26
+    const/4 v3, 0x3
+
     .line 27
+    if-ne v1, v3, :cond_0
+
     .line 28
-    iget v1, p0, Ly5/a;->g:F
-
     .line 29
+    move v7, v2
+
     .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    goto :goto_1
 
     .line 31
+    :cond_0
+    const/4 v1, 0x0
+
     .line 32
+    move v7, v1
+
     .line 33
-    const-string v1, ", endFrame="
+    :goto_1
+    invoke-static {}, La6/i;->c()F
 
     .line 34
     .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 36
-    .line 37
-    .line 38
-    iget-object v1, p0, Ly5/a;->h:Ljava/lang/Float;
+    move-result v5
 
+    .line 37
+    sget-object v6, Ly5/f;->y:Ly5/f;
+
+    .line 38
     .line 39
+    const/4 v8, 0x0
+
     .line 40
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-object v3, p0
 
     .line 41
-    .line 42
-    .line 43
-    const-string v1, ", interpolator="
+    move-object v4, p1
 
+    .line 42
+    invoke-static/range {v3 .. v8}, Ly5/o;->b(Lz5/a;Lo5/i;FLy5/d0;ZZ)Lb6/a;
+
+    .line 43
     .line 44
     .line 45
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object p0
 
     .line 46
+    new-instance p1, Lr5/l;
+
     .line 47
     .line 48
-    iget-object v1, p0, Ly5/a;->d:Landroid/view/animation/Interpolator;
+    invoke-direct {p1, v4, p0}, Lr5/l;-><init>(Lo5/i;Lb6/a;)V
 
     .line 49
     .line 50
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
     .line 51
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 52
     .line 53
-    const/16 v1, 0x7d
-
     .line 54
+    move-object p0, v3
+
     .line 55
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    move-object p1, v4
 
     .line 56
+    goto :goto_0
+
     .line 57
+    :cond_1
+    move-object v3, p0
+
     .line 58
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Lz5/b;->q()V
 
     .line 59
     .line 60
     .line 61
-    move-result-object v0
+    invoke-static {v0}, Ly5/p;->b(Ljava/util/ArrayList;)V
 
     .line 62
+    .line 63
+    .line 64
+    goto :goto_2
+
+    .line 65
+    :cond_2
+    move-object v3, p0
+
+    .line 66
+    new-instance p0, Lb6/a;
+
+    .line 67
+    .line 68
+    invoke-static {}, La6/i;->c()F
+
+    .line 69
+    .line 70
+    .line 71
+    move-result p1
+
+    .line 72
+    invoke-static {v3, p1}, Ly5/n;->b(Lz5/a;F)Landroid/graphics/PointF;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p1
+
+    .line 76
+    invoke-direct {p0, p1}, Lb6/a;-><init>(Ljava/lang/Object;)V
+
+    .line 77
+    .line 78
+    .line 79
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 80
+    .line 81
+    .line 82
+    :goto_2
+    new-instance p0, Lhf/n;
+
+    .line 83
+    .line 84
+    invoke-direct {p0, v0}, Lhf/n;-><init>(Ljava/util/ArrayList;)V
+
+    .line 85
+    .line 86
+    .line 87
+    return-object p0
+.end method
+
+.method public static b(Lz5/b;Lo5/i;)Lu5/e;
+    .locals 8
+
+    .line 1
+    invoke-virtual {p0}, Lz5/b;->k()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    move-object v2, v0
+
+    .line 7
+    move v3, v1
+
+    .line 8
+    move-object v1, v2
+
+    .line 9
+    :goto_0
+    invoke-virtual {p0}, Lz5/b;->g0()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v4
+
+    .line 13
+    const/4 v5, 0x4
+
+    .line 14
+    if-eq v4, v5, :cond_5
+
+    .line 15
+    .line 16
+    sget-object v4, Ly5/a;->a:Lo7/h;
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, v4}, Lz5/b;->i0(Lo7/h;)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v4
+
+    .line 22
+    if-eqz v4, :cond_4
+
+    .line 23
+    .line 24
+    const/4 v5, 0x6
+
+    .line 25
+    const/4 v6, 0x1
+
+    .line 26
+    if-eq v4, v6, :cond_2
+
+    .line 27
+    .line 28
+    const/4 v7, 0x2
+
+    .line 29
+    if-eq v4, v7, :cond_0
+
+    .line 30
+    .line 31
+    invoke-virtual {p0}, Lz5/b;->j0()V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {p0}, Lz5/b;->k0()V
+
+    .line 35
+    .line 36
+    .line 37
+    goto :goto_0
+
+    .line 38
+    :cond_0
+    invoke-virtual {p0}, Lz5/b;->g0()I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v4
+
+    .line 42
+    if-ne v4, v5, :cond_1
+
+    .line 43
+    .line 44
+    invoke-virtual {p0}, Lz5/b;->k0()V
+
+    .line 45
+    .line 46
+    .line 47
+    :goto_1
+    move v3, v6
+
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_1
+    invoke-static {p0, p1, v6}, Lcom/bumptech/glide/d;->B(Lz5/a;Lo5/i;Z)Lu5/b;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v2
+
+    .line 53
+    goto :goto_0
+
+    .line 54
+    :cond_2
+    invoke-virtual {p0}, Lz5/b;->g0()I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v4
+
+    .line 58
+    if-ne v4, v5, :cond_3
+
+    .line 59
+    .line 60
+    invoke-virtual {p0}, Lz5/b;->k0()V
+
+    .line 61
+    .line 62
+    .line 63
+    goto :goto_1
+
+    .line 64
+    :cond_3
+    invoke-static {p0, p1, v6}, Lcom/bumptech/glide/d;->B(Lz5/a;Lo5/i;Z)Lu5/b;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v1
+
+    .line 68
+    goto :goto_0
+
+    .line 69
+    :cond_4
+    invoke-static {p0, p1}, Ly5/a;->a(Lz5/b;Lo5/i;)Lhf/n;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object v0
+
+    .line 73
+    goto :goto_0
+
+    .line 74
+    :cond_5
+    invoke-virtual {p0}, Lz5/b;->r()V
+
+    .line 75
+    .line 76
+    .line 77
+    if-eqz v3, :cond_6
+
+    .line 78
+    .line 79
+    const-string p0, "Lottie doesn\'t support expressions."
+
+    .line 80
+    .line 81
+    invoke-virtual {p1, p0}, Lo5/i;->a(Ljava/lang/String;)V
+
+    .line 82
+    .line 83
+    .line 84
+    :cond_6
+    if-eqz v0, :cond_7
+
+    .line 85
+    .line 86
     return-object v0
+
+    .line 87
+    :cond_7
+    new-instance p0, Lu5/c;
+
+    .line 88
+    .line 89
+    invoke-direct {p0, v1, v2}, Lu5/c;-><init>(Lu5/b;Lu5/b;)V
+
+    .line 90
+    .line 91
+    .line 92
+    return-object p0
 .end method

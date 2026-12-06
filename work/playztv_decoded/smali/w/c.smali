@@ -1,6 +1,6 @@
 .class public final Lw/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -32,7 +32,7 @@
 
 .field public k:I
 
-.field public final l:Lkc/c;
+.field public final l:Lj4/t0;
 
 .field public m:[Lw/f;
 
@@ -137,124 +137,123 @@
     .line 44
     .line 45
     .line 46
-    new-instance v2, Lkc/c;
+    new-instance v2, Lj4/t0;
 
     .line 47
     .line 48
-    const/16 v3, 0x12
+    const/16 v3, 0x19
 
     .line 49
     .line 50
-    invoke-direct {v2, v3}, Lkc/c;-><init>(I)V
+    const/4 v4, 0x0
 
     .line 51
+    invoke-direct {v2, v3, v4}, Lj4/t0;-><init>(IZ)V
+
     .line 52
     .line 53
+    .line 54
     new-instance v3, Lq0/d;
 
-    .line 54
     .line 55
+    .line 56
     invoke-direct {v3}, Lq0/d;-><init>()V
 
-    .line 56
     .line 57
     .line 58
-    iput-object v3, v2, Lkc/c;->v:Ljava/lang/Object;
-
     .line 59
+    iput-object v3, v2, Lj4/t0;->v:Ljava/lang/Object;
+
     .line 60
+    .line 61
     new-instance v3, Lq0/d;
 
-    .line 61
     .line 62
+    .line 63
     invoke-direct {v3}, Lq0/d;-><init>()V
 
-    .line 63
     .line 64
     .line 65
-    iput-object v3, v2, Lkc/c;->w:Ljava/lang/Object;
-
     .line 66
+    iput-object v3, v2, Lj4/t0;->w:Ljava/lang/Object;
+
     .line 67
+    .line 68
     new-array v1, v1, [Lw/f;
 
-    .line 68
     .line 69
-    iput-object v1, v2, Lkc/c;->x:Ljava/lang/Object;
-
     .line 70
-    .line 71
-    iput-object v2, p0, Lw/c;->l:Lkc/c;
+    iput-object v1, v2, Lj4/t0;->x:Ljava/lang/Object;
 
+    .line 71
     .line 72
+    iput-object v2, p0, Lw/c;->l:Lj4/t0;
+
     .line 73
+    .line 74
     new-instance v1, Lw/d;
 
-    .line 74
     .line 75
-    invoke-direct {v1, v2}, Lw/b;-><init>(Lkc/c;)V
-
     .line 76
+    invoke-direct {v1, v2}, Lw/b;-><init>(Lj4/t0;)V
+
     .line 77
     .line 78
+    .line 79
     const/16 v3, 0x80
 
-    .line 79
     .line 80
+    .line 81
     new-array v4, v3, [Lw/f;
 
-    .line 81
     .line 82
+    .line 83
     iput-object v4, v1, Lw/d;->f:[Lw/f;
 
-    .line 83
     .line 84
+    .line 85
     new-array v3, v3, [Lw/f;
 
-    .line 85
     .line 86
+    .line 87
     iput-object v3, v1, Lw/d;->g:[Lw/f;
 
-    .line 87
     .line 88
+    .line 89
     iput v0, v1, Lw/d;->h:I
 
-    .line 89
     .line 90
-    new-instance v0, Lob/b;
-
     .line 91
+    new-instance v0, Lr2/c;
+
     .line 92
-    const/16 v3, 0x13
-
     .line 93
-    .line 94
-    invoke-direct {v0, v3, v1}, Lob/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1}, Lr2/c;-><init>(Lw/d;)V
 
+    .line 94
     .line 95
     .line 96
-    .line 97
-    iput-object v0, v1, Lw/d;->i:Lob/b;
+    iput-object v0, v1, Lw/d;->i:Lr2/c;
 
+    .line 97
     .line 98
-    .line 99
     iput-object v1, p0, Lw/c;->c:Lw/d;
 
+    .line 99
     .line 100
-    .line 101
     new-instance v0, Lw/b;
 
+    .line 101
     .line 102
-    .line 103
-    invoke-direct {v0, v2}, Lw/b;-><init>(Lkc/c;)V
+    invoke-direct {v0, v2}, Lw/b;-><init>(Lj4/t0;)V
 
+    .line 103
     .line 104
     .line 105
-    .line 106
     iput-object v0, p0, Lw/c;->o:Lw/b;
 
+    .line 106
     .line 107
-    .line 108
     return-void
 .end method
 
@@ -304,11 +303,11 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lw/c;->l:Lkc/c;
+    iget-object v0, p0, Lw/c;->l:Lj4/t0;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lkc/c;->w:Ljava/lang/Object;
+    iget-object v0, v0, Lj4/t0;->w:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1520,11 +1519,11 @@
 
     .line 327
     .line 328
-    iget-object v5, v0, Lw/c;->l:Lkc/c;
+    iget-object v5, v0, Lw/c;->l:Lj4/t0;
 
     .line 329
     .line 330
-    iget-object v8, v5, Lkc/c;->x:Ljava/lang/Object;
+    iget-object v8, v5, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 331
     .line 332
@@ -1699,7 +1698,7 @@
     .line 416
     .line 417
     :cond_1b
-    iget-object v2, v5, Lkc/c;->v:Ljava/lang/Object;
+    iget-object v2, v5, Lj4/t0;->v:Ljava/lang/Object;
 
     .line 418
     .line 419
@@ -1827,11 +1826,11 @@
 
     .line 16
     .line 17
-    iget-object p2, p0, Lw/c;->l:Lkc/c;
+    iget-object p2, p0, Lw/c;->l:Lj4/t0;
 
     .line 18
     .line 19
-    iget-object p2, p2, Lkc/c;->x:Ljava/lang/Object;
+    iget-object p2, p2, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -2504,11 +2503,11 @@
     .line 68
     .line 69
     .line 70
-    iget-object v2, p0, Lw/c;->l:Lkc/c;
+    iget-object v2, p0, Lw/c;->l:Lj4/t0;
 
     .line 71
     .line 72
-    iget-object v2, v2, Lkc/c;->v:Ljava/lang/Object;
+    iget-object v2, v2, Lj4/t0;->v:Ljava/lang/Object;
 
     .line 73
     .line 74
@@ -2760,11 +2759,11 @@
 
     .line 34
     .line 35
-    iget-object p1, p0, Lw/c;->l:Lkc/c;
+    iget-object p1, p0, Lw/c;->l:Lj4/t0;
 
     .line 36
     .line 37
-    iget-object p1, p1, Lkc/c;->x:Ljava/lang/Object;
+    iget-object p1, p1, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 38
     .line 39
@@ -2780,11 +2779,11 @@
 
     .line 44
     .line 45
-    iget-object v2, p1, Lw/d;->i:Lob/b;
+    iget-object v2, p1, Lw/d;->i:Lr2/c;
 
     .line 46
     .line 47
-    iput-object v0, v2, Lob/b;->v:Ljava/lang/Object;
+    iput-object v0, v2, Lr2/c;->v:Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -2889,7 +2888,7 @@
     const/4 v2, -0x1
 
     .line 33
-    iget-object v3, p0, Lw/c;->l:Lkc/c;
+    iget-object v3, p0, Lw/c;->l:Lj4/t0;
 
     .line 34
     .line 35
@@ -2905,7 +2904,7 @@
 
     .line 40
     .line 41
-    iget-object v4, v3, Lkc/c;->x:Ljava/lang/Object;
+    iget-object v4, v3, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 42
     .line 43
@@ -2970,7 +2969,7 @@
 
     .line 69
     .line 70
-    iget-object v1, v3, Lkc/c;->x:Ljava/lang/Object;
+    iget-object v1, v3, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 71
     .line 72
@@ -2997,11 +2996,11 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lw/c;->l:Lkc/c;
+    iget-object v0, p0, Lw/c;->l:Lj4/t0;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lkc/c;->v:Ljava/lang/Object;
+    iget-object v1, v0, Lj4/t0;->v:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -3060,7 +3059,7 @@
 
     .line 29
     .line 30
-    invoke-direct {v5, v0}, Lw/b;-><init>(Lkc/c;)V
+    invoke-direct {v5, v0}, Lw/b;-><init>(Lj4/t0;)V
 
     .line 31
     .line 32
@@ -3165,11 +3164,11 @@
 
     .line 30
     .line 31
-    iget-object v2, p0, Lw/c;->l:Lkc/c;
+    iget-object v2, p0, Lw/c;->l:Lj4/t0;
 
     .line 32
     .line 33
-    iget-object v2, v2, Lkc/c;->x:Ljava/lang/Object;
+    iget-object v2, v2, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 34
     .line 35
@@ -3220,11 +3219,11 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Lw/c;->l:Lkc/c;
+    iget-object v0, p0, Lw/c;->l:Lj4/t0;
 
     .line 18
     .line 19
-    iget-object v1, v0, Lkc/c;->x:Ljava/lang/Object;
+    iget-object v1, v0, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -3248,7 +3247,7 @@
 
     .line 30
     .line 31
-    iput-object v1, v0, Lkc/c;->x:Ljava/lang/Object;
+    iput-object v1, v0, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 32
     .line 33
@@ -3700,11 +3699,11 @@
 
     .line 139
     .line 140
-    iget-object v4, v0, Lw/c;->l:Lkc/c;
+    iget-object v4, v0, Lw/c;->l:Lj4/t0;
 
     .line 141
     .line 142
-    iget-object v4, v4, Lkc/c;->x:Ljava/lang/Object;
+    iget-object v4, v4, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 143
     .line 144
@@ -4231,11 +4230,11 @@
 
     .line 11
     .line 12
-    iget-object v2, p0, Lw/c;->l:Lkc/c;
+    iget-object v2, p0, Lw/c;->l:Lj4/t0;
 
     .line 13
     .line 14
-    iget-object v2, v2, Lkc/c;->v:Ljava/lang/Object;
+    iget-object v2, v2, Lj4/t0;->v:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -4282,11 +4281,11 @@
 
     .line 3
     :goto_0
-    iget-object v2, p0, Lw/c;->l:Lkc/c;
+    iget-object v2, p0, Lw/c;->l:Lj4/t0;
 
     .line 4
     .line 5
-    iget-object v3, v2, Lkc/c;->x:Ljava/lang/Object;
+    iget-object v3, v2, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -4323,7 +4322,7 @@
 
     .line 22
     :cond_1
-    iget-object v1, v2, Lkc/c;->w:Ljava/lang/Object;
+    iget-object v1, v2, Lj4/t0;->w:Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -4407,7 +4406,7 @@
 
     .line 59
     .line 60
-    iget-object v1, v2, Lkc/c;->x:Ljava/lang/Object;
+    iget-object v1, v2, Lj4/t0;->x:Ljava/lang/Object;
 
     .line 61
     .line 62
@@ -4490,7 +4489,7 @@
 
     .line 98
     .line 99
-    invoke-direct {v0, v2}, Lw/b;-><init>(Lkc/c;)V
+    invoke-direct {v0, v2}, Lw/b;-><init>(Lj4/t0;)V
 
     .line 100
     .line 101

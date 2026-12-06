@@ -1,6 +1,6 @@
 .class public Lcom/playz/tv/activities/CustomBrowserActivity;
 .super Lh/i;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -8,13 +8,15 @@
 
 
 # instance fields
-.field public V:Lkc/a;
+.field public U:Lrc/a;
 
-.field public W:Lhc/e;
+.field public V:Lnc/e;
 
-.field public X:I
+.field public W:I
 
-.field public Y:Landroid/content/Intent;
+.field public X:Landroid/content/Intent;
+
+.field public Y:Z
 
 
 # direct methods
@@ -33,7 +35,7 @@
 
 # virtual methods
 .method public final onCreate(Landroid/os/Bundle;)V
-    .locals 18
+    .locals 19
 
     .line 1
     move-object/from16 v0, p0
@@ -53,7 +55,7 @@
     move-result-object v1
 
     .line 10
-    sget v2, Lgc/k;->activity_custom_browser:I
+    sget v2, Lmc/k;->activity_custom_browser:I
 
     .line 11
     .line 12
@@ -71,11 +73,11 @@
     move-result-object v1
 
     .line 18
-    sget v2, Lgc/j;->browser_back:I
+    sget v2, Lmc/j;->browser_back:I
 
     .line 19
     .line 20
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 21
     .line 22
@@ -90,1053 +92,1114 @@
 
     .line 26
     .line 27
-    if-eqz v8, :cond_5
+    if-eqz v8, :cond_b
 
     .line 28
     .line 29
-    sget v2, Lgc/j;->browser_blur_overlay:I
+    sget v2, Lmc/j;->browser_blur_overlay:I
 
     .line 30
     .line 31
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 32
     .line 33
     .line 34
-    move-result-object v9
+    move-result-object v5
 
     .line 35
-    if-eqz v9, :cond_5
+    move-object v9, v5
 
     .line 36
+    check-cast v9, Leightbitlab/com/blurview/BlurView;
+
     .line 37
-    sget v2, Lgc/j;->browser_close:I
-
     .line 38
-    .line 39
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    if-eqz v9, :cond_b
 
+    .line 39
     .line 40
+    sget v2, Lmc/j;->browser_blur_target:I
+
     .line 41
     .line 42
-    move-result-object v5
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 43
+    .line 44
+    .line 45
+    move-result-object v5
+
+    .line 46
     move-object v10, v5
 
-    .line 44
-    check-cast v10, Landroid/widget/ImageButton;
-
-    .line 45
-    .line 46
-    if-eqz v10, :cond_5
-
     .line 47
+    check-cast v10, Leightbitlab/com/blurview/BlurTarget;
+
     .line 48
-    sget v2, Lgc/j;->browser_closing_pill:I
-
     .line 49
-    .line 50
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    if-eqz v10, :cond_b
 
+    .line 50
     .line 51
+    sget v2, Lmc/j;->browser_close:I
+
     .line 52
     .line 53
-    move-result-object v5
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 54
+    .line 55
+    .line 56
+    move-result-object v5
+
+    .line 57
     move-object v11, v5
 
-    .line 55
-    check-cast v11, Landroid/widget/TextView;
-
-    .line 56
-    .line 57
-    if-eqz v11, :cond_5
-
     .line 58
+    check-cast v11, Landroid/widget/ImageButton;
+
     .line 59
-    sget v2, Lgc/j;->browser_open_external:I
-
     .line 60
-    .line 61
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    if-eqz v11, :cond_b
 
+    .line 61
     .line 62
+    sget v2, Lmc/j;->browser_closing_pill:I
+
     .line 63
     .line 64
-    move-result-object v5
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 65
+    .line 66
+    .line 67
+    move-result-object v5
+
+    .line 68
     move-object v12, v5
 
-    .line 66
-    check-cast v12, Landroid/widget/ImageButton;
-
-    .line 67
-    .line 68
-    if-eqz v12, :cond_5
-
     .line 69
+    check-cast v12, Landroid/widget/TextView;
+
     .line 70
-    sget v2, Lgc/j;->browser_progress:I
-
     .line 71
-    .line 72
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    if-eqz v12, :cond_b
 
+    .line 72
     .line 73
+    sget v2, Lmc/j;->browser_open_external:I
+
     .line 74
     .line 75
-    move-result-object v5
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 76
+    .line 77
+    .line 78
+    move-result-object v5
+
+    .line 79
     move-object v13, v5
 
-    .line 77
-    check-cast v13, Landroid/widget/ProgressBar;
-
-    .line 78
-    .line 79
-    if-eqz v13, :cond_5
-
     .line 80
+    check-cast v13, Landroid/widget/ImageButton;
+
     .line 81
-    sget v2, Lgc/j;->browser_reload:I
-
     .line 82
-    .line 83
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    if-eqz v13, :cond_b
 
+    .line 83
     .line 84
+    sget v2, Lmc/j;->browser_progress:I
+
     .line 85
     .line 86
-    move-result-object v5
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 87
+    .line 88
+    .line 89
+    move-result-object v5
+
+    .line 90
     move-object v14, v5
 
-    .line 88
-    check-cast v14, Landroid/widget/ImageButton;
-
-    .line 89
-    .line 90
-    if-eqz v14, :cond_5
-
     .line 91
+    check-cast v14, Landroid/widget/ProgressBar;
+
     .line 92
-    sget v2, Lgc/j;->browser_title:I
-
     .line 93
-    .line 94
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    if-eqz v14, :cond_b
 
+    .line 94
     .line 95
+    sget v2, Lmc/j;->browser_reload:I
+
     .line 96
     .line 97
-    move-result-object v5
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 98
+    .line 99
+    .line 100
+    move-result-object v5
+
+    .line 101
     move-object v15, v5
 
-    .line 99
-    check-cast v15, Landroid/widget/TextView;
-
-    .line 100
-    .line 101
-    if-eqz v15, :cond_5
-
     .line 102
+    check-cast v15, Landroid/widget/ImageButton;
+
     .line 103
-    sget v2, Lgc/j;->browser_toolbar:I
-
     .line 104
-    .line 105
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    if-eqz v15, :cond_b
 
+    .line 105
     .line 106
+    sget v2, Lmc/j;->browser_title:I
+
     .line 107
     .line 108
-    move-result-object v5
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 109
-    check-cast v5, Landroidx/constraintlayout/widget/ConstraintLayout;
-
     .line 110
     .line 111
-    if-eqz v5, :cond_5
-
-    .line 112
-    .line 113
-    sget v2, Lgc/j;->browser_webview:I
-
-    .line 114
-    .line 115
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
-
-    .line 116
-    .line 117
-    .line 118
     move-result-object v5
 
-    .line 119
+    .line 112
     move-object/from16 v16, v5
 
-    .line 120
-    .line 121
-    check-cast v16, Landroid/webkit/WebView;
+    .line 113
+    .line 114
+    check-cast v16, Landroid/widget/TextView;
 
+    .line 115
+    .line 116
+    if-eqz v16, :cond_b
+
+    .line 117
+    .line 118
+    sget v2, Lmc/j;->browser_toolbar:I
+
+    .line 119
+    .line 120
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
+
+    .line 121
     .line 122
     .line 123
-    if-eqz v16, :cond_5
+    move-result-object v5
 
     .line 124
+    check-cast v5, Landroidx/constraintlayout/widget/ConstraintLayout;
+
     .line 125
-    sget v2, Lgc/j;->status_bar_inset:I
-
     .line 126
-    .line 127
-    invoke-static {v1, v2}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    if-eqz v5, :cond_b
 
+    .line 127
     .line 128
+    sget v2, Lmc/j;->browser_webview:I
+
     .line 129
     .line 130
-    move-result-object v17
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 131
-    if-eqz v17, :cond_5
-
     .line 132
     .line 133
-    new-instance v6, Lkc/a;
+    move-result-object v5
 
     .line 134
-    .line 135
-    move-object v7, v1
+    move-object/from16 v17, v5
 
+    .line 135
     .line 136
-    check-cast v7, Landroid/widget/LinearLayout;
+    check-cast v17, Landroid/webkit/WebView;
 
     .line 137
     .line 138
-    invoke-direct/range {v6 .. v17}, Lkc/a;-><init>(Landroid/widget/LinearLayout;Landroid/widget/ImageButton;Landroid/view/View;Landroid/widget/ImageButton;Landroid/widget/TextView;Landroid/widget/ImageButton;Landroid/widget/ProgressBar;Landroid/widget/ImageButton;Landroid/widget/TextView;Landroid/webkit/WebView;Landroid/view/View;)V
+    if-eqz v17, :cond_b
 
     .line 139
     .line 140
+    sget v2, Lmc/j;->status_bar_inset:I
+
     .line 141
-    move-object/from16 v1, v17
-
     .line 142
-    .line 143
-    iput-object v6, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-static {v1, v2}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
+    .line 143
     .line 144
     .line 145
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
+    move-result-object v18
 
     .line 146
+    if-eqz v18, :cond_b
+
     .line 147
-    const/16 v5, 0x23
-
     .line 148
-    .line 149
-    if-lt v2, v5, :cond_0
+    new-instance v6, Lrc/a;
 
+    .line 149
     .line 150
+    move-object v7, v1
+
     .line 151
-    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
+    check-cast v7, Landroid/widget/LinearLayout;
 
     .line 152
     .line 153
-    .line 154
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-direct/range {v6 .. v18}, Lrc/a;-><init>(Landroid/widget/LinearLayout;Landroid/widget/ImageButton;Leightbitlab/com/blurview/BlurView;Leightbitlab/com/blurview/BlurTarget;Landroid/widget/ImageButton;Landroid/widget/TextView;Landroid/widget/ImageButton;Landroid/widget/ProgressBar;Landroid/widget/ImageButton;Landroid/widget/TextView;Landroid/webkit/WebView;Landroid/view/View;)V
 
+    .line 154
     .line 155
     .line 156
-    iget-object v1, v1, Lkc/a;->k:Landroid/view/View;
+    iput-object v6, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 157
     .line 158
-    new-instance v2, Lhc/a;
+    invoke-virtual {v0, v7}, Lh/i;->setContentView(Landroid/view/View;)V
 
     .line 159
     .line 160
-    const/4 v5, 0x0
-
     .line 161
-    invoke-direct {v2, v5}, Lhc/a;-><init>(I)V
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 162
     .line 163
-    .line 164
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
+    const/16 v2, 0x23
 
+    .line 164
     .line 165
+    if-lt v1, v2, :cond_0
+
     .line 166
     .line 167
-    :cond_0
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    iget-object v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 168
     .line 169
-    iget-object v1, v1, Lkc/a;->a:Landroid/widget/LinearLayout;
+    iget-object v2, v2, Lrc/a;->k:Landroid/view/View;
 
     .line 170
     .line 171
-    invoke-virtual {v0, v1}, Lh/i;->setContentView(Landroid/view/View;)V
+    invoke-virtual {v2, v4}, Landroid/view/View;->setVisibility(I)V
 
     .line 172
     .line 173
     .line 174
-    invoke-virtual {v0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    iget-object v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 175
     .line 176
-    .line 177
-    move-result-object v1
+    iget-object v2, v2, Lrc/a;->k:Landroid/view/View;
 
+    .line 177
     .line 178
-    iput-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Landroid/content/Intent;
+    new-instance v5, Lnc/a;
 
     .line 179
     .line 180
-    const-string v2, "timer"
+    const/4 v6, 0x0
 
     .line 181
-    .line 182
-    invoke-virtual {v1, v2, v4}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    invoke-direct {v5, v6}, Lnc/a;-><init>(I)V
 
+    .line 182
     .line 183
     .line 184
+    invoke-virtual {v2, v5}, Landroid/view/View;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
+
     .line 185
-    move-result v1
-
     .line 186
-    iput v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:I
-
     .line 187
-    .line 188
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    :cond_0
+    invoke-virtual {v0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
+    .line 188
     .line 189
     .line 190
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
+    move-result-object v2
 
     .line 191
-    .line 192
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    iput-object v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:Landroid/content/Intent;
 
+    .line 192
     .line 193
+    const-string v5, "timer"
+
     .line 194
     .line 195
-    move-result-object v1
+    invoke-virtual {v2, v5, v4}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
     .line 196
-    const/4 v2, 0x1
-
     .line 197
-    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setJavaScriptEnabled(Z)V
-
     .line 198
+    move-result v2
+
     .line 199
+    iput v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:I
+
     .line 200
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
-
     .line 201
+    const-string v2, "DataPreferences"
+
     .line 202
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
-
     .line 203
-    .line 204
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    invoke-virtual {v0, v2, v4}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
 
+    .line 204
     .line 205
     .line 206
+    move-result-object v2
+
     .line 207
-    move-result-object v1
+    const-string v5, "is_tv"
 
     .line 208
-    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setDomStorageEnabled(Z)V
-
     .line 209
+    invoke-interface {v2, v5, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+
     .line 210
     .line 211
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
-
     .line 212
+    move-result v2
+
     .line 213
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
+    iput-boolean v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Z
 
     .line 214
     .line 215
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    const/16 v5, 0x8
 
     .line 216
     .line 217
-    .line 218
-    move-result-object v1
+    if-eqz v2, :cond_1
 
+    .line 218
     .line 219
-    const/4 v5, -0x1
+    iget-object v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 220
-    invoke-virtual {v1, v5}, Landroid/webkit/WebSettings;->setCacheMode(I)V
-
     .line 221
+    iget-object v2, v2, Lrc/a;->i:Landroid/widget/TextView;
+
     .line 222
     .line 223
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-virtual {v2, v5}, Landroid/view/View;->setVisibility(I)V
 
     .line 224
     .line 225
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
-
     .line 226
-    .line 227
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    :cond_1
+    iget-object v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
+    .line 227
     .line 228
+    iget-object v6, v2, Lrc/a;->b:Leightbitlab/com/blurview/BlurView;
+
     .line 229
     .line 230
-    move-result-object v1
+    iget-object v2, v2, Lrc/a;->c:Leightbitlab/com/blurview/BlurTarget;
 
     .line 231
-    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setDatabaseEnabled(Z)V
-
     .line 232
+    const/16 v7, 0x1d
+
     .line 233
     .line 234
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    if-ge v1, v7, :cond_2
 
     .line 235
     .line 236
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
+    new-instance v8, Li6/f;
 
     .line 237
     .line 238
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    invoke-virtual {v6}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 239
     .line 240
     .line 241
-    move-result-object v1
+    move-result-object v9
 
     .line 242
-    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setLoadsImagesAutomatically(Z)V
+    invoke-direct {v8, v9}, Li6/f;-><init>(Landroid/content/Context;)V
 
     .line 243
     .line 244
     .line 245
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    goto :goto_0
 
     .line 246
+    :cond_2
+    move-object v8, v3
+
     .line 247
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
+    :goto_0
+    iget-object v9, v6, Leightbitlab/com/blurview/BlurView;->u:Lwd/b;
 
     .line 248
     .line 249
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    invoke-interface {v9}, Lwd/b;->destroy()V
 
     .line 250
     .line 251
     .line 252
-    move-result-object v1
+    sget-boolean v9, Leightbitlab/com/blurview/BlurTarget;->w:Z
 
     .line 253
-    invoke-virtual {v1, v4}, Landroid/webkit/WebSettings;->setBlockNetworkImage(Z)V
-
     .line 254
+    if-eqz v9, :cond_3
+
     .line 255
     .line 256
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    new-instance v1, Lwd/i;
 
     .line 257
     .line 258
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
+    iget v7, v6, Leightbitlab/com/blurview/BlurView;->v:I
 
     .line 259
     .line 260
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    invoke-direct {v1, v6, v2, v7}, Lwd/i;-><init>(Leightbitlab/com/blurview/BlurView;Leightbitlab/com/blurview/BlurTarget;I)V
 
     .line 261
     .line 262
     .line 263
-    move-result-object v1
+    iput-object v1, v6, Leightbitlab/com/blurview/BlurView;->u:Lwd/b;
 
     .line 264
-    invoke-virtual {v1, v4}, Landroid/webkit/WebSettings;->setBlockNetworkLoads(Z)V
-
     .line 265
+    goto :goto_2
+
     .line 266
+    :cond_3
+    if-nez v8, :cond_5
+
     .line 267
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
-
     .line 268
+    if-lt v1, v7, :cond_4
+
     .line 269
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
-
     .line 270
-    .line 271
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    new-instance v8, Lmf/e;
 
+    .line 271
     .line 272
+    invoke-direct {v8}, Lmf/e;-><init>()V
+
     .line 273
     .line 274
-    move-result-object v1
-
     .line 275
-    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setUseWideViewPort(Z)V
+    goto :goto_1
 
     .line 276
+    :cond_4
+    new-instance v8, Li6/f;
+
     .line 277
     .line 278
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-virtual {v6}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 279
     .line 280
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
-
     .line 281
+    move-result-object v1
+
     .line 282
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    invoke-direct {v8, v1}, Li6/f;-><init>(Landroid/content/Context;)V
 
     .line 283
     .line 284
     .line 285
-    move-result-object v1
+    :cond_5
+    :goto_1
+    new-instance v1, Lwd/g;
 
     .line 286
-    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setLoadWithOverviewMode(Z)V
-
     .line 287
+    iget v7, v6, Leightbitlab/com/blurview/BlurView;->v:I
+
     .line 288
     .line 289
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-direct {v1, v6, v2, v7, v8}, Lwd/g;-><init>(Landroid/view/View;Leightbitlab/com/blurview/BlurTarget;ILwd/a;)V
 
     .line 290
     .line 291
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
-
     .line 292
-    .line 293
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    iput-object v1, v6, Leightbitlab/com/blurview/BlurView;->u:Lwd/b;
 
+    .line 293
     .line 294
+    :goto_2
+    iget-object v1, v6, Leightbitlab/com/blurview/BlurView;->u:Lwd/b;
+
     .line 295
     .line 296
-    move-result-object v1
+    invoke-interface {v1}, Lwd/b;->d()Lwd/b;
 
     .line 297
-    invoke-virtual {v1, v4}, Landroid/webkit/WebSettings;->setMixedContentMode(I)V
-
     .line 298
     .line 299
+    move-result-object v1
+
     .line 300
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    const/4 v2, 0x1
 
     .line 301
-    .line 302
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
+    invoke-interface {v1, v2}, Lwd/b;->c(Z)Lwd/b;
 
+    .line 302
     .line 303
     .line 304
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    iget-boolean v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Z
 
     .line 305
     .line 306
-    .line 307
-    move-result-object v1
+    if-eqz v1, :cond_6
 
+    .line 307
     .line 308
-    invoke-virtual {v1, v4}, Landroid/webkit/WebSettings;->setMediaPlaybackRequiresUserGesture(Z)V
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 309
     .line 310
+    iget-object v1, v1, Lrc/a;->b:Leightbitlab/com/blurview/BlurView;
+
     .line 311
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
-
     .line 312
-    .line 313
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
+    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
 
+    .line 313
     .line 314
     .line 315
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    :cond_6
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 316
     .line 317
-    .line 318
-    move-result-object v1
+    iget-object v1, v1, Lrc/a;->j:Landroid/webkit/WebView;
 
+    .line 318
     .line 319
-    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setAllowFileAccess(Z)V
+    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
 
     .line 320
     .line 321
     .line 322
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    move-result-object v1
 
     .line 323
-    .line 324
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setJavaScriptEnabled(Z)V
 
+    .line 324
     .line 325
     .line 326
-    invoke-virtual {v1}, Landroid/webkit/WebView;->getSettings()Landroid/webkit/WebSettings;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setDomStorageEnabled(Z)V
 
     .line 327
     .line 328
     .line 329
-    move-result-object v1
+    const/4 v6, -0x1
 
     .line 330
-    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setAllowContentAccess(Z)V
+    invoke-virtual {v1, v6}, Landroid/webkit/WebSettings;->setCacheMode(I)V
 
     .line 331
     .line 332
     .line 333
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setDatabaseEnabled(Z)V
 
     .line 334
     .line 335
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
-
     .line 336
-    .line 337
-    new-instance v2, Lhc/c;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setLoadsImagesAutomatically(Z)V
 
+    .line 337
     .line 338
     .line 339
-    invoke-direct {v2, v0}, Lhc/c;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;)V
+    invoke-virtual {v1, v4}, Landroid/webkit/WebSettings;->setBlockNetworkImage(Z)V
 
     .line 340
     .line 341
     .line 342
-    invoke-virtual {v1, v2}, Landroid/webkit/WebView;->setWebViewClient(Landroid/webkit/WebViewClient;)V
+    invoke-virtual {v1, v4}, Landroid/webkit/WebSettings;->setBlockNetworkLoads(Z)V
 
     .line 343
     .line 344
     .line 345
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setUseWideViewPort(Z)V
 
     .line 346
     .line 347
-    iget-object v1, v1, Lkc/a;->j:Landroid/webkit/WebView;
-
     .line 348
-    .line 349
-    new-instance v2, Lhc/d;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setLoadWithOverviewMode(Z)V
 
+    .line 349
     .line 350
     .line 351
-    const/4 v5, 0x0
+    invoke-virtual {v1, v4}, Landroid/webkit/WebSettings;->setMixedContentMode(I)V
 
     .line 352
-    invoke-direct {v2, v5, v0}, Lhc/d;-><init>(ILjava/lang/Object;)V
-
     .line 353
     .line 354
-    .line 355
-    invoke-virtual {v1, v2}, Landroid/webkit/WebView;->setWebChromeClient(Landroid/webkit/WebChromeClient;)V
+    invoke-virtual {v1, v4}, Landroid/webkit/WebSettings;->setMediaPlaybackRequiresUserGesture(Z)V
 
+    .line 355
     .line 356
     .line 357
-    .line 358
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setAllowFileAccess(Z)V
 
+    .line 358
     .line 359
     .line 360
-    iget-object v1, v1, Lkc/a;->b:Landroid/widget/ImageButton;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebSettings;->setAllowContentAccess(Z)V
 
     .line 361
     .line 362
-    new-instance v2, Lhc/b;
-
     .line 363
-    .line 364
-    invoke-direct {v2, v0, v5}, Lhc/b;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;I)V
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
+    .line 364
     .line 365
+    iget-object v1, v1, Lrc/a;->j:Landroid/webkit/WebView;
+
     .line 366
     .line 367
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    new-instance v2, Lnc/c;
 
     .line 368
     .line 369
-    .line 370
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    invoke-direct {v2, v0}, Lnc/c;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;)V
 
+    .line 370
     .line 371
     .line 372
-    iget-object v1, v1, Lkc/a;->h:Landroid/widget/ImageButton;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebView;->setWebViewClient(Landroid/webkit/WebViewClient;)V
 
     .line 373
     .line 374
-    new-instance v2, Lhc/b;
-
     .line 375
-    .line 376
-    const/4 v5, 0x1
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
+    .line 376
     .line 377
-    invoke-direct {v2, v0, v5}, Lhc/b;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;I)V
+    iget-object v1, v1, Lrc/a;->j:Landroid/webkit/WebView;
 
     .line 378
     .line 379
+    new-instance v2, Lnc/d;
+
     .line 380
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
     .line 381
-    .line 382
-    .line 383
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    const/4 v6, 0x0
 
+    .line 382
+    invoke-direct {v2, v6, v0}, Lnc/d;-><init>(ILjava/lang/Object;)V
+
+    .line 383
     .line 384
     .line 385
-    iget-object v1, v1, Lkc/a;->d:Landroid/widget/ImageButton;
+    invoke-virtual {v1, v2}, Landroid/webkit/WebView;->setWebChromeClient(Landroid/webkit/WebChromeClient;)V
 
     .line 386
     .line 387
-    new-instance v2, Lhc/b;
-
     .line 388
-    .line 389
-    const/4 v5, 0x2
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
+    .line 389
     .line 390
-    invoke-direct {v2, v0, v5}, Lhc/b;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;I)V
+    iget-object v1, v1, Lrc/a;->a:Landroid/widget/ImageButton;
 
     .line 391
     .line 392
-    .line 393
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    new-instance v2, Lnc/b;
 
+    .line 393
     .line 394
+    invoke-direct {v2, v0, v6}, Lnc/b;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;I)V
+
     .line 395
     .line 396
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
-
     .line 397
-    .line 398
-    iget-object v1, v1, Lkc/a;->f:Landroid/widget/ImageButton;
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 398
     .line 399
     .line 400
-    new-instance v2, Lhc/b;
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 401
     .line 402
-    const/4 v5, 0x3
+    iget-object v1, v1, Lrc/a;->h:Landroid/widget/ImageButton;
 
     .line 403
-    invoke-direct {v2, v0, v5}, Lhc/b;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;I)V
-
     .line 404
+    new-instance v2, Lnc/b;
+
     .line 405
     .line 406
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    const/4 v6, 0x1
 
     .line 407
+    invoke-direct {v2, v0, v6}, Lnc/b;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;I)V
+
     .line 408
     .line 409
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Landroid/content/Intent;
-
     .line 410
-    .line 411
-    const-string v2, "url"
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
+    .line 411
     .line 412
     .line 413
-    invoke-virtual {v1, v2}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 414
     .line 415
-    .line 416
-    move-result-object v1
+    iget-object v1, v1, Lrc/a;->d:Landroid/widget/ImageButton;
 
+    .line 416
     .line 417
-    if-eqz v1, :cond_1
+    new-instance v2, Lnc/b;
 
     .line 418
     .line 419
-    invoke-virtual {v1}, Ljava/lang/String;->trim()Ljava/lang/String;
+    const/4 v6, 0x2
 
     .line 420
+    invoke-direct {v2, v0, v6}, Lnc/b;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;I)V
+
     .line 421
     .line 422
-    move-result-object v2
-
     .line 423
-    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 424
     .line 425
     .line 426
-    move-result v2
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 427
-    if-eqz v2, :cond_2
-
     .line 428
+    iget-object v1, v1, Lrc/a;->f:Landroid/widget/ImageButton;
+
     .line 429
-    :cond_1
-    const-string v1, "https://google.com"
-
     .line 430
-    .line 431
-    :cond_2
-    iget-object v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    new-instance v2, Lnc/b;
 
+    .line 431
     .line 432
+    const/4 v6, 0x3
+
     .line 433
-    iget-object v2, v2, Lkc/a;->j:Landroid/webkit/WebView;
+    invoke-direct {v2, v0, v6}, Lnc/b;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;I)V
 
     .line 434
     .line 435
-    invoke-virtual {v2, v1}, Landroid/webkit/WebView;->loadUrl(Ljava/lang/String;)V
-
     .line 436
+    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
     .line 437
     .line 438
-    invoke-virtual {v0}, Lc/i;->j()Lc/z;
-
     .line 439
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:Landroid/content/Intent;
+
     .line 440
     .line 441
-    move-result-object v1
+    const-string v2, "url"
 
     .line 442
-    new-instance v2, Landroidx/fragment/app/d0;
-
     .line 443
+    invoke-virtual {v1, v2}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+
     .line 444
-    const/4 v5, 0x1
-
     .line 445
-    invoke-direct {v2, v0, v5}, Landroidx/fragment/app/d0;-><init>(Lh/i;I)V
-
     .line 446
-    .line 447
-    .line 448
-    invoke-virtual {v1, v2, v0}, Lc/z;->a(Landroidx/fragment/app/d0;Landroidx/lifecycle/s;)V
+    move-result-object v1
 
+    .line 447
+    if-eqz v1, :cond_7
+
+    .line 448
     .line 449
+    invoke-virtual {v1}, Ljava/lang/String;->trim()Ljava/lang/String;
+
     .line 450
     .line 451
-    iget v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:I
-
     .line 452
+    move-result-object v2
+
     .line 453
-    if-gtz v1, :cond_3
+    invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
     .line 454
     .line 455
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
-
     .line 456
+    move-result v2
+
     .line 457
-    iget-object v1, v1, Lkc/a;->e:Landroid/widget/TextView;
+    if-eqz v2, :cond_8
 
     .line 458
     .line 459
-    const/16 v2, 0x8
+    :cond_7
+    const-string v1, "https://google.com"
 
     .line 460
     .line 461
-    invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
+    :cond_8
+    iget-object v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 462
     .line 463
-    .line 464
-    return-void
+    iget-object v2, v2, Lrc/a;->j:Landroid/webkit/WebView;
 
+    .line 464
     .line 465
-    :cond_3
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:Lhc/e;
+    invoke-virtual {v2, v1}, Landroid/webkit/WebView;->loadUrl(Ljava/lang/String;)V
 
     .line 466
     .line 467
-    if-eqz v1, :cond_4
-
     .line 468
-    .line 469
-    invoke-virtual {v1}, Landroid/os/CountDownTimer;->cancel()V
+    invoke-virtual {v0}, Lc/l;->j()Lc/g0;
 
+    .line 469
     .line 470
     .line 471
+    move-result-object v1
+
     .line 472
-    iput-object v3, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:Lhc/e;
+    new-instance v2, Lk1/a0;
 
     .line 473
     .line 474
-    :cond_4
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    const/4 v6, 0x1
 
     .line 475
-    .line 476
-    iget-object v1, v1, Lkc/a;->e:Landroid/widget/TextView;
+    invoke-direct {v2, v0, v6}, Lk1/a0;-><init>(Lh/i;I)V
 
+    .line 476
     .line 477
     .line 478
-    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v1, v0, v2}, Lc/g0;->a(Landroidx/lifecycle/s;Lk1/a0;)V
 
     .line 479
     .line 480
     .line 481
-    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    iget v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:I
 
     .line 482
     .line 483
-    iget-object v1, v1, Lkc/a;->e:Landroid/widget/TextView;
+    if-gtz v1, :cond_9
 
     .line 484
     .line 485
-    new-instance v2, Ljava/lang/StringBuilder;
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 486
     .line 487
-    const-string v3, "Closing in "
+    iget-object v1, v1, Lrc/a;->e:Landroid/widget/TextView;
 
     .line 488
     .line 489
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1, v5}, Landroid/view/View;->setVisibility(I)V
 
     .line 490
     .line 491
     .line 492
-    iget v3, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:I
+    return-void
 
     .line 493
-    .line 494
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    :cond_9
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lnc/e;
 
+    .line 494
     .line 495
+    if-eqz v1, :cond_a
+
     .line 496
     .line 497
-    const-string v3, "s"
+    invoke-virtual {v1}, Landroid/os/CountDownTimer;->cancel()V
 
     .line 498
     .line 499
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 500
+    iput-object v3, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lnc/e;
+
     .line 501
     .line 502
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_a
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 503
     .line 504
-    .line 505
-    move-result-object v2
+    iget-object v1, v1, Lrc/a;->e:Landroid/widget/TextView;
 
+    .line 505
     .line 506
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
 
     .line 507
     .line 508
     .line 509
-    new-instance v1, Lhc/e;
+    iget-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 510
     .line 511
-    iget v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:I
+    iget-object v1, v1, Lrc/a;->e:Landroid/widget/TextView;
 
     .line 512
     .line 513
-    int-to-long v2, v2
+    new-instance v2, Ljava/lang/StringBuilder;
 
     .line 514
-    const-wide/16 v4, 0x3e8
-
     .line 515
-    .line 516
-    mul-long/2addr v2, v4
+    const-string v3, "Closing in "
 
+    .line 516
     .line 517
-    invoke-direct {v1, v0, v2, v3}, Lhc/e;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;J)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 518
     .line 519
     .line 520
-    iput-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:Lhc/e;
+    iget v3, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:I
 
     .line 521
     .line 522
-    invoke-virtual {v1}, Landroid/os/CountDownTimer;->start()Landroid/os/CountDownTimer;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 523
     .line 524
     .line 525
-    return-void
+    const-string v3, "s"
 
     .line 526
-    :cond_5
-    invoke-virtual {v1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
     .line 527
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 528
     .line 529
-    move-result-object v1
-
     .line 530
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getResourceName(I)Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 531
     .line 532
     .line 533
-    move-result-object v1
+    move-result-object v2
 
     .line 534
-    new-instance v2, Ljava/lang/NullPointerException;
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 535
     .line 536
-    const-string v3, "Missing required view with ID: "
-
     .line 537
-    .line 538
-    invoke-virtual {v3, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    new-instance v1, Lnc/e;
 
+    .line 538
     .line 539
+    iget v2, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:I
+
     .line 540
     .line 541
-    move-result-object v1
+    int-to-long v2, v2
 
     .line 542
-    invoke-direct {v2, v1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    const-wide/16 v4, 0x3e8
 
     .line 543
     .line 544
+    mul-long/2addr v2, v4
+
     .line 545
+    invoke-direct {v1, v0, v2, v3}, Lnc/e;-><init>(Lcom/playz/tv/activities/CustomBrowserActivity;J)V
+
+    .line 546
+    .line 547
+    .line 548
+    iput-object v1, v0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lnc/e;
+
+    .line 549
+    .line 550
+    invoke-virtual {v1}, Landroid/os/CountDownTimer;->start()Landroid/os/CountDownTimer;
+
+    .line 551
+    .line 552
+    .line 553
+    return-void
+
+    .line 554
+    :cond_b
+    invoke-virtual {v1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    .line 555
+    .line 556
+    .line 557
+    move-result-object v1
+
+    .line 558
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getResourceName(I)Ljava/lang/String;
+
+    .line 559
+    .line 560
+    .line 561
+    move-result-object v1
+
+    .line 562
+    new-instance v2, Ljava/lang/NullPointerException;
+
+    .line 563
+    .line 564
+    const-string v3, "Missing required view with ID: "
+
+    .line 565
+    .line 566
+    invoke-virtual {v3, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 567
+    .line 568
+    .line 569
+    move-result-object v1
+
+    .line 570
+    invoke-direct {v2, v1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    .line 571
+    .line 572
+    .line 573
     throw v2
 .end method
 
 .method public final onDestroy()V
-    .locals 1
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:Lhc/e;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lnc/e;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    const/4 v1, 0x0
 
     .line 4
+    if-eqz v0, :cond_0
+
     .line 5
+    .line 6
     invoke-virtual {v0}, Landroid/os/CountDownTimer;->cancel()V
 
-    .line 6
     .line 7
     .line 8
-    const/4 v0, 0x0
-
     .line 9
-    iput-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:Lhc/e;
+    iput-object v1, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lnc/e;
 
     .line 10
     .line 11
     :cond_0
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 12
     .line 13
@@ -1144,7 +1207,7 @@
 
     .line 14
     .line 15
-    iget-object v0, v0, Lkc/a;->j:Landroid/webkit/WebView;
+    iget-object v0, v0, Lrc/a;->j:Landroid/webkit/WebView;
 
     .line 16
     .line 17
@@ -1153,11 +1216,11 @@
     .line 18
     .line 19
     .line 20
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lkc/a;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 21
     .line 22
-    iget-object v0, v0, Lkc/a;->j:Landroid/webkit/WebView;
+    iget-object v0, v0, Lrc/a;->j:Landroid/webkit/WebView;
 
     .line 23
     .line 24
@@ -1166,20 +1229,24 @@
     .line 25
     .line 26
     .line 27
-    :cond_1
-    invoke-super {p0}, Lh/i;->onDestroy()V
+    iput-object v1, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->U:Lrc/a;
 
     .line 28
     .line 29
+    :cond_1
+    invoke-super {p0}, Lh/i;->onDestroy()V
+
     .line 30
+    .line 31
+    .line 32
     return-void
 .end method
 
-.method public final w()V
+.method public final v()V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:Lhc/e;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lnc/e;
 
     .line 2
     .line 3
@@ -1195,12 +1262,12 @@
     const/4 v0, 0x0
 
     .line 9
-    iput-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:Lhc/e;
+    iput-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->V:Lnc/e;
 
     .line 10
     .line 11
     :cond_0
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Landroid/content/Intent;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:Landroid/content/Intent;
 
     .line 12
     .line 13
@@ -1220,7 +1287,7 @@
 
     .line 20
     .line 21
-    iget v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:I
+    iget v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->W:I
 
     .line 22
     .line 23
@@ -1236,7 +1303,7 @@
     move-result-wide v0
 
     .line 29
-    invoke-static {p0}, Lwc/d;->i(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Led/f;->j(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     .line 30
     .line 31
@@ -1269,7 +1336,7 @@
     .line 44
     .line 45
     .line 46
-    invoke-static {p0}, Lwc/d;->i(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Led/f;->j(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     .line 47
     .line 48
@@ -1305,7 +1372,7 @@
     .line 62
     .line 63
     .line 64
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Landroid/content/Intent;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:Landroid/content/Intent;
 
     .line 65
     .line 66
@@ -1325,7 +1392,7 @@
 
     .line 73
     .line 74
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Landroid/content/Intent;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:Landroid/content/Intent;
 
     .line 75
     .line 76
@@ -1338,7 +1405,7 @@
     .line 79
     .line 80
     .line 81
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Landroid/content/Intent;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:Landroid/content/Intent;
 
     .line 82
     .line 83
@@ -1351,7 +1418,7 @@
 
     .line 87
     :cond_1
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Landroid/content/Intent;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:Landroid/content/Intent;
 
     .line 88
     .line 89
@@ -1364,7 +1431,7 @@
     .line 92
     .line 93
     .line 94
-    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->Y:Landroid/content/Intent;
+    iget-object v0, p0, Lcom/playz/tv/activities/CustomBrowserActivity;->X:Landroid/content/Intent;
 
     .line 95
     .line 96

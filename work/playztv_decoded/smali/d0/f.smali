@@ -1,6 +1,6 @@
 .class public final Ld0/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
@@ -26,10 +26,10 @@
     return-void
 .end method
 
-.method public constructor <init>(Lu6/e;)V
+.method public constructor <init>(Ly6/e;)V
     .locals 1
 
-    const/4 v0, 0x2
+    const/4 v0, 0x3
 
     iput v0, p0, Ld0/f;->u:I
 
@@ -49,7 +49,7 @@
 
 # virtual methods
 .method public final onPreDraw()Z
-    .locals 9
+    .locals 10
 
     .line 1
     iget v0, p0, Ld0/f;->u:I
@@ -128,7 +128,7 @@
     move-result-object v0
 
     .line 40
-    check-cast v0, Lu6/e;
+    check-cast v0, Ly6/e;
 
     .line 41
     .line 42
@@ -136,11 +136,11 @@
 
     .line 43
     .line 44
-    iget-object v1, v0, Lu6/e;->b:Ljava/util/ArrayList;
+    iget-object v1, v0, Ly6/e;->b:Ljava/util/ArrayList;
 
     .line 45
     .line 46
-    iget-object v2, v0, Lu6/e;->a:Landroid/view/View;
+    iget-object v2, v0, Ly6/e;->a:Landroid/view/View;
 
     .line 47
     .line 48
@@ -215,7 +215,7 @@
     move-result v6
 
     .line 80
-    invoke-virtual {v0, v6, v3, v4}, Lu6/e;->a(III)I
+    invoke-virtual {v0, v6, v3, v4}, Ly6/e;->a(III)I
 
     .line 81
     .line 82
@@ -274,7 +274,7 @@
     move-result v7
 
     .line 107
-    invoke-virtual {v0, v7, v4, v6}, Lu6/e;->a(III)I
+    invoke-virtual {v0, v7, v4, v6}, Ly6/e;->a(III)I
 
     .line 108
     .line 109
@@ -338,15 +338,15 @@
 
     .line 137
     .line 138
-    check-cast v8, Lu6/c;
+    check-cast v8, Ly6/c;
 
     .line 139
     .line 140
-    check-cast v8, Lt6/h;
+    check-cast v8, Lx6/h;
 
     .line 141
     .line 142
-    invoke-virtual {v8, v3, v4}, Lt6/h;->m(II)V
+    invoke-virtual {v8, v3, v4}, Lx6/h;->m(II)V
 
     .line 143
     .line 144
@@ -375,7 +375,7 @@
 
     .line 155
     .line 156
-    iget-object v3, v0, Lu6/e;->c:Ld0/f;
+    iget-object v3, v0, Ly6/e;->c:Ld0/f;
 
     .line 157
     .line 158
@@ -388,7 +388,7 @@
     const/4 v2, 0x0
 
     .line 162
-    iput-object v2, v0, Lu6/e;->c:Ld0/f;
+    iput-object v2, v0, Ly6/e;->c:Ld0/f;
 
     .line 163
     .line 164
@@ -410,78 +410,319 @@
 
     .line 170
     .line 171
-    check-cast v0, Lg9/k;
+    check-cast v0, Lwd/g;
 
     .line 172
     .line 173
-    iget-object v1, v0, Lg9/k;->s:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+    iget-object v1, v0, Lwd/g;->D:[I
 
     .line 174
     .line 175
-    invoke-virtual {v1}, Landroid/view/View;->getRotation()F
+    iget-object v2, v0, Lwd/g;->C:[I
 
     .line 176
     .line 177
-    .line 178
-    move-result v1
+    iget-object v3, v0, Lwd/g;->z:Landroid/view/View;
 
+    .line 178
     .line 179
-    iget v2, v0, Lg9/k;->o:F
+    iget-object v4, v0, Lwd/g;->v:Lwd/a;
 
     .line 180
     .line 181
-    cmpl-float v2, v2, v1
+    invoke-interface {v4}, Lwd/a;->i()Z
 
     .line 182
     .line 183
-    if-eqz v2, :cond_9
-
     .line 184
+    move-result v4
+
     .line 185
-    iput v1, v0, Lg9/k;->o:F
+    const/4 v5, 0x1
 
     .line 186
-    .line 187
-    invoke-virtual {v0}, Lg9/k;->p()V
+    if-eqz v4, :cond_9
 
+    .line 187
     .line 188
+    move v9, v5
+
     .line 189
+    goto :goto_6
+
     .line 190
     :cond_9
-    const/4 v0, 0x1
+    iget-object v4, v0, Lwd/g;->B:Leightbitlab/com/blurview/BlurTarget;
 
     .line 191
-    return v0
-
     .line 192
-    :pswitch_1
-    iget-object v0, p0, Ld0/f;->v:Ljava/lang/Object;
+    iget v6, v4, Leightbitlab/com/blurview/BlurTarget;->v:I
 
     .line 193
     .line 194
-    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+    invoke-virtual {v4, v2}, Landroid/view/View;->getLocationOnScreen([I)V
 
     .line 195
     .line 196
-    const/4 v1, 0x0
-
     .line 197
-    invoke-virtual {v0, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->q(I)V
+    invoke-virtual {v3, v1}, Landroid/view/View;->getLocationOnScreen([I)V
 
     .line 198
     .line 199
     .line 200
-    const/4 v0, 0x1
+    const/4 v4, 0x0
 
     .line 201
-    return v0
+    aget v7, v1, v4
 
     .line 202
+    .line 203
+    aget v8, v2, v4
+
+    .line 204
+    .line 205
+    sub-int/2addr v7, v8
+
+    .line 206
+    aget v1, v1, v5
+
+    .line 207
+    .line 208
+    aget v2, v2, v5
+
+    .line 209
+    .line 210
+    sub-int/2addr v1, v2
+
+    .line 211
+    invoke-virtual {v3}, Landroid/view/View;->getScaleX()F
+
+    .line 212
+    .line 213
+    .line 214
+    move-result v2
+
+    .line 215
+    invoke-virtual {v3}, Landroid/view/View;->getScaleY()F
+
+    .line 216
+    .line 217
+    .line 218
+    move-result v8
+
+    .line 219
+    invoke-virtual {v3}, Landroid/view/View;->getRotation()F
+
+    .line 220
+    .line 221
+    .line 222
+    move-result v3
+
+    .line 223
+    iget-boolean v9, v0, Lwd/g;->K:Z
+
+    .line 224
+    .line 225
+    if-nez v9, :cond_b
+
+    .line 226
+    .line 227
+    iget v9, v0, Lwd/g;->E:I
+
+    .line 228
+    .line 229
+    if-ne v6, v9, :cond_b
+
+    .line 230
+    .line 231
+    iget v9, v0, Lwd/g;->F:I
+
+    .line 232
+    .line 233
+    if-ne v7, v9, :cond_b
+
+    .line 234
+    .line 235
+    iget v9, v0, Lwd/g;->G:I
+
+    .line 236
+    .line 237
+    if-ne v1, v9, :cond_b
+
+    .line 238
+    .line 239
+    iget v9, v0, Lwd/g;->H:F
+
+    .line 240
+    .line 241
+    cmpl-float v9, v2, v9
+
+    .line 242
+    .line 243
+    if-nez v9, :cond_b
+
+    .line 244
+    .line 245
+    iget v9, v0, Lwd/g;->I:F
+
+    .line 246
+    .line 247
+    cmpl-float v9, v8, v9
+
+    .line 248
+    .line 249
+    if-nez v9, :cond_b
+
+    .line 250
+    .line 251
+    iget v9, v0, Lwd/g;->J:F
+
+    .line 252
+    .line 253
+    cmpl-float v9, v3, v9
+
+    .line 254
+    .line 255
+    if-eqz v9, :cond_a
+
+    .line 256
+    .line 257
+    goto :goto_4
+
+    .line 258
+    :cond_a
+    move v9, v4
+
+    .line 259
+    goto :goto_5
+
+    .line 260
+    :cond_b
+    :goto_4
+    move v9, v5
+
+    .line 261
+    :goto_5
+    iput-boolean v4, v0, Lwd/g;->K:Z
+
+    .line 262
+    .line 263
+    iput v6, v0, Lwd/g;->E:I
+
+    .line 264
+    .line 265
+    iput v7, v0, Lwd/g;->F:I
+
+    .line 266
+    .line 267
+    iput v1, v0, Lwd/g;->G:I
+
+    .line 268
+    .line 269
+    iput v2, v0, Lwd/g;->H:F
+
+    .line 270
+    .line 271
+    iput v8, v0, Lwd/g;->I:F
+
+    .line 272
+    .line 273
+    iput v3, v0, Lwd/g;->J:F
+
+    .line 274
+    .line 275
+    :goto_6
+    if-eqz v9, :cond_c
+
+    .line 276
+    .line 277
+    invoke-virtual {v0}, Lwd/g;->f()V
+
+    .line 278
+    .line 279
+    .line 280
+    :cond_c
+    return v5
+
+    .line 281
+    :pswitch_1
+    iget-object v0, p0, Ld0/f;->v:Ljava/lang/Object;
+
+    .line 282
+    .line 283
+    check-cast v0, Ll9/h;
+
+    .line 284
+    .line 285
+    iget-object v1, v0, Ll9/h;->s:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+
+    .line 286
+    .line 287
+    invoke-virtual {v1}, Landroid/view/View;->getRotation()F
+
+    .line 288
+    .line 289
+    .line 290
+    move-result v1
+
+    .line 291
+    iget v2, v0, Ll9/h;->o:F
+
+    .line 292
+    .line 293
+    cmpl-float v2, v2, v1
+
+    .line 294
+    .line 295
+    if-eqz v2, :cond_d
+
+    .line 296
+    .line 297
+    iput v1, v0, Ll9/h;->o:F
+
+    .line 298
+    .line 299
+    invoke-virtual {v0}, Ll9/h;->p()V
+
+    .line 300
+    .line 301
+    .line 302
+    :cond_d
+    const/4 v0, 0x1
+
+    .line 303
+    return v0
+
+    .line 304
+    :pswitch_2
+    iget-object v0, p0, Ld0/f;->v:Ljava/lang/Object;
+
+    .line 305
+    .line 306
+    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
+
+    .line 307
+    .line 308
+    const/4 v1, 0x0
+
+    .line 309
+    invoke-virtual {v0, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->q(I)V
+
+    .line 310
+    .line 311
+    .line 312
+    const/4 v0, 0x1
+
+    .line 313
+    return v0
+
+    .line 314
     nop
 
-    .line 203
+    .line 315
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

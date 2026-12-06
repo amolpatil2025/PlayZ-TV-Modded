@@ -1,16 +1,14 @@
-.class public final Ln5/a;
+.class public abstract Ln5/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Ljava/util/ArrayList;
-
-.field public final b:Ln5/u;
+.field public final a:Landroid/database/DataSetObservable;
 
 
 # direct methods
-.method public constructor <init>(Ln5/u;)V
+.method public constructor <init>()V
     .locals 1
 
     .line 1
@@ -19,22 +17,58 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v0, Landroid/database/DataSetObservable;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v0}, Landroid/database/DataSetObservable;-><init>()V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Ln5/a;->a:Ljava/util/ArrayList;
+    iput-object v0, p0, Ln5/a;->a:Landroid/database/DataSetObservable;
 
     .line 10
     .line 11
-    iput-object p1, p0, Ln5/a;->b:Ln5/u;
-
-    .line 12
-    .line 13
     return-void
+.end method
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/Object;)V
+.end method
+
+.method public abstract b()V
+.end method
+
+.method public abstract c()I
+.end method
+
+.method public final d()V
+    .locals 1
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    monitor-exit p0
+
+    .line 3
+    return-void
+
+    .line 4
+    :catchall_0
+    move-exception v0
+
+    .line 5
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 6
+    throw v0
+.end method
+
+.method public abstract e(Ln5/i;)V
 .end method

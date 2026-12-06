@@ -1,109 +1,229 @@
-.class public abstract synthetic Lcom/google/android/gms/internal/measurement/t4;
+.class public abstract Lcom/google/android/gms/internal/measurement/t4;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/measurement/k4;
 
 
 # static fields
-.field public static final synthetic a:[I
+.field public static final u:Lt/e;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
 
     .line 1
-    const/4 v0, 0x5
+    new-instance v0, Lt/e;
 
     .line 2
-    invoke-static {v0}, Lw/e;->d(I)[I
-
     .line 3
+    const/4 v1, 0x0
+
     .line 4
+    invoke-direct {v0, v1}, Lt/j;-><init>(I)V
+
     .line 5
-    move-result-object v1
-
     .line 6
-    array-length v1, v1
-
     .line 7
-    new-array v1, v1, [I
+    sput-object v0, Lcom/google/android/gms/internal/measurement/t4;->u:Lt/e;
 
     .line 8
     .line 9
-    sput-object v1, Lcom/google/android/gms/internal/measurement/t4;->a:[I
+    return-void
+.end method
 
+.method public static a(Landroid/content/Context;Lcom/google/android/gms/internal/measurement/r4;)Lcom/google/android/gms/internal/measurement/t4;
+    .locals 1
+
+    .line 1
+    invoke-static {}, Lcom/google/android/gms/internal/measurement/f4;->a()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    if-nez p0, :cond_0
+
+    .line 7
+    .line 8
+    const-class p0, Lcom/google/android/gms/internal/measurement/t4;
+
+    .line 9
     .line 10
+    monitor-enter p0
+
     .line 11
-    const/4 v2, 0x1
+    :try_start_0
+    sget-object v0, Lcom/google/android/gms/internal/measurement/t4;->u:Lt/e;
 
     .line 12
-    :try_start_0
-    aput v2, v1, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 13
-    .line 14
-    :catch_0
-    :try_start_1
-    sget-object v1, Lcom/google/android/gms/internal/measurement/t4;->a:[I
+    invoke-virtual {v0, p1}, Lt/j;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 14
     .line 15
     .line 16
-    const/4 v2, 0x2
+    move-result-object v0
 
     .line 17
-    aput v2, v1, v2
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    check-cast v0, Lcom/google/android/gms/internal/measurement/t4;
 
     .line 18
     .line 19
-    :catch_1
-    :try_start_2
-    sget-object v1, Lcom/google/android/gms/internal/measurement/t4;->a:[I
+    invoke-static {}, Landroid/os/StrictMode;->allowThreadDiskReads()Landroid/os/StrictMode$ThreadPolicy;
 
     .line 20
     .line 21
-    const/4 v2, 0x3
-
     .line 22
-    aput v2, v1, v2
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    .line 23
+    :try_start_1
+    throw p1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 24
+    :catchall_0
+    move-exception p1
+
+    .line 25
+    :try_start_2
+    invoke-static {v0}, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
+
+    .line 26
+    .line 27
+    .line 28
+    throw p1
+
+    .line 29
+    :catchall_1
+    move-exception p1
+
+    .line 30
+    monitor-exit p0
     :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    .line 31
+    throw p1
+
+    .line 32
+    :cond_0
+    throw p1
+.end method
+
+.method public static declared-synchronized b()V
+    .locals 3
+
+    .line 1
+    const-class v0, Lcom/google/android/gms/internal/measurement/t4;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    sget-object v1, Lcom/google/android/gms/internal/measurement/t4;->u:Lt/e;
+
+    .line 5
+    .line 6
+    invoke-virtual {v1}, Lt/e;->values()Ljava/util/Collection;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    check-cast v1, Lt/d;
+
+    .line 11
+    .line 12
+    invoke-virtual {v1}, Lt/d;->iterator()Ljava/util/Iterator;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
+
+    .line 16
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v2
+
+    .line 20
+    if-nez v2, :cond_0
+
+    .line 21
+    .line 22
+    sget-object v1, Lcom/google/android/gms/internal/measurement/t4;->u:Lt/e;
 
     .line 23
     .line 24
-    :catch_2
-    :try_start_3
-    sget-object v1, Lcom/google/android/gms/internal/measurement/t4;->a:[I
+    invoke-virtual {v1}, Lt/j;->clear()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 25
     .line 26
-    const/4 v2, 0x4
-
     .line 27
-    aput v2, v1, v2
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+    monitor-exit v0
 
     .line 28
+    return-void
+
     .line 29
-    :catch_3
-    :try_start_4
-    sget-object v1, Lcom/google/android/gms/internal/measurement/t4;->a:[I
+    :catchall_0
+    move-exception v1
 
     .line 30
+    goto :goto_0
+
     .line 31
-    const/4 v2, 0x0
+    :cond_0
+    :try_start_1
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 32
-    aput v0, v1, v2
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
     .line 33
     .line 34
-    :catch_4
-    return-void
+    move-result-object v1
+
+    .line 35
+    check-cast v1, Lcom/google/android/gms/internal/measurement/t4;
+
+    .line 36
+    .line 37
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 38
+    .line 39
+    .line 40
+    const/4 v1, 0x0
+
+    .line 41
+    throw v1
+
+    .line 42
+    :goto_0
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 43
+    throw v1
 .end method

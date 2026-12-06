@@ -1,20 +1,20 @@
 .class public final Lr5/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lr5/f;
+.implements Lr5/b;
 
 
 # instance fields
-.field public final u:Lr5/b;
+.field public final u:Lb6/a;
 
-.field public final v:Lr5/b;
+.field public v:F
 
 
 # direct methods
-.method public constructor <init>(Lr5/b;Lr5/b;)V
-    .locals 0
+.method public constructor <init>(Ljava/util/List;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -22,96 +22,47 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lr5/d;->u:Lr5/b;
+    const/high16 v0, -0x40800000    # -1.0f
 
     .line 5
     .line 6
-    iput-object p2, p0, Lr5/d;->v:Lr5/b;
+    iput v0, p0, Lr5/d;->v:F
 
     .line 7
     .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    check-cast p1, Lb6/a;
+
+    .line 14
+    .line 15
+    iput-object p1, p0, Lr5/d;->u:Lb6/a;
+
+    .line 16
+    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public final D0()Lo5/e;
-    .locals 3
-
-    .line 1
-    new-instance v0, Lo5/o;
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lr5/d;->u:Lr5/b;
-
-    .line 4
-    .line 5
-    invoke-virtual {v1}, Lr5/b;->D0()Lo5/e;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v1
-
-    .line 9
-    iget-object v2, p0, Lr5/d;->v:Lr5/b;
-
-    .line 10
-    .line 11
-    invoke-virtual {v2}, Lr5/b;->D0()Lo5/e;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v2
-
-    .line 15
-    check-cast v1, Lo5/i;
-
-    .line 16
-    .line 17
-    check-cast v2, Lo5/i;
-
-    .line 18
-    .line 19
-    invoke-direct {v0, v1, v2}, Lo5/o;-><init>(Lo5/i;Lo5/i;)V
-
-    .line 20
-    .line 21
-    .line 22
-    return-object v0
-.end method
-
-.method public final S0()Ljava/util/List;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    const-string v1, "Cannot call getKeyframes on AnimatableSplitDimensionPathValue."
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    throw v0
-.end method
-
-.method public final Y0()Z
+.method public final b()F
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lr5/d;->u:Lr5/b;
+    iget-object v0, p0, Lr5/d;->u:Lb6/a;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lc3/e;->Y0()Z
+    invoke-virtual {v0}, Lb6/a;->a()F
 
     .line 4
     .line 5
@@ -119,35 +70,101 @@
     move-result v0
 
     .line 7
-    if-eqz v0, :cond_0
+    return v0
+.end method
+
+.method public final c(F)Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lr5/d;->v:F
+
+    .line 2
+    .line 3
+    cmpl-float v0, v0, p1
+
+    .line 4
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p1, 0x1
 
     .line 8
+    return p1
+
     .line 9
-    iget-object v0, p0, Lr5/d;->v:Lr5/b;
+    :cond_0
+    iput p1, p0, Lr5/d;->v:F
 
     .line 10
     .line 11
-    invoke-virtual {v0}, Lc3/e;->Y0()Z
+    const/4 p1, 0x0
 
     .line 12
-    .line 13
-    .line 14
+    return p1
+.end method
+
+.method public final d()F
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr5/d;->u:Lb6/a;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lb6/a;->b()F
+
+    .line 4
+    .line 5
+    .line 6
     move-result v0
 
-    .line 15
-    if-eqz v0, :cond_0
-
-    .line 16
-    .line 17
-    const/4 v0, 0x1
-
-    .line 18
+    .line 7
     return v0
+.end method
 
-    .line 19
-    :cond_0
+.method public final e()Lb6/a;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr5/d;->u:Lb6/a;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final f(F)Z
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lr5/d;->u:Lb6/a;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Lb6/a;->c()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    xor-int/lit8 p1, p1, 0x1
+
+    .line 8
+    .line 9
+    return p1
+.end method
+
+.method public final isEmpty()Z
+    .locals 1
+
+    .line 1
     const/4 v0, 0x0
 
-    .line 20
+    .line 2
     return v0
 .end method

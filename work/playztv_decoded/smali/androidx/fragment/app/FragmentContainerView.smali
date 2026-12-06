@@ -1,6 +1,6 @@
 .class public final Landroidx/fragment/app/FragmentContainerView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -19,7 +19,7 @@
 
     const-string v0, "context"
 
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
@@ -53,11 +53,11 @@
     move-result-object v1
 
     .line 6
-    sget-object v2, Li1/c;->FragmentContainerView:[I
+    sget-object v2, Lj1/c;->FragmentContainerView:[I
 
     const-string v3, "FragmentContainerView"
 
-    invoke-static {v2, v3}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
     invoke-virtual {p1, p2, v2, v0, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
@@ -67,7 +67,7 @@
     if-nez v1, :cond_0
 
     .line 8
-    sget p2, Li1/c;->FragmentContainerView_android_name:I
+    sget p2, Lj1/c;->FragmentContainerView_android_name:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -136,16 +136,16 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;Landroidx/fragment/app/l0;)V
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;Lk1/h0;)V
     .locals 5
 
     const-string v0, "context"
 
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "attrs"
 
-    invoke-static {p2, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     invoke-direct {p0, p1, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
@@ -175,11 +175,11 @@
     move-result-object v1
 
     .line 23
-    sget-object v2, Li1/c;->FragmentContainerView:[I
+    sget-object v2, Lj1/c;->FragmentContainerView:[I
 
     const-string v3, "FragmentContainerView"
 
-    invoke-static {v2, v3}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v3, 0x0
 
@@ -191,7 +191,7 @@
     if-nez v1, :cond_0
 
     .line 25
-    sget v1, Li1/c;->FragmentContainerView_android_name:I
+    sget v1, Lj1/c;->FragmentContainerView_android_name:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -199,7 +199,7 @@
 
     .line 26
     :cond_0
-    sget v2, Li1/c;->FragmentContainerView_android_tag:I
+    sget v2, Lj1/c;->FragmentContainerView_android_tag:I
 
     invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -214,7 +214,7 @@
     move-result p2
 
     .line 29
-    invoke-virtual {p3, p2}, Landroidx/fragment/app/l0;->A(I)Landroidx/fragment/app/t;
+    invoke-virtual {p3, p2}, Lk1/h0;->A(I)Lk1/t;
 
     move-result-object v4
 
@@ -248,7 +248,7 @@
     const-string p3, "FragmentContainerView must have an android:id to add Fragment "
 
     .line 33
-    invoke-static {p3, v1, p1}, Lef/b;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v1, p1}, Lo4/a;->m(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -259,25 +259,25 @@
 
     .line 35
     :cond_2
-    invoke-virtual {p3}, Landroidx/fragment/app/l0;->E()Landroidx/fragment/app/f0;
+    invoke-virtual {p3}, Lk1/h0;->E()Lk1/c0;
 
     move-result-object p2
 
     invoke-virtual {p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
 
-    invoke-virtual {p2, v1}, Landroidx/fragment/app/f0;->a(Ljava/lang/String;)Landroidx/fragment/app/t;
+    invoke-virtual {p2, v1}, Lk1/c0;->a(Ljava/lang/String;)Lk1/t;
 
     move-result-object p1
 
     const-string p2, "fm.fragmentFactory.insta\u2026ontext.classLoader, name)"
 
-    invoke-static {p1, p2}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 36
-    iput-boolean v0, p1, Landroidx/fragment/app/t;->Y:Z
+    iput-boolean v0, p1, Lk1/t;->Y:Z
 
     .line 37
-    iget-object p2, p1, Landroidx/fragment/app/t;->N:Landroidx/fragment/app/x;
+    iget-object p2, p1, Lk1/t;->N:Lk1/v;
 
     if-nez p2, :cond_3
 
@@ -287,25 +287,25 @@
 
     .line 38
     :cond_3
-    iget-object p2, p2, Landroidx/fragment/app/x;->v:Lh/i;
+    iget-object p2, p2, Lk1/v;->w:Lh/i;
 
     :goto_1
     if-eqz p2, :cond_4
 
     .line 39
-    iput-boolean v0, p1, Landroidx/fragment/app/t;->Y:Z
+    iput-boolean v0, p1, Lk1/t;->Y:Z
 
     .line 40
     :cond_4
-    new-instance p2, Landroidx/fragment/app/a;
+    new-instance p2, Lk1/a;
 
-    invoke-direct {p2, p3}, Landroidx/fragment/app/a;-><init>(Landroidx/fragment/app/l0;)V
+    invoke-direct {p2, p3}, Lk1/a;-><init>(Lk1/h0;)V
 
     .line 41
-    iput-boolean v0, p2, Landroidx/fragment/app/a;->p:Z
+    iput-boolean v0, p2, Lk1/a;->p:Z
 
     .line 42
-    iput-object p0, p1, Landroidx/fragment/app/t;->Z:Landroid/view/ViewGroup;
+    iput-object p0, p1, Lk1/t;->Z:Landroid/view/ViewGroup;
 
     .line 43
     invoke-virtual {p0}, Landroid/view/View;->getId()I
@@ -313,20 +313,20 @@
     move-result v1
 
     .line 44
-    invoke-virtual {p2, v1, p1, v2, v0}, Landroidx/fragment/app/a;->e(ILandroidx/fragment/app/t;Ljava/lang/String;I)V
+    invoke-virtual {p2, v1, p1, v2, v0}, Lk1/a;->e(ILk1/t;Ljava/lang/String;I)V
 
     .line 45
-    iget-boolean p1, p2, Landroidx/fragment/app/a;->g:Z
+    iget-boolean p1, p2, Lk1/a;->g:Z
 
     if-nez p1, :cond_5
 
     .line 46
-    iput-boolean v3, p2, Landroidx/fragment/app/a;->h:Z
+    iput-boolean v3, p2, Lk1/a;->h:Z
 
     .line 47
-    iget-object p1, p2, Landroidx/fragment/app/a;->q:Landroidx/fragment/app/l0;
+    iget-object p1, p2, Lk1/a;->q:Lk1/h0;
 
-    invoke-virtual {p1, p2, v0}, Landroidx/fragment/app/l0;->y(Landroidx/fragment/app/a;Z)V
+    invoke-virtual {p1, p2, v0}, Lk1/h0;->y(Lk1/a;Z)V
 
     goto :goto_2
 
@@ -343,9 +343,9 @@
     .line 49
     :cond_6
     :goto_2
-    iget-object p1, p3, Landroidx/fragment/app/l0;->c:Lub/o;
+    iget-object p1, p3, Lk1/h0;->c:Lac/b0;
 
-    invoke-virtual {p1}, Lub/o;->q()Ljava/util/ArrayList;
+    invoke-virtual {p1}, Lac/b0;->p()Ljava/util/ArrayList;
 
     move-result-object p1
 
@@ -363,13 +363,13 @@
 
     add-int/lit8 v3, v3, 0x1
 
-    check-cast p3, Landroidx/fragment/app/s0;
+    check-cast p3, Lk1/m0;
 
     .line 50
-    iget-object v0, p3, Landroidx/fragment/app/s0;->c:Landroidx/fragment/app/t;
+    iget-object v0, p3, Lk1/m0;->c:Lk1/t;
 
     .line 51
-    iget v1, v0, Landroidx/fragment/app/t;->R:I
+    iget v1, v0, Lk1/t;->R:I
 
     invoke-virtual {p0}, Landroid/view/View;->getId()I
 
@@ -377,7 +377,7 @@
 
     if-ne v1, v2, :cond_7
 
-    iget-object v1, v0, Landroidx/fragment/app/t;->a0:Landroid/view/View;
+    iget-object v1, v0, Lk1/t;->a0:Landroid/view/View;
 
     if-eqz v1, :cond_7
 
@@ -389,10 +389,10 @@
     if-nez v1, :cond_7
 
     .line 53
-    iput-object p0, v0, Landroidx/fragment/app/t;->Z:Landroid/view/ViewGroup;
+    iput-object p0, v0, Lk1/t;->Z:Landroid/view/ViewGroup;
 
     .line 54
-    invoke-virtual {p3}, Landroidx/fragment/app/s0;->b()V
+    invoke-virtual {p3}, Lk1/m0;->b()V
 
     goto :goto_3
 
@@ -443,12 +443,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sget v0, Li1/b;->fragment_container_view_tag:I
+    sget v0, Lj1/b;->fragment_container_view_tag:I
 
     .line 7
     .line 8
@@ -460,7 +460,7 @@
     move-result-object v0
 
     .line 12
-    instance-of v1, v0, Landroidx/fragment/app/t;
+    instance-of v1, v0, Lk1/t;
 
     .line 13
     .line 14
@@ -468,7 +468,7 @@
 
     .line 15
     .line 16
-    check-cast v0, Landroidx/fragment/app/t;
+    check-cast v0, Lk1/t;
 
     .line 17
     .line 18
@@ -556,7 +556,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -564,7 +564,7 @@
     const/4 v0, 0x0
 
     .line 7
-    invoke-static {v0, p1}, Lr0/p1;->h(Landroid/view/View;Landroid/view/WindowInsets;)Lr0/p1;
+    invoke-static {v0, p1}, Lr0/t1;->h(Landroid/view/View;Landroid/view/WindowInsets;)Lr0/t1;
 
     .line 8
     .line 9
@@ -580,7 +580,7 @@
 
     .line 14
     .line 15
-    invoke-static {v2}, Lee/h;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, Loe/g;->b(Ljava/lang/Object;)V
 
     .line 16
     .line 17
@@ -597,12 +597,12 @@
 
     .line 23
     .line 24
-    invoke-static {v1, v2}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {v0, v1}, Lr0/p1;->h(Landroid/view/View;Landroid/view/WindowInsets;)Lr0/p1;
+    invoke-static {v0, v1}, Lr0/t1;->h(Landroid/view/View;Landroid/view/WindowInsets;)Lr0/t1;
 
     .line 28
     .line 29
@@ -614,7 +614,7 @@
 
     .line 32
     :cond_0
-    invoke-static {p0, v1}, Lr0/n0;->i(Landroid/view/View;Lr0/p1;)Lr0/p1;
+    invoke-static {p0, v1}, Lr0/p0;->i(Landroid/view/View;Lr0/t1;)Lr0/t1;
 
     .line 33
     .line 34
@@ -627,16 +627,16 @@
 
     .line 37
     .line 38
-    invoke-static {v0, v1}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 39
     .line 40
     .line 41
-    iget-object v1, v0, Lr0/p1;->a:Lr0/m1;
+    iget-object v1, v0, Lr0/t1;->a:Lr0/q1;
 
     .line 42
     .line 43
-    invoke-virtual {v1}, Lr0/m1;->n()Z
+    invoke-virtual {v1}, Lr0/q1;->n()Z
 
     .line 44
     .line 45
@@ -672,7 +672,7 @@
     move-result-object v3
 
     .line 60
-    invoke-static {v3, v0}, Lr0/n0;->b(Landroid/view/View;Lr0/p1;)Lr0/p1;
+    invoke-static {v3, v0}, Lr0/p0;->b(Landroid/view/View;Lr0/t1;)Lr0/t1;
 
     .line 61
     .line 62
@@ -696,7 +696,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -778,7 +778,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -787,7 +787,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -854,7 +854,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -900,12 +900,12 @@
     return-void
 .end method
 
-.method public final getFragment()Landroidx/fragment/app/t;
+.method public final getFragment()Lk1/t;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<F:",
-            "Landroidx/fragment/app/t;",
+            "Lk1/t;",
             ">()TF;"
         }
     .end annotation
@@ -922,7 +922,7 @@
 
     .line 4
     .line 5
-    sget v2, Li1/b;->fragment_container_view_tag:I
+    sget v2, Lj1/b;->fragment_container_view_tag:I
 
     .line 6
     .line 7
@@ -934,7 +934,7 @@
     move-result-object v2
 
     .line 11
-    instance-of v3, v2, Landroidx/fragment/app/t;
+    instance-of v3, v2, Lk1/t;
 
     .line 12
     .line 13
@@ -942,7 +942,7 @@
 
     .line 14
     .line 15
-    check-cast v2, Landroidx/fragment/app/t;
+    check-cast v2, Lk1/t;
 
     .line 16
     .line 17
@@ -1001,7 +1001,7 @@
 
     .line 37
     .line 38
-    invoke-virtual {v2}, Landroidx/fragment/app/t;->p()Z
+    invoke-virtual {v2}, Lk1/t;->o()Z
 
     .line 39
     .line 40
@@ -1013,7 +1013,7 @@
 
     .line 43
     .line 44
-    invoke-virtual {v2}, Landroidx/fragment/app/t;->i()Landroidx/fragment/app/l0;
+    invoke-virtual {v2}, Lk1/t;->h()Lk1/h0;
 
     .line 45
     .line 46
@@ -1144,7 +1144,7 @@
 
     .line 106
     .line 107
-    invoke-virtual {v1}, Lh/i;->o()Landroidx/fragment/app/l0;
+    invoke-virtual {v1}, Lh/i;->o()Lk1/h0;
 
     .line 108
     .line 109
@@ -1161,7 +1161,7 @@
     move-result v1
 
     .line 115
-    invoke-virtual {v0, v1}, Landroidx/fragment/app/l0;->A(I)Landroidx/fragment/app/t;
+    invoke-virtual {v0, v1}, Lk1/h0;->A(I)Lk1/t;
 
     .line 116
     .line 117
@@ -1228,7 +1228,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1272,7 +1272,7 @@
 
     .line 15
     .line 16
-    invoke-static {v1, v2}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 17
     .line 18
@@ -1306,7 +1306,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1340,7 +1340,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v1}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -1366,7 +1366,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1412,7 +1412,7 @@
 
     .line 11
     .line 12
-    invoke-static {v2, v3}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -1466,7 +1466,7 @@
 
     .line 11
     .line 12
-    invoke-static {v2, v3}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -1531,7 +1531,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1551,7 +1551,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/android/material/progressindicator/a;
 .super Landroid/widget/ProgressBar;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -10,15 +10,15 @@
 # instance fields
 .field public A:I
 
-.field public final B:Ll9/b;
+.field public final B:Lq9/b;
 
-.field public final C:Ll9/b;
+.field public final C:Lq9/b;
 
-.field public final D:Ll9/c;
+.field public final D:Lq9/c;
 
-.field public final E:Ll9/c;
+.field public final E:Lq9/c;
 
-.field public final u:Ll9/o;
+.field public final u:Lq9/o;
 
 .field public v:I
 
@@ -26,7 +26,7 @@
 
 .field public final x:I
 
-.field public y:Ll9/a;
+.field public y:Lq9/a;
 
 .field public z:Z
 
@@ -36,7 +36,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lp8/l;->Widget_MaterialComponents_ProgressIndicator:I
+    sget v0, Lu8/l;->Widget_MaterialComponents_ProgressIndicator:I
 
     .line 2
     .line 3
@@ -59,7 +59,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, p2, p3, v0}, Lx9/a;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {p1, p2, p3, v0}, Lca/a;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     .line 6
     .line 7
@@ -86,67 +86,67 @@
 
     .line 17
     .line 18
-    new-instance v0, Ll9/b;
+    new-instance v0, Lq9/b;
 
     .line 19
     .line 20
     const/4 v1, 0x0
 
     .line 21
-    invoke-direct {v0, p0, v1}, Ll9/b;-><init>(Lcom/google/android/material/progressindicator/a;I)V
+    invoke-direct {v0, p0, v1}, Lq9/b;-><init>(Lcom/google/android/material/progressindicator/a;I)V
 
     .line 22
     .line 23
     .line 24
-    iput-object v0, p0, Lcom/google/android/material/progressindicator/a;->B:Ll9/b;
+    iput-object v0, p0, Lcom/google/android/material/progressindicator/a;->B:Lq9/b;
 
     .line 25
     .line 26
-    new-instance v0, Ll9/b;
+    new-instance v0, Lq9/b;
 
     .line 27
     .line 28
     const/4 v1, 0x1
 
     .line 29
-    invoke-direct {v0, p0, v1}, Ll9/b;-><init>(Lcom/google/android/material/progressindicator/a;I)V
+    invoke-direct {v0, p0, v1}, Lq9/b;-><init>(Lcom/google/android/material/progressindicator/a;I)V
 
     .line 30
     .line 31
     .line 32
-    iput-object v0, p0, Lcom/google/android/material/progressindicator/a;->C:Ll9/b;
+    iput-object v0, p0, Lcom/google/android/material/progressindicator/a;->C:Lq9/b;
 
     .line 33
     .line 34
-    new-instance v0, Ll9/c;
+    new-instance v0, Lq9/c;
 
     .line 35
     .line 36
     const/4 v1, 0x0
 
     .line 37
-    invoke-direct {v0, p0, v1}, Ll9/c;-><init>(Landroid/view/View;I)V
+    invoke-direct {v0, p0, v1}, Lq9/c;-><init>(Landroid/view/View;I)V
 
     .line 38
     .line 39
     .line 40
-    iput-object v0, p0, Lcom/google/android/material/progressindicator/a;->D:Ll9/c;
+    iput-object v0, p0, Lcom/google/android/material/progressindicator/a;->D:Lq9/c;
 
     .line 41
     .line 42
-    new-instance v0, Ll9/c;
+    new-instance v0, Lq9/c;
 
     .line 43
     .line 44
     const/4 v1, 0x1
 
     .line 45
-    invoke-direct {v0, p0, v1}, Ll9/c;-><init>(Landroid/view/View;I)V
+    invoke-direct {v0, p0, v1}, Lq9/c;-><init>(Landroid/view/View;I)V
 
     .line 46
     .line 47
     .line 48
-    iput-object v0, p0, Lcom/google/android/material/progressindicator/a;->E:Ll9/c;
+    iput-object v0, p0, Lcom/google/android/material/progressindicator/a;->E:Lq9/c;
 
     .line 49
     .line 50
@@ -158,11 +158,11 @@
     move-result-object v0
 
     .line 54
-    new-instance v6, Ll9/o;
+    new-instance v6, Lq9/o;
 
     .line 55
     .line 56
-    sget v3, Lp8/c;->linearProgressIndicatorStyle:I
+    sget v3, Lu8/c;->linearProgressIndicatorStyle:I
 
     .line 57
     .line 58
@@ -175,7 +175,7 @@
 
     .line 62
     .line 63
-    iput-object v1, v6, Ll9/o;->c:[I
+    iput-object v1, v6, Lq9/o;->c:[I
 
     .line 64
     .line 65
@@ -187,7 +187,7 @@
     move-result-object v1
 
     .line 69
-    sget v2, Lp8/e;->mtrl_progress_track_thickness:I
+    sget v2, Lu8/e;->mtrl_progress_track_thickness:I
 
     .line 70
     .line 71
@@ -199,7 +199,7 @@
     move-result v7
 
     .line 75
-    sget-object v2, Lp8/m;->BaseProgressIndicator:[I
+    sget-object v2, Lu8/m;->BaseProgressIndicator:[I
 
     .line 76
     .line 77
@@ -207,7 +207,7 @@
 
     .line 78
     .line 79
-    invoke-static {v0, p2, v3, v4}, Li9/n;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-static {v0, p2, v3, v4}, Ln9/o;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 80
     .line 81
@@ -215,7 +215,7 @@
     move-object v1, p2
 
     .line 83
-    invoke-static/range {v0 .. v5}, Li9/n;->b(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
+    invoke-static/range {v0 .. v5}, Ln9/o;->b(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
 
     .line 84
     .line 85
@@ -228,11 +228,11 @@
     move-result-object p2
 
     .line 90
-    sget v2, Lp8/m;->BaseProgressIndicator_trackThickness:I
+    sget v2, Lu8/m;->BaseProgressIndicator_trackThickness:I
 
     .line 91
     .line 92
-    invoke-static {v0, p2, v2, v7}, Lwa/t1;->n(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
+    invoke-static {v0, p2, v2, v7}, Ll5/a;->p(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
 
     .line 93
     .line 94
@@ -240,15 +240,15 @@
     move-result v2
 
     .line 96
-    iput v2, v6, Ll9/o;->a:I
+    iput v2, v6, Lq9/o;->a:I
 
     .line 97
     .line 98
-    sget v2, Lp8/m;->BaseProgressIndicator_trackCornerRadius:I
+    sget v2, Lu8/m;->BaseProgressIndicator_trackCornerRadius:I
 
     .line 99
     .line 100
-    invoke-static {v0, p2, v2, p1}, Lwa/t1;->n(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
+    invoke-static {v0, p2, v2, p1}, Ll5/a;->p(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
 
     .line 101
     .line 102
@@ -256,7 +256,7 @@
     move-result v2
 
     .line 104
-    iget v3, v6, Ll9/o;->a:I
+    iget v3, v6, Lq9/o;->a:I
 
     .line 105
     .line 106
@@ -272,11 +272,11 @@
     move-result v2
 
     .line 112
-    iput v2, v6, Ll9/o;->b:I
+    iput v2, v6, Lq9/o;->b:I
 
     .line 113
     .line 114
-    sget v2, Lp8/m;->BaseProgressIndicator_showAnimationBehavior:I
+    sget v2, Lu8/m;->BaseProgressIndicator_showAnimationBehavior:I
 
     .line 115
     .line 116
@@ -288,11 +288,11 @@
     move-result v2
 
     .line 120
-    iput v2, v6, Ll9/o;->e:I
+    iput v2, v6, Lq9/o;->e:I
 
     .line 121
     .line 122
-    sget v2, Lp8/m;->BaseProgressIndicator_hideAnimationBehavior:I
+    sget v2, Lu8/m;->BaseProgressIndicator_hideAnimationBehavior:I
 
     .line 123
     .line 124
@@ -304,11 +304,11 @@
     move-result v2
 
     .line 128
-    iput v2, v6, Ll9/o;->f:I
+    iput v2, v6, Lq9/o;->f:I
 
     .line 129
     .line 130
-    sget v2, Lp8/m;->BaseProgressIndicator_indicatorTrackGapSize:I
+    sget v2, Lu8/m;->BaseProgressIndicator_indicatorTrackGapSize:I
 
     .line 131
     .line 132
@@ -320,11 +320,11 @@
     move-result v2
 
     .line 136
-    iput v2, v6, Ll9/o;->g:I
+    iput v2, v6, Lq9/o;->g:I
 
     .line 137
     .line 138
-    sget v2, Lp8/m;->BaseProgressIndicator_indicatorColor:I
+    sget v2, Lu8/m;->BaseProgressIndicator_indicatorColor:I
 
     .line 139
     .line 140
@@ -346,11 +346,11 @@
 
     .line 147
     .line 148
-    sget v2, Lp8/c;->colorPrimary:I
+    sget v2, Lu8/c;->colorPrimary:I
 
     .line 149
     .line 150
-    invoke-static {v0, v2, v8}, Landroid/support/v4/media/session/b;->x(Landroid/content/Context;II)I
+    invoke-static {v0, v2, v8}, Landroid/support/v4/media/session/b;->q(Landroid/content/Context;II)I
 
     .line 151
     .line 152
@@ -366,7 +366,7 @@
     move-result-object v2
 
     .line 158
-    iput-object v2, v6, Ll9/o;->c:[I
+    iput-object v2, v6, Lq9/o;->c:[I
 
     .line 159
     .line 160
@@ -374,7 +374,7 @@
 
     .line 161
     :cond_0
-    sget v2, Lp8/m;->BaseProgressIndicator_indicatorColor:I
+    sget v2, Lu8/m;->BaseProgressIndicator_indicatorColor:I
 
     .line 162
     .line 163
@@ -394,7 +394,7 @@
 
     .line 170
     .line 171
-    sget v2, Lp8/m;->BaseProgressIndicator_indicatorColor:I
+    sget v2, Lu8/m;->BaseProgressIndicator_indicatorColor:I
 
     .line 172
     .line 173
@@ -414,7 +414,7 @@
     move-result-object v2
 
     .line 181
-    iput-object v2, v6, Ll9/o;->c:[I
+    iput-object v2, v6, Lq9/o;->c:[I
 
     .line 182
     .line 183
@@ -430,7 +430,7 @@
     move-result-object v2
 
     .line 188
-    sget v3, Lp8/m;->BaseProgressIndicator_indicatorColor:I
+    sget v3, Lu8/m;->BaseProgressIndicator_indicatorColor:I
 
     .line 189
     .line 190
@@ -450,7 +450,7 @@
     move-result-object v2
 
     .line 198
-    iput-object v2, v6, Ll9/o;->c:[I
+    iput-object v2, v6, Lq9/o;->c:[I
 
     .line 199
     .line 200
@@ -462,7 +462,7 @@
     .line 202
     .line 203
     :goto_0
-    sget v2, Lp8/m;->BaseProgressIndicator_trackColor:I
+    sget v2, Lu8/m;->BaseProgressIndicator_trackColor:I
 
     .line 204
     .line 205
@@ -478,7 +478,7 @@
 
     .line 210
     .line 211
-    sget v2, Lp8/m;->BaseProgressIndicator_trackColor:I
+    sget v2, Lu8/m;->BaseProgressIndicator_trackColor:I
 
     .line 212
     .line 213
@@ -490,7 +490,7 @@
     move-result v2
 
     .line 217
-    iput v2, v6, Ll9/o;->d:I
+    iput v2, v6, Lq9/o;->d:I
 
     .line 218
     .line 219
@@ -498,7 +498,7 @@
 
     .line 220
     :cond_2
-    iget-object v2, v6, Ll9/o;->c:[I
+    iget-object v2, v6, Lq9/o;->c:[I
 
     .line 221
     .line 222
@@ -506,7 +506,7 @@
 
     .line 223
     .line 224
-    iput v2, v6, Ll9/o;->d:I
+    iput v2, v6, Lq9/o;->d:I
 
     .line 225
     .line 226
@@ -567,11 +567,11 @@
     float-to-int v2, v3
 
     .line 255
-    iget v3, v6, Ll9/o;->d:I
+    iget v3, v6, Lq9/o;->d:I
 
     .line 256
     .line 257
-    invoke-static {v3, v2}, Landroid/support/v4/media/session/b;->n(II)I
+    invoke-static {v3, v2}, Landroid/support/v4/media/session/b;->i(II)I
 
     .line 258
     .line 259
@@ -579,7 +579,7 @@
     move-result v2
 
     .line 261
-    iput v2, v6, Ll9/o;->d:I
+    iput v2, v6, Lq9/o;->d:I
 
     .line 262
     .line 263
@@ -589,11 +589,11 @@
     .line 264
     .line 265
     .line 266
-    sget-object v2, Lp8/m;->LinearProgressIndicator:[I
+    sget-object v2, Lu8/m;->LinearProgressIndicator:[I
 
     .line 267
     .line 268
-    sget v3, Lp8/c;->linearProgressIndicatorStyle:I
+    sget v3, Lu8/c;->linearProgressIndicatorStyle:I
 
     .line 269
     .line 270
@@ -601,12 +601,12 @@
 
     .line 271
     .line 272
-    invoke-static {v0, v1, v3, v4}, Li9/n;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-static {v0, v1, v3, v4}, Ln9/o;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 273
     .line 274
     .line 275
-    invoke-static/range {v0 .. v5}, Li9/n;->b(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
+    invoke-static/range {v0 .. v5}, Ln9/o;->b(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
 
     .line 276
     .line 277
@@ -619,7 +619,7 @@
     move-result-object p2
 
     .line 282
-    sget v2, Lp8/m;->LinearProgressIndicator_indeterminateAnimationType:I
+    sget v2, Lu8/m;->LinearProgressIndicator_indeterminateAnimationType:I
 
     .line 283
     .line 284
@@ -631,11 +631,11 @@
     move-result v2
 
     .line 288
-    iput v2, v6, Ll9/o;->h:I
+    iput v2, v6, Lq9/o;->h:I
 
     .line 289
     .line 290
-    sget v2, Lp8/m;->LinearProgressIndicator_indicatorDirectionLinear:I
+    sget v2, Lu8/m;->LinearProgressIndicator_indicatorDirectionLinear:I
 
     .line 291
     .line 292
@@ -647,11 +647,11 @@
     move-result v2
 
     .line 296
-    iput v2, v6, Ll9/o;->i:I
+    iput v2, v6, Lq9/o;->i:I
 
     .line 297
     .line 298
-    sget v2, Lp8/m;->LinearProgressIndicator_trackStopIndicatorSize:I
+    sget v2, Lu8/m;->LinearProgressIndicator_trackStopIndicatorSize:I
 
     .line 299
     .line 300
@@ -663,7 +663,7 @@
     move-result v2
 
     .line 304
-    iget v3, v6, Ll9/o;->a:I
+    iget v3, v6, Lq9/o;->a:I
 
     .line 305
     .line 306
@@ -675,7 +675,7 @@
     move-result v2
 
     .line 310
-    iput v2, v6, Ll9/o;->k:I
+    iput v2, v6, Lq9/o;->k:I
 
     .line 311
     .line 312
@@ -684,12 +684,12 @@
     .line 313
     .line 314
     .line 315
-    invoke-virtual {v6}, Ll9/o;->a()V
+    invoke-virtual {v6}, Lq9/o;->a()V
 
     .line 316
     .line 317
     .line 318
-    iget p2, v6, Ll9/o;->i:I
+    iget p2, v6, Lq9/o;->i:I
 
     .line 319
     .line 320
@@ -708,15 +708,15 @@
 
     .line 325
     :goto_2
-    iput-boolean p2, v6, Ll9/o;->j:Z
+    iput-boolean p2, v6, Lq9/o;->j:Z
 
     .line 326
     .line 327
-    iput-object v6, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iput-object v6, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 328
     .line 329
-    sget-object v2, Lp8/m;->BaseProgressIndicator:[I
+    sget-object v2, Lu8/m;->BaseProgressIndicator:[I
 
     .line 330
     .line 331
@@ -724,7 +724,7 @@
 
     .line 332
     .line 333
-    invoke-static {v0, v1, p3, v4}, Li9/n;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-static {v0, v1, p3, v4}, Ln9/o;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 334
     .line 335
@@ -732,7 +732,7 @@
     move v3, p3
 
     .line 337
-    invoke-static/range {v0 .. v5}, Li9/n;->b(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
+    invoke-static/range {v0 .. v5}, Ln9/o;->b(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)V
 
     .line 338
     .line 339
@@ -745,7 +745,7 @@
     move-result-object p1
 
     .line 344
-    sget p2, Lp8/m;->BaseProgressIndicator_showDelay:I
+    sget p2, Lu8/m;->BaseProgressIndicator_showDelay:I
 
     .line 345
     .line 346
@@ -754,7 +754,7 @@
     .line 347
     .line 348
     .line 349
-    sget p2, Lp8/m;->BaseProgressIndicator_minHideDelay:I
+    sget p2, Lu8/m;->BaseProgressIndicator_minHideDelay:I
 
     .line 350
     .line 351
@@ -787,7 +787,7 @@
     .line 364
     .line 365
     .line 366
-    new-instance p1, Ll9/a;
+    new-instance p1, Lq9/a;
 
     .line 367
     .line 368
@@ -796,7 +796,7 @@
     .line 369
     .line 370
     .line 371
-    iput-object p1, p0, Lcom/google/android/material/progressindicator/a;->y:Ll9/a;
+    iput-object p1, p0, Lcom/google/android/material/progressindicator/a;->y:Lq9/a;
 
     .line 372
     .line 373
@@ -824,12 +824,12 @@
     throw p1
 .end method
 
-.method private getCurrentDrawingDelegate()Ll9/i;
+.method private getCurrentDrawingDelegate()Lq9/i;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Ll9/i;"
+            "Lq9/i;"
         }
     .end annotation
 
@@ -846,7 +846,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 8
     .line 9
@@ -862,7 +862,7 @@
 
     .line 14
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 15
     .line 16
@@ -870,7 +870,7 @@
     move-result-object v0
 
     .line 18
-    iget-object v0, v0, Ll9/j;->F:Ll9/k;
+    iget-object v0, v0, Lq9/j;->F:Lq9/k;
 
     .line 19
     .line 20
@@ -878,7 +878,7 @@
 
     .line 21
     :cond_1
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 22
     .line 23
@@ -898,7 +898,7 @@
 
     .line 29
     :cond_2
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 30
     .line 31
@@ -906,7 +906,7 @@
     move-result-object v0
 
     .line 33
-    iget-object v0, v0, Ll9/e;->F:Ll9/k;
+    iget-object v0, v0, Lq9/e;->F:Lq9/k;
 
     .line 34
     .line 35
@@ -931,7 +931,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 8
     .line 9
@@ -954,7 +954,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 19
     .line 20
@@ -974,7 +974,7 @@
 
     .line 27
     .line 28
-    iget-object p1, p0, Lcom/google/android/material/progressindicator/a;->y:Ll9/a;
+    iget-object p1, p0, Lcom/google/android/material/progressindicator/a;->y:Lq9/a;
 
     .line 29
     .line 30
@@ -1030,7 +1030,7 @@
 
     .line 55
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 56
     .line 57
@@ -1038,11 +1038,11 @@
     move-result-object p1
 
     .line 59
-    iget-object p1, p1, Ll9/j;->G:Landroidx/fragment/app/g;
+    iget-object p1, p1, Lq9/j;->G:Lh/y;
 
     .line 60
     .line 61
-    invoke-virtual {p1}, Landroidx/fragment/app/g;->p()V
+    invoke-virtual {p1}, Lh/y;->p()V
 
     .line 62
     .line 63
@@ -1052,11 +1052,11 @@
     .line 65
     :cond_1
     :goto_0
-    iget-object p1, p0, Lcom/google/android/material/progressindicator/a;->D:Ll9/c;
+    iget-object p1, p0, Lcom/google/android/material/progressindicator/a;->D:Lq9/c;
 
     .line 66
     .line 67
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 68
     .line 69
@@ -1064,7 +1064,7 @@
     move-result-object v0
 
     .line 71
-    invoke-virtual {p1, v0}, Ll9/c;->a(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p1, v0}, Lq9/c;->a(Landroid/graphics/drawable/Drawable;)V
 
     .line 72
     .line 73
@@ -1078,7 +1078,7 @@
     .line 76
     .line 77
     .line 78
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 79
     .line 80
@@ -1090,7 +1090,7 @@
 
     .line 83
     .line 84
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 85
     .line 86
@@ -1098,7 +1098,7 @@
     move-result-object p1
 
     .line 88
-    invoke-virtual {p1}, Ll9/e;->jumpToCurrentState()V
+    invoke-virtual {p1}, Lq9/e;->jumpToCurrentState()V
 
     .line 89
     .line 90
@@ -1111,7 +1111,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -1234,7 +1234,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 8
     .line 9
@@ -1246,7 +1246,7 @@
 
     .line 12
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 13
     .line 14
@@ -1261,11 +1261,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v0, v0, Ll9/o;->f:I
+    iget v0, v0, Lq9/o;->f:I
 
     .line 4
     .line 5
@@ -1276,19 +1276,19 @@
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public getIndeterminateDrawable()Ll9/j;
+.method public getIndeterminateDrawable()Lq9/j;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Ll9/j;"
+            "Lq9/j;"
         }
     .end annotation
 
@@ -1297,7 +1297,7 @@
 
     move-result-object v0
 
-    check-cast v0, Ll9/j;
+    check-cast v0, Lq9/j;
 
     return-object v0
 .end method
@@ -1306,11 +1306,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll9/o;->c:[I
+    iget-object v0, v0, Lq9/o;->c:[I
 
     .line 4
     .line 5
@@ -1321,11 +1321,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v0, v0, Ll9/o;->g:I
+    iget v0, v0, Lq9/o;->g:I
 
     .line 4
     .line 5
@@ -1336,19 +1336,19 @@
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public getProgressDrawable()Ll9/e;
+.method public getProgressDrawable()Lq9/e;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Ll9/e;"
+            "Lq9/e;"
         }
     .end annotation
 
@@ -1357,7 +1357,7 @@
 
     move-result-object v0
 
-    check-cast v0, Ll9/e;
+    check-cast v0, Lq9/e;
 
     return-object v0
 .end method
@@ -1366,11 +1366,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v0, v0, Ll9/o;->e:I
+    iget v0, v0, Lq9/o;->e:I
 
     .line 4
     .line 5
@@ -1381,11 +1381,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v0, v0, Ll9/o;->d:I
+    iget v0, v0, Lq9/o;->d:I
 
     .line 4
     .line 5
@@ -1396,11 +1396,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v0, v0, Ll9/o;->b:I
+    iget v0, v0, Lq9/o;->b:I
 
     .line 4
     .line 5
@@ -1411,11 +1411,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v0, v0, Ll9/o;->a:I
+    iget v0, v0, Lq9/o;->a:I
 
     .line 4
     .line 5
@@ -1469,7 +1469,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 5
     .line 6
@@ -1481,7 +1481,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 11
     .line 12
@@ -1493,7 +1493,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 17
     .line 18
@@ -1501,21 +1501,21 @@
     move-result-object v0
 
     .line 20
-    iget-object v0, v0, Ll9/j;->G:Landroidx/fragment/app/g;
+    iget-object v0, v0, Lq9/j;->G:Lh/y;
 
     .line 21
     .line 22
-    iget-object v1, p0, Lcom/google/android/material/progressindicator/a;->D:Ll9/c;
+    iget-object v1, p0, Lcom/google/android/material/progressindicator/a;->D:Lq9/c;
 
     .line 23
     .line 24
-    invoke-virtual {v0, v1}, Landroidx/fragment/app/g;->o(Ll9/c;)V
+    invoke-virtual {v0, v1}, Lh/y;->o(Lq9/c;)V
 
     .line 25
     .line 26
     .line 27
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 28
     .line 29
@@ -1523,7 +1523,7 @@
     move-result-object v0
 
     .line 31
-    iget-object v1, p0, Lcom/google/android/material/progressindicator/a;->E:Ll9/c;
+    iget-object v1, p0, Lcom/google/android/material/progressindicator/a;->E:Lq9/c;
 
     .line 32
     .line 33
@@ -1531,7 +1531,7 @@
 
     .line 34
     .line 35
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 36
     .line 37
@@ -1539,7 +1539,7 @@
     move-result-object v0
 
     .line 39
-    iget-object v2, v0, Ll9/g;->z:Ljava/util/ArrayList;
+    iget-object v2, v0, Lq9/g;->z:Ljava/util/ArrayList;
 
     .line 40
     .line 41
@@ -1556,12 +1556,12 @@
     .line 46
     .line 47
     .line 48
-    iput-object v2, v0, Ll9/g;->z:Ljava/util/ArrayList;
+    iput-object v2, v0, Lq9/g;->z:Ljava/util/ArrayList;
 
     .line 49
     .line 50
     :cond_1
-    iget-object v2, v0, Ll9/g;->z:Ljava/util/ArrayList;
+    iget-object v2, v0, Lq9/g;->z:Ljava/util/ArrayList;
 
     .line 51
     .line 52
@@ -1577,7 +1577,7 @@
 
     .line 57
     .line 58
-    iget-object v0, v0, Ll9/g;->z:Ljava/util/ArrayList;
+    iget-object v0, v0, Lq9/g;->z:Ljava/util/ArrayList;
 
     .line 59
     .line 60
@@ -1587,7 +1587,7 @@
     .line 62
     .line 63
     :cond_2
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 64
     .line 65
@@ -1599,7 +1599,7 @@
 
     .line 68
     .line 69
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 70
     .line 71
@@ -1607,7 +1607,7 @@
     move-result-object v0
 
     .line 73
-    iget-object v2, v0, Ll9/g;->z:Ljava/util/ArrayList;
+    iget-object v2, v0, Lq9/g;->z:Ljava/util/ArrayList;
 
     .line 74
     .line 75
@@ -1624,12 +1624,12 @@
     .line 80
     .line 81
     .line 82
-    iput-object v2, v0, Ll9/g;->z:Ljava/util/ArrayList;
+    iput-object v2, v0, Lq9/g;->z:Ljava/util/ArrayList;
 
     .line 83
     .line 84
     :cond_3
-    iget-object v2, v0, Ll9/g;->z:Ljava/util/ArrayList;
+    iget-object v2, v0, Lq9/g;->z:Ljava/util/ArrayList;
 
     .line 85
     .line 86
@@ -1645,7 +1645,7 @@
 
     .line 91
     .line 92
-    iget-object v0, v0, Ll9/g;->z:Ljava/util/ArrayList;
+    iget-object v0, v0, Lq9/g;->z:Ljava/util/ArrayList;
 
     .line 93
     .line 94
@@ -1697,7 +1697,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->C:Ll9/b;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->C:Lq9/b;
 
     .line 2
     .line 3
@@ -1706,7 +1706,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->B:Ll9/b;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->B:Lq9/b;
 
     .line 7
     .line 8
@@ -1723,19 +1723,19 @@
     move-result-object v0
 
     .line 15
-    check-cast v0, Ll9/g;
+    check-cast v0, Lq9/g;
 
     .line 16
     .line 17
     const/4 v1, 0x0
 
     .line 18
-    invoke-virtual {v0, v1, v1, v1}, Ll9/g;->c(ZZZ)Z
+    invoke-virtual {v0, v1, v1, v1}, Lq9/g;->c(ZZZ)Z
 
     .line 19
     .line 20
     .line 21
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 22
     .line 23
@@ -1743,7 +1743,7 @@
     move-result-object v0
 
     .line 25
-    iget-object v1, p0, Lcom/google/android/material/progressindicator/a;->E:Ll9/c;
+    iget-object v1, p0, Lcom/google/android/material/progressindicator/a;->E:Lq9/c;
 
     .line 26
     .line 27
@@ -1751,7 +1751,7 @@
 
     .line 28
     .line 29
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 30
     .line 31
@@ -1759,12 +1759,12 @@
     move-result-object v0
 
     .line 33
-    invoke-virtual {v0, v1}, Ll9/g;->e(Ll9/c;)V
+    invoke-virtual {v0, v1}, Lq9/g;->e(Lq9/c;)V
 
     .line 34
     .line 35
     .line 36
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 37
     .line 38
@@ -1772,17 +1772,17 @@
     move-result-object v0
 
     .line 40
-    iget-object v0, v0, Ll9/j;->G:Landroidx/fragment/app/g;
+    iget-object v0, v0, Lq9/j;->G:Lh/y;
 
     .line 41
     .line 42
-    invoke-virtual {v0}, Landroidx/fragment/app/g;->s()V
+    invoke-virtual {v0}, Lh/y;->s()V
 
     .line 43
     .line 44
     .line 45
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 46
     .line 47
@@ -1794,7 +1794,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 52
     .line 53
@@ -1802,7 +1802,7 @@
     move-result-object v0
 
     .line 55
-    invoke-virtual {v0, v1}, Ll9/g;->e(Ll9/c;)V
+    invoke-virtual {v0, v1}, Lq9/g;->e(Lq9/c;)V
 
     .line 56
     .line 57
@@ -2034,7 +2034,7 @@
 
     .line 2
     :try_start_0
-    invoke-direct {p0}, Lcom/google/android/material/progressindicator/a;->getCurrentDrawingDelegate()Ll9/i;
+    invoke-direct {p0}, Lcom/google/android/material/progressindicator/a;->getCurrentDrawingDelegate()Lq9/i;
 
     .line 3
     .line 4
@@ -2075,15 +2075,15 @@
     move-object v1, v0
 
     .line 19
-    check-cast v1, Ll9/k;
+    check-cast v1, Lq9/k;
 
     .line 20
     .line 21
-    iget-object v1, v1, Ll9/i;->a:Ll9/o;
+    iget-object v1, v1, Lq9/i;->a:Lq9/o;
 
     .line 22
     .line 23
-    iget v1, v1, Ll9/o;->a:I
+    iget v1, v1, Lq9/o;->a:I
 
     .line 24
     .line 25
@@ -2118,15 +2118,15 @@
 
     .line 38
     :cond_1
-    check-cast v0, Ll9/k;
+    check-cast v0, Lq9/k;
 
     .line 39
     .line 40
-    iget-object p2, v0, Ll9/i;->a:Ll9/o;
+    iget-object p2, v0, Lq9/i;->a:Lq9/o;
 
     .line 41
     .line 42
-    iget p2, p2, Ll9/o;->a:I
+    iget p2, p2, Lq9/o;->a:I
 
     .line 43
     .line 44
@@ -2223,7 +2223,7 @@
     move-result-object v0
 
     .line 19
-    check-cast v0, Ll9/g;
+    check-cast v0, Lq9/g;
 
     .line 20
     .line 21
@@ -2235,7 +2235,7 @@
     move-result v1
 
     .line 25
-    invoke-virtual {v0, v1, p1, p2}, Ll9/g;->c(ZZZ)Z
+    invoke-virtual {v0, v1, p1, p2}, Lq9/g;->c(ZZZ)Z
 
     .line 26
     .line 27
@@ -2272,7 +2272,7 @@
     move-result-object p1
 
     .line 13
-    check-cast p1, Ll9/g;
+    check-cast p1, Lq9/g;
 
     .line 14
     .line 15
@@ -2287,7 +2287,7 @@
     const/4 v1, 0x0
 
     .line 20
-    invoke-virtual {p1, v0, v1, v1}, Ll9/g;->c(ZZZ)Z
+    invoke-virtual {p1, v0, v1, v1}, Lq9/g;->c(ZZZ)Z
 
     .line 21
     .line 22
@@ -2295,15 +2295,15 @@
     return-void
 .end method
 
-.method public setAnimatorDurationScaleProvider(Ll9/a;)V
+.method public setAnimatorDurationScaleProvider(Lq9/a;)V
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lcom/google/android/material/progressindicator/a;->y:Ll9/a;
+    iput-object p1, p0, Lcom/google/android/material/progressindicator/a;->y:Lq9/a;
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 4
     .line 5
@@ -2315,7 +2315,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Ll9/e;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getProgressDrawable()Lq9/e;
 
     .line 10
     .line 11
@@ -2323,12 +2323,12 @@
     move-result-object v0
 
     .line 13
-    iput-object p1, v0, Ll9/g;->w:Ll9/a;
+    iput-object p1, v0, Lq9/g;->w:Lq9/a;
 
     .line 14
     .line 15
     :cond_0
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 16
     .line 17
@@ -2340,7 +2340,7 @@
 
     .line 20
     .line 21
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 22
     .line 23
@@ -2348,7 +2348,7 @@
     move-result-object v0
 
     .line 25
-    iput-object p1, v0, Ll9/g;->w:Ll9/a;
+    iput-object p1, v0, Lq9/g;->w:Lq9/a;
 
     .line 26
     .line 27
@@ -2360,11 +2360,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iput p1, v0, Ll9/o;->f:I
+    iput p1, v0, Lq9/o;->f:I
 
     .line 4
     .line 5
@@ -2414,7 +2414,7 @@
     move-result-object v0
 
     .line 14
-    check-cast v0, Ll9/g;
+    check-cast v0, Lq9/g;
 
     .line 15
     .line 16
@@ -2425,7 +2425,7 @@
 
     .line 18
     .line 19
-    invoke-virtual {v0, v1, v1, v1}, Ll9/g;->c(ZZZ)Z
+    invoke-virtual {v0, v1, v1, v1}, Lq9/g;->c(ZZZ)Z
 
     .line 20
     .line 21
@@ -2455,7 +2455,7 @@
     move-result-object p1
 
     .line 32
-    check-cast p1, Ll9/g;
+    check-cast p1, Lq9/g;
 
     .line 33
     .line 34
@@ -2471,13 +2471,13 @@
     move-result v0
 
     .line 40
-    invoke-virtual {p1, v0, v1, v1}, Ll9/g;->c(ZZZ)Z
+    invoke-virtual {p1, v0, v1, v1}, Lq9/g;->c(ZZZ)Z
 
     .line 41
     .line 42
     .line 43
     :cond_2
-    instance-of v0, p1, Ll9/j;
+    instance-of v0, p1, Lq9/j;
 
     .line 44
     .line 45
@@ -2497,15 +2497,15 @@
 
     .line 52
     .line 53
-    check-cast p1, Ll9/j;
+    check-cast p1, Lq9/j;
 
     .line 54
     .line 55
-    iget-object p1, p1, Ll9/j;->G:Landroidx/fragment/app/g;
+    iget-object p1, p1, Lq9/j;->G:Lh/y;
 
     .line 56
     .line 57
-    invoke-virtual {p1}, Landroidx/fragment/app/g;->r()V
+    invoke-virtual {p1}, Lh/y;->r()V
 
     .line 58
     .line 59
@@ -2553,7 +2553,7 @@
 
     .line 8
     :cond_0
-    instance-of v0, p1, Ll9/j;
+    instance-of v0, p1, Lq9/j;
 
     .line 9
     .line 10
@@ -2564,14 +2564,14 @@
     move-object v0, p1
 
     .line 13
-    check-cast v0, Ll9/g;
+    check-cast v0, Lq9/g;
 
     .line 14
     .line 15
     const/4 v1, 0x0
 
     .line 16
-    invoke-virtual {v0, v1, v1, v1}, Ll9/g;->c(ZZZ)Z
+    invoke-virtual {v0, v1, v1, v1}, Lq9/g;->c(ZZZ)Z
 
     .line 17
     .line 18
@@ -2627,14 +2627,14 @@
     move-result-object v0
 
     .line 11
-    sget v1, Lp8/c;->colorPrimary:I
+    sget v1, Lu8/c;->colorPrimary:I
 
     .line 12
     .line 13
     const/4 v2, -0x1
 
     .line 14
-    invoke-static {v0, v1, v2}, Landroid/support/v4/media/session/b;->x(Landroid/content/Context;II)I
+    invoke-static {v0, v1, v2}, Landroid/support/v4/media/session/b;->q(Landroid/content/Context;II)I
 
     .line 15
     .line 16
@@ -2670,15 +2670,15 @@
 
     .line 30
     .line 31
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 32
     .line 33
-    iput-object p1, v0, Ll9/o;->c:[I
+    iput-object p1, v0, Lq9/o;->c:[I
 
     .line 34
     .line 35
-    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Ll9/j;
+    invoke-virtual {p0}, Lcom/google/android/material/progressindicator/a;->getIndeterminateDrawable()Lq9/j;
 
     .line 36
     .line 37
@@ -2686,11 +2686,11 @@
     move-result-object p1
 
     .line 39
-    iget-object p1, p1, Ll9/j;->G:Landroidx/fragment/app/g;
+    iget-object p1, p1, Lq9/j;->G:Lh/y;
 
     .line 40
     .line 41
-    invoke-virtual {p1}, Landroidx/fragment/app/g;->m()V
+    invoke-virtual {p1}, Lh/y;->m()V
 
     .line 42
     .line 43
@@ -2708,11 +2708,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v1, v0, Ll9/o;->g:I
+    iget v1, v0, Lq9/o;->g:I
 
     .line 4
     .line 5
@@ -2720,11 +2720,11 @@
 
     .line 6
     .line 7
-    iput p1, v0, Ll9/o;->g:I
+    iput p1, v0, Lq9/o;->g:I
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Ll9/o;->a()V
+    invoke-virtual {v0}, Lq9/o;->a()V
 
     .line 10
     .line 11
@@ -2814,7 +2814,7 @@
 
     .line 8
     :cond_0
-    instance-of v0, p1, Ll9/e;
+    instance-of v0, p1, Lq9/e;
 
     .line 9
     .line 10
@@ -2822,14 +2822,14 @@
 
     .line 11
     .line 12
-    check-cast p1, Ll9/e;
+    check-cast p1, Lq9/e;
 
     .line 13
     .line 14
     const/4 v0, 0x0
 
     .line 15
-    invoke-virtual {p1, v0, v0, v0}, Ll9/g;->c(ZZZ)Z
+    invoke-virtual {p1, v0, v0, v0}, Lq9/g;->c(ZZZ)Z
 
     .line 16
     .line 17
@@ -2904,11 +2904,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iput p1, v0, Ll9/o;->e:I
+    iput p1, v0, Lq9/o;->e:I
 
     .line 4
     .line 5
@@ -2924,11 +2924,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v1, v0, Ll9/o;->d:I
+    iget v1, v0, Lq9/o;->d:I
 
     .line 4
     .line 5
@@ -2936,7 +2936,7 @@
 
     .line 6
     .line 7
-    iput p1, v0, Ll9/o;->d:I
+    iput p1, v0, Lq9/o;->d:I
 
     .line 8
     .line 9
@@ -2953,11 +2953,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v1, v0, Ll9/o;->b:I
+    iget v1, v0, Lq9/o;->b:I
 
     .line 4
     .line 5
@@ -2965,7 +2965,7 @@
 
     .line 6
     .line 7
-    iget v1, v0, Ll9/o;->a:I
+    iget v1, v0, Lq9/o;->a:I
 
     .line 8
     .line 9
@@ -2981,7 +2981,7 @@
     move-result p1
 
     .line 15
-    iput p1, v0, Ll9/o;->b:I
+    iput p1, v0, Lq9/o;->b:I
 
     .line 16
     .line 17
@@ -2998,11 +2998,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Ll9/o;
+    iget-object v0, p0, Lcom/google/android/material/progressindicator/a;->u:Lq9/o;
 
     .line 2
     .line 3
-    iget v1, v0, Ll9/o;->a:I
+    iget v1, v0, Lq9/o;->a:I
 
     .line 4
     .line 5
@@ -3010,7 +3010,7 @@
 
     .line 6
     .line 7
-    iput p1, v0, Ll9/o;->a:I
+    iput p1, v0, Lq9/o;->a:I
 
     .line 8
     .line 9

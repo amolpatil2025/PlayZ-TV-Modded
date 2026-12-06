@@ -1,47 +1,24 @@
 .class public final Lh2/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lh2/m;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final u:Lh2/k;
 
-.field public final b:Ljava/util/HashMap;
+.field public v:Lh2/h;
 
-.field public c:Landroid/net/Uri;
+.field public w:Z
 
-.field public d:Landroid/net/Uri;
-
-.field public e:J
-
-.field public f:J
-
-.field public g:J
-
-.field public h:J
-
-.field public i:Ljava/util/ArrayList;
-
-.field public j:Z
-
-.field public k:J
-
-.field public l:J
-
-.field public m:Ljava/util/ArrayList;
-
-.field public n:Ljava/util/ArrayList;
-
-.field public o:Ljava/lang/Boolean;
-
-.field public p:Ljava/lang/String;
-
-.field public q:Ljava/lang/String;
+.field public final synthetic x:Lh2/f;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 2
+.method public constructor <init>(Lh2/f;Lh2/k;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -49,92 +26,53 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lh2/e;->a:Ljava/lang/String;
+    iput-object p1, p0, Lh2/e;->x:Lh2/f;
 
     .line 5
     .line 6
-    new-instance p1, Ljava/util/HashMap;
+    iput-object p2, p0, Lh2/e;->u:Lh2/k;
 
     .line 7
     .line 8
-    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+    return-void
+.end method
+
+
+# virtual methods
+.method public final release()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lh2/e;->x:Lh2/f;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lh2/f;->N:Landroid/os/Handler;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    .line 8
+    new-instance v1, Laa/d;
 
     .line 9
     .line 10
+    const/16 v2, 0x14
+
     .line 11
-    iput-object p1, p0, Lh2/e;->b:Ljava/util/HashMap;
-
     .line 12
-    .line 13
-    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+    invoke-direct {v1, v2, p0}, Laa/d;-><init>(ILjava/lang/Object;)V
 
+    .line 13
     .line 14
     .line 15
+    invoke-static {v0, v1}, Lv1/m0;->X(Landroid/os/Handler;Ljava/lang/Runnable;)V
+
     .line 16
     .line 17
     .line 18
-    iput-wide v0, p0, Lh2/e;->e:J
-
-    .line 19
-    .line 20
-    iput-wide v0, p0, Lh2/e;->f:J
-
-    .line 21
-    .line 22
-    iput-wide v0, p0, Lh2/e;->g:J
-
-    .line 23
-    .line 24
-    iput-wide v0, p0, Lh2/e;->h:J
-
-    .line 25
-    .line 26
-    new-instance p1, Ljava/util/ArrayList;
-
-    .line 27
-    .line 28
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 29
-    .line 30
-    .line 31
-    iput-object p1, p0, Lh2/e;->i:Ljava/util/ArrayList;
-
-    .line 32
-    .line 33
-    iput-wide v0, p0, Lh2/e;->k:J
-
-    .line 34
-    .line 35
-    iput-wide v0, p0, Lh2/e;->l:J
-
-    .line 36
-    .line 37
-    new-instance p1, Ljava/util/ArrayList;
-
-    .line 38
-    .line 39
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 40
-    .line 41
-    .line 42
-    iput-object p1, p0, Lh2/e;->m:Ljava/util/ArrayList;
-
-    .line 43
-    .line 44
-    new-instance p1, Ljava/util/ArrayList;
-
-    .line 45
-    .line 46
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 47
-    .line 48
-    .line 49
-    iput-object p1, p0, Lh2/e;->n:Ljava/util/ArrayList;
-
-    .line 50
-    .line 51
     return-void
 .end method

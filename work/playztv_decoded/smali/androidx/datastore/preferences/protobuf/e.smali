@@ -1,6 +1,6 @@
 .class public final Landroidx/datastore/preferences/protobuf/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Ljava/util/Iterator;
@@ -43,7 +43,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/google/android/gms/internal/measurement/a5;)V
+.method public constructor <init>(Lcom/google/android/gms/internal/measurement/b5;)V
     .locals 1
 
     const/4 v0, 0x1
@@ -62,7 +62,7 @@
     iput v0, p0, Landroidx/datastore/preferences/protobuf/e;->v:I
 
     .line 4
-    invoke-virtual {p1}, Lcom/google/android/gms/internal/measurement/a5;->h()I
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/measurement/b5;->g()I
 
     move-result p1
 
@@ -185,11 +185,11 @@
 
     .line 17
     .line 18
-    check-cast v1, Lcom/google/android/gms/internal/measurement/a5;
+    check-cast v1, Lcom/google/android/gms/internal/measurement/b5;
 
     .line 19
     .line 20
-    invoke-virtual {v1, v0}, Lcom/google/android/gms/internal/measurement/a5;->f(I)B
+    invoke-virtual {v1, v0}, Lcom/google/android/gms/internal/measurement/b5;->f(I)B
 
     .line 21
     .line 22

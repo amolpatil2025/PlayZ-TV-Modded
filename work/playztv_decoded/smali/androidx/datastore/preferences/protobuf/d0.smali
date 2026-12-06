@@ -1,6 +1,6 @@
 .class public final Landroidx/datastore/preferences/protobuf/d0;
 .super Landroidx/datastore/preferences/protobuf/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Landroidx/datastore/preferences/protobuf/e0;
@@ -117,7 +117,7 @@
     check-cast p2, Landroidx/datastore/preferences/protobuf/e0;
 
     .line 5
-    invoke-interface {p2}, Landroidx/datastore/preferences/protobuf/e0;->q()Ljava/util/List;
+    invoke-interface {p2}, Landroidx/datastore/preferences/protobuf/e0;->p()Ljava/util/List;
 
     move-result-object p2
 
@@ -388,7 +388,7 @@
     return-object v2
 .end method
 
-.method public final k(I)Landroidx/datastore/preferences/protobuf/y;
+.method public final h(I)Landroidx/datastore/preferences/protobuf/y;
     .locals 2
 
     .line 1
@@ -447,7 +447,7 @@
     throw p1
 .end method
 
-.method public final m(Landroidx/datastore/preferences/protobuf/g;)V
+.method public final l(Landroidx/datastore/preferences/protobuf/g;)V
     .locals 1
 
     .line 1
@@ -480,7 +480,7 @@
     return-void
 .end method
 
-.method public final o()Landroidx/datastore/preferences/protobuf/e0;
+.method public final n()Landroidx/datastore/preferences/protobuf/e0;
     .locals 1
 
     .line 1
@@ -508,7 +508,7 @@
     return-object p0
 .end method
 
-.method public final p(I)Ljava/lang/Object;
+.method public final o(I)Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -527,7 +527,7 @@
     return-object p1
 .end method
 
-.method public final q()Ljava/util/List;
+.method public final p()Ljava/util/List;
     .locals 1
 
     .line 1

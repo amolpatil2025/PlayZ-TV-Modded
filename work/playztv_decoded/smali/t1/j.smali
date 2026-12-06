@@ -1,78 +1,41 @@
 .class public final Lt1/j;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# instance fields
-.field public final a:Laa/j0;
-
-.field public final b:[I
+.super Ljava/lang/Exception;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public constructor <init>(Laa/c1;[II)V
-    .locals 0
-
-    .line 1
-    packed-switch p3, :pswitch_data_0
+.method public constructor <init>(Ljava/lang/String;Lt1/h;)V
+    .locals 1
 
     .line 2
-    .line 3
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    .line 5
-    .line 6
-    .line 7
-    invoke-static {p1}, Laa/j0;->r(Ljava/util/Collection;)Laa/j0;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 8
-    .line 9
-    .line 10
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, " "
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     move-result-object p1
 
-    .line 11
-    iput-object p1, p0, Lt1/j;->a:Laa/j0;
+    invoke-direct {p0, p1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
 
-    .line 12
-    .line 13
-    iput-object p2, p0, Lt1/j;->b:[I
-
-    .line 14
-    .line 15
     return-void
+.end method
 
-    .line 16
-    :pswitch_0
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.method public constructor <init>(Lt1/h;)V
+    .locals 1
 
-    .line 17
-    .line 18
-    .line 19
-    invoke-static {p1}, Laa/j0;->r(Ljava/util/Collection;)Laa/j0;
+    .line 1
+    const-string v0, "Unhandled input format:"
 
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p1
+    invoke-direct {p0, v0, p1}, Lt1/j;-><init>(Ljava/lang/String;Lt1/h;)V
 
-    .line 23
-    iput-object p1, p0, Lt1/j;->a:Laa/j0;
-
-    .line 24
-    .line 25
-    iput-object p2, p0, Lt1/j;->b:[I
-
-    .line 26
-    .line 27
     return-void
-
-    .line 28
-    nop
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
 .end method

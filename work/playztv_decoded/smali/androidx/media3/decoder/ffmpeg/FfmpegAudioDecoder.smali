@@ -1,36 +1,36 @@
-.class final Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;
-.super Ly1/i;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;
+.super Lb2/m;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Ly1/i;"
+        "Lb2/m;"
     }
 .end annotation
 
 
 # static fields
-.field public static final w:[B
+.field public static final z:[B
 
 
 # instance fields
-.field public final o:Ljava/lang/String;
+.field public final r:Ljava/lang/String;
 
-.field public final p:[B
+.field public final s:[B
 
-.field public final q:I
+.field public final t:I
 
-.field public r:I
+.field public u:I
 
-.field public s:J
+.field public v:J
 
-.field public t:Z
+.field public w:Z
 
-.field public volatile u:I
+.field public volatile x:I
 
-.field public volatile v:I
+.field public volatile y:I
 
 
 # direct methods
@@ -50,7 +50,7 @@
     .line 5
     .line 6
     .line 7
-    sput-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->w:[B
+    sput-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->z:[B
 
     .line 8
     .line 9
@@ -69,7 +69,7 @@
     .end array-data
 .end method
 
-.method public constructor <init>(ILp1/q;Z)V
+.method public constructor <init>(ILs1/t;Z)V
     .locals 17
 
     .line 1
@@ -93,16 +93,16 @@
 
     .line 10
     .line 11
-    invoke-direct {v0, v3, v4}, Ly1/i;-><init>([Landroidx/media3/decoder/DecoderInputBuffer;[Ly1/h;)V
+    invoke-direct {v0, v3, v4}, Lb2/m;-><init>([Landroidx/media3/decoder/DecoderInputBuffer;[Lb2/j;)V
 
     .line 12
     .line 13
     .line 14
-    sget-object v3, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Landroidx/media3/decoder/ffmpeg/e;
+    sget-object v3, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Lv1/n;
 
     .line 15
     .line 16
-    invoke-virtual {v3}, Landroidx/media3/decoder/ffmpeg/e;->a()Z
+    invoke-virtual {v3}, Lv1/n;->a()Z
 
     .line 17
     .line 18
@@ -114,7 +114,7 @@
 
     .line 21
     .line 22
-    iget-object v3, v1, Lp1/q;->n:Ljava/lang/String;
+    iget-object v3, v1, Ls1/t;->p:Ljava/lang/String;
 
     .line 23
     .line 24
@@ -136,11 +136,11 @@
     .line 32
     .line 33
     .line 34
-    iput-object v4, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->o:Ljava/lang/String;
+    iput-object v4, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->r:Ljava/lang/String;
 
     .line 35
     .line 36
-    iget-object v4, v1, Lp1/q;->q:Ljava/util/List;
+    iget-object v4, v1, Ls1/t;->s:Ljava/util/List;
 
     .line 37
     .line 38
@@ -380,7 +380,7 @@
 
     .line 134
     .line 135
-    sget-object v13, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->w:[B
+    sget-object v13, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->z:[B
 
     .line 136
     .line 137
@@ -811,7 +811,7 @@
 
     .line 328
     :goto_7
-    iput-object v2, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->p:[B
+    iput-object v2, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:[B
 
     .line 329
     .line 330
@@ -827,7 +827,7 @@
 
     .line 334
     :goto_8
-    iput v9, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->q:I
+    iput v9, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->t:I
 
     .line 335
     .line 336
@@ -850,19 +850,19 @@
     .line 344
     .line 345
     :goto_9
-    iput v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->r:I
+    iput v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->u:I
 
     .line 346
     .line 347
-    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->o:Ljava/lang/String;
+    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->r:Ljava/lang/String;
 
     .line 348
     .line 349
-    iget v4, v1, Lp1/q;->G:I
+    iget v4, v1, Ls1/t;->L:I
 
     .line 350
     .line 351
-    iget v5, v1, Lp1/q;->F:I
+    iget v5, v1, Ls1/t;->J:I
 
     .line 352
     .line 353
@@ -881,7 +881,7 @@
     move-result-wide v1
 
     .line 360
-    iput-wide v1, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:J
+    iput-wide v1, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:J
 
     .line 361
     .line 362
@@ -897,11 +897,11 @@
 
     .line 367
     .line 368
-    iget v1, v0, Ly1/i;->g:I
+    iget v1, v0, Lb2/m;->g:I
 
     .line 369
     .line 370
-    iget-object v2, v0, Ly1/i;->e:[Landroidx/media3/decoder/DecoderInputBuffer;
+    iget-object v2, v0, Lb2/m;->e:[Landroidx/media3/decoder/DecoderInputBuffer;
 
     .line 371
     .line 372
@@ -920,7 +920,7 @@
 
     .line 377
     :goto_a
-    invoke-static {v8}, Ls1/d;->g(Z)V
+    invoke-static {v8}, Lma/b;->s(Z)V
 
     .line 378
     .line 379
@@ -958,7 +958,7 @@
 
     .line 394
     :cond_10
-    new-instance v1, Landroidx/media3/decoder/ffmpeg/d;
+    new-instance v1, Landroidx/media3/decoder/ffmpeg/FfmpegDecoderException;
 
     .line 395
     .line 396
@@ -975,7 +975,7 @@
 
     .line 402
     :cond_11
-    new-instance v1, Landroidx/media3/decoder/ffmpeg/d;
+    new-instance v1, Landroidx/media3/decoder/ffmpeg/FfmpegDecoderException;
 
     .line 403
     .line 404
@@ -1057,7 +1057,7 @@
     .locals 4
 
     .line 1
-    iput p2, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->r:I
+    iput p2, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->u:I
 
     .line 2
     .line 3
@@ -1096,7 +1096,7 @@
 
     .line 18
     :goto_0
-    invoke-static {v1}, Ls1/d;->b(Z)V
+    invoke-static {v1}, Lma/b;->i(Z)V
 
     .line 19
     .line 20
@@ -1189,36 +1189,39 @@
     return-object v0
 .end method
 
-.method public final c()Ly1/h;
-    .locals 2
+.method public final c()Lb2/j;
+    .locals 3
 
     .line 1
     new-instance v0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;
 
     .line 2
     .line 3
-    new-instance v1, Landroidx/media3/decoder/ffmpeg/b;
+    new-instance v1, Laa/m;
 
     .line 4
     .line 5
-    invoke-direct {v1, p0}, Landroidx/media3/decoder/ffmpeg/b;-><init>(Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;)V
+    const/4 v2, 0x7
 
     .line 6
+    invoke-direct {v1, v2, p0}, Laa/m;-><init>(ILjava/lang/Object;)V
+
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;-><init>(Landroidx/media3/decoder/ffmpeg/b;)V
-
     .line 9
+    invoke-direct {v0, v1}, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;-><init>(Laa/m;)V
+
     .line 10
     .line 11
+    .line 12
     return-object v0
 .end method
 
-.method public final d(Ljava/lang/Throwable;)Ly1/e;
+.method public final d(Ljava/lang/Throwable;)Lb2/g;
     .locals 2
 
     .line 1
-    new-instance v0, Landroidx/media3/decoder/ffmpeg/d;
+    new-instance v0, Landroidx/media3/decoder/ffmpeg/FfmpegDecoderException;
 
     .line 2
     .line 3
@@ -1234,7 +1237,7 @@
     return-object v0
 .end method
 
-.method public final e(Landroidx/media3/decoder/DecoderInputBuffer;Ly1/h;Z)Ly1/e;
+.method public final e(Landroidx/media3/decoder/DecoderInputBuffer;Lb2/j;Z)Lb2/g;
     .locals 8
 
     .line 1
@@ -1249,11 +1252,11 @@
 
     .line 5
     .line 6
-    iget-wide p2, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:J
+    iget-wide p2, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:J
 
     .line 7
     .line 8
-    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->p:[B
+    iget-object v0, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:[B
 
     .line 9
     .line 10
@@ -1265,7 +1268,7 @@
     move-result-wide p2
 
     .line 14
-    iput-wide p2, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:J
+    iput-wide p2, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:J
 
     .line 15
     .line 16
@@ -1281,7 +1284,7 @@
 
     .line 21
     .line 22
-    new-instance p1, Landroidx/media3/decoder/ffmpeg/d;
+    new-instance p1, Landroidx/media3/decoder/ffmpeg/FfmpegDecoderException;
 
     .line 23
     .line 24
@@ -1302,7 +1305,7 @@
 
     .line 31
     .line 32
-    sget p2, Ls1/b0;->a:I
+    sget p2, Lv1/m0;->a:I
 
     .line 33
     .line 34
@@ -1318,11 +1321,11 @@
 
     .line 39
     .line 40
-    iget p3, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->r:I
+    iget p3, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->u:I
 
     .line 41
     .line 42
-    iput-wide p1, v5, Ly1/h;->timeUs:J
+    iput-wide p1, v5, Lb2/j;->timeUs:J
 
     .line 43
     .line 44
@@ -1401,11 +1404,11 @@
 
     .line 80
     .line 81
-    iget-wide v1, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:J
+    iget-wide v1, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:J
 
     .line 82
     .line 83
-    iget v7, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->r:I
+    iget v7, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->u:I
 
     .line 84
     .line 85
@@ -1427,7 +1430,7 @@
 
     .line 92
     .line 93
-    new-instance p1, Landroidx/media3/decoder/ffmpeg/d;
+    new-instance p1, Landroidx/media3/decoder/ffmpeg/FfmpegDecoderException;
 
     .line 94
     .line 95
@@ -1457,7 +1460,7 @@
 
     .line 105
     .line 106
-    iput-boolean v2, v5, Ly1/h;->shouldBeSkipped:Z
+    iput-boolean v2, v5, Lb2/j;->shouldBeSkipped:Z
 
     .line 107
     .line 108
@@ -1469,7 +1472,7 @@
 
     .line 110
     .line 111
-    iput-boolean v2, v5, Ly1/h;->shouldBeSkipped:Z
+    iput-boolean v2, v5, Lb2/j;->shouldBeSkipped:Z
 
     .line 112
     .line 113
@@ -1477,7 +1480,7 @@
 
     .line 114
     :cond_5
-    iget-boolean p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->t:Z
+    iget-boolean p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->w:Z
 
     .line 115
     .line 116
@@ -1485,7 +1488,7 @@
 
     .line 117
     .line 118
-    iget-wide v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:J
+    iget-wide v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:J
 
     .line 119
     .line 120
@@ -1497,11 +1500,11 @@
     move-result p3
 
     .line 124
-    iput p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->u:I
+    iput p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->x:I
 
     .line 125
     .line 126
-    iget-wide v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:J
+    iget-wide v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:J
 
     .line 127
     .line 128
@@ -1513,11 +1516,11 @@
     move-result p3
 
     .line 132
-    iput p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:I
+    iput p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->y:I
 
     .line 133
     .line 134
-    iget p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:I
+    iget p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->y:I
 
     .line 135
     .line 136
@@ -1529,7 +1532,7 @@
 
     .line 139
     .line 140
-    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->o:Ljava/lang/String;
+    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->r:Ljava/lang/String;
 
     .line 141
     .line 142
@@ -1545,7 +1548,7 @@
 
     .line 147
     .line 148
-    iget-object p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->p:[B
+    iget-object p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:[B
 
     .line 149
     .line 150
@@ -1554,20 +1557,20 @@
     .line 151
     .line 152
     .line 153
-    new-instance p3, Ls1/u;
+    new-instance p3, Lv1/y;
 
     .line 154
     .line 155
-    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->p:[B
+    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:[B
 
     .line 156
     .line 157
-    invoke-direct {p3, v3}, Ls1/u;-><init>([B)V
+    invoke-direct {p3, v3}, Lv1/y;-><init>([B)V
 
     .line 158
     .line 159
     .line 160
-    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->p:[B
+    iget-object v3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:[B
 
     .line 161
     .line 162
@@ -1578,12 +1581,12 @@
 
     .line 164
     .line 165
-    invoke-virtual {p3, v3}, Ls1/u;->J(I)V
+    invoke-virtual {p3, v3}, Lv1/y;->N(I)V
 
     .line 166
     .line 167
     .line 168
-    invoke-virtual {p3}, Ls1/u;->B()I
+    invoke-virtual {p3}, Lv1/y;->E()I
 
     .line 169
     .line 170
@@ -1591,12 +1594,12 @@
     move-result p3
 
     .line 172
-    iput p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:I
+    iput p3, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->y:I
 
     .line 173
     .line 174
     :cond_6
-    iput-boolean v2, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->t:Z
+    iput-boolean v2, v0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->w:Z
 
     .line 175
     .line 176
@@ -1623,7 +1626,7 @@
     return-object v1
 .end method
 
-.method public final k()Ljava/lang/String;
+.method public final getName()Ljava/lang/String;
     .locals 2
 
     .line 1
@@ -1662,7 +1665,7 @@
     .line 18
     .line 19
     .line 20
-    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->o:Ljava/lang/String;
+    iget-object v1, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->r:Ljava/lang/String;
 
     .line 21
     .line 22
@@ -1686,12 +1689,12 @@
     .locals 2
 
     .line 1
-    invoke-super {p0}, Ly1/i;->release()V
+    invoke-super {p0}, Lb2/m;->release()V
 
     .line 2
     .line 3
     .line 4
-    iget-wide v0, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:J
+    iget-wide v0, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:J
 
     .line 5
     .line 6
@@ -1704,7 +1707,7 @@
 
     .line 10
     .line 11
-    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->s:J
+    iput-wide v0, p0, Landroidx/media3/decoder/ffmpeg/FfmpegAudioDecoder;->v:J
 
     .line 12
     .line 13

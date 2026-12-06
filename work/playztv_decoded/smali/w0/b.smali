@@ -1,6 +1,6 @@
 .class public final Lw0/b;
 .super Landroid/widget/Filter;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -20,11 +20,11 @@
 
     .line 4
     .line 5
-    check-cast v0, Lo/x2;
+    check-cast v0, Lo/v2;
 
     .line 6
     .line 7
-    invoke-virtual {v0, p1}, Lo/x2;->c(Landroid/database/Cursor;)Ljava/lang/String;
+    invoke-virtual {v0, p1}, Lo/v2;->c(Landroid/database/Cursor;)Ljava/lang/String;
 
     .line 8
     .line 9
@@ -43,11 +43,11 @@
 
     .line 2
     .line 3
-    check-cast v0, Lo/x2;
+    check-cast v0, Lo/v2;
 
     .line 4
     .line 5
-    iget-object v1, v0, Lo/x2;->E:Landroidx/appcompat/widget/SearchView;
+    iget-object v1, v0, Lo/v2;->E:Landroidx/appcompat/widget/SearchView;
 
     .line 6
     .line 7
@@ -104,11 +104,11 @@
     .line 30
     :cond_1
     :try_start_0
-    iget-object v1, v0, Lo/x2;->F:Landroid/app/SearchableInfo;
+    iget-object v1, v0, Lo/v2;->F:Landroid/app/SearchableInfo;
 
     .line 31
     .line 32
-    invoke-virtual {v0, v1, p1}, Lo/x2;->g(Landroid/app/SearchableInfo;Ljava/lang/String;)Landroid/database/Cursor;
+    invoke-virtual {v0, v1, p1}, Lo/v2;->g(Landroid/app/SearchableInfo;Ljava/lang/String;)Landroid/database/Cursor;
 
     .line 33
     .line 34
@@ -229,11 +229,11 @@
 
     .line 12
     .line 13
-    check-cast p1, Lo/x2;
+    check-cast p1, Lo/v2;
 
     .line 14
     .line 15
-    invoke-virtual {p1, p2}, Lo/x2;->b(Landroid/database/Cursor;)V
+    invoke-virtual {p1, p2}, Lo/v2;->b(Landroid/database/Cursor;)V
 
     .line 16
     .line 17

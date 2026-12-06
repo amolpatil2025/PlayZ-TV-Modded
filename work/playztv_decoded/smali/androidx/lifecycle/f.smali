@@ -1,196 +1,363 @@
-.class public abstract synthetic Landroidx/lifecycle/f;
+.class public final Landroidx/lifecycle/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Landroidx/lifecycle/q;
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public final synthetic u:I
+
+.field public final v:Ljava/lang/Object;
+
+.field public final w:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Landroidx/lifecycle/r;)V
+    .locals 2
+
+    const/4 v0, 0x2
+
+    iput v0, p0, Landroidx/lifecycle/f;->u:I
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Landroidx/lifecycle/f;->v:Ljava/lang/Object;
+
+    .line 4
+    sget-object v0, Landroidx/lifecycle/d;->c:Landroidx/lifecycle/d;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p1
+
+    .line 5
+    iget-object v1, v0, Landroidx/lifecycle/d;->a:Ljava/util/HashMap;
+
+    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroidx/lifecycle/b;
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 6
+    invoke-virtual {v0, p1, v1}, Landroidx/lifecycle/d;->a(Ljava/lang/Class;[Ljava/lang/reflect/Method;)Landroidx/lifecycle/b;
+
+    move-result-object v1
+
+    .line 7
+    :goto_0
+    iput-object v1, p0, Landroidx/lifecycle/f;->w:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Landroidx/lifecycle/m;->values()[Landroidx/lifecycle/m;
+    iput p3, p0, Landroidx/lifecycle/f;->u:I
+
+    iput-object p1, p0, Landroidx/lifecycle/f;->v:Ljava/lang/Object;
+
+    iput-object p2, p0, Landroidx/lifecycle/f;->w:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroidx/lifecycle/s;Landroidx/lifecycle/m;)V
+    .locals 5
+
+    .line 1
+    iget v0, p0, Landroidx/lifecycle/f;->u:I
 
     .line 2
     .line 3
+    packed-switch v0, :pswitch_data_0
+
     .line 4
-    move-result-object v0
-
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    iget-object v0, p0, Landroidx/lifecycle/f;->w:Ljava/lang/Object;
 
     .line 7
     .line 8
-    :try_start_0
-    sget-object v1, Landroidx/lifecycle/m;->ON_CREATE:Landroidx/lifecycle/m;
+    check-cast v0, Landroidx/lifecycle/b;
 
     .line 9
     .line 10
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    iget-object v1, p0, Landroidx/lifecycle/f;->v:Ljava/lang/Object;
 
     .line 11
     .line 12
-    .line 13
-    move-result v1
+    check-cast v1, Landroidx/lifecycle/r;
 
+    .line 13
     .line 14
-    const/4 v2, 0x1
+    iget-object v0, v0, Landroidx/lifecycle/b;->a:Ljava/util/HashMap;
 
     .line 15
-    aput v2, v0, v1
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 16
-    .line 17
-    :catch_0
-    :try_start_1
-    sget-object v1, Landroidx/lifecycle/m;->ON_START:Landroidx/lifecycle/m;
+    invoke-virtual {v0, p2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 17
     .line 18
     .line 19
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    move-result-object v2
 
     .line 20
+    check-cast v2, Ljava/util/List;
+
     .line 21
     .line 22
-    move-result v1
+    invoke-static {v2, p1, p2, v1}, Landroidx/lifecycle/b;->a(Ljava/util/List;Landroidx/lifecycle/s;Landroidx/lifecycle/m;Landroidx/lifecycle/r;)V
 
     .line 23
-    const/4 v2, 0x2
-
     .line 24
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
     .line 25
+    sget-object v2, Landroidx/lifecycle/m;->ON_ANY:Landroidx/lifecycle/m;
+
     .line 26
-    :catch_1
-    :try_start_2
-    sget-object v1, Landroidx/lifecycle/m;->ON_RESUME:Landroidx/lifecycle/m;
-
     .line 27
-    .line 28
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {v0, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 28
     .line 29
     .line 30
+    move-result-object v0
+
     .line 31
-    move-result v1
+    check-cast v0, Ljava/util/List;
 
     .line 32
-    const/4 v2, 0x3
-
     .line 33
-    aput v2, v0, v1
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    invoke-static {v0, p1, p2, v1}, Landroidx/lifecycle/b;->a(Ljava/util/List;Landroidx/lifecycle/s;Landroidx/lifecycle/m;Landroidx/lifecycle/r;)V
 
     .line 34
     .line 35
-    :catch_2
-    :try_start_3
-    sget-object v1, Landroidx/lifecycle/m;->ON_PAUSE:Landroidx/lifecycle/m;
-
     .line 36
+    return-void
+
     .line 37
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    :pswitch_0
+    sget-object p1, Landroidx/lifecycle/m;->ON_START:Landroidx/lifecycle/m;
 
     .line 38
     .line 39
-    .line 40
-    move-result v1
+    if-ne p2, p1, :cond_0
 
+    .line 40
     .line 41
-    const/4 v2, 0x4
+    iget-object p1, p0, Landroidx/lifecycle/f;->v:Ljava/lang/Object;
 
     .line 42
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
     .line 43
+    check-cast p1, Landroidx/lifecycle/u;
+
     .line 44
-    :catch_3
-    :try_start_4
-    sget-object v1, Landroidx/lifecycle/m;->ON_STOP:Landroidx/lifecycle/m;
-
     .line 45
-    .line 46
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {p1, p0}, Landroidx/lifecycle/u;->f(Landroidx/lifecycle/r;)V
 
+    .line 46
     .line 47
     .line 48
-    .line 49
-    move-result v1
+    iget-object p1, p0, Landroidx/lifecycle/f;->w:Ljava/lang/Object;
 
+    .line 49
     .line 50
-    const/4 v2, 0x5
+    check-cast p1, La5/f;
 
     .line 51
-    aput v2, v0, v1
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
     .line 52
-    .line 53
-    :catch_4
-    :try_start_5
-    sget-object v1, Landroidx/lifecycle/m;->ON_DESTROY:Landroidx/lifecycle/m;
+    invoke-virtual {p1}, La5/f;->g()V
 
+    .line 53
     .line 54
     .line 55
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    :cond_0
+    return-void
 
     .line 56
+    :pswitch_1
+    iget-object v0, p0, Landroidx/lifecycle/f;->v:Ljava/lang/Object;
+
     .line 57
     .line 58
-    move-result v1
+    check-cast v0, Lf1/l;
 
     .line 59
-    const/4 v2, 0x6
-
     .line 60
-    aput v2, v0, v1
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+    sget-object v1, Landroidx/lifecycle/e;->a:[I
 
     .line 61
     .line 62
-    :catch_5
-    :try_start_6
-    sget-object v1, Landroidx/lifecycle/m;->ON_ANY:Landroidx/lifecycle/m;
+    invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
 
     .line 63
     .line 64
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
     .line 65
-    .line 66
-    .line 67
-    move-result v1
+    move-result v2
 
+    .line 66
+    aget v1, v1, v2
+
+    .line 67
     .line 68
-    const/4 v2, 0x7
+    const/4 v2, 0x3
 
     .line 69
-    aput v2, v0, v1
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+    if-eq v1, v2, :cond_2
 
     .line 70
     .line 71
-    :catch_6
-    sput-object v0, Landroidx/lifecycle/f;->a:[I
+    const/4 v0, 0x7
 
     .line 72
+    if-eq v1, v0, :cond_1
+
     .line 73
+    .line 74
+    goto :goto_1
+
+    .line 75
+    :cond_1
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 76
+    .line 77
+    const-string p2, "ON_ANY must not been send by anybody"
+
+    .line 78
+    .line 79
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 80
+    .line 81
+    .line 82
+    throw p1
+
+    .line 83
+    :cond_2
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 84
+    .line 85
+    const/16 v2, 0x1c
+
+    .line 86
+    .line 87
+    if-lt v1, v2, :cond_3
+
+    .line 88
+    .line 89
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v1
+
+    .line 93
+    invoke-static {v1}, Lf1/b;->a(Landroid/os/Looper;)Landroid/os/Handler;
+
+    .line 94
+    .line 95
+    .line 96
+    move-result-object v1
+
+    .line 97
+    goto :goto_0
+
+    .line 98
+    :cond_3
+    new-instance v1, Landroid/os/Handler;
+
+    .line 99
+    .line 100
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object v2
+
+    .line 104
+    invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 105
+    .line 106
+    .line 107
+    :goto_0
+    new-instance v2, Lf1/n;
+
+    .line 108
+    .line 109
+    const/4 v3, 0x0
+
+    .line 110
+    invoke-direct {v2, v3}, Lf1/n;-><init>(I)V
+
+    .line 111
+    .line 112
+    .line 113
+    const-wide/16 v3, 0x1f4
+
+    .line 114
+    .line 115
+    invoke-virtual {v1, v2, v3, v4}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 116
+    .line 117
+    .line 118
+    iget-object v1, v0, Lf1/l;->u:Landroidx/lifecycle/u;
+
+    .line 119
+    .line 120
+    invoke-virtual {v1, v0}, Landroidx/lifecycle/u;->f(Landroidx/lifecycle/r;)V
+
+    .line 121
+    .line 122
+    .line 123
+    :goto_1
+    iget-object v0, p0, Landroidx/lifecycle/f;->w:Ljava/lang/Object;
+
+    .line 124
+    .line 125
+    check-cast v0, Landroidx/lifecycle/q;
+
+    .line 126
+    .line 127
+    if-eqz v0, :cond_4
+
+    .line 128
+    .line 129
+    invoke-interface {v0, p1, p2}, Landroidx/lifecycle/q;->a(Landroidx/lifecycle/s;Landroidx/lifecycle/m;)V
+
+    .line 130
+    .line 131
+    .line 132
+    :cond_4
     return-void
+
+    .line 133
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

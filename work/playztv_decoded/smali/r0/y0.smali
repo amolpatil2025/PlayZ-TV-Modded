@@ -1,120 +1,486 @@
-.class public abstract Lr0/y0;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lr0/y0;
+.super Lr0/b1;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final a:I
+# static fields
+.field public static final e:Landroid/view/animation/PathInterpolator;
 
-.field public b:F
+.field public static final f:Lm1/a;
 
-.field public final c:Landroid/view/animation/Interpolator;
+.field public static final g:Landroid/view/animation/DecelerateInterpolator;
 
-.field public final d:J
+.field public static final h:Landroid/view/animation/AccelerateInterpolator;
 
 
 # direct methods
-.method public constructor <init>(ILandroid/view/animation/Interpolator;J)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Landroid/view/animation/PathInterpolator;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lr0/y0;->a:I
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lr0/y0;->c:Landroid/view/animation/Interpolator;
-
-    .line 7
-    .line 8
-    iput-wide p3, p0, Lr0/y0;->d:J
-
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public a()F
-    .locals 1
-
-    .line 1
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public b()J
-    .locals 2
-
-    .line 1
-    iget-wide v0, p0, Lr0/y0;->d:J
-
-    .line 2
-    .line 3
-    return-wide v0
-.end method
-
-.method public c()F
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lr0/y0;->c:Landroid/view/animation/Interpolator;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
+    const v1, 0x3f8ccccd    # 1.1f
 
     .line 4
     .line 5
-    iget v1, p0, Lr0/y0;->b:F
-
     .line 6
+    const/high16 v2, 0x3f800000    # 1.0f
+
     .line 7
-    invoke-interface {v0, v1}, Landroid/animation/TimeInterpolator;->getInterpolation(F)F
-
     .line 8
-    .line 9
-    .line 10
-    move-result v0
+    const/4 v3, 0x0
 
+    .line 9
+    invoke-direct {v0, v3, v1, v3, v2}, Landroid/view/animation/PathInterpolator;-><init>(FFFF)V
+
+    .line 10
     .line 11
-    return v0
-
     .line 12
-    :cond_0
-    iget v0, p0, Lr0/y0;->b:F
+    sput-object v0, Lr0/y0;->e:Landroid/view/animation/PathInterpolator;
 
     .line 13
     .line 14
-    return v0
+    new-instance v0, Lm1/a;
+
+    .line 15
+    .line 16
+    const/4 v1, 0x0
+
+    .line 17
+    invoke-direct {v0, v1}, Lm1/a;-><init>(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    sput-object v0, Lr0/y0;->f:Lm1/a;
+
+    .line 21
+    .line 22
+    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
+
+    .line 23
+    .line 24
+    const/high16 v1, 0x3fc00000    # 1.5f
+
+    .line 25
+    .line 26
+    invoke-direct {v0, v1}, Landroid/view/animation/DecelerateInterpolator;-><init>(F)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v0, Lr0/y0;->g:Landroid/view/animation/DecelerateInterpolator;
+
+    .line 30
+    .line 31
+    new-instance v0, Landroid/view/animation/AccelerateInterpolator;
+
+    .line 32
+    .line 33
+    invoke-direct {v0, v1}, Landroid/view/animation/AccelerateInterpolator;-><init>(F)V
+
+    .line 34
+    .line 35
+    .line 36
+    sput-object v0, Lr0/y0;->h:Landroid/view/animation/AccelerateInterpolator;
+
+    .line 37
+    .line 38
+    return-void
 .end method
 
-.method public d()I
+.method public static f(Landroid/view/View;Lr0/c1;)V
+    .locals 2
+
+    .line 1
+    invoke-static {p0}, Lr0/y0;->k(Landroid/view/View;)Lf0/n;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1}, Lf0/n;->j1(Lr0/c1;)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    .line 12
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 16
+    .line 17
+    const/4 v0, 0x0
+
+    .line 18
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    if-ge v0, v1, :cond_1
+
+    .line 23
+    .line 24
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v1
+
+    .line 28
+    invoke-static {v1, p1}, Lr0/y0;->f(Landroid/view/View;Lr0/c1;)V
+
+    .line 29
+    .line 30
+    .line 31
+    add-int/lit8 v0, v0, 0x1
+
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :cond_1
+    return-void
+.end method
+
+.method public static g(Landroid/view/View;Lr0/c1;Lr0/t1;Z)V
+    .locals 2
+
+    .line 1
+    invoke-static {p0}, Lr0/y0;->k(Landroid/view/View;)Lf0/n;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iput-object p2, v0, Lf0/n;->v:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    if-nez p3, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, p1}, Lf0/n;->k1(Lr0/c1;)V
+
+    .line 12
+    .line 13
+    .line 14
+    const/4 p3, 0x1
+
+    .line 15
+    :cond_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    .line 16
+    .line 17
+    if-eqz v0, :cond_1
+
+    .line 18
+    .line 19
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 20
+    .line 21
+    const/4 v0, 0x0
+
+    .line 22
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v1
+
+    .line 26
+    if-ge v0, v1, :cond_1
+
+    .line 27
+    .line 28
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v1
+
+    .line 32
+    invoke-static {v1, p1, p2, p3}, Lr0/y0;->g(Landroid/view/View;Lr0/c1;Lr0/t1;Z)V
+
+    .line 33
+    .line 34
+    .line 35
+    add-int/lit8 v0, v0, 0x1
+
+    .line 36
+    .line 37
+    goto :goto_0
+
+    .line 38
+    :cond_1
+    return-void
+.end method
+
+.method public static h(Landroid/view/View;Lr0/t1;Ljava/util/List;)V
+    .locals 2
+
+    .line 1
+    invoke-static {p0}, Lr0/y0;->k(Landroid/view/View;)Lf0/n;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1, p2}, Lf0/n;->l1(Lr0/t1;Ljava/util/List;)Lr0/t1;
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    .line 12
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 16
+    .line 17
+    const/4 v0, 0x0
+
+    .line 18
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    if-ge v0, v1, :cond_1
+
+    .line 23
+    .line 24
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v1
+
+    .line 28
+    invoke-static {v1, p1, p2}, Lr0/y0;->h(Landroid/view/View;Lr0/t1;Ljava/util/List;)V
+
+    .line 29
+    .line 30
+    .line 31
+    add-int/lit8 v0, v0, 0x1
+
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :cond_1
+    return-void
+.end method
+
+.method public static i(Landroid/view/View;Lr0/c1;Lo7/h;)V
+    .locals 2
+
+    .line 1
+    invoke-static {p0}, Lr0/y0;->k(Landroid/view/View;)Lf0/n;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1, p2}, Lf0/n;->m1(Lr0/c1;Lo7/h;)Lo7/h;
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    instance-of v0, p0, Landroid/view/ViewGroup;
+
+    .line 12
+    .line 13
+    if-eqz v0, :cond_1
+
+    .line 14
+    .line 15
+    check-cast p0, Landroid/view/ViewGroup;
+
+    .line 16
+    .line 17
+    const/4 v0, 0x0
+
+    .line 18
+    :goto_0
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    if-ge v0, v1, :cond_1
+
+    .line 23
+    .line 24
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v1
+
+    .line 28
+    invoke-static {v1, p1, p2}, Lr0/y0;->i(Landroid/view/View;Lr0/c1;Lo7/h;)V
+
+    .line 29
+    .line 30
+    .line 31
+    add-int/lit8 v0, v0, 0x1
+
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :cond_1
+    return-void
+.end method
+
+.method public static j(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
     .locals 1
 
     .line 1
-    iget v0, p0, Lr0/y0;->a:I
+    sget v0, Le0/c;->tag_on_apply_window_listener:I
 
     .line 2
     .line 3
-    return v0
+    invoke-virtual {p0, v0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    return-object p1
+
+    .line 10
+    :cond_0
+    invoke-virtual {p0, p1}, Landroid/view/View;->onApplyWindowInsets(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p0
+
+    .line 14
+    return-object p0
 .end method
 
-.method public e(F)V
-    .locals 0
+.method public static k(Landroid/view/View;)Lf0/n;
+    .locals 1
 
     .line 1
-    iput p1, p0, Lr0/y0;->b:F
+    sget v0, Le0/c;->tag_window_insets_animation_callback:I
 
     .line 2
     .line 3
-    return-void
+    invoke-virtual {p0, v0}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    instance-of v0, p0, Lr0/x0;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    check-cast p0, Lr0/x0;
+
+    .line 12
+    .line 13
+    iget-object p0, p0, Lr0/x0;->a:Lf0/n;
+
+    .line 14
+    .line 15
+    return-object p0
+
+    .line 16
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 17
+    return-object p0
 .end method

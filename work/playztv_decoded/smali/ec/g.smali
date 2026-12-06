@@ -1,56 +1,37 @@
 .class public final Lec/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final synthetic a:[Lje/c;
+# instance fields
+.field public final a:I
+
+.field public final b:Lec/e;
+
+.field public final c:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(ILec/e;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lee/k;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-class v1, Lec/g;
-
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Lee/k;-><init>(Ljava/lang/Class;)V
+    iput p1, p0, Lec/g;->a:I
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lec/g;->b:Lec/e;
+
     .line 7
     .line 8
-    sget-object v1, Lee/o;->a:Lee/p;
+    iput-object p3, p0, Lec/g;->c:Ljava/lang/String;
 
     .line 9
     .line 10
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 11
-    .line 12
-    .line 13
-    const/4 v1, 0x1
-
-    .line 14
-    new-array v1, v1, [Lje/c;
-
-    .line 15
-    .line 16
-    const/4 v2, 0x0
-
-    .line 17
-    aput-object v0, v1, v2
-
-    .line 18
-    .line 19
-    sput-object v1, Lec/g;->a:[Lje/c;
-
-    .line 20
-    .line 21
     return-void
 .end method

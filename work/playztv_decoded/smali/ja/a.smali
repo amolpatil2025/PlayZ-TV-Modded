@@ -1,17 +1,50 @@
 .class public final Lja/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lk8/p2;
+.implements Ljava/io/Serializable;
+
+
+# static fields
+.field public static final w:Lja/a;
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/android/gms/internal/measurement/i1;
+.field public final u:[I
+
+.field public final v:I
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/internal/measurement/i1;)V
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lja/a;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    new-array v2, v1, [I
+
+    .line 5
+    .line 6
+    invoke-direct {v0, v2, v1}, Lja/a;-><init>([II)V
+
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Lja/a;->w:Lja/a;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public constructor <init>([II)V
     .locals 0
 
     .line 1
@@ -20,630 +53,428 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+    iput-object p1, p0, Lja/a;->u:[I
 
     .line 5
     .line 6
+    iput p2, p0, Lja/a;->v:I
+
+    .line 7
+    .line 8
     return-void
+.end method
+
+.method public static varargs c([I)Lja/a;
+    .locals 5
+
+    .line 1
+    array-length v0, p0
+
+    .line 2
+    const v1, 0x7ffffffe
+
+    .line 3
+    .line 4
+    .line 5
+    const/4 v2, 0x0
+
+    .line 6
+    const/4 v3, 0x1
+
+    .line 7
+    if-gt v0, v1, :cond_0
+
+    .line 8
+    .line 9
+    move v0, v3
+
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    move v0, v2
+
+    .line 12
+    :goto_0
+    const-string v1, "the total number of elements must fit in an int"
+
+    .line 13
+    .line 14
+    invoke-static {v1, v0}, Lma/b;->g(Ljava/lang/String;Z)V
+
+    .line 15
+    .line 16
+    .line 17
+    array-length v0, p0
+
+    .line 18
+    add-int/2addr v0, v3
+
+    .line 19
+    new-array v1, v0, [I
+
+    .line 20
+    .line 21
+    aput v2, v1, v2
+
+    .line 22
+    .line 23
+    array-length v4, p0
+
+    .line 24
+    invoke-static {p0, v2, v1, v3, v4}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 25
+    .line 26
+    .line 27
+    new-instance p0, Lja/a;
+
+    .line 28
+    .line 29
+    invoke-direct {p0, v1, v0}, Lja/a;-><init>([II)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-object p0
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)V
-    .locals 6
+.method public final a(I)Z
+    .locals 3
 
     .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/m1;
+    const/4 v0, 0x0
 
     .line 2
+    move v1, v0
+
     .line 3
-    const/4 v5, 0x0
+    :goto_0
+    iget v2, p0, Lja/a;->v:I
 
     .line 4
-    iget-object v1, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
     .line 5
-    .line 6
-    move-object v2, p1
+    if-ge v1, v2, :cond_1
 
+    .line 6
     .line 7
-    move-object v3, p2
+    iget-object v2, p0, Lja/a;->u:[I
 
     .line 8
-    move-object v4, p3
-
     .line 9
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/internal/measurement/m1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;I)V
+    aget v2, v2, v1
 
     .line 10
     .line 11
+    if-ne v2, p1, :cond_0
+
     .line 12
-    invoke-virtual {v1, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
-
     .line 13
+    goto :goto_1
+
     .line 14
+    :cond_0
+    add-int/lit8 v1, v1, 0x1
+
     .line 15
-    return-void
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_1
+    const/4 v1, -0x1
+
+    .line 18
+    :goto_1
+    if-ltz v1, :cond_2
+
+    .line 19
+    .line 20
+    const/4 p1, 0x1
+
+    .line 21
+    return p1
+
+    .line 22
+    :cond_2
+    return v0
 .end method
 
-.method public final c(Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+.method public final b(I)I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+    iget v0, p0, Lja/a;->v:I
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2}, Lcom/google/android/gms/internal/measurement/i1;->c(Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+    invoke-static {p1, v0}, Lma/b;->m(II)V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p1
+    iget-object v0, p0, Lja/a;->u:[I
 
     .line 7
-    return-object p1
-.end method
+    .line 8
+    aget p1, v0, p1
 
-.method public final d(Ljava/lang/String;)I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Lcom/google/android/gms/internal/measurement/i1;->a(Ljava/lang/String;)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
+    .line 9
+    .line 10
     return p1
 .end method
 
-.method public final e(Ljava/lang/String;)V
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 5
 
     .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/o1;
+    if-ne p1, p0, :cond_0
 
     .line 2
     .line 3
+    goto :goto_2
+
+    .line 4
+    :cond_0
+    instance-of v0, p1, Lja/a;
+
+    .line 5
+    .line 6
     const/4 v1, 0x0
 
-    .line 4
-    iget-object v2, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 5
-    .line 6
-    invoke-direct {v0, v2, p1, v1}, Lcom/google/android/gms/internal/measurement/o1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/String;I)V
-
     .line 7
+    if-nez v0, :cond_1
+
     .line 8
     .line 9
-    invoke-virtual {v2, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+    goto :goto_1
 
     .line 10
+    :cond_1
+    check-cast p1, Lja/a;
+
     .line 11
     .line 12
-    return-void
-.end method
+    iget v0, p1, Lja/a;->v:I
 
-.method public final f()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
-
-    .line 7
-    .line 8
-    const/4 v2, 0x4
-
-    .line 9
-    iget-object v3, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 10
-    .line 11
-    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
-
-    .line 12
     .line 13
     .line 14
-    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+    iget v2, p0, Lja/a;->v:I
 
     .line 15
     .line 16
-    .line 17
-    const-wide/16 v1, 0x1f4
+    if-eq v2, v0, :cond_2
 
+    .line 17
     .line 18
+    goto :goto_1
+
     .line 19
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
+    :cond_2
+    move v0, v1
 
     .line 20
+    :goto_0
+    if-ge v0, v2, :cond_4
+
     .line 21
     .line 22
-    move-result-object v0
+    invoke-virtual {p0, v0}, Lja/a;->b(I)I
 
     .line 23
-    const-class v1, Ljava/lang/String;
-
     .line 24
     .line 25
-    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
+    move-result v3
 
     .line 26
+    invoke-virtual {p1, v0}, Lja/a;->b(I)I
+
     .line 27
     .line 28
-    move-result-object v0
-
     .line 29
-    check-cast v0, Ljava/lang/String;
+    move-result v4
 
     .line 30
+    if-eq v3, v4, :cond_3
+
     .line 31
-    return-object v0
-.end method
-
-.method public final g()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
-
-    .line 7
-    .line 8
-    const/4 v2, 0x1
-
-    .line 9
-    iget-object v3, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 10
-    .line 11
-    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
-
-    .line 15
-    .line 16
-    .line 17
-    const-wide/16 v1, 0x1f4
-
-    .line 18
-    .line 19
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    const-class v1, Ljava/lang/String;
-
-    .line 24
-    .line 25
-    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    check-cast v0, Ljava/lang/String;
-
-    .line 30
-    .line 31
-    return-object v0
-.end method
-
-.method public final h(Landroid/os/Bundle;)V
-    .locals 3
-
-    .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/j1;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    iget-object v2, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 5
-    .line 6
-    invoke-direct {v0, v2, p1, v1}, Lcom/google/android/gms/internal/measurement/j1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/Object;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-virtual {v2, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final i()J
-    .locals 6
-
-    .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
-
-    .line 7
-    .line 8
-    const/4 v2, 0x3
-
-    .line 9
-    iget-object v3, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 10
-    .line 11
-    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
-
-    .line 15
-    .line 16
-    .line 17
-    const-wide/16 v1, 0x1f4
-
-    .line 18
-    .line 19
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    const-class v1, Ljava/lang/Long;
-
-    .line 24
-    .line 25
-    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    check-cast v0, Ljava/lang/Long;
-
-    .line 30
-    .line 31
-    if-nez v0, :cond_0
-
     .line 32
+    :goto_1
+    return v1
+
     .line 33
-    new-instance v0, Ljava/util/Random;
+    :cond_3
+    add-int/lit8 v0, v0, 0x1
 
     .line 34
     .line 35
-    invoke-static {}, Ljava/lang/System;->nanoTime()J
+    goto :goto_0
 
     .line 36
+    :cond_4
+    :goto_2
+    const/4 p1, 0x1
+
+    .line 37
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    const/4 v1, 0x0
+
+    .line 3
+    :goto_0
+    iget v2, p0, Lja/a;->v:I
+
+    .line 4
+    .line 5
+    if-ge v1, v2, :cond_0
+
+    .line 6
+    .line 7
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    iget-object v2, p0, Lja/a;->u:[I
+
+    .line 10
+    .line 11
+    aget v2, v2, v1
+
+    .line 12
+    .line 13
+    add-int/2addr v0, v2
+
+    .line 14
+    add-int/lit8 v1, v1, 0x1
+
+    .line 15
+    .line 16
+    goto :goto_0
+
+    .line 17
+    :cond_0
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    iget v0, p0, Lja/a;->v:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    const-string v0, "[]"
+
+    .line 6
+    .line 7
+    return-object v0
+
+    .line 8
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 9
+    .line 10
+    mul-int/lit8 v2, v0, 0x5
+
+    .line 11
+    .line 12
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/16 v2, 0x5b
+
+    .line 16
+    .line 17
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    .line 20
+    iget-object v2, p0, Lja/a;->u:[I
+
+    .line 21
+    .line 22
+    const/4 v3, 0x0
+
+    .line 23
+    aget v3, v2, v3
+
+    .line 24
+    .line 25
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    const/4 v3, 0x1
+
+    .line 29
+    :goto_0
+    if-ge v3, v0, :cond_1
+
+    .line 30
+    .line 31
+    const-string v4, ", "
+
+    .line 32
+    .line 33
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    .line 36
+    aget v4, v2, v3
+
     .line 37
     .line 38
-    move-result-wide v1
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 39
-    iget-object v4, v3, Lcom/google/android/gms/internal/measurement/i1;->b:Lx7/a;
-
     .line 40
     .line 41
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    add-int/lit8 v3, v3, 0x1
 
     .line 42
     .line 43
+    goto :goto_0
+
     .line 44
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    :cond_1
+    const/16 v0, 0x5d
 
     .line 45
     .line 46
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
     .line 47
-    move-result-wide v4
-
     .line 48
-    xor-long/2addr v1, v4
-
     .line 49
-    invoke-direct {v0, v1, v2}, Ljava/util/Random;-><init>(J)V
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 50
     .line 51
     .line 52
-    invoke-virtual {v0}, Ljava/util/Random;->nextLong()J
+    move-result-object v0
 
     .line 53
-    .line 54
-    .line 55
-    move-result-wide v0
-
-    .line 56
-    iget v2, v3, Lcom/google/android/gms/internal/measurement/i1;->f:I
-
-    .line 57
-    .line 58
-    add-int/lit8 v2, v2, 0x1
-
-    .line 59
-    .line 60
-    iput v2, v3, Lcom/google/android/gms/internal/measurement/i1;->f:I
-
-    .line 61
-    .line 62
-    int-to-long v2, v2
-
-    .line 63
-    add-long/2addr v0, v2
-
-    .line 64
-    return-wide v0
-
-    .line 65
-    :cond_0
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-wide v0
-
-    .line 69
-    return-wide v0
-.end method
-
-.method public final j(Ljava/lang/String;)V
-    .locals 3
-
-    .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/o1;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    iget-object v2, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 5
-    .line 6
-    invoke-direct {v0, v2, p1, v1}, Lcom/google/android/gms/internal/measurement/o1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    invoke-virtual {v2, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-.end method
-
-.method public final k(Ljava/lang/String;Ljava/lang/String;Z)Ljava/util/Map;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1, p2, p3}, Lcom/google/android/gms/internal/measurement/i1;->d(Ljava/lang/String;Ljava/lang/String;Z)Ljava/util/Map;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    return-object p1
-.end method
-
-.method public final l()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
-
-    .line 7
-    .line 8
-    const/4 v2, 0x2
-
-    .line 9
-    iget-object v3, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 10
-    .line 11
-    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
-
-    .line 15
-    .line 16
-    .line 17
-    const-wide/16 v1, 0x1f4
-
-    .line 18
-    .line 19
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    const-class v1, Ljava/lang/String;
-
-    .line 24
-    .line 25
-    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    check-cast v0, Ljava/lang/String;
-
-    .line 30
-    .line 31
-    return-object v0
-.end method
-
-.method public final m(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)V
-    .locals 6
-
-    .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/m1;
-
-    .line 2
-    .line 3
-    const/4 v5, 0x1
-
-    .line 4
-    iget-object v1, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 5
-    .line 6
-    move-object v2, p1
-
-    .line 7
-    move-object v3, p2
-
-    .line 8
-    move-object v4, p3
-
-    .line 9
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/internal/measurement/m1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;I)V
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-virtual {v1, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public final n()Ljava/lang/String;
-    .locals 4
-
-    .line 1
-    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
-
-    .line 7
-    .line 8
-    const/4 v2, 0x0
-
-    .line 9
-    iget-object v3, p0, Lja/a;->a:Lcom/google/android/gms/internal/measurement/i1;
-
-    .line 10
-    .line 11
-    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
-
-    .line 15
-    .line 16
-    .line 17
-    const-wide/16 v1, 0x32
-
-    .line 18
-    .line 19
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    const-class v1, Ljava/lang/String;
-
-    .line 24
-    .line 25
-    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    check-cast v0, Ljava/lang/String;
-
-    .line 30
-    .line 31
     return-object v0
 .end method

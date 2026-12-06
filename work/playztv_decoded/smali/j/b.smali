@@ -1,6 +1,6 @@
 .class public final Lj/b;
 .super Landroid/graphics/drawable/Drawable$ConstantState;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -22,7 +22,7 @@
 
 .field public I:Lt/g;
 
-.field public J:Lt/j;
+.field public J:Lt/k;
 
 .field public final a:Lj/e;
 
@@ -653,11 +653,11 @@
 
     .line 268
     .line 269
-    iget-object p1, p1, Lj/b;->J:Lt/j;
+    iget-object p1, p1, Lj/b;->J:Lt/k;
 
     .line 270
     .line 271
-    iput-object p1, p0, Lj/b;->J:Lt/j;
+    iput-object p1, p0, Lj/b;->J:Lt/k;
 
     .line 272
     .line 273
@@ -678,16 +678,16 @@
 
     .line 280
     .line 281
-    new-instance p1, Lt/j;
+    new-instance p1, Lt/k;
 
     .line 282
     .line 283
-    invoke-direct {p1}, Lt/j;-><init>()V
+    invoke-direct {p1}, Lt/k;-><init>()V
 
     .line 284
     .line 285
     .line 286
-    iput-object p1, p0, Lj/b;->J:Lt/j;
+    iput-object p1, p0, Lj/b;->J:Lt/k;
 
     .line 287
     .line 288
@@ -1377,7 +1377,7 @@
 
     .line 5
     :cond_0
-    iget-object v1, p0, Lj/b;->J:Lt/j;
+    iget-object v1, p0, Lj/b;->J:Lt/k;
 
     .line 6
     .line 7
@@ -1389,11 +1389,11 @@
     move-result-object v0
 
     .line 11
-    iget-object v2, v1, Lt/j;->u:[I
+    iget-object v2, v1, Lt/k;->u:[I
 
     .line 12
     .line 13
-    iget v3, v1, Lt/j;->w:I
+    iget v3, v1, Lt/k;->w:I
 
     .line 14
     .line 15
@@ -1409,7 +1409,7 @@
 
     .line 20
     .line 21
-    iget-object v1, v1, Lt/j;->v:[Ljava/lang/Object;
+    iget-object v1, v1, Lt/k;->v:[Ljava/lang/Object;
 
     .line 22
     .line 23

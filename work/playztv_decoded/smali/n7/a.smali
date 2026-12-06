@@ -1,54 +1,76 @@
-.class public final Ln7/a;
+.class public final synthetic Ln7/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final b:Z
-
-.field public final c:Ljava/lang/String;
+.field public final synthetic u:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;ZI)V
-    .locals 0
+.method public synthetic constructor <init>()V
+    .locals 1
 
     .line 1
-    iput p3, p0, Ln7/a;->a:I
+    const/4 v0, 0x0
 
-    iput-object p1, p0, Ln7/a;->c:Ljava/lang/String;
-
-    iput-boolean p2, p0, Ln7/a;->b:Z
+    iput v0, p0, Ln7/a;->u:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(ZLjava/lang/String;I)V
+.method public synthetic constructor <init>(Lw3/a;)V
     .locals 0
 
     .line 2
-    iput p3, p0, Ln7/a;->a:I
+    const/4 p1, 0x1
 
-    iput-boolean p1, p0, Ln7/a;->b:Z
-
-    iput-object p2, p0, Ln7/a;->c:Ljava/lang/String;
+    iput p1, p0, Ln7/a;->u:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lw3/a;Ljd/b;)V
+    .locals 0
+
+    .line 3
+    const/4 p1, 0x2
+
+    iput p1, p0, Ln7/a;->u:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method private final a()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method private final b()V
+    .locals 0
+
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public toString()Ljava/lang/String;
-    .locals 3
+.method public final run()V
+    .locals 1
 
     .line 1
-    iget v0, p0, Ln7/a;->a:I
+    iget v0, p0, Ln7/a;->u:I
 
     .line 2
     .line 3
@@ -57,96 +79,24 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    :pswitch_0
+    return-void
 
     .line 7
+    :pswitch_1
+    sget v0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/AlarmManagerSchedulerBroadcastReceiver;->a:I
+
     .line 8
     .line 9
-    move-result-object v0
+    return-void
 
     .line 10
-    return-object v0
+    nop
 
     .line 11
-    :pswitch_0
-    iget-object v0, p0, Ln7/a;->c:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v1
-
-    .line 17
-    invoke-virtual {v1}, Ljava/lang/String;->length()I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v1
-
-    .line 21
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 22
-    .line 23
-    add-int/lit8 v1, v1, 0x7
-
-    .line 24
-    .line 25
-    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    .line 26
-    .line 27
-    .line 28
-    const-string v1, "{"
-
-    .line 29
-    .line 30
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 34
-    .line 35
-    .line 36
-    const-string v0, "}"
-
-    .line 37
-    .line 38
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 39
-    .line 40
-    .line 41
-    iget-boolean v0, p0, Ln7/a;->b:Z
-
-    .line 42
-    .line 43
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object v0
-
-    .line 50
-    return-object v0
-
-    .line 51
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

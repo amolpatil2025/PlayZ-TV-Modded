@@ -1,168 +1,147 @@
-.class public final Lqc/a;
+.class public abstract Lqc/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public a:Ljava/lang/String;
+# static fields
+.field public static final a:Landroid/os/Handler;
 
-.field public b:Ljava/lang/String;
+.field public static final b:Ljava/util/concurrent/ExecutorService;
 
-.field public c:Ljava/lang/String;
+.field public static final c:Ljava/util/ArrayList;
 
-.field public d:Ljava/lang/String;
+.field public static d:Z
 
-.field public e:Ljava/lang/String;
+.field public static e:Z
 
-.field public f:Ljava/lang/String;
+.field public static f:I
 
-.field public g:Ljava/lang/String;
-
-.field public h:Ljava/lang/String;
-
-.field public i:Ljava/lang/String;
-
-.field public j:Ljava/lang/String;
-
-.field public k:Ljava/lang/String;
-
-.field public l:Ljava/lang/String;
-
-.field public m:Ljava/lang/String;
-
-.field public n:Ljava/lang/String;
-
-.field public o:Ljava/lang/String;
-
-.field public p:Ljava/lang/String;
-
-.field public q:Ljava/lang/String;
-
-.field public r:I
-
-.field public s:I
-
-.field public t:Ljava/lang/String;
-
-.field public u:Ljava/lang/String;
-
-.field public v:Ljava/lang/String;
-
-.field public w:I
+.field public static g:Lj4/t0;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Landroid/os/Handler;
 
     .line 2
     .line 3
-    .line 4
-    const-string v0, "https://t.me/playztv"
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
+    .line 4
     .line 5
     .line 6
-    iput-object v0, p0, Lqc/a;->a:Ljava/lang/String;
+    move-result-object v1
 
     .line 7
-    .line 8
-    const-string v1, "http://patilweb.com"
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
+    .line 8
     .line 9
     .line 10
-    iput-object v1, p0, Lqc/a;->b:Ljava/lang/String;
+    sput-object v0, Lqc/a;->a:Landroid/os/Handler;
 
     .line 11
     .line 12
-    iput-object v1, p0, Lqc/a;->c:Ljava/lang/String;
+    invoke-static {}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor()Ljava/util/concurrent/ExecutorService;
 
     .line 13
     .line 14
-    const-string v1, "PlayZ Tv, we are still working on it to provide more better result."
-
     .line 15
+    move-result-object v0
+
     .line 16
-    iput-object v1, p0, Lqc/a;->d:Ljava/lang/String;
+    sput-object v0, Lqc/a;->b:Ljava/util/concurrent/ExecutorService;
 
     .line 17
     .line 18
-    iput-object v0, p0, Lqc/a;->e:Ljava/lang/String;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 19
     .line 20
-    const-string v0, ""
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 21
     .line 22
-    iput-object v0, p0, Lqc/a;->f:Ljava/lang/String;
-
     .line 23
+    sput-object v0, Lqc/a;->c:Ljava/util/ArrayList;
+
     .line 24
-    iput-object v0, p0, Lqc/a;->g:Ljava/lang/String;
-
     .line 25
-    .line 26
-    const-string v0, "no"
+    return-void
+.end method
 
-    .line 27
-    .line 28
-    iput-object v0, p0, Lqc/a;->h:Ljava/lang/String;
+.method public static a()V
+    .locals 4
 
-    .line 29
-    .line 30
-    iput-object v0, p0, Lqc/a;->i:Ljava/lang/String;
-
-    .line 31
-    .line 32
-    iput-object v0, p0, Lqc/a;->j:Ljava/lang/String;
-
-    .line 33
-    .line 34
-    iput-object v0, p0, Lqc/a;->k:Ljava/lang/String;
-
-    .line 35
-    .line 36
-    const/16 v1, 0xa
-
-    .line 37
-    .line 38
-    iput v1, p0, Lqc/a;->r:I
-
-    .line 39
-    .line 40
-    const/16 v1, 0xc
-
-    .line 41
-    .line 42
-    iput v1, p0, Lqc/a;->s:I
-
-    .line 43
-    .line 44
-    const-string v1, "test@gmail.com"
-
-    .line 45
-    .line 46
-    iput-object v1, p0, Lqc/a;->t:Ljava/lang/String;
-
-    .line 47
-    .line 48
-    iput-object v0, p0, Lqc/a;->u:Ljava/lang/String;
-
-    .line 49
-    .line 50
-    iput-object v0, p0, Lqc/a;->v:Ljava/lang/String;
-
-    .line 51
-    .line 52
+    .line 1
     const/4 v0, 0x1
 
-    .line 53
-    iput v0, p0, Lqc/a;->w:I
+    .line 2
+    sput-boolean v0, Lqc/a;->e:Z
 
-    .line 54
-    .line 55
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 5
+    .line 6
+    sget-object v1, Lqc/a;->c:Ljava/util/ArrayList;
+
+    .line 7
+    .line 8
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v1
+
+    .line 18
+    const/4 v2, 0x0
+
+    .line 19
+    :goto_0
+    if-ge v2, v1, :cond_0
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v3
+
+    .line 25
+    add-int/lit8 v2, v2, 0x1
+
+    .line 26
+    .line 27
+    check-cast v3, Ljava/lang/Runnable;
+
+    .line 28
+    .line 29
+    invoke-interface {v3}, Ljava/lang/Runnable;->run()V
+
+    .line 30
+    .line 31
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :cond_0
     return-void
 .end method

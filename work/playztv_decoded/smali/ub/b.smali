@@ -1,113 +1,400 @@
-.class public final Lub/b;
+.class public final synthetic Lub/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lgb/d;
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final a:Lub/b;
+# instance fields
+.field public final synthetic u:I
 
-.field public static final b:Lgb/c;
+.field public final synthetic v:Lub/c;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(Lub/c;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lub/b;
+    iput p2, p0, Lub/b;->u:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lub/b;->v:Lub/c;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Lub/b;->a:Lub/b;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    new-instance v0, Ljb/a;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x1
-
-    .line 11
-    invoke-direct {v0, v1}, Ljb/a;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    const-class v1, Ljb/e;
-
-    .line 15
-    .line 16
-    invoke-static {v1, v0}, Ll4/a;->p(Ljava/lang/Class;Ljb/a;)Ljava/util/HashMap;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    new-instance v1, Lgb/c;
-
-    .line 21
-    .line 22
-    invoke-static {v0}, Ll4/a;->q(Ljava/util/HashMap;)Ljava/util/Map;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v0
-
-    .line 26
-    const-string v2, "messagingClientEvent"
-
-    .line 27
-    .line 28
-    invoke-direct {v1, v2, v0}, Lgb/c;-><init>(Ljava/lang/String;Ljava/util/Map;)V
-
-    .line 29
-    .line 30
-    .line 31
-    sput-object v1, Lub/b;->b:Lgb/c;
-
-    .line 32
-    .line 33
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
+.method public final run()V
+    .locals 7
 
     .line 1
-    check-cast p1, Lvb/e;
+    iget v0, p0, Lub/b;->u:I
 
     .line 2
     .line 3
-    check-cast p2, Lgb/e;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    sget-object v0, Lub/b;->b:Lgb/c;
-
     .line 6
+    iget-object v0, p0, Lub/b;->v:Lub/c;
+
     .line 7
-    iget-object p1, p1, Lvb/e;->a:Lvb/d;
-
     .line 8
-    .line 9
-    invoke-interface {p2, v0, p1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    sget-object v1, Lub/c;->m:Ljava/lang/Object;
 
+    .line 9
     .line 10
+    monitor-enter v1
+
     .line 11
+    :try_start_0
+    iget-object v2, v0, Lub/c;->a:Lma/g;
+
     .line 12
+    .line 13
+    invoke-virtual {v2}, Lma/g;->a()V
+
+    .line 14
+    .line 15
+    .line 16
+    iget-object v2, v2, Lma/g;->a:Landroid/content/Context;
+
+    .line 17
+    .line 18
+    invoke-static {v2}, Lo7/h;->a(Landroid/content/Context;)Lo7/h;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 22
+    :try_start_1
+    iget-object v3, v0, Lub/c;->c:Lo7/h;
+
+    .line 23
+    .line 24
+    invoke-virtual {v3}, Lo7/h;->x()Lvb/a;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v3
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 28
+    if-eqz v2, :cond_0
+
+    .line 29
+    .line 30
+    :try_start_2
+    invoke-virtual {v2}, Lo7/h;->y()V
+
+    .line 31
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :catchall_0
+    move-exception v0
+
+    .line 35
+    goto/16 :goto_7
+
+    .line 36
+    .line 37
+    :cond_0
+    :goto_0
+    monitor-exit v1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 38
+    :try_start_3
+    iget v1, v3, Lvb/a;->b:I
+
+    .line 39
+    .line 40
+    const/4 v2, 0x0
+
+    .line 41
+    const/4 v4, 0x5
+
+    .line 42
+    const/4 v5, 0x1
+
+    .line 43
+    if-ne v1, v4, :cond_1
+
+    .line 44
+    .line 45
+    move v6, v5
+
+    .line 46
+    goto :goto_1
+
+    .line 47
+    :cond_1
+    move v6, v2
+
+    .line 48
+    :goto_1
+    if-nez v6, :cond_4
+
+    .line 49
+    .line 50
+    const/4 v6, 0x3
+
+    .line 51
+    if-ne v1, v6, :cond_2
+
+    .line 52
+    .line 53
+    move v2, v5
+
+    .line 54
+    :cond_2
+    if-eqz v2, :cond_3
+
+    .line 55
+    .line 56
+    goto :goto_2
+
+    .line 57
+    :cond_3
+    iget-object v1, v0, Lub/c;->d:Lub/j;
+
+    .line 58
+    .line 59
+    invoke-virtual {v1, v3}, Lub/j;->a(Lvb/a;)Z
+
+    .line 60
+    .line 61
+    .line 62
+    move-result v1
+
+    .line 63
+    if-eqz v1, :cond_9
+
+    .line 64
+    .line 65
+    invoke-virtual {v0, v3}, Lub/c;->c(Lvb/a;)Lvb/a;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object v1
+
+    .line 69
+    goto :goto_3
+
+    .line 70
+    :catch_0
+    move-exception v1
+
+    .line 71
+    goto :goto_5
+
+    .line 72
+    :cond_4
+    :goto_2
+    invoke-virtual {v0, v3}, Lub/c;->i(Lvb/a;)Lvb/a;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object v1
+    :try_end_3
+    .catch Lub/e; {:try_start_3 .. :try_end_3} :catch_0
+
+    .line 76
+    :goto_3
+    invoke-virtual {v0, v1}, Lub/c;->f(Lvb/a;)V
+
+    .line 77
+    .line 78
+    .line 79
+    invoke-virtual {v0, v3, v1}, Lub/c;->m(Lvb/a;Lvb/a;)V
+
+    .line 80
+    .line 81
+    .line 82
+    iget v2, v1, Lvb/a;->b:I
+
+    .line 83
+    .line 84
+    const/4 v3, 0x4
+
+    .line 85
+    if-ne v2, v3, :cond_5
+
+    .line 86
+    .line 87
+    iget-object v2, v1, Lvb/a;->a:Ljava/lang/String;
+
+    .line 88
+    .line 89
+    invoke-virtual {v0, v2}, Lub/c;->l(Ljava/lang/String;)V
+
+    .line 90
+    .line 91
+    .line 92
+    :cond_5
+    iget v2, v1, Lvb/a;->b:I
+
+    .line 93
+    .line 94
+    if-ne v2, v4, :cond_6
+
+    .line 95
+    .line 96
+    new-instance v1, Lub/e;
+
+    .line 97
+    .line 98
+    invoke-direct {v1}, Ljava/lang/Exception;-><init>()V
+
+    .line 99
+    .line 100
+    .line 101
+    invoke-virtual {v0, v1}, Lub/c;->j(Ljava/lang/Exception;)V
+
+    .line 102
+    .line 103
+    .line 104
+    goto :goto_6
+
+    .line 105
+    :cond_6
+    const/4 v3, 0x2
+
+    .line 106
+    if-eq v2, v3, :cond_8
+
+    .line 107
+    .line 108
+    if-ne v2, v5, :cond_7
+
+    .line 109
+    .line 110
+    goto :goto_4
+
+    .line 111
+    :cond_7
+    invoke-virtual {v0, v1}, Lub/c;->k(Lvb/a;)V
+
+    .line 112
+    .line 113
+    .line 114
+    goto :goto_6
+
+    .line 115
+    :cond_8
+    :goto_4
+    new-instance v1, Ljava/io/IOException;
+
+    .line 116
+    .line 117
+    const-string v2, "Installation ID could not be validated with the Firebase servers (maybe it was deleted). Firebase Installations will need to create a new Installation ID and auth token. Please retry your last request."
+
+    .line 118
+    .line 119
+    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 120
+    .line 121
+    .line 122
+    invoke-virtual {v0, v1}, Lub/c;->j(Ljava/lang/Exception;)V
+
+    .line 123
+    .line 124
+    .line 125
+    goto :goto_6
+
+    .line 126
+    :goto_5
+    invoke-virtual {v0, v1}, Lub/c;->j(Ljava/lang/Exception;)V
+
+    .line 127
+    .line 128
+    .line 129
+    :cond_9
+    :goto_6
     return-void
+
+    .line 130
+    :catchall_1
+    move-exception v0
+
+    .line 131
+    if-eqz v2, :cond_a
+
+    .line 132
+    .line 133
+    :try_start_4
+    invoke-virtual {v2}, Lo7/h;->y()V
+
+    .line 134
+    .line 135
+    .line 136
+    :cond_a
+    throw v0
+
+    .line 137
+    :goto_7
+    monitor-exit v1
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+
+    .line 138
+    throw v0
+
+    .line 139
+    :pswitch_0
+    iget-object v0, p0, Lub/b;->v:Lub/c;
+
+    .line 140
+    .line 141
+    invoke-virtual {v0}, Lub/c;->b()V
+
+    .line 142
+    .line 143
+    .line 144
+    return-void
+
+    .line 145
+    :pswitch_1
+    iget-object v0, p0, Lub/b;->v:Lub/c;
+
+    .line 146
+    .line 147
+    invoke-virtual {v0}, Lub/c;->b()V
+
+    .line 148
+    .line 149
+    .line 150
+    return-void
+
+    .line 151
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

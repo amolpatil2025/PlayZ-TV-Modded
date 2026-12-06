@@ -1,466 +1,322 @@
-.class public abstract Landroidx/lifecycle/o0;
+.class public final Landroidx/lifecycle/o0;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements La5/e;
 
 
-# static fields
-.field public static final a:Ljava/util/List;
+# instance fields
+.field public final a:La5/f;
 
-.field public static final b:Ljava/util/List;
+.field public b:Z
+
+.field public c:Landroid/os/Bundle;
+
+.field public final d:Lae/j;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(La5/f;Landroidx/lifecycle/w0;)V
+    .locals 1
 
     .line 1
-    const/4 v0, 0x2
+    const-string v0, "savedStateRegistry"
 
     .line 2
-    new-array v0, v0, [Ljava/lang/Class;
-
     .line 3
-    .line 4
-    const-class v1, Landroid/app/Application;
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 4
     .line 5
     .line 6
-    const/4 v2, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    aput-object v1, v0, v2
-
     .line 8
     .line 9
-    const/4 v1, 0x1
+    iput-object p1, p0, Landroidx/lifecycle/o0;->a:La5/f;
 
     .line 10
-    const-class v2, Landroidx/lifecycle/j0;
-
     .line 11
-    .line 12
-    aput-object v2, v0, v1
+    new-instance p1, La1/t;
 
+    .line 12
     .line 13
+    const/4 v0, 0x1
+
     .line 14
-    invoke-static {v0}, Lrd/j;->N([Ljava/lang/Object;)Ljava/util/List;
+    invoke-direct {p1, v0, p2}, La1/t;-><init>(ILjava/lang/Object;)V
 
     .line 15
     .line 16
     .line 17
-    move-result-object v0
+    new-instance p2, Lae/j;
 
     .line 18
-    sput-object v0, Landroidx/lifecycle/o0;->a:Ljava/util/List;
-
     .line 19
-    .line 20
-    invoke-static {v2}, La/a;->u(Ljava/lang/Object;)Ljava/util/List;
+    invoke-direct {p2, p1}, Lae/j;-><init>(Lne/a;)V
 
+    .line 20
     .line 21
     .line 22
+    iput-object p2, p0, Landroidx/lifecycle/o0;->d:Lae/j;
+
     .line 23
-    move-result-object v0
-
     .line 24
-    sput-object v0, Landroidx/lifecycle/o0;->b:Ljava/util/List;
-
-    .line 25
-    .line 26
     return-void
 .end method
 
-.method public static final a(Ljava/lang/Class;Ljava/util/List;)Ljava/lang/reflect/Constructor;
-    .locals 6
+
+# virtual methods
+.method public final a()Landroid/os/Bundle;
+    .locals 5
 
     .line 1
-    const-string v0, "signature"
+    new-instance v0, Landroid/os/Bundle;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Ljava/lang/Class;->getConstructors()[Ljava/lang/reflect/Constructor;
+    iget-object v1, p0, Landroidx/lifecycle/o0;->c:Landroid/os/Bundle;
 
     .line 7
     .line 8
-    .line 9
-    move-result-object v0
+    if-eqz v1, :cond_0
 
+    .line 9
     .line 10
-    const-string v1, "modelClass.constructors"
+    invoke-virtual {v0, v1}, Landroid/os/Bundle;->putAll(Landroid/os/Bundle;)V
 
     .line 11
     .line 12
-    invoke-static {v0, v1}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 13
+    :cond_0
+    iget-object v1, p0, Landroidx/lifecycle/o0;->d:Lae/j;
+
     .line 14
     .line 15
-    array-length v1, v0
+    invoke-virtual {v1}, Lae/j;->getValue()Ljava/lang/Object;
 
     .line 16
-    const/4 v2, 0x0
-
     .line 17
-    :goto_0
-    if-ge v2, v1, :cond_3
-
     .line 18
+    move-result-object v1
+
     .line 19
-    aget-object v3, v0, v2
+    check-cast v1, Landroidx/lifecycle/p0;
 
     .line 20
     .line 21
-    invoke-virtual {v3}, Ljava/lang/reflect/Constructor;->getParameterTypes()[Ljava/lang/Class;
+    iget-object v1, v1, Landroidx/lifecycle/p0;->b:Ljava/util/LinkedHashMap;
 
     .line 22
     .line 23
+    invoke-virtual {v1}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+
     .line 24
-    move-result-object v4
-
     .line 25
-    const-string v5, "constructor.parameterTypes"
-
     .line 26
+    move-result-object v1
+
     .line 27
-    invoke-static {v4, v5}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
     .line 28
     .line 29
     .line 30
-    invoke-static {v4}, Lrd/h;->H([Ljava/lang/Object;)Ljava/util/List;
+    move-result-object v1
 
     .line 31
+    :cond_1
+    :goto_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
     .line 32
     .line 33
-    move-result-object v4
-
     .line 34
-    invoke-virtual {p1, v4}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    move-result v2
 
     .line 35
+    if-eqz v2, :cond_2
+
     .line 36
     .line 37
-    move-result v5
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 38
-    if-eqz v5, :cond_0
-
     .line 39
     .line 40
-    return-object v3
+    move-result-object v2
 
     .line 41
-    :cond_0
-    invoke-interface {p1}, Ljava/util/List;->size()I
+    check-cast v2, Ljava/util/Map$Entry;
 
     .line 42
     .line 43
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
     .line 44
-    move-result v3
-
     .line 45
-    invoke-interface {v4}, Ljava/util/List;->size()I
-
     .line 46
-    .line 47
-    .line 48
-    move-result v5
+    move-result-object v3
 
+    .line 47
+    check-cast v3, Ljava/lang/String;
+
+    .line 48
     .line 49
-    if-ne v3, v5, :cond_2
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 50
     .line 51
-    move-object v3, p1
-
     .line 52
-    check-cast v3, Ljava/util/Collection;
+    move-result-object v2
 
     .line 53
-    .line 54
-    invoke-interface {v4, v3}, Ljava/util/List;->containsAll(Ljava/util/Collection;)Z
+    check-cast v2, Landroidx/lifecycle/k0;
 
+    .line 54
     .line 55
+    iget-object v2, v2, Landroidx/lifecycle/k0;->e:La5/e;
+
     .line 56
     .line 57
-    move-result v3
+    invoke-interface {v2}, La5/e;->a()Landroid/os/Bundle;
 
     .line 58
-    if-nez v3, :cond_1
-
     .line 59
     .line 60
-    goto :goto_1
+    move-result-object v2
 
     .line 61
-    :cond_1
-    new-instance v0, Ljava/lang/UnsupportedOperationException;
+    sget-object v4, Landroid/os/Bundle;->EMPTY:Landroid/os/Bundle;
 
     .line 62
     .line 63
-    new-instance v1, Ljava/lang/StringBuilder;
+    invoke-static {v2, v4}, Loe/g;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 64
     .line 65
-    const-string v2, "Class "
-
     .line 66
+    move-result v4
+
     .line 67
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-nez v4, :cond_1
 
     .line 68
     .line 69
-    .line 70
-    invoke-virtual {p0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+    invoke-virtual {v0, v3, v2}, Landroid/os/Bundle;->putBundle(Ljava/lang/String;Landroid/os/Bundle;)V
 
+    .line 70
     .line 71
     .line 72
+    goto :goto_0
+
     .line 73
-    move-result-object p0
+    :cond_2
+    const/4 v1, 0x0
 
     .line 74
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-boolean v1, p0, Landroidx/lifecycle/o0;->b:Z
 
     .line 75
     .line 76
-    .line 77
-    const-string p0, " must have parameters in the proper order: "
-
-    .line 78
-    .line 79
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 80
-    .line 81
-    .line 82
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 83
-    .line 84
-    .line 85
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 86
-    .line 87
-    .line 88
-    move-result-object p0
-
-    .line 89
-    invoke-direct {v0, p0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 90
-    .line 91
-    .line 92
-    throw v0
-
-    .line 93
-    :cond_2
-    :goto_1
-    add-int/lit8 v2, v2, 0x1
-
-    .line 94
-    .line 95
-    goto :goto_0
-
-    .line 96
-    :cond_3
-    const/4 p0, 0x0
-
-    .line 97
-    return-object p0
+    return-object v0
 .end method
 
-.method public static final varargs b(Ljava/lang/Class;Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)Landroidx/lifecycle/p0;
-    .locals 2
+.method public final b()V
+    .locals 3
 
     .line 1
-    :try_start_0
-    array-length v0, p2
+    iget-boolean v0, p0, Landroidx/lifecycle/o0;->b:Z
 
     .line 2
-    invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
     .line 3
+    if-nez v0, :cond_2
+
     .line 4
     .line 5
-    move-result-object p2
+    iget-object v0, p0, Landroidx/lifecycle/o0;->a:La5/f;
 
     .line 6
-    invoke-virtual {p1, p2}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 7
+    const-string v1, "androidx.lifecycle.internal.SavedStateHandlesProvider"
+
     .line 8
     .line 9
-    move-result-object p1
+    invoke-virtual {v0, v1}, La5/f;->c(Ljava/lang/String;)Landroid/os/Bundle;
 
     .line 10
-    check-cast p1, Landroidx/lifecycle/p0;
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 11
     .line 12
-    return-object p1
+    move-result-object v0
 
     .line 13
-    :catch_0
-    move-exception p1
+    new-instance v1, Landroid/os/Bundle;
 
     .line 14
-    goto :goto_0
-
     .line 15
-    :catch_1
-    move-exception p1
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
 
     .line 16
-    goto :goto_1
-
     .line 17
-    :catch_2
-    move-exception p1
-
     .line 18
-    goto :goto_2
+    iget-object v2, p0, Landroidx/lifecycle/o0;->c:Landroid/os/Bundle;
 
     .line 19
-    :goto_0
-    new-instance p2, Ljava/lang/RuntimeException;
-
     .line 20
+    if-eqz v2, :cond_0
+
     .line 21
-    new-instance v0, Ljava/lang/StringBuilder;
-
     .line 22
-    .line 23
-    const-string v1, "An exception happened in constructor of "
+    invoke-virtual {v1, v2}, Landroid/os/Bundle;->putAll(Landroid/os/Bundle;)V
 
+    .line 23
     .line 24
     .line 25
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    :cond_0
+    if-eqz v0, :cond_1
 
     .line 26
     .line 27
-    .line 28
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v0}, Landroid/os/Bundle;->putAll(Landroid/os/Bundle;)V
 
+    .line 28
     .line 29
     .line 30
+    :cond_1
+    iput-object v1, p0, Landroidx/lifecycle/o0;->c:Landroid/os/Bundle;
+
     .line 31
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 32
-    .line 33
-    .line 34
-    move-result-object p0
+    const/4 v0, 0x1
 
+    .line 33
+    iput-boolean v0, p0, Landroidx/lifecycle/o0;->b:Z
+
+    .line 34
     .line 35
-    invoke-virtual {p1}, Ljava/lang/reflect/InvocationTargetException;->getCause()Ljava/lang/Throwable;
+    iget-object v0, p0, Landroidx/lifecycle/o0;->d:Lae/j;
 
     .line 36
     .line 37
+    invoke-virtual {v0}, Lae/j;->getValue()Ljava/lang/Object;
+
     .line 38
-    move-result-object p1
-
     .line 39
-    invoke-direct {p2, p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
     .line 40
+    move-result-object v0
+
     .line 41
+    check-cast v0, Landroidx/lifecycle/p0;
+
     .line 42
-    throw p2
-
     .line 43
-    :goto_1
-    new-instance p2, Ljava/lang/RuntimeException;
-
-    .line 44
-    .line 45
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    const-string v1, "A "
-
-    .line 48
-    .line 49
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 50
-    .line 51
-    .line 52
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 53
-    .line 54
-    .line 55
-    const-string p0, " cannot be instantiated."
-
-    .line 56
-    .line 57
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 58
-    .line 59
-    .line 60
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 61
-    .line 62
-    .line 63
-    move-result-object p0
-
-    .line 64
-    invoke-direct {p2, p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 65
-    .line 66
-    .line 67
-    throw p2
-
-    .line 68
-    :goto_2
-    new-instance p2, Ljava/lang/RuntimeException;
-
-    .line 69
-    .line 70
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 71
-    .line 72
-    const-string v1, "Failed to access "
-
-    .line 73
-    .line 74
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 75
-    .line 76
-    .line 77
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 78
-    .line 79
-    .line 80
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object p0
-
-    .line 84
-    invoke-direct {p2, p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 85
-    .line 86
-    .line 87
-    throw p2
+    :cond_2
+    return-void
 .end method

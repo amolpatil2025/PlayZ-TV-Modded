@@ -1,283 +1,415 @@
 .class public final La9/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Landroid/view/ViewGroup$OnHierarchyChangeListener;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public u:Landroid/view/ViewGroup$OnHierarchyChangeListener;
+.field public final synthetic a:I
 
-.field public final synthetic v:Lcom/google/android/material/chip/ChipGroup;
+.field public b:I
+
+.field public c:Z
+
+.field public final d:Ljava/lang/Object;
+
+.field public final e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/material/chip/ChipGroup;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
+
+    const/4 v0, 0x1
+
+    iput v0, p0, La9/j;->a:I
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, p0, La9/j;->d:Ljava/lang/Object;
+
     .line 3
+    new-instance v0, Lt/e;
+
+    const/4 v1, 0x0
+
     .line 4
-    iput-object p1, p0, La9/j;->v:Lcom/google/android/material/chip/ChipGroup;
+    invoke-direct {v0, v1}, Lt/j;-><init>(I)V
 
     .line 5
+    iput-object v0, p0, La9/j;->e:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput v0, p0, La9/j;->a:I
+
+    .line 8
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, La9/j;->e:Ljava/lang/Object;
+
+    .line 9
+    new-instance p1, La9/i;
+
+    invoke-direct {p1, v0, p0}, La9/i;-><init>(ILjava/lang/Object;)V
+
+    iput-object p1, p0, La9/j;->d:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;)V
+    .locals 1
+
+    const/4 v0, 0x2
+
+    iput v0, p0, La9/j;->a:I
+
     .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, La9/j;->e:Ljava/lang/Object;
+
+    .line 7
+    new-instance p1, Lnc/s;
+
+    const/16 v0, 0x13
+
+    invoke-direct {p1, v0, p0}, Lnc/s;-><init>(ILjava/lang/Object;)V
+
+    iput-object p1, p0, La9/j;->d:Ljava/lang/Object;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final onChildViewAdded(Landroid/view/View;Landroid/view/View;)V
+.method public a(I)V
     .locals 4
 
     .line 1
-    iget-object v0, p0, La9/j;->v:Lcom/google/android/material/chip/ChipGroup;
+    iget v0, p0, La9/j;->a:I
 
     .line 2
     .line 3
-    if-ne p1, v0, :cond_2
+    const/4 v1, 0x1
 
     .line 4
+    iget-object v2, p0, La9/j;->d:Ljava/lang/Object;
+
     .line 5
-    instance-of v1, p2, Lcom/google/android/material/chip/Chip;
-
     .line 6
+    iget-object v3, p0, La9/j;->e:Ljava/lang/Object;
+
     .line 7
-    if-eqz v1, :cond_2
-
     .line 8
-    .line 9
-    invoke-virtual {p2}, Landroid/view/View;->getId()I
+    packed-switch v0, :pswitch_data_0
 
+    .line 9
     .line 10
     .line 11
-    .line 12
-    move-result v1
+    check-cast v3, Lcom/google/android/material/sidesheet/SideSheetBehavior;
 
+    .line 12
     .line 13
-    const/4 v2, -0x1
+    iget-object v0, v3, Lcom/google/android/material/sidesheet/SideSheetBehavior;->p:Ljava/lang/ref/WeakReference;
 
     .line 14
-    if-ne v1, v2, :cond_0
-
     .line 15
+    if-eqz v0, :cond_1
+
     .line 16
-    sget-object v1, Lr0/n0;->a:Ljava/util/WeakHashMap;
-
     .line 17
-    .line 18
-    invoke-static {}, Landroid/view/View;->generateViewId()I
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
+    .line 18
     .line 19
     .line 20
+    move-result-object v0
+
     .line 21
-    move-result v1
+    if-nez v0, :cond_0
 
     .line 22
-    invoke-virtual {p2, v1}, Landroid/view/View;->setId(I)V
-
     .line 23
+    goto :goto_0
+
     .line 24
-    .line 25
     :cond_0
-    iget-object v0, v0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
+    iput p1, p0, La9/j;->b:I
 
+    .line 25
     .line 26
-    .line 27
-    move-object v1, p2
+    iget-boolean p1, p0, La9/j;->c:Z
 
+    .line 27
     .line 28
-    check-cast v1, Lcom/google/android/material/chip/Chip;
+    if-nez p1, :cond_1
 
     .line 29
     .line 30
-    iget-object v2, v0, Li9/a;->a:Ljava/util/HashMap;
+    iget-object p1, v3, Lcom/google/android/material/sidesheet/SideSheetBehavior;->p:Ljava/lang/ref/WeakReference;
 
     .line 31
     .line 32
-    invoke-interface {v1}, Li9/h;->getId()I
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 33
     .line 34
     .line 35
-    move-result v3
+    move-result-object p1
 
     .line 36
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    check-cast p1, Landroid/view/View;
 
     .line 37
     .line 38
-    .line 39
-    move-result-object v3
+    check-cast v2, Lnc/s;
 
+    .line 39
     .line 40
-    invoke-virtual {v2, v3, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 41
     .line 42
-    .line 43
-    invoke-interface {v1}, Landroid/widget/Checkable;->isChecked()Z
+    invoke-virtual {p1, v2}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
 
+    .line 43
     .line 44
     .line 45
-    .line 46
-    move-result v2
+    iput-boolean v1, p0, La9/j;->c:Z
 
+    .line 46
     .line 47
-    if-eqz v2, :cond_1
+    :cond_1
+    :goto_0
+    return-void
 
     .line 48
-    .line 49
-    invoke-virtual {v0, v1}, Li9/a;->a(Li9/h;)Z
+    :pswitch_0
+    check-cast v3, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
 
+    .line 49
     .line 50
+    iget-object v0, v3, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->U:Ljava/lang/ref/WeakReference;
+
     .line 51
     .line 52
-    :cond_1
-    new-instance v2, Lwb/c;
+    if-eqz v0, :cond_3
 
     .line 53
     .line 54
-    invoke-direct {v2, v0}, Lwb/c;-><init>(Ljava/lang/Object;)V
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     .line 55
     .line 56
     .line 57
-    invoke-interface {v1, v2}, Li9/h;->setInternalOnCheckedChangeListener(Li9/g;)V
+    move-result-object v0
 
     .line 58
+    if-nez v0, :cond_2
+
     .line 59
     .line 60
-    :cond_2
-    iget-object v0, p0, La9/j;->u:Landroid/view/ViewGroup$OnHierarchyChangeListener;
+    goto :goto_1
 
     .line 61
+    :cond_2
+    iput p1, p0, La9/j;->b:I
+
     .line 62
-    if-eqz v0, :cond_3
-
     .line 63
-    .line 64
-    invoke-interface {v0, p1, p2}, Landroid/view/ViewGroup$OnHierarchyChangeListener;->onChildViewAdded(Landroid/view/View;Landroid/view/View;)V
+    iget-boolean p1, p0, La9/j;->c:Z
 
+    .line 64
     .line 65
+    if-nez p1, :cond_3
+
     .line 66
     .line 67
+    iget-object p1, v3, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->U:Ljava/lang/ref/WeakReference;
+
+    .line 68
+    .line 69
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object p1
+
+    .line 73
+    check-cast p1, Landroid/view/View;
+
+    .line 74
+    .line 75
+    check-cast v2, La9/i;
+
+    .line 76
+    .line 77
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
+
+    .line 78
+    .line 79
+    invoke-virtual {p1, v2}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
+
+    .line 80
+    .line 81
+    .line 82
+    iput-boolean v1, p0, La9/j;->c:Z
+
+    .line 83
+    .line 84
     :cond_3
+    :goto_1
     return-void
+
+    .line 85
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public final onChildViewRemoved(Landroid/view/View;Landroid/view/View;)V
-    .locals 4
+.method public b(Ljava/lang/Object;)Lj4/d2;
+    .locals 3
 
     .line 1
-    iget-object v0, p0, La9/j;->v:Lcom/google/android/material/chip/ChipGroup;
+    iget-object v0, p0, La9/j;->d:Ljava/lang/Object;
 
     .line 2
     .line 3
-    if-ne p1, v0, :cond_0
+    monitor-enter v0
 
     .line 4
-    .line 5
-    instance-of v1, p2, Lcom/google/android/material/chip/Chip;
+    :try_start_0
+    invoke-virtual {p0}, La9/j;->c()I
 
+    .line 5
     .line 6
     .line 7
-    if-eqz v1, :cond_0
+    move-result v1
 
     .line 8
+    new-instance v2, Lj4/d2;
+
     .line 9
-    iget-object v0, v0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
-
     .line 10
+    invoke-direct {v2, v1, p1}, Lj4/d2;-><init>(ILjava/lang/Object;)V
+
     .line 11
-    move-object v1, p2
-
     .line 12
-    check-cast v1, Lcom/google/android/material/chip/Chip;
-
     .line 13
-    .line 14
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-boolean p1, p0, La9/j;->c:Z
 
+    .line 14
     .line 15
+    if-eqz p1, :cond_0
+
     .line 16
     .line 17
-    const/4 v2, 0x0
+    invoke-virtual {v2}, Lj4/d2;->n()V
 
     .line 18
-    invoke-interface {v1, v2}, Li9/h;->setInternalOnCheckedChangeListener(Li9/g;)V
-
     .line 19
     .line 20
+    goto :goto_0
+
     .line 21
-    iget-object v2, v0, Li9/a;->a:Ljava/util/HashMap;
+    :catchall_0
+    move-exception p1
 
     .line 22
+    goto :goto_1
+
     .line 23
-    invoke-interface {v1}, Li9/h;->getId()I
+    :cond_0
+    iget-object p1, p0, La9/j;->e:Ljava/lang/Object;
 
     .line 24
     .line 25
-    .line 26
-    move-result v3
+    check-cast p1, Lt/e;
 
+    .line 26
     .line 27
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 28
     .line 29
     .line 30
-    move-result-object v3
+    move-result-object v1
 
     .line 31
-    invoke-virtual {v2, v3}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v1, v2}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 32
     .line 33
     .line 34
-    iget-object v0, v0, Li9/a;->b:Ljava/util/HashSet;
+    :goto_0
+    monitor-exit v0
 
     .line 35
+    return-object v2
+
     .line 36
-    invoke-interface {v1}, Li9/h;->getId()I
+    :goto_1
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 37
-    .line 38
-    .line 39
-    move-result v1
+    throw p1
+.end method
 
-    .line 40
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+.method public c()I
+    .locals 3
 
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v1
+    .line 1
+    iget-object v0, p0, La9/j;->d:Ljava/lang/Object;
 
-    .line 44
-    invoke-virtual {v0, v1}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
+    .line 2
+    .line 3
+    monitor-enter v0
 
-    .line 45
-    .line 46
-    .line 47
-    :cond_0
-    iget-object v0, p0, La9/j;->u:Landroid/view/ViewGroup$OnHierarchyChangeListener;
+    .line 4
+    :try_start_0
+    iget v1, p0, La9/j;->b:I
 
-    .line 48
-    .line 49
-    if-eqz v0, :cond_1
+    .line 5
+    .line 6
+    add-int/lit8 v2, v1, 0x1
 
-    .line 50
-    .line 51
-    invoke-interface {v0, p1, p2}, Landroid/view/ViewGroup$OnHierarchyChangeListener;->onChildViewRemoved(Landroid/view/View;Landroid/view/View;)V
+    .line 7
+    .line 8
+    iput v2, p0, La9/j;->b:I
 
-    .line 52
-    .line 53
-    .line 54
-    :cond_1
-    return-void
+    .line 9
+    .line 10
+    monitor-exit v0
+
+    .line 11
+    return v1
+
+    .line 12
+    :catchall_0
+    move-exception v1
+
+    .line 13
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 14
+    throw v1
 .end method

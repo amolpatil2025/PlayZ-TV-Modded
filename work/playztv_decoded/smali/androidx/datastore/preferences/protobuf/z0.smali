@@ -1,6 +1,6 @@
 .class public final Landroidx/datastore/preferences/protobuf/z0;
 .super Landroidx/datastore/preferences/protobuf/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Ljava/util/RandomAccess;
@@ -156,27 +156,25 @@
     new-instance p2, Ljava/lang/IndexOutOfBoundsException;
 
     .line 21
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, "Index:"
 
-    const-string v1, "Index:"
+    const-string v1, ", Size:"
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p1, ", Size:"
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget p1, p0, Landroidx/datastore/preferences/protobuf/z0;->w:I
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 22
+    invoke-static {p1, v0, v1}, Li7/c;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
-    .line 22
+    .line 23
+    iget v0, p0, Landroidx/datastore/preferences/protobuf/z0;->w:I
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 24
     invoke-direct {p2, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
 
     throw p2
@@ -260,55 +258,44 @@
 
     .line 9
     .line 10
-    new-instance v1, Ljava/lang/StringBuilder;
+    const-string v1, "Index:"
 
     .line 11
     .line 12
-    const-string v2, "Index:"
+    const-string v2, ", Size:"
 
     .line 13
     .line 14
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {p1, v1, v2}, Li7/c;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 15
     .line 16
     .line 17
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-result-object p1
 
     .line 18
+    iget v1, p0, Landroidx/datastore/preferences/protobuf/z0;->w:I
+
     .line 19
     .line 20
-    const-string p1, ", Size:"
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 23
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 24
     .line 25
-    iget p1, p0, Landroidx/datastore/preferences/protobuf/z0;->w:I
-
     .line 26
+    move-result-object p1
+
     .line 27
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-direct {v0, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
 
     .line 28
     .line 29
     .line 30
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object p1
-
-    .line 34
-    invoke-direct {v0, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
-
-    .line 35
-    .line 36
-    .line 37
     throw v0
 .end method
 
@@ -332,7 +319,7 @@
     return-object p1
 .end method
 
-.method public final k(I)Landroidx/datastore/preferences/protobuf/y;
+.method public final h(I)Landroidx/datastore/preferences/protobuf/y;
     .locals 2
 
     .line 1

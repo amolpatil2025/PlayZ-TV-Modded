@@ -1,6 +1,6 @@
 .class public final Landroidx/datastore/preferences/protobuf/f0;
 .super Landroidx/datastore/preferences/protobuf/h0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -112,7 +112,7 @@
 
     .line 34
     .line 35
-    invoke-interface {v0, p0}, Landroidx/datastore/preferences/protobuf/y;->k(I)Landroidx/datastore/preferences/protobuf/y;
+    invoke-interface {v0, p0}, Landroidx/datastore/preferences/protobuf/y;->h(I)Landroidx/datastore/preferences/protobuf/y;
 
     .line 36
     .line 37
@@ -296,7 +296,7 @@
     add-int/2addr v0, p0
 
     .line 124
-    invoke-interface {v1, v0}, Landroidx/datastore/preferences/protobuf/y;->k(I)Landroidx/datastore/preferences/protobuf/y;
+    invoke-interface {v1, v0}, Landroidx/datastore/preferences/protobuf/y;->h(I)Landroidx/datastore/preferences/protobuf/y;
 
     .line 125
     .line 126
@@ -350,7 +350,7 @@
 
     .line 14
     .line 15
-    invoke-interface {v0}, Landroidx/datastore/preferences/protobuf/e0;->o()Landroidx/datastore/preferences/protobuf/e0;
+    invoke-interface {v0}, Landroidx/datastore/preferences/protobuf/e0;->n()Landroidx/datastore/preferences/protobuf/e0;
 
     .line 16
     .line 17

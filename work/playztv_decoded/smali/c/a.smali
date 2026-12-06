@@ -1,10 +1,55 @@
 .class public abstract synthetic Lc/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public static bridge synthetic a()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+.method public static bridge synthetic a(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)I
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Landroid/media/AudioManager;->getDirectPlaybackSupport(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic b(Landroid/view/Choreographer$FrameData;)J
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/Choreographer$FrameData;->getFrameTimeNanos()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    return-wide v0
+.end method
+
+.method public static bridge synthetic c(Landroid/view/Choreographer$FrameTimeline;)J
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/Choreographer$FrameTimeline;->getExpectedPresentationTimeNanos()J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide v0
+
+    .line 5
+    return-wide v0
+.end method
+
+.method public static bridge synthetic d()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
     .locals 1
 
     .line 1
@@ -15,7 +60,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic b(Ljava/lang/Object;)Landroid/window/OnBackInvokedCallback;
+.method public static bridge synthetic e(Ljava/lang/Object;)Landroid/window/OnBackInvokedCallback;
     .locals 0
 
     .line 1
@@ -26,7 +71,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic c(Landroid/app/Activity;)Landroid/window/OnBackInvokedDispatcher;
+.method public static bridge synthetic f(Landroid/app/Activity;)Landroid/window/OnBackInvokedDispatcher;
     .locals 0
 
     .line 1
@@ -41,7 +86,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic d(Lc/i;)Landroid/window/OnBackInvokedDispatcher;
+.method public static bridge synthetic g(Lc/l;)Landroid/window/OnBackInvokedDispatcher;
     .locals 0
 
     .line 1
@@ -56,7 +101,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic e(Lc/k;)Landroid/window/OnBackInvokedDispatcher;
+.method public static bridge synthetic h(Lc/n;)Landroid/window/OnBackInvokedDispatcher;
     .locals 0
 
     .line 1
@@ -71,7 +116,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic f(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
+.method public static bridge synthetic i(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
     .locals 0
 
     .line 1
@@ -82,7 +127,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic g(Landroid/content/Intent;)Ljava/lang/Object;
+.method public static bridge synthetic j(Landroid/content/Intent;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -105,7 +150,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic h()Ljava/lang/String;
+.method public static bridge synthetic k()Ljava/lang/String;
     .locals 1
 
     .line 1
@@ -120,7 +165,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic i(Landroid/media/AudioManager;Landroid/media/AudioAttributes;)Ljava/util/List;
+.method public static bridge synthetic l(Landroid/media/AudioManager;Landroid/media/AudioAttributes;)Ljava/util/List;
     .locals 0
 
     .line 1
@@ -135,7 +180,31 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic j(Landroid/window/OnBackInvokedDispatcher;ILandroid/window/OnBackInvokedCallback;)V
+.method public static bridge synthetic m(Landroid/view/Choreographer;Landroid/view/Choreographer$VsyncCallback;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/Choreographer;->postVsyncCallback(Landroid/view/Choreographer$VsyncCallback;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic n(Landroid/view/Choreographer;Lx2/f0;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/Choreographer;->removeVsyncCallback(Landroid/view/Choreographer$VsyncCallback;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic o(Landroid/window/OnBackInvokedDispatcher;ILandroid/window/OnBackInvokedCallback;)V
     .locals 0
 
     .line 1
@@ -147,7 +216,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic k(Landroid/window/OnBackInvokedDispatcher;Landroid/window/OnBackInvokedCallback;)V
+.method public static bridge synthetic p(Landroid/window/OnBackInvokedDispatcher;Landroid/window/OnBackInvokedCallback;)V
     .locals 0
 
     .line 1
@@ -159,7 +228,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic l(Landroid/window/OnBackInvokedDispatcher;Lh/u;)V
+.method public static bridge synthetic q(Landroid/window/OnBackInvokedDispatcher;Lh/u;)V
     .locals 1
 
     .line 1
@@ -176,7 +245,22 @@
     return-void
 .end method
 
-.method public static bridge synthetic m(Landroid/content/Intent;)Ljava/lang/Object;
+.method public static bridge synthetic r(Landroid/view/Choreographer$FrameData;)[Landroid/view/Choreographer$FrameTimeline;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/Choreographer$FrameData;->getFrameTimelines()[Landroid/view/Choreographer$FrameTimeline;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic s(Landroid/content/Intent;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -184,7 +268,7 @@
 
     .line 2
     .line 3
-    const-class v1, Lqc/g;
+    const-class v1, Lyc/i;
 
     .line 4
     .line 5
@@ -199,7 +283,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic n(Landroid/media/AudioManager;Landroid/media/AudioAttributes;)Ljava/util/List;
+.method public static bridge synthetic t(Landroid/media/AudioManager;Landroid/media/AudioAttributes;)Ljava/util/List;
     .locals 0
 
     .line 1
@@ -212,4 +296,16 @@
 
     .line 5
     return-object p0
+.end method
+
+.method public static bridge synthetic u(Landroid/view/Choreographer;Lx2/f0;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/Choreographer;->postVsyncCallback(Landroid/view/Choreographer$VsyncCallback;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
 .end method

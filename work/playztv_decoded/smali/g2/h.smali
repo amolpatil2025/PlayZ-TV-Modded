@@ -1,74 +1,166 @@
 .class public final Lg2/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Lh2/j;
+.field public final a:Landroid/net/Uri;
 
-.field public final b:J
-
-.field public final c:I
-
-.field public final d:Z
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lh2/j;JI)V
-    .locals 0
+.method public constructor <init>(Landroid/net/Uri;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Landroid/net/Uri;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-direct {p0, p1, v0}, Lg2/h;-><init>(Landroid/net/Uri;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/net/Uri;Ljava/lang/String;)V
+    .locals 0
 
     .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lg2/h;->a:Landroid/net/Uri;
+
+    .line 4
+    iput-object p2, p0, Lg2/h;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
     .line 4
-    iput-object p1, p0, Lg2/h;->a:Lh2/j;
+    return v0
 
     .line 5
-    .line 6
-    iput-wide p2, p0, Lg2/h;->b:J
+    :cond_0
+    instance-of v1, p1, Lg2/h;
 
+    .line 6
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    iput p4, p0, Lg2/h;->c:I
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    instance-of p2, p1, Lh2/g;
+    return v2
 
     .line 11
+    :cond_1
+    check-cast p1, Lg2/h;
+
     .line 12
-    if-eqz p2, :cond_0
-
     .line 13
+    iget-object v1, p0, Lg2/h;->a:Landroid/net/Uri;
+
     .line 14
-    check-cast p1, Lh2/g;
-
     .line 15
+    iget-object v3, p1, Lg2/h;->a:Landroid/net/Uri;
+
     .line 16
-    iget-boolean p1, p1, Lh2/g;->G:Z
-
     .line 17
-    .line 18
-    if-eqz p1, :cond_0
+    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 18
     .line 19
     .line 20
-    const/4 p1, 0x1
+    move-result v1
 
     .line 21
-    goto :goto_0
+    if-eqz v1, :cond_2
 
     .line 22
-    :cond_0
-    const/4 p1, 0x0
-
     .line 23
-    :goto_0
-    iput-boolean p1, p0, Lg2/h;->d:Z
+    iget-object v1, p0, Lg2/h;->b:Ljava/lang/String;
 
     .line 24
     .line 25
-    return-void
+    iget-object p1, p1, Lg2/h;->b:Ljava/lang/String;
+
+    .line 26
+    .line 27
+    invoke-static {v1, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p1
+
+    .line 31
+    if-eqz p1, :cond_2
+
+    .line 32
+    .line 33
+    return v0
+
+    .line 34
+    :cond_2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    new-array v0, v0, [Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    const/4 v1, 0x0
+
+    .line 5
+    iget-object v2, p0, Lg2/h;->a:Landroid/net/Uri;
+
+    .line 6
+    .line 7
+    aput-object v2, v0, v1
+
+    .line 8
+    .line 9
+    const/4 v1, 0x1
+
+    .line 10
+    iget-object v2, p0, Lg2/h;->b:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    aput-object v2, v0, v1
+
+    .line 13
+    .line 14
+    invoke-static {v0}, Ljava/util/Objects;->hash([Ljava/lang/Object;)I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v0
+
+    .line 18
+    return v0
 .end method

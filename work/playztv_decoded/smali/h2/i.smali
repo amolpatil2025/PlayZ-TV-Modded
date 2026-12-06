@@ -1,97 +1,113 @@
-.class public final Lh2/i;
-.super Lh2/j;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final synthetic Lh2/i;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final F:Ljava/lang/String;
+.field public final synthetic u:I
 
-.field public final G:Laa/j0;
+.field public final synthetic v:Lh2/k;
+
+.field public final synthetic w:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;JJLjava/lang/String;Ljava/lang/String;)V
-    .locals 19
+.method public synthetic constructor <init>(Lh2/k;Lh2/l;I)V
+    .locals 0
 
     .line 1
-    sget-object v0, Laa/j0;->v:Laa/h0;
+    iput p3, p0, Lh2/i;->u:I
 
     .line 2
-    sget-object v18, Laa/c1;->y:Laa/c1;
-
-    const/4 v3, 0x0
-
     .line 3
-    const-string v4, ""
+    iput-object p1, p0, Lh2/i;->v:Lh2/k;
 
-    const-wide/16 v5, 0x0
+    .line 4
+    .line 5
+    iput-object p2, p0, Lh2/i;->w:Ljava/lang/Object;
 
-    const/4 v7, -0x1
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-wide v8, -0x7fffffffffffffffL    # -4.9E-324
-
-    const/4 v10, 0x0
-
-    const/16 v17, 0x0
-
-    move-object/from16 v1, p0
-
-    move-object/from16 v2, p1
-
-    move-wide/from16 v13, p2
-
-    move-wide/from16 v15, p4
-
-    move-object/from16 v11, p6
-
-    move-object/from16 v12, p7
-
-    invoke-direct/range {v1 .. v18}, Lh2/i;-><init>(Ljava/lang/String;Lh2/i;Ljava/lang/String;JIJLp1/m;Ljava/lang/String;Ljava/lang/String;JJZLjava/util/List;)V
-
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lh2/i;Ljava/lang/String;JIJLp1/m;Ljava/lang/String;Ljava/lang/String;JJZLjava/util/List;)V
-    .locals 16
 
-    move-object/from16 v0, p0
+# virtual methods
+.method public final run()V
+    .locals 3
 
-    move-object/from16 v1, p1
+    .line 1
+    iget v0, p0, Lh2/i;->u:I
 
-    move-object/from16 v2, p2
-
-    move-wide/from16 v3, p4
-
-    move/from16 v5, p6
-
-    move-wide/from16 v6, p7
-
-    move-object/from16 v8, p9
-
-    move-object/from16 v9, p10
-
-    move-object/from16 v10, p11
-
-    move-wide/from16 v11, p12
-
-    move-wide/from16 v13, p14
-
-    move/from16 v15, p16
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    invoke-direct/range {v0 .. v15}, Lh2/j;-><init>(Ljava/lang/String;Lh2/i;JIJLp1/m;Ljava/lang/String;Ljava/lang/String;JJZ)V
-
-    move-object/from16 v1, p3
-
     .line 5
-    iput-object v1, v0, Lh2/i;->F:Ljava/lang/String;
-
     .line 6
-    invoke-static/range {p17 .. p17}, Laa/j0;->r(Ljava/util/Collection;)Laa/j0;
+    iget-object v0, p0, Lh2/i;->v:Lh2/k;
 
-    move-result-object v1
+    .line 7
+    .line 8
+    iget v1, v0, Lh2/k;->a:I
 
-    iput-object v1, v0, Lh2/i;->G:Laa/j0;
+    .line 9
+    .line 10
+    iget-object v0, v0, Lh2/k;->b:Lq2/d0;
 
+    .line 11
+    .line 12
+    iget-object v2, p0, Lh2/i;->w:Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    invoke-interface {v2, v1, v0}, Lh2/l;->w(ILq2/d0;)V
+
+    .line 15
+    .line 16
+    .line 17
     return-void
+
+    .line 18
+    :pswitch_0
+    iget-object v0, p0, Lh2/i;->v:Lh2/k;
+
+    .line 19
+    .line 20
+    iget v1, v0, Lh2/k;->a:I
+
+    .line 21
+    .line 22
+    iget-object v0, v0, Lh2/k;->b:Lq2/d0;
+
+    .line 23
+    .line 24
+    iget-object v2, p0, Lh2/i;->w:Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    invoke-interface {v2, v1, v0}, Lh2/l;->m(ILq2/d0;)V
+
+    .line 27
+    .line 28
+    .line 29
+    return-void
+
+    .line 30
+    nop
+
+    .line 31
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

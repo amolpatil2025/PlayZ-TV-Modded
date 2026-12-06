@@ -1,6 +1,6 @@
 .class public final Landroidx/datastore/preferences/protobuf/n1;
 .super Ljava/util/AbstractList;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Landroidx/datastore/preferences/protobuf/e0;
@@ -85,6 +85,22 @@
     return-object v0
 .end method
 
+.method public final l(Landroidx/datastore/preferences/protobuf/g;)V
+    .locals 0
+
+    .line 1
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    throw p1
+.end method
+
 .method public final listIterator(I)Ljava/util/ListIterator;
     .locals 2
 
@@ -117,30 +133,14 @@
     return-object v0
 .end method
 
-.method public final m(Landroidx/datastore/preferences/protobuf/g;)V
-    .locals 0
-
-    .line 1
-    new-instance p1, Ljava/lang/UnsupportedOperationException;
-
-    .line 2
-    .line 3
-    invoke-direct {p1}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    throw p1
-.end method
-
-.method public final o()Landroidx/datastore/preferences/protobuf/e0;
+.method public final n()Landroidx/datastore/preferences/protobuf/e0;
     .locals 0
 
     .line 1
     return-object p0
 .end method
 
-.method public final p(I)Ljava/lang/Object;
+.method public final o(I)Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -163,7 +163,7 @@
     return-object p1
 .end method
 
-.method public final q()Ljava/util/List;
+.method public final p()Ljava/util/List;
     .locals 1
 
     .line 1

@@ -59,6 +59,7 @@
     <item type="id" name="alertTitle" />
     <item type="id" name="appBarLayout" />
     <item type="id" name="app_version_txt" />
+    <item type="id" name="badgeText" />
     <item type="id" name="bannerBind" />
     <item type="id" name="banner_img" />
     <item type="id" name="banner_layout" />
@@ -72,6 +73,7 @@
     <item type="id" name="bottom_space" />
     <item type="id" name="browser_back" />
     <item type="id" name="browser_blur_overlay" />
+    <item type="id" name="browser_blur_target" />
     <item type="id" name="browser_close" />
     <item type="id" name="browser_closing_pill" />
     <item type="id" name="browser_open_external" />
@@ -80,6 +82,7 @@
     <item type="id" name="browser_title" />
     <item type="id" name="browser_toolbar" />
     <item type="id" name="browser_webview" />
+    <item type="id" name="btnCancel" />
     <item type="id" name="btnClickHere" />
     <item type="id" name="btnClickHereContainer" />
     <item type="id" name="btnClose" />
@@ -111,6 +114,8 @@
     <item type="id" name="btn_web_version" />
     <item type="id" name="btns_lay" />
     <item type="id" name="buttonPanel" />
+    <item type="id" name="cancelIcon" />
+    <item type="id" name="cancelText" />
     <item type="id" name="cancel_action" />
     <item type="id" name="cancel_button" />
     <item type="id" name="card" />
@@ -145,6 +150,7 @@
     <item type="id" name="confirm_button" />
     <item type="id" name="container" />
     <item type="id" name="content" />
+    <item type="id" name="contentContainer" />
     <item type="id" name="contentPanel" />
     <item type="id" name="controller_links_lay" />
     <item type="id" name="cookie" />
@@ -271,6 +277,8 @@
     <item type="id" name="home" />
     <item type="id" name="hotLabel" />
     <item type="id" name="icon" />
+    <item type="id" name="iconContainer" />
+    <item type="id" name="iconTv" />
     <item type="id" name="icon_group" />
     <item type="id" name="image" />
     <item type="id" name="imageView" />
@@ -290,14 +298,15 @@
     <item type="id" name="iv_sports" />
     <item type="id" name="join_tg_btn" />
     <item type="id" name="later_btn" />
+    <item type="id" name="latestEventsLoading" />
     <item type="id" name="line1" />
     <item type="id" name="line3" />
-    <item type="id" name="link_recycler_view" />
     <item type="id" name="links_container" />
     <item type="id" name="links_lay" />
     <item type="id" name="listView" />
     <item type="id" name="list_item" />
     <item type="id" name="list_textview" />
+    <item type="id" name="liveStripe" />
     <item type="id" name="live_anim_view" />
     <item type="id" name="login_ly" />
     <item type="id" name="lottie_layer_name" />
@@ -445,6 +454,7 @@
     <item type="id" name="retry_btn" />
     <item type="id" name="right_icon" />
     <item type="id" name="right_side" />
+    <item type="id" name="root_lay" />
     <item type="id" name="row_ads" />
     <item type="id" name="row_first_url" />
     <item type="id" name="row_force_low" />
@@ -487,10 +497,12 @@
     <item type="id" name="sports_btn" />
     <item type="id" name="status_bar_inset" />
     <item type="id" name="status_bar_latest_event_content" />
-    <item type="id" name="status_dot" />
     <item type="id" name="status_text" />
+    <item type="id" name="streamTitle" />
+    <item type="id" name="streamsRecycler" />
     <item type="id" name="submenuarrow" />
     <item type="id" name="submit_area" />
+    <item type="id" name="subtitleText" />
     <item type="id" name="support_card" />
     <item type="id" name="sw" />
     <item type="id" name="swipeImageView" />
@@ -549,11 +561,11 @@
     <item type="id" name="timer_bar_ly" />
     <item type="id" name="title" />
     <item type="id" name="titleDividerNoCustom" />
+    <item type="id" name="titleText" />
     <item type="id" name="title_container" />
     <item type="id" name="title_input" />
     <item type="id" name="title_template" />
     <item type="id" name="title_text" />
-    <item type="id" name="title_textView" />
     <item type="id" name="title_txt" />
     <item type="id" name="toolbar" />
     <item type="id" name="toolbarBinding" />

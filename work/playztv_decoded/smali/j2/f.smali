@@ -1,23 +1,53 @@
 .class public final Lj2/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public a:I
+.field public final a:Ljava/lang/String;
 
-.field public b:I
+.field public final b:Ljava/util/HashMap;
 
-.field public final c:Landroid/media/MediaCodec$CryptoInfo;
+.field public c:Landroid/net/Uri;
 
-.field public d:J
+.field public d:Landroid/net/Uri;
 
-.field public e:I
+.field public e:J
+
+.field public f:J
+
+.field public g:J
+
+.field public h:J
+
+.field public i:Ljava/util/ArrayList;
+
+.field public j:Z
+
+.field public k:J
+
+.field public l:J
+
+.field public m:Ljava/util/ArrayList;
+
+.field public n:Ljava/util/ArrayList;
+
+.field public o:Ljava/lang/Boolean;
+
+.field public p:Ljava/lang/String;
+
+.field public q:Ljava/lang/String;
+
+.field public r:J
+
+.field public s:J
+
+.field public t:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -25,18 +55,100 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Landroid/media/MediaCodec$CryptoInfo;
+    iput-object p1, p0, Lj2/f;->a:Ljava/lang/String;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Landroid/media/MediaCodec$CryptoInfo;-><init>()V
+    new-instance p1, Ljava/util/HashMap;
 
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lj2/f;->c:Landroid/media/MediaCodec$CryptoInfo;
+    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
 
+    .line 9
     .line 10
     .line 11
+    iput-object p1, p0, Lj2/f;->b:Ljava/util/HashMap;
+
+    .line 12
+    .line 13
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    .line 18
+    iput-wide v0, p0, Lj2/f;->e:J
+
+    .line 19
+    .line 20
+    iput-wide v0, p0, Lj2/f;->f:J
+
+    .line 21
+    .line 22
+    iput-wide v0, p0, Lj2/f;->g:J
+
+    .line 23
+    .line 24
+    iput-wide v0, p0, Lj2/f;->h:J
+
+    .line 25
+    .line 26
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 27
+    .line 28
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 29
+    .line 30
+    .line 31
+    iput-object p1, p0, Lj2/f;->i:Ljava/util/ArrayList;
+
+    .line 32
+    .line 33
+    iput-wide v0, p0, Lj2/f;->k:J
+
+    .line 34
+    .line 35
+    iput-wide v0, p0, Lj2/f;->l:J
+
+    .line 36
+    .line 37
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 38
+    .line 39
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 40
+    .line 41
+    .line 42
+    iput-object p1, p0, Lj2/f;->m:Ljava/util/ArrayList;
+
+    .line 43
+    .line 44
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 45
+    .line 46
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 47
+    .line 48
+    .line 49
+    iput-object p1, p0, Lj2/f;->n:Ljava/util/ArrayList;
+
+    .line 50
+    .line 51
+    iput-wide v0, p0, Lj2/f;->r:J
+
+    .line 52
+    .line 53
+    iput-wide v0, p0, Lj2/f;->s:J
+
+    .line 54
+    .line 55
     return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Lcom/bumptech/glide/load/data/k;
 .super Lcom/bumptech/glide/load/data/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -66,7 +66,7 @@
     .end packed-switch
 .end method
 
-.method public final g(Ljava/lang/Object;)V
+.method public final e(Ljava/lang/Object;)V
     .locals 1
 
     .line 1
@@ -113,7 +113,7 @@
     .end packed-switch
 .end method
 
-.method public final h(Landroid/content/res/AssetManager;Ljava/lang/String;)Ljava/lang/Object;
+.method public final g(Landroid/content/res/AssetManager;Ljava/lang/String;)Ljava/lang/Object;
     .locals 1
 
     .line 1

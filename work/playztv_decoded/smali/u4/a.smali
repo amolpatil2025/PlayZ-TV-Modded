@@ -1,334 +1,170 @@
 .class public final Lu4/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ly4/a;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final u:Lz4/a;
+.field public final a:Landroid/content/Context;
+
+.field public final b:Ljava/lang/String;
+
+.field public final c:Lv9/e;
+
+.field public final d:Lu/b;
+
+.field public final e:Ljava/util/List;
+
+.field public final f:Z
+
+.field public final g:Lu4/u;
+
+.field public final h:Ljava/util/concurrent/Executor;
+
+.field public final i:Ljava/util/concurrent/Executor;
+
+.field public final j:Landroid/content/Intent;
+
+.field public final k:Z
+
+.field public final l:Z
+
+.field public final m:Ljava/util/Set;
+
+.field public final n:Ljava/lang/String;
+
+.field public final o:Ljava/io/File;
+
+.field public final p:Ljava/util/concurrent/Callable;
+
+.field public final q:Ljava/util/List;
+
+.field public final r:Ljava/util/List;
+
+.field public final s:Z
+
+.field public final t:Lb5/b;
+
+.field public final u:Lee/h;
+
+.field public v:Z
 
 
 # direct methods
-.method public constructor <init>(Lz4/a;)V
-    .locals 1
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lv9/e;Lu/b;Ljava/util/List;ZLu4/u;Ljava/util/concurrent/Executor;Ljava/util/concurrent/Executor;Landroid/content/Intent;ZZLjava/util/Set;Ljava/lang/String;Ljava/io/File;Ljava/util/concurrent/Callable;Ljava/util/List;Ljava/util/List;ZLb5/b;Lee/h;)V
+    .locals 3
+
+    move-object/from16 v0, p17
+
+    move-object/from16 v1, p18
+
+    const-string v2, "context"
+
+    invoke-static {p1, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v2, "migrationContainer"
+
+    invoke-static {p4, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v2, "queryExecutor"
+
+    invoke-static {p8, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v2, "transactionExecutor"
+
+    invoke-static {p9, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v2, "typeConverters"
+
+    invoke-static {v0, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v2, "autoMigrationSpecs"
+
+    invoke-static {v1, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    const-string v0, "db"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 7
-    .line 8
-    .line 9
-    iput-object p1, p0, Lu4/a;->u:Lz4/a;
-
-    .line 10
-    .line 11
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/String;)Lu4/g;
-    .locals 5
-
-    .line 1
-    const-string v0, "sql"
-
     .line 2
+    iput-object p1, p0, Lu4/a;->a:Landroid/content/Context;
+
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p2, p0, Lu4/a;->b:Ljava/lang/String;
 
     .line 4
+    iput-object p3, p0, Lu4/a;->c:Lv9/e;
+
     .line 5
+    iput-object p4, p0, Lu4/a;->d:Lu/b;
+
     .line 6
-    const-string v0, "db"
+    iput-object p5, p0, Lu4/a;->e:Ljava/util/List;
 
     .line 7
+    iput-boolean p6, p0, Lu4/a;->f:Z
+
     .line 8
-    iget-object v1, p0, Lu4/a;->u:Lz4/a;
+    iput-object p7, p0, Lu4/a;->g:Lu4/u;
 
     .line 9
+    iput-object p8, p0, Lu4/a;->h:Ljava/util/concurrent/Executor;
+
     .line 10
-    invoke-static {v1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p9, p0, Lu4/a;->i:Ljava/util/concurrent/Executor;
 
     .line 11
+    iput-object p10, p0, Lu4/a;->j:Landroid/content/Intent;
+
     .line 12
+    iput-boolean p11, p0, Lu4/a;->k:Z
+
     .line 13
-    invoke-static {p1}, Lle/e;->X(Ljava/lang/String;)Ljava/lang/CharSequence;
+    iput-boolean p12, p0, Lu4/a;->l:Z
+
+    move-object/from16 p1, p13
 
     .line 14
+    iput-object p1, p0, Lu4/a;->m:Ljava/util/Set;
+
+    move-object/from16 p1, p14
+
     .line 15
+    iput-object p1, p0, Lu4/a;->n:Ljava/lang/String;
+
+    move-object/from16 p1, p15
+
     .line 16
-    move-result-object v0
+    iput-object p1, p0, Lu4/a;->o:Ljava/io/File;
+
+    move-object/from16 p1, p16
 
     .line 17
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    iput-object p1, p0, Lu4/a;->p:Ljava/util/concurrent/Callable;
 
     .line 18
+    iput-object v0, p0, Lu4/a;->q:Ljava/util/List;
+
     .line 19
+    iput-object v1, p0, Lu4/a;->r:Ljava/util/List;
+
+    move/from16 p1, p19
+
     .line 20
-    move-result-object v0
+    iput-boolean p1, p0, Lu4/a;->s:Z
+
+    move-object/from16 p1, p20
 
     .line 21
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
+    iput-object p1, p0, Lu4/a;->t:Lb5/b;
+
+    move-object/from16 p1, p21
 
     .line 22
+    iput-object p1, p0, Lu4/a;->u:Lee/h;
+
+    const/4 p1, 0x1
+
     .line 23
-    .line 24
-    move-result v2
+    iput-boolean p1, p0, Lu4/a;->v:Z
 
-    .line 25
-    const/4 v3, 0x3
-
-    .line 26
-    if-ge v2, v3, :cond_0
-
-    .line 27
-    .line 28
-    goto :goto_0
-
-    .line 29
-    :cond_0
-    const/4 v2, 0x0
-
-    .line 30
-    invoke-virtual {v0, v2, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v0
-
-    .line 34
-    const-string v3, "substring(...)"
-
-    .line 35
-    .line 36
-    invoke-static {v0, v3}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 37
-    .line 38
-    .line 39
-    sget-object v3, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
-
-    .line 40
-    .line 41
-    invoke-virtual {v0, v3}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v0
-
-    .line 45
-    const-string v3, "toUpperCase(...)"
-
-    .line 46
-    .line 47
-    invoke-static {v0, v3}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 48
-    .line 49
-    .line 50
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 51
-    .line 52
-    .line 53
-    move-result v3
-
-    .line 54
-    const v4, 0x1367f
-
-    .line 55
-    .line 56
-    .line 57
-    if-eq v3, v4, :cond_3
-
-    .line 58
-    .line 59
-    const v4, 0x1403a
-
-    .line 60
-    .line 61
-    .line 62
-    if-eq v3, v4, :cond_2
-
-    .line 63
-    .line 64
-    const v4, 0x14fc2
-
-    .line 65
-    .line 66
-    .line 67
-    if-eq v3, v4, :cond_1
-
-    .line 68
-    .line 69
-    goto :goto_0
-
-    .line 70
-    :cond_1
-    const-string v3, "WIT"
-
-    .line 71
-    .line 72
-    invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 73
-    .line 74
-    .line 75
-    move-result v0
-
-    .line 76
-    if-nez v0, :cond_4
-
-    .line 77
-    .line 78
-    goto :goto_0
-
-    .line 79
-    :cond_2
-    const-string v3, "SEL"
-
-    .line 80
-    .line 81
-    invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 82
-    .line 83
-    .line 84
-    move-result v0
-
-    .line 85
-    if-nez v0, :cond_4
-
-    .line 86
-    .line 87
-    goto :goto_0
-
-    .line 88
-    :cond_3
-    const-string v3, "PRA"
-
-    .line 89
-    .line 90
-    invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 91
-    .line 92
-    .line 93
-    move-result v0
-
-    .line 94
-    if-eqz v0, :cond_5
-
-    .line 95
-    .line 96
-    :cond_4
-    new-instance v0, Lu4/e;
-
-    .line 97
-    .line 98
-    invoke-direct {v0, v1, p1}, Lu4/g;-><init>(Lz4/a;Ljava/lang/String;)V
-
-    .line 99
-    .line 100
-    .line 101
-    new-array p1, v2, [I
-
-    .line 102
-    .line 103
-    iput-object p1, v0, Lu4/e;->x:[I
-
-    .line 104
-    .line 105
-    new-array p1, v2, [J
-
-    .line 106
-    .line 107
-    iput-object p1, v0, Lu4/e;->y:[J
-
-    .line 108
-    .line 109
-    new-array p1, v2, [D
-
-    .line 110
-    .line 111
-    iput-object p1, v0, Lu4/e;->z:[D
-
-    .line 112
-    .line 113
-    new-array p1, v2, [Ljava/lang/String;
-
-    .line 114
-    .line 115
-    iput-object p1, v0, Lu4/e;->A:[Ljava/lang/String;
-
-    .line 116
-    .line 117
-    new-array p1, v2, [[B
-
-    .line 118
-    .line 119
-    iput-object p1, v0, Lu4/e;->B:[[B
-
-    .line 120
-    .line 121
-    return-object v0
-
-    .line 122
-    :cond_5
-    :goto_0
-    new-instance v0, Lu4/f;
-
-    .line 123
-    .line 124
-    invoke-direct {v0, v1, p1}, Lu4/f;-><init>(Lz4/a;Ljava/lang/String;)V
-
-    .line 125
-    .line 126
-    .line 127
-    return-object v0
-.end method
-
-.method public final close()V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lu4/a;->u:Lz4/a;
-
-    .line 2
-    .line 3
-    invoke-interface {v0}, Ljava/io/Closeable;->close()V
-
-    .line 4
-    .line 5
-    .line 6
     return-void
-.end method
-
-.method public final bridge synthetic e0(Ljava/lang/String;)Ly4/c;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Lu4/a;->a(Ljava/lang/String;)Lu4/g;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p1
-
-    .line 5
-    return-object p1
 .end method

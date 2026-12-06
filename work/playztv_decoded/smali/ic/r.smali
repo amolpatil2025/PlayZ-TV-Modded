@@ -1,41 +1,55 @@
 .class public final Lic/r;
-.super Lq4/z0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# static fields
+.field public static final c:Lic/t0;
 
 
 # instance fields
-.field public final u:Landroid/widget/TextView;
+.field public final a:Ljava/lang/String;
+
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    invoke-direct {p0, p1}, Lq4/z0;-><init>(Landroid/view/View;)V
+    new-instance v0, Lic/t0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lic/r;->c:Lic/t0;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    sget v0, Lgc/j;->list_textview:I
+    iput-object p1, p0, Lic/r;->a:Ljava/lang/String;
 
     .line 5
     .line 6
-    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    iput-object p2, p0, Lic/r;->b:Ljava/lang/String;
 
     .line 7
     .line 8
-    .line 9
-    move-result-object p1
-
-    .line 10
-    check-cast p1, Landroid/widget/TextView;
-
-    .line 11
-    .line 12
-    iput-object p1, p0, Lic/r;->u:Landroid/widget/TextView;
-
-    .line 13
-    .line 14
     return-void
 .end method

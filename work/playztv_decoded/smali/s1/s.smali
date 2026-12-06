@@ -1,27 +1,103 @@
 .class public final Ls1/s;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# static fields
-.field public static f:Ls1/s;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/Executor;
+.field public A:F
 
-.field public final b:Ljava/util/concurrent/CopyOnWriteArrayList;
+.field public B:I
 
-.field public final c:Ljava/lang/Object;
+.field public C:Z
 
-.field public d:I
+.field public D:F
 
-.field public e:Z
+.field public E:[B
+
+.field public F:I
+
+.field public G:Ls1/k;
+
+.field public H:I
+
+.field public I:I
+
+.field public J:I
+
+.field public K:I
+
+.field public L:I
+
+.field public M:I
+
+.field public N:I
+
+.field public O:I
+
+.field public P:I
+
+.field public Q:I
+
+.field public R:I
+
+.field public S:I
+
+.field public a:Ljava/lang/String;
+
+.field public b:Ljava/lang/String;
+
+.field public c:Lfa/n0;
+
+.field public d:Ljava/lang/String;
+
+.field public e:I
+
+.field public f:I
+
+.field public g:F
+
+.field public h:I
+
+.field public i:I
+
+.field public j:I
+
+.field public k:Ljava/lang/String;
+
+.field public l:Ls1/q0;
+
+.field public m:Ljava/lang/String;
+
+.field public n:Ljava/lang/String;
+
+.field public o:Ljava/lang/String;
+
+.field public p:I
+
+.field public q:I
+
+.field public r:Ljava/util/List;
+
+.field public s:Ls1/p;
+
+.field public t:J
+
+.field public u:Z
+
+.field public v:I
+
+.field public w:I
+
+.field public x:I
+
+.field public y:I
+
+.field public z:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 3
+.method public constructor <init>()V
+    .locals 4
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -29,368 +105,214 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {}, Ls1/b;->i()Ljava/util/concurrent/Executor;
+    sget-object v0, Lfa/n0;->v:Lfa/l0;
 
     .line 5
     .line 6
-    .line 7
-    move-result-object v0
+    sget-object v0, Lfa/z1;->y:Lfa/z1;
 
+    .line 7
     .line 8
-    iput-object v0, p0, Ls1/s;->a:Ljava/util/concurrent/Executor;
+    iput-object v0, p0, Ls1/s;->c:Lfa/n0;
 
     .line 9
     .line 10
-    new-instance v1, Ljava/util/concurrent/CopyOnWriteArrayList;
+    const/high16 v0, -0x40800000    # -1.0f
 
     .line 11
     .line 12
-    invoke-direct {v1}, Ljava/util/concurrent/CopyOnWriteArrayList;-><init>()V
+    iput v0, p0, Ls1/s;->g:F
 
     .line 13
     .line 14
+    const/4 v1, -0x1
+
     .line 15
-    iput-object v1, p0, Ls1/s;->b:Ljava/util/concurrent/CopyOnWriteArrayList;
+    iput v1, p0, Ls1/s;->i:I
 
     .line 16
     .line 17
-    new-instance v1, Ljava/lang/Object;
+    iput v1, p0, Ls1/s;->j:I
 
     .line 18
     .line 19
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    iput v1, p0, Ls1/s;->p:I
 
     .line 20
     .line 21
+    iput v1, p0, Ls1/s;->q:I
+
     .line 22
-    iput-object v1, p0, Ls1/s;->c:Ljava/lang/Object;
-
     .line 23
+    const-wide v2, 0x7fffffffffffffffL
+
     .line 24
-    const/4 v1, 0x0
-
     .line 25
-    iput v1, p0, Ls1/s;->d:I
-
     .line 26
     .line 27
-    new-instance v1, Lnc/b0;
-
     .line 28
+    iput-wide v2, p0, Ls1/s;->t:J
+
     .line 29
-    const/16 v2, 0x12
-
     .line 30
-    .line 31
-    invoke-direct {v1, p0, v2, p1}, Lnc/b0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    iput v1, p0, Ls1/s;->v:I
 
+    .line 31
     .line 32
+    iput v1, p0, Ls1/s;->w:I
+
     .line 33
     .line 34
-    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    iput v1, p0, Ls1/s;->x:I
 
     .line 35
     .line 36
+    iput v1, p0, Ls1/s;->y:I
+
     .line 37
+    .line 38
+    iput v1, p0, Ls1/s;->z:I
+
+    .line 39
+    .line 40
+    iput v0, p0, Ls1/s;->A:F
+
+    .line 41
+    .line 42
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 43
+    .line 44
+    iput v0, p0, Ls1/s;->D:F
+
+    .line 45
+    .line 46
+    iput v1, p0, Ls1/s;->F:I
+
+    .line 47
+    .line 48
+    iput v1, p0, Ls1/s;->H:I
+
+    .line 49
+    .line 50
+    iput v1, p0, Ls1/s;->I:I
+
+    .line 51
+    .line 52
+    iput v1, p0, Ls1/s;->J:I
+
+    .line 53
+    .line 54
+    iput v1, p0, Ls1/s;->K:I
+
+    .line 55
+    .line 56
+    iput v1, p0, Ls1/s;->L:I
+
+    .line 57
+    .line 58
+    iput v1, p0, Ls1/s;->O:I
+
+    .line 59
+    .line 60
+    const/4 v0, 0x1
+
+    .line 61
+    iput v0, p0, Ls1/s;->P:I
+
+    .line 62
+    .line 63
+    iput v1, p0, Ls1/s;->Q:I
+
+    .line 64
+    .line 65
+    iput v1, p0, Ls1/s;->R:I
+
+    .line 66
+    .line 67
+    const/4 v0, 0x0
+
+    .line 68
+    iput v0, p0, Ls1/s;->S:I
+
+    .line 69
+    .line 70
+    iput v0, p0, Ls1/s;->h:I
+
+    .line 71
+    .line 72
     return-void
-.end method
-
-.method public static declared-synchronized a(Landroid/content/Context;)Ls1/s;
-    .locals 2
-
-    .line 1
-    const-class v0, Ls1/s;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    sget-object v1, Ls1/s;->f:Ls1/s;
-
-    .line 5
-    .line 6
-    if-nez v1, :cond_0
-
-    .line 7
-    .line 8
-    new-instance v1, Ls1/s;
-
-    .line 9
-    .line 10
-    invoke-direct {v1, p0}, Ls1/s;-><init>(Landroid/content/Context;)V
-
-    .line 11
-    .line 12
-    .line 13
-    sput-object v1, Ls1/s;->f:Ls1/s;
-
-    .line 14
-    .line 15
-    goto :goto_0
-
-    .line 16
-    :catchall_0
-    move-exception p0
-
-    .line 17
-    goto :goto_1
-
-    .line 18
-    :cond_0
-    :goto_0
-    sget-object p0, Ls1/s;->f:Ls1/s;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 19
-    .line 20
-    monitor-exit v0
-
-    .line 21
-    return-object p0
-
-    .line 22
-    :goto_1
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 23
-    throw p0
 .end method
 
 
 # virtual methods
-.method public final b()I
-    .locals 2
+.method public final a()Ls1/t;
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Ls1/s;->c:Ljava/lang/Object;
+    new-instance v0, Ls1/t;
 
     .line 2
     .line 3
-    monitor-enter v0
+    invoke-direct {v0, p0}, Ls1/t;-><init>(Ls1/s;)V
 
     .line 4
-    :try_start_0
-    iget v1, p0, Ls1/s;->d:I
-
     .line 5
     .line 6
-    monitor-exit v0
-
-    .line 7
-    return v1
-
-    .line 8
-    :catchall_0
-    move-exception v1
-
-    .line 9
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 10
-    throw v1
+    return-object v0
 .end method
 
-.method public final c(I)V
-    .locals 4
+.method public final b(F)V
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Ls1/s;->b:Ljava/util/concurrent/CopyOnWriteArrayList;
+    const/high16 v0, -0x40800000    # -1.0f
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+    cmpl-float v0, p1, v0
 
     .line 4
     .line 5
-    .line 6
-    move-result-object v1
+    if-eqz v0, :cond_1
 
+    .line 6
     .line 7
-    :cond_0
-    :goto_0
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    const/4 v0, 0x0
 
     .line 8
+    cmpl-float v0, p1, v0
+
     .line 9
     .line 10
-    move-result v2
+    if-lez v0, :cond_0
 
     .line 11
-    if-eqz v2, :cond_1
-
     .line 12
+    goto :goto_0
+
     .line 13
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    :cond_0
+    const/4 v0, 0x0
 
     .line 14
+    goto :goto_1
+
     .line 15
+    :cond_1
+    :goto_0
+    const/4 v0, 0x1
+
     .line 16
-    move-result-object v2
+    :goto_1
+    invoke-static {v0}, Lma/b;->i(Z)V
 
     .line 17
-    check-cast v2, Ls1/r;
-
     .line 18
     .line 19
-    iget-object v3, v2, Ls1/r;->a:Ljava/lang/ref/WeakReference;
+    iput p1, p0, Ls1/s;->A:F
 
     .line 20
     .line 21
-    invoke-virtual {v3}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v3
-
-    .line 25
-    if-nez v3, :cond_0
-
-    .line 26
-    .line 27
-    invoke-virtual {v0, v2}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
-
-    .line 28
-    .line 29
-    .line 30
-    goto :goto_0
-
-    .line 31
-    :cond_1
-    iget-object v0, p0, Ls1/s;->c:Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    monitor-enter v0
-
-    .line 34
-    :try_start_0
-    iget-boolean v1, p0, Ls1/s;->e:Z
-
-    .line 35
-    .line 36
-    if-eqz v1, :cond_2
-
-    .line 37
-    .line 38
-    iget v1, p0, Ls1/s;->d:I
-
-    .line 39
-    .line 40
-    if-ne v1, p1, :cond_2
-
-    .line 41
-    .line 42
-    monitor-exit v0
-
-    .line 43
     return-void
-
-    .line 44
-    :catchall_0
-    move-exception p1
-
-    .line 45
-    goto :goto_2
-
-    .line 46
-    :cond_2
-    const/4 v1, 0x1
-
-    .line 47
-    iput-boolean v1, p0, Ls1/s;->e:Z
-
-    .line 48
-    .line 49
-    iput p1, p0, Ls1/s;->d:I
-
-    .line 50
-    .line 51
-    iget-object p1, p0, Ls1/s;->b:Ljava/util/concurrent/CopyOnWriteArrayList;
-
-    .line 52
-    .line 53
-    invoke-virtual {p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 54
-    .line 55
-    .line 56
-    move-result-object p1
-
-    .line 57
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 58
-    :goto_1
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 59
-    .line 60
-    .line 61
-    move-result v0
-
-    .line 62
-    if-eqz v0, :cond_3
-
-    .line 63
-    .line 64
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object v0
-
-    .line 68
-    check-cast v0, Ls1/r;
-
-    .line 69
-    .line 70
-    iget-object v1, v0, Ls1/r;->b:Ljava/util/concurrent/Executor;
-
-    .line 71
-    .line 72
-    new-instance v2, Lld/j;
-
-    .line 73
-    .line 74
-    const/16 v3, 0x8
-
-    .line 75
-    .line 76
-    invoke-direct {v2, v3, v0}, Lld/j;-><init>(ILjava/lang/Object;)V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-
-    .line 80
-    .line 81
-    .line 82
-    goto :goto_1
-
-    .line 83
-    :cond_3
-    return-void
-
-    .line 84
-    :goto_2
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 85
-    throw p1
 .end method

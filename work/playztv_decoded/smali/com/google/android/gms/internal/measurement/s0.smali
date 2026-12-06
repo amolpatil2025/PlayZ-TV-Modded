@@ -1,6 +1,6 @@
 .class public interface abstract Lcom/google/android/gms/internal/measurement/s0;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Landroid/os/IInterface;
@@ -55,7 +55,7 @@
 .method public abstract initForTests(Ljava/util/Map;)V
 .end method
 
-.method public abstract initialize(La8/a;Lcom/google/android/gms/internal/measurement/d1;J)V
+.method public abstract initialize(Lf8/a;Lcom/google/android/gms/internal/measurement/d1;J)V
 .end method
 
 .method public abstract isDataCollectionEnabled(Lcom/google/android/gms/internal/measurement/w0;)V
@@ -67,28 +67,28 @@
 .method public abstract logEventAndBundle(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;Lcom/google/android/gms/internal/measurement/w0;J)V
 .end method
 
-.method public abstract logHealthData(ILjava/lang/String;La8/a;La8/a;La8/a;)V
+.method public abstract logHealthData(ILjava/lang/String;Lf8/a;Lf8/a;Lf8/a;)V
 .end method
 
-.method public abstract onActivityCreated(La8/a;Landroid/os/Bundle;J)V
+.method public abstract onActivityCreated(Lf8/a;Landroid/os/Bundle;J)V
 .end method
 
-.method public abstract onActivityDestroyed(La8/a;J)V
+.method public abstract onActivityDestroyed(Lf8/a;J)V
 .end method
 
-.method public abstract onActivityPaused(La8/a;J)V
+.method public abstract onActivityPaused(Lf8/a;J)V
 .end method
 
-.method public abstract onActivityResumed(La8/a;J)V
+.method public abstract onActivityResumed(Lf8/a;J)V
 .end method
 
-.method public abstract onActivitySaveInstanceState(La8/a;Lcom/google/android/gms/internal/measurement/w0;J)V
+.method public abstract onActivitySaveInstanceState(Lf8/a;Lcom/google/android/gms/internal/measurement/w0;J)V
 .end method
 
-.method public abstract onActivityStarted(La8/a;J)V
+.method public abstract onActivityStarted(Lf8/a;J)V
 .end method
 
-.method public abstract onActivityStopped(La8/a;J)V
+.method public abstract onActivityStopped(Lf8/a;J)V
 .end method
 
 .method public abstract performAction(Landroid/os/Bundle;Lcom/google/android/gms/internal/measurement/w0;J)V
@@ -109,7 +109,7 @@
 .method public abstract setConsentThirdParty(Landroid/os/Bundle;J)V
 .end method
 
-.method public abstract setCurrentScreen(La8/a;Ljava/lang/String;Ljava/lang/String;J)V
+.method public abstract setCurrentScreen(Lf8/a;Ljava/lang/String;Ljava/lang/String;J)V
 .end method
 
 .method public abstract setDataCollectionEnabled(Z)V
@@ -139,7 +139,7 @@
 .method public abstract setUserId(Ljava/lang/String;J)V
 .end method
 
-.method public abstract setUserProperty(Ljava/lang/String;Ljava/lang/String;La8/a;ZJ)V
+.method public abstract setUserProperty(Ljava/lang/String;Ljava/lang/String;Lf8/a;ZJ)V
 .end method
 
 .method public abstract unregisterOnMeasurementEventListener(Lcom/google/android/gms/internal/measurement/x0;)V

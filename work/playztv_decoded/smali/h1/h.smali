@@ -1,47 +1,181 @@
-.class public abstract Lh1/h;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lh1/h;
+.super Lf1/i;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final b:Ljava/lang/ref/WeakReference;
 
 
 # direct methods
-.method public static a(Ljava/io/FileDescriptor;)V
-    .locals 0
+.method public constructor <init>(Landroid/widget/EditText;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lh1/h;->a:I
 
     .line 1
-    invoke-static {p0}, Landroid/system/Os;->close(Ljava/io/FileDescriptor;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    .line 3
-    .line 4
+    new-instance v0, Ljava/lang/ref/WeakReference;
+
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object v0, p0, Lh1/h;->b:Ljava/lang/ref/WeakReference;
+
     return-void
 .end method
 
-.method public static b(Ljava/io/FileDescriptor;)Ljava/io/FileDescriptor;
-    .locals 0
+.method public constructor <init>(Landroidx/appcompat/widget/SwitchCompat;)V
+    .locals 1
 
-    .line 1
-    invoke-static {p0}, Landroid/system/Os;->dup(Ljava/io/FileDescriptor;)Ljava/io/FileDescriptor;
+    const/4 v0, 0x1
 
-    .line 2
+    iput v0, p0, Lh1/h;->a:I
+
     .line 3
-    .line 4
-    move-result-object p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 5
-    return-object p0
+    .line 4
+    new-instance v0, Ljava/lang/ref/WeakReference;
+
+    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object v0, p0, Lh1/h;->b:Ljava/lang/ref/WeakReference;
+
+    return-void
 .end method
 
-.method public static c(Ljava/io/FileDescriptor;JI)J
-    .locals 0
+
+# virtual methods
+.method public a()V
+    .locals 1
 
     .line 1
-    invoke-static {p0, p1, p2, p3}, Landroid/system/Os;->lseek(Ljava/io/FileDescriptor;JI)J
+    iget v0, p0, Lh1/h;->a:I
 
     .line 2
     .line 3
-    .line 4
-    move-result-wide p0
+    packed-switch v0, :pswitch_data_0
 
+    .line 4
     .line 5
-    return-wide p0
+    .line 6
+    return-void
+
+    .line 7
+    :pswitch_0
+    iget-object v0, p0, Lh1/h;->b:Ljava/lang/ref/WeakReference;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    check-cast v0, Landroidx/appcompat/widget/SwitchCompat;
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {v0}, Landroidx/appcompat/widget/SwitchCompat;->c()V
+
+    .line 18
+    .line 19
+    .line 20
+    :cond_0
+    return-void
+
+    .line 21
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final b()V
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lh1/h;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lh1/h;->b:Ljava/lang/ref/WeakReference;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    check-cast v0, Landroidx/appcompat/widget/SwitchCompat;
+
+    .line 13
+    .line 14
+    if-eqz v0, :cond_0
+
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Landroidx/appcompat/widget/SwitchCompat;->c()V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_0
+    return-void
+
+    .line 20
+    :pswitch_0
+    iget-object v0, p0, Lh1/h;->b:Ljava/lang/ref/WeakReference;
+
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    check-cast v0, Landroid/widget/EditText;
+
+    .line 27
+    .line 28
+    const/4 v1, 0x1
+
+    .line 29
+    invoke-static {v0, v1}, Lh1/i;->a(Landroid/widget/EditText;I)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

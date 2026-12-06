@@ -1,26 +1,26 @@
 .class public Lcom/playz/tv/activities/SupportActivity;
 .super Lh/i;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final synthetic c0:I
+.field public static final synthetic b0:I
 
 
 # instance fields
-.field public V:Lb7/s;
+.field public U:Lg7/s;
 
-.field public W:Landroid/content/Intent;
+.field public V:Landroid/content/Intent;
 
-.field public X:Lqc/a;
+.field public W:Lyc/a;
 
-.field public Y:Z
+.field public X:Z
 
-.field public final Z:Landroid/os/Handler;
+.field public final Y:Landroid/os/Handler;
 
-.field public a0:La2/a;
+.field public Z:Lnc/s;
 
-.field public b0:Lu5/e;
+.field public a0:Lo/a3;
 
 
 # direct methods
@@ -36,7 +36,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-boolean v0, p0, Lcom/playz/tv/activities/SupportActivity;->Y:Z
+    iput-boolean v0, p0, Lcom/playz/tv/activities/SupportActivity;->X:Z
 
     .line 6
     .line 7
@@ -57,7 +57,7 @@
     .line 14
     .line 15
     .line 16
-    iput-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->Z:Landroid/os/Handler;
+    iput-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->Y:Landroid/os/Handler;
 
     .line 17
     .line 18
@@ -83,7 +83,7 @@
     move-result-object p1
 
     .line 8
-    sget v0, Lgc/k;->activity_support:I
+    sget v0, Lmc/k;->activity_support:I
 
     .line 9
     .line 10
@@ -101,11 +101,11 @@
     move-result-object p1
 
     .line 16
-    sget v0, Lgc/j;->appBarLayout:I
+    sget v0, Lmc/j;->appBarLayout:I
 
     .line 17
     .line 18
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 19
     .line 20
@@ -121,11 +121,11 @@
 
     .line 25
     .line 26
-    sget v0, Lgc/j;->btnClickHere:I
+    sget v0, Lmc/j;->btnClickHere:I
 
     .line 27
     .line 28
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 29
     .line 30
@@ -141,11 +141,11 @@
 
     .line 35
     .line 36
-    sget v0, Lgc/j;->btnClickHereContainer:I
+    sget v0, Lmc/j;->btnClickHereContainer:I
 
     .line 37
     .line 38
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 39
     .line 40
@@ -161,11 +161,11 @@
 
     .line 45
     .line 46
-    sget v0, Lgc/j;->btnClose:I
+    sget v0, Lmc/j;->btnClose:I
 
     .line 47
     .line 48
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 49
     .line 50
@@ -181,11 +181,11 @@
 
     .line 55
     .line 56
-    sget v0, Lgc/j;->btnGetApp:I
+    sget v0, Lmc/j;->btnGetApp:I
 
     .line 57
     .line 58
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 59
     .line 60
@@ -201,11 +201,11 @@
 
     .line 65
     .line 66
-    sget v0, Lgc/j;->btnHowToOpenAds:I
+    sget v0, Lmc/j;->btnHowToOpenAds:I
 
     .line 67
     .line 68
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 69
     .line 70
@@ -221,11 +221,11 @@
 
     .line 75
     .line 76
-    sget v0, Lgc/j;->btnJoinTelegram:I
+    sget v0, Lmc/j;->btnJoinTelegram:I
 
     .line 77
     .line 78
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 79
     .line 80
@@ -241,11 +241,11 @@
 
     .line 85
     .line 86
-    sget v0, Lgc/j;->cardHowToOpenAds:I
+    sget v0, Lmc/j;->cardHowToOpenAds:I
 
     .line 87
     .line 88
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 89
     .line 90
@@ -261,11 +261,11 @@
 
     .line 95
     .line 96
-    sget v0, Lgc/j;->cardInstructions:I
+    sget v0, Lmc/j;->cardInstructions:I
 
     .line 97
     .line 98
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 99
     .line 100
@@ -281,11 +281,11 @@
 
     .line 105
     .line 106
-    sget v0, Lgc/j;->cardTelegram:I
+    sget v0, Lmc/j;->cardTelegram:I
 
     .line 107
     .line 108
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 109
     .line 110
@@ -301,11 +301,11 @@
 
     .line 115
     .line 116
-    sget v0, Lgc/j;->cardWarning:I
+    sget v0, Lmc/j;->cardWarning:I
 
     .line 117
     .line 118
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 119
     .line 120
@@ -321,11 +321,11 @@
 
     .line 125
     .line 126
-    sget v0, Lgc/j;->ivHandLeft:I
+    sget v0, Lmc/j;->ivHandLeft:I
 
     .line 127
     .line 128
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 129
     .line 130
@@ -341,11 +341,11 @@
 
     .line 135
     .line 136
-    sget v0, Lgc/j;->ivHandRight:I
+    sget v0, Lmc/j;->ivHandRight:I
 
     .line 137
     .line 138
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 139
     .line 140
@@ -361,11 +361,11 @@
 
     .line 145
     .line 146
-    sget v0, Lgc/j;->scrollView:I
+    sget v0, Lmc/j;->scrollView:I
 
     .line 147
     .line 148
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 149
     .line 150
@@ -381,11 +381,11 @@
 
     .line 155
     .line 156
-    sget v0, Lgc/j;->spacer:I
+    sget v0, Lmc/j;->spacer:I
 
     .line 157
     .line 158
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 159
     .line 160
@@ -397,11 +397,11 @@
 
     .line 163
     .line 164
-    sget v0, Lgc/j;->support_card:I
+    sget v0, Lmc/j;->support_card:I
 
     .line 165
     .line 166
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 167
     .line 168
@@ -417,11 +417,11 @@
 
     .line 173
     .line 174
-    sget v0, Lgc/j;->topBar:I
+    sget v0, Lmc/j;->topBar:I
 
     .line 175
     .line 176
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 177
     .line 178
@@ -437,11 +437,11 @@
 
     .line 183
     .line 184
-    sget v0, Lgc/j;->tvAdFrequency:I
+    sget v0, Lmc/j;->tvAdFrequency:I
 
     .line 185
     .line 186
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 187
     .line 188
@@ -457,11 +457,11 @@
 
     .line 193
     .line 194
-    sget v0, Lgc/j;->tvAppName:I
+    sget v0, Lmc/j;->tvAppName:I
 
     .line 195
     .line 196
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 197
     .line 198
@@ -477,11 +477,11 @@
 
     .line 203
     .line 204
-    sget v0, Lgc/j;->tvCountdown:I
+    sget v0, Lmc/j;->tvCountdown:I
 
     .line 205
     .line 206
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 207
     .line 208
@@ -497,11 +497,11 @@
 
     .line 213
     .line 214
-    sget v0, Lgc/j;->tvInstructions:I
+    sget v0, Lmc/j;->tvInstructions:I
 
     .line 215
     .line 216
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 217
     .line 218
@@ -517,11 +517,11 @@
 
     .line 223
     .line 224
-    sget v0, Lgc/j;->tvInstructionsTitle:I
+    sget v0, Lmc/j;->tvInstructionsTitle:I
 
     .line 225
     .line 226
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 227
     .line 228
@@ -537,11 +537,11 @@
 
     .line 233
     .line 234
-    sget v0, Lgc/j;->tvSubtitle:I
+    sget v0, Lmc/j;->tvSubtitle:I
 
     .line 235
     .line 236
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 237
     .line 238
@@ -557,11 +557,11 @@
 
     .line 243
     .line 244
-    sget v0, Lgc/j;->tvSupportMeta:I
+    sget v0, Lmc/j;->tvSupportMeta:I
 
     .line 245
     .line 246
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 247
     .line 248
@@ -577,11 +577,11 @@
 
     .line 253
     .line 254
-    sget v0, Lgc/j;->tvTitle:I
+    sget v0, Lmc/j;->tvTitle:I
 
     .line 255
     .line 256
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 257
     .line 258
@@ -597,11 +597,11 @@
 
     .line 263
     .line 264
-    sget v0, Lgc/j;->tvWarning:I
+    sget v0, Lmc/j;->tvWarning:I
 
     .line 265
     .line 266
-    invoke-static {p1, v0}, Li5/a;->k(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lg8/g;->i(Landroid/view/View;I)Landroid/view/View;
 
     .line 267
     .line 268
@@ -617,7 +617,7 @@
 
     .line 273
     .line 274
-    new-instance v0, Lb7/s;
+    new-instance v0, Lg7/s;
 
     .line 275
     .line 276
@@ -630,43 +630,43 @@
     .line 279
     .line 280
     .line 281
-    iput-object v1, v0, Lb7/s;->a:Ljava/lang/Object;
+    iput-object v1, v0, Lg7/s;->a:Ljava/lang/Object;
 
     .line 282
     .line 283
-    iput-object v3, v0, Lb7/s;->b:Ljava/lang/Object;
+    iput-object v3, v0, Lg7/s;->b:Ljava/lang/Object;
 
     .line 284
     .line 285
-    iput-object v4, v0, Lb7/s;->c:Ljava/lang/Object;
+    iput-object v4, v0, Lg7/s;->c:Ljava/lang/Object;
 
     .line 286
     .line 287
-    iput-object v5, v0, Lb7/s;->d:Ljava/lang/Object;
+    iput-object v5, v0, Lg7/s;->d:Ljava/lang/Object;
 
     .line 288
     .line 289
-    iput-object v6, v0, Lb7/s;->e:Ljava/lang/Object;
+    iput-object v6, v0, Lg7/s;->e:Ljava/lang/Object;
 
     .line 290
     .line 291
-    iput-object v7, v0, Lb7/s;->f:Ljava/lang/Object;
+    iput-object v7, v0, Lg7/s;->f:Ljava/lang/Object;
 
     .line 292
     .line 293
-    iput-object v8, v0, Lb7/s;->g:Ljava/lang/Object;
+    iput-object v8, v0, Lg7/s;->g:Ljava/lang/Object;
 
     .line 294
     .line 295
-    iput-object v9, v0, Lb7/s;->h:Ljava/lang/Object;
+    iput-object v9, v0, Lg7/s;->h:Ljava/lang/Object;
 
     .line 296
     .line 297
-    iput-object v10, v0, Lb7/s;->i:Ljava/lang/Object;
+    iput-object v10, v0, Lg7/s;->i:Ljava/lang/Object;
 
     .line 298
     .line 299
-    iput-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iput-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 300
     .line 301
@@ -692,19 +692,19 @@
     .line 311
     .line 312
     .line 313
-    iput-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->W:Landroid/content/Intent;
+    iput-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Landroid/content/Intent;
 
     .line 314
     .line 315
-    sget-object p1, Lcom/playz/tv/app/ProApplication;->S:Lcom/playz/tv/app/ProApplication;
+    sget-object p1, Lcom/playz/tv/app/ProApplication;->T:Lcom/playz/tv/app/ProApplication;
 
     .line 316
     .line 317
-    iget-object p1, p1, Lcom/playz/tv/app/ProApplication;->u:Lqc/a;
+    iget-object p1, p1, Lcom/playz/tv/app/ProApplication;->u:Lyc/a;
 
     .line 318
     .line 319
-    iput-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
+    iput-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
 
     .line 320
     .line 321
@@ -738,7 +738,7 @@
 
     .line 336
     :cond_0
-    invoke-static {p0}, Lwc/d;->i(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {p0}, Led/f;->j(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     .line 337
     .line 338
@@ -771,11 +771,11 @@
     .line 351
     .line 352
     .line 353
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 354
     .line 355
-    iget-object p1, p1, Lb7/s;->g:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->g:Ljava/lang/Object;
 
     .line 356
     .line 357
@@ -796,11 +796,11 @@
     .line 364
     .line 365
     .line 366
-    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
+    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
 
     .line 367
     .line 368
-    iget v1, v1, Lqc/a;->s:I
+    iget v1, v1, Lyc/a;->s:I
 
     .line 369
     .line 370
@@ -831,11 +831,11 @@
     .line 383
     .line 384
     .line 385
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 386
     .line 387
-    iget-object p1, p1, Lb7/s;->i:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->i:Ljava/lang/Object;
 
     .line 388
     .line 389
@@ -856,11 +856,11 @@
     .line 396
     .line 397
     .line 398
-    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
+    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
 
     .line 399
     .line 400
-    iget v3, v3, Lqc/a;->r:I
+    iget v3, v3, Lyc/a;->r:I
 
     .line 401
     .line 402
@@ -878,11 +878,11 @@
     .line 408
     .line 409
     .line 410
-    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
+    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
 
     .line 411
     .line 412
-    iget v3, v3, Lqc/a;->s:I
+    iget v3, v3, Lyc/a;->s:I
 
     .line 413
     .line 414
@@ -909,11 +909,11 @@
     .line 425
     .line 426
     .line 427
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 428
     .line 429
-    iget-object p1, p1, Lb7/s;->h:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->h:Ljava/lang/Object;
 
     .line 430
     .line 431
@@ -921,15 +921,15 @@
 
     .line 432
     .line 433
-    sget v0, Lgc/o;->ads_desc:I
+    sget v0, Lmc/o;->ads_desc:I
 
     .line 434
     .line 435
-    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
+    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
 
     .line 436
     .line 437
-    iget v1, v1, Lqc/a;->r:I
+    iget v1, v1, Lyc/a;->r:I
 
     .line 438
     .line 439
@@ -941,11 +941,11 @@
     move-result-object v1
 
     .line 443
-    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
+    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
 
     .line 444
     .line 445
-    iget v3, v3, Lqc/a;->s:I
+    iget v3, v3, Lyc/a;->s:I
 
     .line 446
     .line 447
@@ -988,11 +988,11 @@
     .line 464
     .line 465
     .line 466
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 467
     .line 468
-    iget-object p1, p1, Lb7/s;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->a:Ljava/lang/Object;
 
     .line 469
     .line 470
@@ -1000,7 +1000,7 @@
 
     .line 471
     .line 472
-    sget v0, Lgc/g;->zoom_anim_loop:I
+    sget v0, Lmc/g;->zoom_anim_loop:I
 
     .line 473
     .line 474
@@ -1017,11 +1017,11 @@
     .line 479
     .line 480
     .line 481
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 482
     .line 483
-    iget-object p1, p1, Lb7/s;->b:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->b:Ljava/lang/Object;
 
     .line 484
     .line 485
@@ -1029,11 +1029,11 @@
 
     .line 486
     .line 487
-    new-instance v0, Lhc/w;
+    new-instance v0, Lnc/t;
 
     .line 488
     .line 489
-    invoke-direct {v0, p0, v2}, Lhc/w;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
+    invoke-direct {v0, p0, v2}, Lnc/t;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
 
     .line 490
     .line 491
@@ -1043,11 +1043,11 @@
     .line 493
     .line 494
     .line 495
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 496
     .line 497
-    iget-object p1, p1, Lb7/s;->e:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->e:Ljava/lang/Object;
 
     .line 498
     .line 499
@@ -1055,11 +1055,11 @@
 
     .line 500
     .line 501
-    new-instance v0, Lhc/w;
+    new-instance v0, Lnc/t;
 
     .line 502
     .line 503
-    invoke-direct {v0, p0, v1}, Lhc/w;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
+    invoke-direct {v0, p0, v1}, Lnc/t;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
 
     .line 504
     .line 505
@@ -1069,11 +1069,11 @@
     .line 507
     .line 508
     .line 509
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 510
     .line 511
-    iget-object p1, p1, Lb7/s;->d:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->d:Ljava/lang/Object;
 
     .line 512
     .line 513
@@ -1081,11 +1081,11 @@
 
     .line 514
     .line 515
-    new-instance v0, Lhc/w;
+    new-instance v0, Lnc/t;
 
     .line 516
     .line 517
-    invoke-direct {v0, p0, v4}, Lhc/w;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
+    invoke-direct {v0, p0, v4}, Lnc/t;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
 
     .line 518
     .line 519
@@ -1095,11 +1095,11 @@
     .line 521
     .line 522
     .line 523
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 524
     .line 525
-    iget-object p1, p1, Lb7/s;->c:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->c:Ljava/lang/Object;
 
     .line 526
     .line 527
@@ -1107,14 +1107,14 @@
 
     .line 528
     .line 529
-    new-instance v0, Lhc/w;
+    new-instance v0, Lnc/t;
 
     .line 530
     .line 531
     const/4 v1, 0x3
 
     .line 532
-    invoke-direct {v0, p0, v1}, Lhc/w;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
+    invoke-direct {v0, p0, v1}, Lnc/t;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
 
     .line 533
     .line 534
@@ -1124,11 +1124,11 @@
     .line 536
     .line 537
     .line 538
-    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object p1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 539
     .line 540
-    iget-object p1, p1, Lb7/s;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lg7/s;->a:Ljava/lang/Object;
 
     .line 541
     .line 542
@@ -1136,14 +1136,14 @@
 
     .line 543
     .line 544
-    new-instance v0, Lhc/w;
+    new-instance v0, Lnc/t;
 
     .line 545
     .line 546
     const/4 v1, 0x4
 
     .line 547
-    invoke-direct {v0, p0, v1}, Lhc/w;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
+    invoke-direct {v0, p0, v1}, Lnc/t;-><init>(Lcom/playz/tv/activities/SupportActivity;I)V
 
     .line 548
     .line 549
@@ -1206,7 +1206,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->a0:La2/a;
+    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->Z:Lnc/s;
 
     .line 5
     .line 6
@@ -1214,7 +1214,7 @@
 
     .line 7
     .line 8
-    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->Z:Landroid/os/Handler;
+    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->Y:Landroid/os/Handler;
 
     .line 9
     .line 10
@@ -1236,7 +1236,7 @@
     .line 2
     .line 3
     .line 4
-    iget-boolean v0, p0, Lcom/playz/tv/activities/SupportActivity;->Y:Z
+    iget-boolean v0, p0, Lcom/playz/tv/activities/SupportActivity;->X:Z
 
     .line 5
     .line 6
@@ -1247,11 +1247,11 @@
     const/4 v0, 0x0
 
     .line 9
-    iput-boolean v0, p0, Lcom/playz/tv/activities/SupportActivity;->Y:Z
+    iput-boolean v0, p0, Lcom/playz/tv/activities/SupportActivity;->X:Z
 
     .line 10
     .line 11
-    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->a0:La2/a;
+    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->Z:Lnc/s;
 
     .line 12
     .line 13
@@ -1259,7 +1259,7 @@
 
     .line 14
     .line 15
-    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->Z:Landroid/os/Handler;
+    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->Y:Landroid/os/Handler;
 
     .line 16
     .line 17
@@ -1268,7 +1268,7 @@
     .line 18
     .line 19
     .line 20
-    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->b0:Lu5/e;
+    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->a0:Lo/a3;
 
     .line 21
     .line 22
@@ -1276,38 +1276,38 @@
 
     .line 23
     .line 24
-    new-instance v0, Lu5/e;
+    new-instance v0, Lo/a3;
 
     .line 25
     .line 26
-    new-instance v1, La2/f0;
+    new-instance v1, Li2/j;
 
     .line 27
     .line 28
-    const/16 v2, 0x16
+    const/16 v2, 0xe
 
     .line 29
     .line 30
-    invoke-direct {v1, v2, p0}, La2/f0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, Li2/j;-><init>(ILjava/lang/Object;)V
 
     .line 31
     .line 32
     .line 33
-    invoke-direct {v0, p0, v1}, Lu5/e;-><init>(Lcom/playz/tv/activities/SupportActivity;La2/f0;)V
+    invoke-direct {v0, p0, v1}, Lo/a3;-><init>(Lcom/playz/tv/activities/SupportActivity;Li2/j;)V
 
     .line 34
     .line 35
     .line 36
-    iput-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->b0:Lu5/e;
+    iput-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->a0:Lo/a3;
 
     .line 37
     .line 38
     :cond_0
-    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->b0:Lu5/e;
+    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->a0:Lo/a3;
 
     .line 39
     .line 40
-    iget-object v0, v0, Lu5/e;->v:Ljava/lang/Object;
+    iget-object v0, v0, Lo/a3;->v:Ljava/lang/Object;
 
     .line 41
     .line 42
@@ -1337,11 +1337,11 @@
     .line 54
     .line 55
     :cond_1
-    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 56
     .line 57
-    iget-object v0, v0, Lb7/s;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lg7/s;->a:Ljava/lang/Object;
 
     .line 58
     .line 59
@@ -1361,7 +1361,7 @@
     return-void
 .end method
 
-.method public final w(Ljava/lang/String;)V
+.method public final v(Ljava/lang/String;)V
     .locals 2
 
     .line 1
@@ -1400,15 +1400,15 @@
     return-void
 .end method
 
-.method public final x()V
+.method public final w()V
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
+    iget-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lqc/a;->p:Ljava/lang/String;
+    iget-object v0, v0, Lyc/a;->p:Ljava/lang/String;
 
     .line 4
     .line 5
@@ -1448,11 +1448,11 @@
 
     .line 22
     :cond_0
-    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->V:Lb7/s;
+    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->U:Lg7/s;
 
     .line 23
     .line 24
-    iget-object v1, v1, Lb7/s;->a:Ljava/lang/Object;
+    iget-object v1, v1, Lg7/s;->a:Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -1468,7 +1468,7 @@
     const/4 v1, 0x1
 
     .line 32
-    iput-boolean v1, p0, Lcom/playz/tv/activities/SupportActivity;->Y:Z
+    iput-boolean v1, p0, Lcom/playz/tv/activities/SupportActivity;->X:Z
 
     .line 33
     .line 34
@@ -1476,7 +1476,7 @@
 
     .line 35
     .line 36
-    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->W:Landroid/content/Intent;
+    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->V:Landroid/content/Intent;
 
     .line 37
     .line 38
@@ -1494,11 +1494,11 @@
     .line 44
     .line 45
     .line 46
-    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
+    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
 
     .line 47
     .line 48
-    iget v3, v3, Lqc/a;->r:I
+    iget v3, v3, Lyc/a;->r:I
 
     .line 49
     .line 50
@@ -1525,115 +1525,114 @@
     .line 61
     .line 62
     .line 63
-    new-instance v0, La2/a;
+    new-instance v0, Lnc/s;
 
     .line 64
     .line 65
-    const/16 v1, 0x13
+    const/4 v1, 0x1
 
     .line 66
-    .line 67
-    invoke-direct {v0, v1, p0}, La2/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lnc/s;-><init>(ILjava/lang/Object;)V
 
+    .line 67
     .line 68
     .line 69
-    .line 70
-    iput-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->a0:La2/a;
+    iput-object v0, p0, Lcom/playz/tv/activities/SupportActivity;->Z:Lnc/s;
 
+    .line 70
     .line 71
-    .line 72
     sget-object v1, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
+    .line 72
     .line 73
+    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
+
     .line 74
-    iget-object v3, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
-
     .line 75
-    .line 76
-    iget v3, v3, Lqc/a;->r:I
+    iget v3, v3, Lyc/a;->r:I
 
+    .line 76
     .line 77
-    .line 78
     int-to-long v3, v3
 
-    .line 79
+    .line 78
     invoke-virtual {v1, v3, v4}, Ljava/util/concurrent/TimeUnit;->toMillis(J)J
 
+    .line 79
     .line 80
     .line 81
-    .line 82
     move-result-wide v3
 
-    .line 83
-    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->Z:Landroid/os/Handler;
+    .line 82
+    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->Y:Landroid/os/Handler;
 
+    .line 83
     .line 84
-    .line 85
     invoke-virtual {v1, v0, v3, v4}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
+    .line 85
     .line 86
     .line 87
-    .line 88
     new-instance v0, Ljava/lang/StringBuilder;
 
+    .line 88
     .line 89
-    .line 90
     const-string v1, "Stay on page for "
 
+    .line 90
     .line 91
-    .line 92
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 92
     .line 93
     .line 94
+    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->W:Lyc/a;
+
     .line 95
-    iget-object v1, p0, Lcom/playz/tv/activities/SupportActivity;->X:Lqc/a;
-
     .line 96
-    .line 97
-    iget v1, v1, Lqc/a;->r:I
+    iget v1, v1, Lyc/a;->r:I
 
+    .line 97
     .line 98
-    .line 99
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
+    .line 99
     .line 100
     .line 101
-    .line 102
     const-string v1, " seconds..."
 
+    .line 102
     .line 103
-    .line 104
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 104
     .line 105
     .line 106
-    .line 107
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 107
     .line 108
     .line 109
-    .line 110
     move-result-object v0
 
-    .line 111
+    .line 110
     invoke-static {p0, v0, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
 
+    .line 111
     .line 112
     .line 113
-    .line 114
     move-result-object v0
 
-    .line 115
+    .line 114
     invoke-virtual {v0}, Landroid/widget/Toast;->show()V
 
+    .line 115
     .line 116
     .line 117
-    .line 118
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
+    .line 118
     .line 119
     .line 120
-    .line 121
     return-void
 .end method

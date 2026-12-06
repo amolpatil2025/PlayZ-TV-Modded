@@ -1,6 +1,6 @@
 .class public Lcom/playz/tv/view/HeightWrappingViewPager;
-.super Lk5/i;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ln5/i;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
@@ -8,7 +8,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2}, Lk5/i;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {p0, p1, p2}, Ln5/i;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 2
     .line 3
@@ -210,7 +210,7 @@
 
     .line 88
     :cond_4
-    invoke-super {p0, p1, p2}, Lk5/i;->onMeasure(II)V
+    invoke-super {p0, p1, p2}, Ln5/i;->onMeasure(II)V
 
     .line 89
     .line 90

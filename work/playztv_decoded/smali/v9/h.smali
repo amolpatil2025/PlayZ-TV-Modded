@@ -1,17 +1,17 @@
-.class public final synthetic Lv9/h;
+.class public final Lv9/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/view/View$OnTouchListener;
+.implements Lv9/c;
 
 
 # instance fields
-.field public final synthetic u:Lv9/j;
+.field public final a:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lv9/j;)V
+.method public constructor <init>(F)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lv9/h;->u:Lv9/j;
+    iput p1, p0, Lv9/h;->a:F
 
     .line 5
     .line 6
@@ -29,98 +29,138 @@
 
 
 # virtual methods
-.method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
-    .locals 5
+.method public final a(Landroid/graphics/RectF;)F
+    .locals 1
 
     .line 1
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {p1}, Landroid/graphics/RectF;->width()F
 
     .line 2
     .line 3
     .line 4
-    move-result p1
+    move-result v0
 
     .line 5
-    const/4 p2, 0x0
+    invoke-virtual {p1}, Landroid/graphics/RectF;->height()F
 
     .line 6
-    const/4 v0, 0x1
-
     .line 7
-    if-ne p1, v0, :cond_2
-
     .line 8
+    move-result p1
+
     .line 9
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    invoke-static {v0, p1}, Ljava/lang/Math;->min(FF)F
 
     .line 10
     .line 11
     .line 12
-    move-result-wide v1
+    move-result p1
 
     .line 13
-    iget-object p1, p0, Lv9/h;->u:Lv9/j;
+    iget v0, p0, Lv9/h;->a:F
 
     .line 14
     .line 15
-    iget-wide v3, p1, Lv9/j;->o:J
+    mul-float/2addr p1, v0
+
+    .line 16
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lv9/h;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lv9/h;
+
+    .line 12
+    .line 13
+    iget v1, p0, Lv9/h;->a:F
+
+    .line 14
+    .line 15
+    iget p1, p1, Lv9/h;->a:F
 
     .line 16
     .line 17
-    sub-long/2addr v1, v3
+    cmpl-float p1, v1, p1
 
     .line 18
-    const-wide/16 v3, 0x0
-
     .line 19
+    if-nez p1, :cond_2
+
     .line 20
-    cmp-long v3, v1, v3
-
     .line 21
+    return v0
+
     .line 22
-    if-ltz v3, :cond_0
-
-    .line 23
-    .line 24
-    const-wide/16 v3, 0x12c
-
-    .line 25
-    .line 26
-    cmp-long v1, v1, v3
-
-    .line 27
-    .line 28
-    if-lez v1, :cond_1
-
-    .line 29
-    .line 30
-    :cond_0
-    iput-boolean p2, p1, Lv9/j;->m:Z
-
-    .line 31
-    .line 32
-    :cond_1
-    invoke-virtual {p1}, Lv9/j;->t()V
-
-    .line 33
-    .line 34
-    .line 35
-    iput-boolean v0, p1, Lv9/j;->m:Z
-
-    .line 36
-    .line 37
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-wide v0
-
-    .line 41
-    iput-wide v0, p1, Lv9/j;->o:J
-
-    .line 42
-    .line 43
     :cond_2
-    return p2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lv9/h;->a:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const/4 v1, 0x1
+
+    .line 8
+    new-array v1, v1, [Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    const/4 v2, 0x0
+
+    .line 11
+    aput-object v0, v1, v2
+
+    .line 12
+    .line 13
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    return v0
 .end method

@@ -1,291 +1,413 @@
-.class public abstract Lic/b;
-.super Lq4/b0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lic/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final d:Landroid/content/Context;
+.field public final a:Ljava/lang/String;
 
-.field public final e:Ljava/util/ArrayList;
-
-.field public f:I
-
-.field public final g:Lkc/c;
+.field public final b:Lic/a;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 7
-
-    .line 1
-    invoke-direct {p0}, Lq4/b0;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lic/b;->e:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    const/4 v0, -0x1
-
-    .line 12
-    iput v0, p0, Lic/b;->f:I
-
-    .line 13
-    .line 14
-    iput-object p1, p0, Lic/b;->d:Landroid/content/Context;
-
-    .line 15
-    .line 16
-    new-instance v1, Lkc/c;
-
-    .line 17
-    .line 18
-    const/16 v6, 0x13
-
-    .line 19
-    .line 20
-    const/4 v4, 0x0
-
-    .line 21
-    move-object v2, p1
-
-    .line 22
-    move-object v3, p2
-
-    .line 23
-    move-object v5, p3
-
-    .line 24
-    invoke-direct/range {v1 .. v6}, Lkc/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZLjava/lang/Object;I)V
-
-    .line 25
-    .line 26
-    .line 27
-    iput-object v1, p0, Lic/b;->g:Lkc/c;
-
-    .line 28
-    .line 29
-    return-void
-.end method
-
-.method public static f(Landroid/view/ViewGroup;)Lic/a;
+.method public constructor <init>(Ljava/lang/String;Lic/a;)V
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    sget-object v0, Landroid/os/Build;->MODEL:Ljava/lang/String;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    sget-object v1, Landroid/os/Build$VERSION;->RELEASE:Ljava/lang/String;
 
+    .line 4
     .line 5
-    invoke-static {v0}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    const-string v2, "appId"
 
     .line 6
     .line 7
+    invoke-static {p1, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 8
-    move-result-object v0
-
     .line 9
-    sget v1, Lgc/k;->item_banner:I
-
     .line 10
-    .line 11
-    const/4 v2, 0x0
+    const-string v2, "deviceModel"
 
+    .line 11
     .line 12
-    invoke-virtual {v0, v1, p0, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {v0, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 13
     .line 14
     .line 15
-    move-result-object p0
+    const-string v0, "osVersion"
 
     .line 16
-    invoke-static {p0}, Lub/o;->i(Landroid/view/View;)Lub/o;
-
     .line 17
+    invoke-static {v1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 18
     .line 19
-    move-result-object p0
-
     .line 20
-    new-instance v0, Lic/a;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 21
     .line 22
-    invoke-direct {v0, p0}, Lic/a;-><init>(Lub/o;)V
-
     .line 23
+    iput-object p1, p0, Lic/b;->a:Ljava/lang/String;
+
     .line 24
     .line 25
-    return-object v0
+    iput-object p2, p0, Lic/b;->b:Lic/a;
+
+    .line 26
+    .line 27
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lic/b;->e:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    return v0
-.end method
-
-.method public final b(I)J
+.method public final equals(Ljava/lang/Object;)Z
     .locals 2
 
     .line 1
-    int-to-long v0, p1
-
-    .line 2
-    return-wide v0
-.end method
-
-.method public final c(I)I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lic/b;->f:I
+    if-ne p0, p1, :cond_0
 
     .line 2
     .line 3
-    if-ltz v0, :cond_0
+    goto :goto_1
 
     .line 4
-    .line 5
-    if-ne p1, v0, :cond_0
-
-    .line 6
-    .line 7
-    const/4 p1, 0x2
-
-    .line 8
-    return p1
-
-    .line 9
     :cond_0
-    const/4 p1, 0x1
+    instance-of v0, p1, Lic/b;
 
-    .line 10
-    return p1
-.end method
-
-.method public final g(Ljava/util/List;)V
-    .locals 1
-
-    .line 1
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    .line 4
     .line 5
     .line 6
-    if-eqz p1, :cond_0
+    if-nez v0, :cond_1
 
     .line 7
     .line 8
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+    goto :goto_0
 
     .line 9
+    :cond_1
+    check-cast p1, Lic/b;
+
     .line 10
     .line 11
-    :cond_0
-    iget-object p1, p0, Lic/b;->e:Ljava/util/ArrayList;
+    iget-object v0, p0, Lic/b;->a:Ljava/lang/String;
 
     .line 12
     .line 13
-    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
+    iget-object v1, p1, Lic/b;->a:Ljava/lang/String;
 
     .line 14
     .line 15
-    .line 16
-    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+    invoke-static {v0, v1}, Loe/g;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 16
     .line 17
     .line 18
+    move-result v0
+
     .line 19
-    const/4 v0, -0x1
+    if-nez v0, :cond_2
 
     .line 20
-    iput v0, p0, Lic/b;->f:I
-
     .line 21
+    goto :goto_0
+
     .line 22
-    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
+    :cond_2
+    sget-object v0, Landroid/os/Build;->MODEL:Ljava/lang/String;
 
     .line 23
     .line 24
+    invoke-static {v0, v0}, Loe/g;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 25
+    .line 26
+    .line 27
     move-result v0
 
-    .line 26
-    if-nez v0, :cond_1
-
-    .line 27
     .line 28
-    iget-object v0, p0, Lic/b;->g:Lkc/c;
+    if-nez v0, :cond_3
 
     .line 29
     .line 30
-    invoke-virtual {v0}, Lkc/c;->C()Z
+    goto :goto_0
+
+    .line 31
+    :cond_3
+    sget-object v0, Landroid/os/Build$VERSION;->RELEASE:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    invoke-static {v0, v0}, Loe/g;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v0
+
+    .line 37
+    if-nez v0, :cond_4
+
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :cond_4
+    iget-object v0, p0, Lic/b;->b:Lic/a;
+
+    .line 41
+    .line 42
+    iget-object p1, p1, Lic/b;->b:Lic/a;
+
+    .line 43
+    .line 44
+    invoke-virtual {v0, p1}, Lic/a;->equals(Ljava/lang/Object;)Z
+
+    .line 45
+    .line 46
+    .line 47
+    move-result p1
+
+    .line 48
+    if-nez p1, :cond_5
+
+    .line 49
+    .line 50
+    :goto_0
+    const/4 p1, 0x0
+
+    .line 51
+    return p1
+
+    .line 52
+    :cond_5
+    :goto_1
+    const/4 p1, 0x1
+
+    .line 53
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lic/b;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    sget-object v2, Landroid/os/Build;->MODEL:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v2
+
+    .line 16
+    add-int/2addr v2, v0
+
+    .line 17
+    mul-int/2addr v2, v1
+
+    .line 18
+    const v0, 0x2d63a3b
+
+    .line 19
+    .line 20
+    .line 21
+    add-int/2addr v2, v0
+
+    .line 22
+    mul-int/2addr v2, v1
+
+    .line 23
+    sget-object v0, Landroid/os/Build$VERSION;->RELEASE:Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-static {v2, v1, v0}, Li7/c;->f(IILjava/lang/String;)I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+
+    .line 29
+    sget-object v2, Lic/s;->v:Lic/s;
+
+    .line 30
+    .line 31
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v2
+
+    .line 35
+    add-int/2addr v2, v0
+
+    .line 36
+    mul-int/2addr v2, v1
+
+    .line 37
+    iget-object v0, p0, Lic/b;->b:Lic/a;
+
+    .line 38
+    .line 39
+    invoke-virtual {v0}, Lic/a;->hashCode()I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
+
+    .line 43
+    add-int/2addr v0, v2
+
+    .line 44
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "ApplicationInfo(appId="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lic/b;->a:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", deviceModel="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    sget-object v1, Landroid/os/Build;->MODEL:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", sessionSdkVersion=2.0.5, osVersion="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    sget-object v1, Landroid/os/Build$VERSION;->RELEASE:Ljava/lang/String;
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 31
     .line 32
     .line 33
-    move-result v0
+    const-string v1, ", logEnvironment="
 
     .line 34
-    if-eqz v0, :cond_1
-
     .line 35
-    .line 36
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 36
     .line 37
     .line 38
-    .line 39
-    move-result v0
+    sget-object v1, Lic/s;->v:Lic/s;
 
+    .line 39
     .line 40
-    iput v0, p0, Lic/b;->f:I
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 41
     .line 42
-    const/4 v0, 0x0
-
     .line 43
-    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    const-string v1, ", androidAppInfo="
 
     .line 44
     .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 46
-    :cond_1
-    return-void
+    .line 47
+    .line 48
+    iget-object v1, p0, Lic/b;->b:Lic/a;
+
+    .line 49
+    .line 50
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    const/16 v1, 0x29
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v0
+
+    .line 62
+    return-object v0
 .end method

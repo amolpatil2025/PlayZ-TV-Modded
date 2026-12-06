@@ -1,23 +1,52 @@
 .class public final Lj4/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# static fields
+.field public static final g:Landroid/net/Uri;
 
 
 # instance fields
-.field public final a:I
+.field public final a:Landroid/content/Context;
 
-.field public final b:F
+.field public final b:Lj4/l0;
 
-.field public final c:F
+.field public final c:Ljava/util/concurrent/Executor;
 
-.field public final d:F
+.field public final d:Lac/d0;
 
-.field public final e:J
+.field public final e:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+.field public final f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
 
 # direct methods
-.method public constructor <init>(IFFFJ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    const-string v0, "content://androidx.car.app.connection"
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    sput-object v0, Lj4/b;->g:Landroid/net/Uri;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lj4/l0;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -25,376 +54,329 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lj4/b;->a:I
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     .line 5
     .line 6
-    iput p2, p0, Lj4/b;->b:F
-
     .line 7
+    move-result-object p1
+
     .line 8
-    iput p3, p0, Lj4/b;->c:F
+    iput-object p1, p0, Lj4/b;->a:Landroid/content/Context;
 
     .line 9
     .line 10
-    iput p4, p0, Lj4/b;->d:F
+    iput-object p2, p0, Lj4/b;->b:Lj4/l0;
 
     .line 11
     .line 12
-    iput-wide p5, p0, Lj4/b;->e:J
+    invoke-static {}, Lv1/b;->e()Ljava/util/concurrent/Executor;
 
     .line 13
     .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    iput-object p1, p0, Lj4/b;->c:Ljava/util/concurrent/Executor;
+
+    .line 17
+    .line 18
+    new-instance p2, Lac/d0;
+
+    .line 19
+    .line 20
+    const/4 v0, 0x3
+
+    .line 21
+    invoke-direct {p2, v0, p0}, Lac/d0;-><init>(ILjava/lang/Object;)V
+
+    .line 22
+    .line 23
+    .line 24
+    iput-object p2, p0, Lj4/b;->d:Lac/d0;
+
+    .line 25
+    .line 26
+    new-instance p2, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 27
+    .line 28
+    invoke-direct {p2}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>()V
+
+    .line 29
+    .line 30
+    .line 31
+    iput-object p2, p0, Lj4/b;->e:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 32
+    .line 33
+    new-instance p2, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 34
+    .line 35
+    invoke-direct {p2}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>()V
+
+    .line 36
+    .line 37
+    .line 38
+    iput-object p2, p0, Lj4/b;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 39
+    .line 40
+    new-instance p2, Lj4/a;
+
+    .line 41
+    .line 42
+    const/4 v0, 0x1
+
+    .line 43
+    invoke-direct {p2, p0, v0}, Lj4/a;-><init>(Lj4/b;I)V
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-interface {p1, p2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 47
+    .line 48
+    .line 49
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 6
+.method public final a()V
+    .locals 11
 
     .line 1
-    const/4 v0, 0x1
+    iget-object v1, p0, Lj4/b;->e:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
     .line 4
-    return v0
-
     .line 5
-    :cond_0
-    const/4 v1, 0x0
-
     .line 6
-    if-eqz p1, :cond_4
+    move-result v2
 
     .line 7
-    .line 8
-    const-class v2, Lj4/b;
+    const-string v0, "CarConnectionState"
 
+    .line 8
     .line 9
+    const/4 v3, 0x0
+
     .line 10
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :try_start_0
+    iget-object v4, p0, Lj4/b;->a:Landroid/content/Context;
 
     .line 11
     .line 12
+    invoke-virtual {v4}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
     .line 13
-    move-result-object v3
-
     .line 14
-    if-eq v2, v3, :cond_1
-
     .line 15
+    move-result-object v5
+
     .line 16
+    sget-object v6, Lj4/b;->g:Landroid/net/Uri;
+
+    .line 17
+    .line 18
+    filled-new-array {v0}, [Ljava/lang/String;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v7
+
+    .line 22
+    const/4 v9, 0x0
+
+    .line 23
+    const/4 v10, 0x0
+
+    .line 24
+    const/4 v8, 0x0
+
+    .line 25
+    invoke-virtual/range {v5 .. v10}, Landroid/content/ContentResolver;->query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v4
+
+    .line 29
+    if-nez v4, :cond_0
+
+    .line 30
+    .line 31
+    if-eqz v4, :cond_4
+
+    .line 32
+    .line 33
+    :goto_0
+    invoke-interface {v4}, Landroid/database/Cursor;->close()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 34
+    .line 35
+    .line 36
+    goto :goto_3
+
+    .line 37
+    :cond_0
+    :try_start_1
+    invoke-interface {v4, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v0
+
+    .line 41
+    const/4 v5, -0x1
+
+    .line 42
+    if-ne v0, v5, :cond_1
+
+    .line 43
+    .line 44
     goto :goto_0
 
-    .line 17
+    .line 45
     :cond_1
-    check-cast p1, Lj4/b;
-
-    .line 18
-    .line 19
-    iget v2, p0, Lj4/b;->c:F
-
-    .line 20
-    .line 21
-    iget v3, p1, Lj4/b;->c:F
-
-    .line 22
-    .line 23
-    cmpg-float v2, v2, v3
-
-    .line 24
-    .line 25
-    if-nez v2, :cond_4
-
-    .line 26
-    .line 27
-    iget v2, p0, Lj4/b;->d:F
-
-    .line 28
-    .line 29
-    iget v3, p1, Lj4/b;->d:F
-
-    .line 30
-    .line 31
-    cmpg-float v2, v2, v3
-
-    .line 32
-    .line 33
-    if-nez v2, :cond_4
-
-    .line 34
-    .line 35
-    iget v2, p0, Lj4/b;->b:F
-
-    .line 36
-    .line 37
-    iget v3, p1, Lj4/b;->b:F
-
-    .line 38
-    .line 39
-    cmpg-float v2, v2, v3
-
-    .line 40
-    .line 41
-    if-nez v2, :cond_4
-
-    .line 42
-    .line 43
-    iget v2, p0, Lj4/b;->a:I
-
-    .line 44
-    .line 45
-    iget v3, p1, Lj4/b;->a:I
+    invoke-interface {v4}, Landroid/database/Cursor;->moveToNext()Z
 
     .line 46
     .line 47
-    if-eq v2, v3, :cond_2
-
     .line 48
+    move-result v5
+
     .line 49
-    return v1
+    if-nez v5, :cond_2
 
     .line 50
+    .line 51
+    goto :goto_0
+
+    .line 52
     :cond_2
-    iget-wide v2, p0, Lj4/b;->e:J
-
-    .line 51
-    .line 52
-    iget-wide v4, p1, Lj4/b;->e:J
+    invoke-interface {v4, v0}, Landroid/database/Cursor;->getInt(I)I
 
     .line 53
     .line 54
-    cmp-long p1, v2, v4
-
     .line 55
+    move-result v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 56
-    if-eqz p1, :cond_3
+    if-eqz v0, :cond_3
 
     .line 57
     .line 58
-    return v1
+    const/4 v0, 0x1
 
     .line 59
+    goto :goto_1
+
+    .line 60
     :cond_3
-    return v0
+    move v0, v3
 
-    .line 60
-    :cond_4
-    :goto_0
-    return v1
-.end method
-
-.method public final hashCode()I
-    .locals 6
-
-    .line 1
-    iget v0, p0, Lj4/b;->c:F
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Float;->floatToIntBits(F)I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget v1, p0, Lj4/b;->d:F
-
-    .line 10
-    .line 11
-    invoke-static {v1}, Ljava/lang/Float;->floatToIntBits(F)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v1
-
-    .line 15
-    add-int/2addr v1, v0
-
-    .line 16
-    mul-int/lit8 v1, v1, 0x1f
-
-    .line 17
-    .line 18
-    iget v0, p0, Lj4/b;->b:F
-
-    .line 19
-    .line 20
-    invoke-static {v0}, Ljava/lang/Float;->floatToIntBits(F)I
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v0
-
-    .line 24
-    add-int/2addr v0, v1
-
-    .line 25
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 26
-    .line 27
-    iget v1, p0, Lj4/b;->a:I
-
-    .line 28
-    .line 29
-    add-int/2addr v0, v1
-
-    .line 30
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 31
-    .line 32
-    const/16 v1, 0x20
-
-    .line 33
-    .line 34
-    iget-wide v2, p0, Lj4/b;->e:J
-
-    .line 35
-    .line 36
-    ushr-long v4, v2, v1
-
-    .line 37
-    .line 38
-    xor-long/2addr v2, v4
-
-    .line 39
-    long-to-int v1, v2
-
-    .line 40
-    add-int/2addr v0, v1
-
-    .line 41
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "NavigationEvent(touchX="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget v1, p0, Lj4/b;->c:F
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", touchY="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget v1, p0, Lj4/b;->d:F
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", progress="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget v1, p0, Lj4/b;->b:F
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", swipeEdge="
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget v1, p0, Lj4/b;->a:I
-
-    .line 39
-    .line 40
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    const-string v1, ", frameTimeMillis="
-
-    .line 44
-    .line 45
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    iget-wide v1, p0, Lj4/b;->e:J
-
-    .line 49
-    .line 50
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 51
-    .line 52
-    .line 53
-    const/16 v1, 0x29
-
-    .line 54
-    .line 55
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 59
-    .line 60
     .line 61
-    move-result-object v0
+    :goto_1
+    :try_start_2
+    invoke-interface {v4}, Landroid/database/Cursor;->close()V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
     .line 62
-    return-object v0
+    .line 63
+    .line 64
+    move v3, v0
+
+    .line 65
+    goto :goto_3
+
+    .line 66
+    :catchall_0
+    move-exception v0
+
+    .line 67
+    move-object v5, v0
+
+    .line 68
+    :try_start_3
+    invoke-interface {v4}, Landroid/database/Cursor;->close()V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_2
+
+    .line 72
+    :catchall_1
+    move-exception v0
+
+    .line 73
+    :try_start_4
+    invoke-virtual {v5, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    .line 74
+    .line 75
+    .line 76
+    :goto_2
+    throw v5
+    :try_end_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
+
+    .line 77
+    :catch_0
+    :cond_4
+    :goto_3
+    invoke-virtual {v1, v3}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    .line 78
+    .line 79
+    .line 80
+    if-eq v2, v3, :cond_5
+
+    .line 81
+    .line 82
+    iget-object v0, p0, Lj4/b;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 83
+    .line 84
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    .line 85
+    .line 86
+    .line 87
+    move-result v0
+
+    .line 88
+    if-nez v0, :cond_5
+
+    .line 89
+    .line 90
+    iget-object v0, p0, Lj4/b;->b:Lj4/l0;
+
+    .line 91
+    .line 92
+    invoke-virtual {v0}, Lj4/l0;->run()V
+
+    .line 93
+    .line 94
+    .line 95
+    :cond_5
+    return-void
 .end method

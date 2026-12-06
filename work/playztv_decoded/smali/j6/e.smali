@@ -1,43 +1,56 @@
 .class public final Lj6/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Li6/s;
+.implements Lc7/b;
 
 
-# virtual methods
-.method public final a(Li6/x;)Li6/r;
-    .locals 3
+# instance fields
+.field public final u:Ljava/security/MessageDigest;
+
+.field public final v:Lc7/e;
+
+
+# direct methods
+.method public constructor <init>(Ljava/security/MessageDigest;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Li6/z;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-class v1, Li6/h;
-
     .line 4
+    new-instance v0, Lc7/e;
+
     .line 5
-    const-class v2, Ljava/io/InputStream;
-
     .line 6
-    .line 7
-    invoke-virtual {p1, v1, v2}, Li6/x;->b(Ljava/lang/Class;Ljava/lang/Class;)Li6/r;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 7
     .line 8
     .line 9
-    .line 10
-    move-result-object p1
+    iput-object v0, p0, Lj6/e;->v:Lc7/e;
 
+    .line 10
     .line 11
-    const/4 v1, 0x1
+    iput-object p1, p0, Lj6/e;->u:Ljava/security/MessageDigest;
 
     .line 12
-    invoke-direct {v0, p1, v1}, Li6/z;-><init>(Li6/r;I)V
-
     .line 13
-    .line 14
-    .line 15
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Lc7/e;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lj6/e;->v:Lc7/e;
+
+    .line 2
+    .line 3
     return-object v0
 .end method

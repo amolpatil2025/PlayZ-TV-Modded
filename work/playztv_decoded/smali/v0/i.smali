@@ -1,6 +1,6 @@
 .class public final Lv0/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
@@ -63,7 +63,7 @@
 
     .line 28
     .line 29
-    invoke-interface {v0}, Lr0/e;->q()I
+    invoke-interface {v0}, Lr0/e;->r()I
 
     .line 30
     .line 31
@@ -82,7 +82,7 @@
 
     .line 37
     :cond_1
-    invoke-interface {v0}, Lr0/e;->a()Landroid/content/ClipData;
+    invoke-interface {v0}, Lr0/e;->g()Landroid/content/ClipData;
 
     .line 38
     .line 39
@@ -90,7 +90,7 @@
     move-result-object p1
 
     .line 41
-    invoke-interface {v0}, Lr0/e;->m()I
+    invoke-interface {v0}, Lr0/e;->f()I
 
     .line 42
     .line 43

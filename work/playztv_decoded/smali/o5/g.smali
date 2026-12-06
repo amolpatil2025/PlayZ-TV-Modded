@@ -1,89 +1,229 @@
-.class public final Lo5/g;
-.super Lq4/g1;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final enum Lo5/g;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final synthetic x:Lq4/g1;
+# static fields
+.field public static final synthetic A:[Lo5/g;
+
+.field public static final enum u:Lo5/g;
+
+.field public static final enum v:Lo5/g;
+
+.field public static final enum w:Lo5/g;
+
+.field public static final enum x:Lo5/g;
+
+.field public static final enum y:Lo5/g;
+
+.field public static final enum z:Lo5/g;
 
 
 # direct methods
-.method public constructor <init>(Lq4/g1;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 13
 
     .line 1
-    iput-object p1, p0, Lo5/g;->x:Lq4/g1;
+    new-instance v0, Lo5/g;
 
     .line 2
     .line 3
-    const/16 p1, 0x14
+    const-string v1, "SET_ANIMATION"
 
     .line 4
     .line 5
-    invoke-direct {p0, p1}, Lq4/g1;-><init>(I)V
+    const/4 v2, 0x0
 
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final l(Lq9/s;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-object p1, p0, Lo5/g;->x:Lq4/g1;
-
-    .line 2
-    .line 3
-    iget-object p1, p1, Lq4/g1;->w:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    check-cast p1, Ll5/h0;
-
-    .line 6
-    .line 7
-    check-cast p1, Ljava/lang/Float;
-
     .line 8
     .line 9
-    if-nez p1, :cond_0
+    sput-object v0, Lo5/g;->u:Lo5/g;
 
     .line 10
     .line 11
-    const/4 p1, 0x0
+    new-instance v1, Lo5/g;
 
     .line 12
-    return-object p1
-
     .line 13
-    :cond_0
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    const-string v3, "SET_PROGRESS"
 
     .line 14
     .line 15
+    const/4 v4, 0x1
+
     .line 16
-    move-result p1
+    invoke-direct {v1, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
-    const v0, 0x40233333    # 2.55f
-
     .line 18
     .line 19
-    .line 20
-    mul-float/2addr p1, v0
+    sput-object v1, Lo5/g;->v:Lo5/g;
 
+    .line 20
     .line 21
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    new-instance v3, Lo5/g;
 
     .line 22
     .line 23
-    .line 24
-    move-result-object p1
+    const-string v5, "SET_REPEAT_MODE"
 
+    .line 24
     .line 25
-    return-object p1
+    const/4 v6, 0x2
+
+    .line 26
+    invoke-direct {v3, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v3, Lo5/g;->w:Lo5/g;
+
+    .line 30
+    .line 31
+    new-instance v5, Lo5/g;
+
+    .line 32
+    .line 33
+    const-string v7, "SET_REPEAT_COUNT"
+
+    .line 34
+    .line 35
+    const/4 v8, 0x3
+
+    .line 36
+    invoke-direct {v5, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v5, Lo5/g;->x:Lo5/g;
+
+    .line 40
+    .line 41
+    new-instance v7, Lo5/g;
+
+    .line 42
+    .line 43
+    const-string v9, "SET_IMAGE_ASSETS"
+
+    .line 44
+    .line 45
+    const/4 v10, 0x4
+
+    .line 46
+    invoke-direct {v7, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v7, Lo5/g;->y:Lo5/g;
+
+    .line 50
+    .line 51
+    new-instance v9, Lo5/g;
+
+    .line 52
+    .line 53
+    const-string v11, "PLAY_OPTION"
+
+    .line 54
+    .line 55
+    const/4 v12, 0x5
+
+    .line 56
+    invoke-direct {v9, v11, v12}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 57
+    .line 58
+    .line 59
+    sput-object v9, Lo5/g;->z:Lo5/g;
+
+    .line 60
+    .line 61
+    const/4 v11, 0x6
+
+    .line 62
+    new-array v11, v11, [Lo5/g;
+
+    .line 63
+    .line 64
+    aput-object v0, v11, v2
+
+    .line 65
+    .line 66
+    aput-object v1, v11, v4
+
+    .line 67
+    .line 68
+    aput-object v3, v11, v6
+
+    .line 69
+    .line 70
+    aput-object v5, v11, v8
+
+    .line 71
+    .line 72
+    aput-object v7, v11, v10
+
+    .line 73
+    .line 74
+    aput-object v9, v11, v12
+
+    .line 75
+    .line 76
+    sput-object v11, Lo5/g;->A:[Lo5/g;
+
+    .line 77
+    .line 78
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lo5/g;
+    .locals 1
+
+    .line 1
+    const-class v0, Lo5/g;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lo5/g;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lo5/g;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lo5/g;->A:[Lo5/g;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Lo5/g;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lo5/g;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

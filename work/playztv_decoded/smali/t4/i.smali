@@ -1,22 +1,15 @@
 .class public final Lt4/i;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ly4/c;
+.super Lt4/k0;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final u:Ly4/c;
-
-.field public final v:J
-
-.field public final synthetic w:Lt4/p;
+.field public final synthetic a:Lt4/j;
 
 
 # direct methods
-.method public constructor <init>(Lt4/p;Ly4/c;)V
-    .locals 1
+.method public constructor <init>(Lt4/j;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -24,1076 +17,303 @@
     .line 2
     .line 3
     .line 4
-    const-string v0, "delegate"
+    iput-object p1, p0, Lt4/i;->a:Lt4/j;
 
     .line 5
     .line 6
-    invoke-static {p2, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object p1, p0, Lt4/i;->w:Lt4/p;
-
-    .line 10
-    .line 11
-    iput-object p2, p0, Lt4/i;->u:Ly4/c;
-
-    .line 12
-    .line 13
-    invoke-static {}, Lff/d;->b()J
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-wide p1
-
-    .line 17
-    iput-wide p1, p0, Lt4/i;->v:J
-
-    .line 18
-    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final O()Z
-    .locals 5
+.method public final b(Landroidx/recyclerview/widget/RecyclerView;II)V
+    .locals 8
 
     .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, v0}, Lt4/i;->getLong(I)J
-
-    .line 3
-    .line 4
-    .line 5
-    move-result-wide v1
-
-    .line 6
-    const-wide/16 v3, 0x0
-
-    .line 7
-    .line 8
-    cmp-long v1, v1, v3
-
-    .line 9
-    .line 10
-    if-eqz v1, :cond_0
-
-    .line 11
-    .line 12
-    const/4 v0, 0x1
-
-    .line 13
-    :cond_0
-    return v0
-.end method
-
-.method public final U()Z
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollOffset()I
 
     .line 2
     .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
-
     .line 4
+    move-result p2
+
     .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->computeVerticalScrollOffset()I
 
     .line 6
     .line 7
     .line 8
-    move-result v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0}, Ly4/c;->U()Z
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    return v0
-
-    .line 31
-    :cond_0
-    const-string v0, "Attempted to use statement on a different thread"
-
-    .line 32
-    .line 33
-    invoke-static {v0, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 34
-    .line 35
-    .line 36
-    throw v1
-
-    .line 37
-    :cond_1
-    const-string v0, "Statement is recycled"
-
-    .line 38
-    .line 39
-    invoke-static {v0, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 40
-    .line 41
-    .line 42
-    throw v1
-.end method
-
-.method public final b(I)V
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0, p1}, Ly4/c;->b(I)V
-
-    .line 27
-    .line 28
-    .line 29
-    return-void
-
-    .line 30
-    :cond_0
-    const-string p1, "Attempted to use statement on a different thread"
-
-    .line 31
-    .line 32
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 33
-    .line 34
-    .line 35
-    throw v1
-
-    .line 36
-    :cond_1
-    const-string p1, "Statement is recycled"
-
-    .line 37
-    .line 38
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 39
-    .line 40
-    .line 41
-    throw v1
-.end method
-
-.method public final close()V
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0}, Ljava/lang/AutoCloseable;->close()V
-
-    .line 27
-    .line 28
-    .line 29
-    return-void
-
-    .line 30
-    :cond_0
-    const-string v0, "Attempted to use statement on a different thread"
-
-    .line 31
-    .line 32
-    invoke-static {v0, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 33
-    .line 34
-    .line 35
-    throw v1
-
-    .line 36
-    :cond_1
-    const-string v0, "Statement is recycled"
-
-    .line 37
-    .line 38
-    invoke-static {v0, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 39
-    .line 40
-    .line 41
-    throw v1
-.end method
-
-.method public final getColumnCount()I
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0}, Ly4/c;->getColumnCount()I
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v0
-
-    .line 30
-    return v0
-
-    .line 31
-    :cond_0
-    const-string v0, "Attempted to use statement on a different thread"
-
-    .line 32
-    .line 33
-    invoke-static {v0, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 34
-    .line 35
-    .line 36
-    throw v1
-
-    .line 37
-    :cond_1
-    const-string v0, "Statement is recycled"
-
-    .line 38
-    .line 39
-    invoke-static {v0, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 40
-    .line 41
-    .line 42
-    throw v1
-.end method
-
-.method public final getColumnName(I)Ljava/lang/String;
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0, p1}, Ly4/c;->getColumnName(I)Ljava/lang/String;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p1
-
-    .line 30
-    return-object p1
-
-    .line 31
-    :cond_0
-    const-string p1, "Attempted to use statement on a different thread"
-
-    .line 32
-    .line 33
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 34
-    .line 35
-    .line 36
-    throw v1
-
-    .line 37
-    :cond_1
-    const-string p1, "Statement is recycled"
-
-    .line 38
-    .line 39
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 40
-    .line 41
-    .line 42
-    throw v1
-.end method
-
-.method public final getLong(I)J
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0, p1}, Ly4/c;->getLong(I)J
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-wide v0
-
-    .line 30
-    return-wide v0
-
-    .line 31
-    :cond_0
-    const-string p1, "Attempted to use statement on a different thread"
-
-    .line 32
-    .line 33
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 34
-    .line 35
-    .line 36
-    throw v1
-
-    .line 37
-    :cond_1
-    const-string p1, "Statement is recycled"
-
-    .line 38
-    .line 39
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 40
-    .line 41
-    .line 42
-    throw v1
-.end method
-
-.method public final i(Ljava/lang/String;I)V
-    .locals 7
-
-    .line 1
-    const-string v0, "value"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
-
-    .line 7
-    .line 8
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v0
-
-    .line 14
-    const/4 v1, 0x0
-
-    .line 15
-    const/16 v2, 0x15
-
-    .line 16
-    .line 17
-    if-nez v0, :cond_1
-
-    .line 18
-    .line 19
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 20
-    .line 21
-    invoke-static {}, Lff/d;->b()J
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-wide v5
-
-    .line 25
-    cmp-long v0, v3, v5
-
-    .line 26
-    .line 27
-    if-nez v0, :cond_0
-
-    .line 28
-    .line 29
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 30
-    .line 31
-    invoke-interface {v0, p1, p2}, Ly4/c;->i(Ljava/lang/String;I)V
-
-    .line 32
-    .line 33
-    .line 34
-    return-void
-
-    .line 35
-    :cond_0
-    const-string p1, "Attempted to use statement on a different thread"
-
-    .line 36
-    .line 37
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 38
-    .line 39
-    .line 40
-    throw v1
-
-    .line 41
-    :cond_1
-    const-string p1, "Statement is recycled"
-
-    .line 42
-    .line 43
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 44
-    .line 45
-    .line 46
-    throw v1
-.end method
-
-.method public final isNull(I)Z
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0, p1}, Ly4/c;->isNull(I)Z
-
-    .line 27
-    .line 28
-    .line 29
     move-result p1
 
+    .line 9
+    iget-object p3, p0, Lt4/i;->a:Lt4/j;
+
+    .line 10
+    .line 11
+    iget v0, p3, Lt4/j;->a:I
+
+    .line 12
+    .line 13
+    iget-object v1, p3, Lt4/j;->s:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 14
+    .line 15
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->computeVerticalScrollRange()I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result v1
+
+    .line 19
+    iget v2, p3, Lt4/j;->r:I
+
+    .line 20
+    .line 21
+    sub-int v3, v1, v2
+
+    .line 22
+    .line 23
+    const/4 v4, 0x0
+
+    .line 24
+    const/4 v5, 0x1
+
+    .line 25
+    if-lez v3, :cond_0
+
+    .line 26
+    .line 27
+    if-lt v2, v0, :cond_0
+
+    .line 28
+    .line 29
+    move v3, v5
+
     .line 30
-    return p1
+    goto :goto_0
 
     .line 31
     :cond_0
-    const-string p1, "Attempted to use statement on a different thread"
+    move v3, v4
 
     .line 32
-    .line 33
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
+    :goto_0
+    iput-boolean v3, p3, Lt4/j;->t:Z
 
+    .line 33
     .line 34
+    iget-object v3, p3, Lt4/j;->s:Landroidx/recyclerview/widget/RecyclerView;
+
     .line 35
     .line 36
-    throw v1
+    invoke-virtual {v3}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollRange()I
 
     .line 37
-    :cond_1
-    const-string p1, "Statement is recycled"
-
     .line 38
     .line 39
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
+    move-result v3
 
     .line 40
+    iget v6, p3, Lt4/j;->q:I
+
     .line 41
     .line 42
-    throw v1
-.end method
+    sub-int v7, v3, v6
 
-.method public final j(I)Ljava/lang/String;
-    .locals 7
+    .line 43
+    .line 44
+    if-lez v7, :cond_1
 
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
+    .line 45
+    .line 46
+    if-lt v6, v0, :cond_1
 
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
+    .line 47
+    .line 48
+    move v0, v5
 
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    .line 49
+    goto :goto_1
 
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0, p1}, Ly4/c;->j(I)Ljava/lang/String;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p1
-
-    .line 30
-    return-object p1
-
-    .line 31
-    :cond_0
-    const-string p1, "Attempted to use statement on a different thread"
-
-    .line 32
-    .line 33
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 34
-    .line 35
-    .line 36
-    throw v1
-
-    .line 37
+    .line 50
     :cond_1
-    const-string p1, "Statement is recycled"
+    move v0, v4
 
-    .line 38
-    .line 39
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
+    .line 51
+    :goto_1
+    iput-boolean v0, p3, Lt4/j;->u:Z
 
-    .line 40
-    .line 41
-    .line 42
-    throw v1
-.end method
+    .line 52
+    .line 53
+    iget-boolean v7, p3, Lt4/j;->t:Z
 
-.method public final k(J)V
-    .locals 7
+    .line 54
+    .line 55
+    if-nez v7, :cond_2
 
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
+    .line 56
+    .line 57
+    if-nez v0, :cond_2
 
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
+    .line 58
+    .line 59
+    iget p1, p3, Lt4/j;->v:I
 
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    .line 60
+    .line 61
+    if-eqz p1, :cond_5
 
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
+    .line 62
+    .line 63
+    invoke-virtual {p3, v4}, Lt4/j;->f(I)V
 
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    const/16 v2, 0x15
-
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
-
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
-
-    .line 20
-    cmp-long v0, v3, v5
-
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
-
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
-
-    .line 25
-    .line 26
-    invoke-interface {v0, p1, p2}, Ly4/c;->k(J)V
-
-    .line 27
-    .line 28
-    .line 29
+    .line 64
+    .line 65
+    .line 66
     return-void
 
-    .line 30
-    :cond_0
-    const-string p1, "Attempted to use statement on a different thread"
+    .line 67
+    :cond_2
+    const/high16 v0, 0x40000000    # 2.0f
 
-    .line 31
-    .line 32
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
+    .line 68
+    .line 69
+    if-eqz v7, :cond_3
 
-    .line 33
-    .line 34
-    .line 35
-    throw v1
+    .line 70
+    .line 71
+    int-to-float p1, p1
 
-    .line 36
-    :cond_1
-    const-string p1, "Statement is recycled"
+    .line 72
+    int-to-float v4, v2
 
-    .line 37
-    .line 38
-    invoke-static {p1, v2}, Lff/d;->q(Ljava/lang/String;I)V
+    .line 73
+    div-float v7, v4, v0
 
-    .line 39
-    .line 40
-    .line 41
-    throw v1
-.end method
+    .line 74
+    .line 75
+    add-float/2addr v7, p1
 
-.method public final reset()V
-    .locals 7
+    .line 76
+    mul-float/2addr v7, v4
 
-    .line 1
-    iget-object v0, p0, Lt4/i;->w:Lt4/p;
+    .line 77
+    int-to-float p1, v1
 
-    .line 2
-    .line 3
-    iget-object v0, v0, Lt4/p;->d:Ljava/util/concurrent/atomic/AtomicBoolean;
+    .line 78
+    div-float/2addr v7, p1
 
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    .line 79
+    float-to-int p1, v7
 
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
+    .line 80
+    iput p1, p3, Lt4/j;->l:I
 
-    .line 9
-    const/4 v1, 0x0
+    .line 81
+    .line 82
+    mul-int p1, v2, v2
 
-    .line 10
-    const/16 v2, 0x15
+    .line 83
+    .line 84
+    div-int/2addr p1, v1
 
-    .line 11
-    .line 12
-    if-nez v0, :cond_1
+    .line 85
+    invoke-static {v2, p1}, Ljava/lang/Math;->min(II)I
 
-    .line 13
-    .line 14
-    iget-wide v3, p0, Lt4/i;->v:J
+    .line 86
+    .line 87
+    .line 88
+    move-result p1
 
-    .line 15
-    .line 16
-    invoke-static {}, Lff/d;->b()J
+    .line 89
+    iput p1, p3, Lt4/j;->k:I
 
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v5
+    .line 90
+    .line 91
+    :cond_3
+    iget-boolean p1, p3, Lt4/j;->u:Z
 
-    .line 20
-    cmp-long v0, v3, v5
+    .line 92
+    .line 93
+    if-eqz p1, :cond_4
 
-    .line 21
-    .line 22
-    if-nez v0, :cond_0
+    .line 94
+    .line 95
+    int-to-float p1, p2
 
-    .line 23
-    .line 24
-    iget-object v0, p0, Lt4/i;->u:Ly4/c;
+    .line 96
+    int-to-float p2, v6
 
-    .line 25
-    .line 26
-    invoke-interface {v0}, Ly4/c;->reset()V
+    .line 97
+    div-float v0, p2, v0
 
-    .line 27
-    .line 28
-    .line 29
+    .line 98
+    .line 99
+    add-float/2addr v0, p1
+
+    .line 100
+    mul-float/2addr v0, p2
+
+    .line 101
+    int-to-float p1, v3
+
+    .line 102
+    div-float/2addr v0, p1
+
+    .line 103
+    float-to-int p1, v0
+
+    .line 104
+    iput p1, p3, Lt4/j;->o:I
+
+    .line 105
+    .line 106
+    mul-int p1, v6, v6
+
+    .line 107
+    .line 108
+    div-int/2addr p1, v3
+
+    .line 109
+    invoke-static {v6, p1}, Ljava/lang/Math;->min(II)I
+
+    .line 110
+    .line 111
+    .line 112
+    move-result p1
+
+    .line 113
+    iput p1, p3, Lt4/j;->n:I
+
+    .line 114
+    .line 115
+    :cond_4
+    iget p1, p3, Lt4/j;->v:I
+
+    .line 116
+    .line 117
+    if-eqz p1, :cond_6
+
+    .line 118
+    .line 119
+    if-ne p1, v5, :cond_5
+
+    .line 120
+    .line 121
+    goto :goto_2
+
+    .line 122
+    :cond_5
     return-void
 
-    .line 30
-    :cond_0
-    const-string v0, "Attempted to use statement on a different thread"
+    .line 123
+    :cond_6
+    :goto_2
+    invoke-virtual {p3, v5}, Lt4/j;->f(I)V
 
-    .line 31
-    .line 32
-    invoke-static {v0, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 33
-    .line 34
-    .line 35
-    throw v1
-
-    .line 36
-    :cond_1
-    const-string v0, "Statement is recycled"
-
-    .line 37
-    .line 38
-    invoke-static {v0, v2}, Lff/d;->q(Ljava/lang/String;I)V
-
-    .line 39
-    .line 40
-    .line 41
-    throw v1
+    .line 124
+    .line 125
+    .line 126
+    return-void
 .end method

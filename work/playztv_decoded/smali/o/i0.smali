@@ -1,73 +1,71 @@
 .class public final Lo/i0;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Landroid/view/View$BaseSavedState;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
-# interfaces
-.implements Landroid/widget/PopupWindow$OnDismissListener;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lo/i0;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic u:Ln/d;
-
-.field public final synthetic v:Lo/j0;
+.field public u:Z
 
 
 # direct methods
-.method public constructor <init>(Lo/j0;Ln/d;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lac/z;
 
     .line 2
     .line 3
+    const/16 v1, 0x1a
+
     .line 4
-    iput-object p1, p0, Lo/i0;->v:Lo/j0;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lo/i0;->u:Ln/d;
+    invoke-direct {v0, v1}, Lac/z;-><init>(I)V
 
+    .line 6
     .line 7
     .line 8
+    sput-object v0, Lo/i0;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final onDismiss()V
-    .locals 2
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lo/i0;->v:Lo/j0;
+    invoke-super {p0, p1, p2}, Landroid/view/View$BaseSavedState;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
-    iget-object v0, v0, Lo/j0;->b0:Lo/m0;
-
     .line 4
+    iget-boolean p2, p0, Lo/i0;->u:Z
+
     .line 5
-    invoke-virtual {v0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
     .line 6
+    int-to-byte p2, p2
+
     .line 7
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeByte(B)V
+
     .line 8
-    move-result-object v0
-
     .line 9
-    if-eqz v0, :cond_0
-
     .line 10
-    .line 11
-    iget-object v1, p0, Lo/i0;->u:Ln/d;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->removeGlobalOnLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    .line 14
-    .line 15
-    .line 16
-    :cond_0
     return-void
 .end method

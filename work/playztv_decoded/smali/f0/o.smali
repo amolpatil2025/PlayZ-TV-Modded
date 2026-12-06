@@ -1,37 +1,33 @@
 .class public abstract Lf0/o;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public static a(Landroid/content/Context;Ljava/lang/String;)Landroid/app/Notification$Builder;
-    .locals 1
+.method public static a(Landroid/app/NotificationManager;)Z
+    .locals 0
 
     .line 1
-    new-instance v0, Landroid/app/Notification$Builder;
+    invoke-virtual {p0}, Landroid/app/NotificationManager;->areNotificationsEnabled()Z
 
     .line 2
     .line 3
-    invoke-direct {v0, p0, p1}, Landroid/app/Notification$Builder;-><init>(Landroid/content/Context;Ljava/lang/String;)V
-
     .line 4
+    move-result p0
+
     .line 5
-    .line 6
-    return-object v0
+    return p0
 .end method
 
-.method public static b(Landroid/app/Notification$Builder;)V
-    .locals 1
+.method public static b(Landroid/app/Notification$Action$Builder;Z)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-virtual {p0, p1}, Landroid/app/Notification$Action$Builder;->setAllowGeneratedReplies(Z)Landroid/app/Notification$Action$Builder;
 
     .line 2
-    invoke-virtual {p0, v0}, Landroid/app/Notification$Builder;->setBadgeIconType(I)Landroid/app/Notification$Builder;
-
     .line 3
     .line 4
-    .line 5
     return-void
 .end method
 
@@ -42,56 +38,10 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, v0}, Landroid/app/Notification$Builder;->setGroupAlertBehavior(I)Landroid/app/Notification$Builder;
+    invoke-virtual {p0, v0}, Landroid/app/Notification$Builder;->setRemoteInputHistory([Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
     .line 3
     .line 4
     .line 5
-    return-void
-.end method
-
-.method public static d(Landroid/app/Notification$Builder;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, v0}, Landroid/app/Notification$Builder;->setSettingsText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
-
-    .line 3
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public static e(Landroid/app/Notification$Builder;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, v0}, Landroid/app/Notification$Builder;->setShortcutId(Ljava/lang/String;)Landroid/app/Notification$Builder;
-
-    .line 3
-    .line 4
-    .line 5
-    return-void
-.end method
-
-.method public static f(Landroid/app/Notification$Builder;)V
-    .locals 2
-
-    .line 1
-    const-wide/16 v0, 0x0
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0, v1}, Landroid/app/Notification$Builder;->setTimeoutAfter(J)Landroid/app/Notification$Builder;
-
-    .line 4
-    .line 5
-    .line 6
     return-void
 .end method

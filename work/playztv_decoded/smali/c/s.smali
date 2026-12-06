@@ -1,60 +1,34 @@
-.class public final Lc/s;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public Lc/s;
+.super Lc/q;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final a:Ljava/lang/Object;
-
-.field public b:Z
-
-.field public final c:Ljava/util/ArrayList;
-
-
-# direct methods
-.method public constructor <init>(Ljava/util/concurrent/Executor;Lc/c;)V
-    .locals 0
+# virtual methods
+.method public b(Landroid/view/Window;)V
+    .locals 1
 
     .line 1
-    const-string p2, "executor"
+    const-string v0, "window"
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
 
     .line 7
     .line 8
     .line 9
-    new-instance p1, Ljava/lang/Object;
+    move-result-object p1
 
     .line 10
-    .line 11
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    invoke-static {p1}, Lc/r;->v(Landroid/view/WindowManager$LayoutParams;)V
 
+    .line 11
     .line 12
     .line 13
-    .line 14
-    iput-object p1, p0, Lc/s;->a:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    new-instance p1, Ljava/util/ArrayList;
-
-    .line 17
-    .line 18
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 19
-    .line 20
-    .line 21
-    iput-object p1, p0, Lc/s;->c:Ljava/util/ArrayList;
-
-    .line 22
-    .line 23
     return-void
 .end method

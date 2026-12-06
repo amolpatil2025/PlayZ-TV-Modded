@@ -1,504 +1,196 @@
-.class public final Lg5/a;
-.super Lg5/p;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public abstract Lg5/a;
+.super Ljava/lang/Object;
 
 
-# instance fields
-.field public U:Ljava/util/ArrayList;
+# static fields
+.field public static ColorStateListItem:[I = null
 
-.field public V:Z
+.field public static ColorStateListItem_alpha:I = 0x3
 
-.field public W:I
+.field public static ColorStateListItem_android_alpha:I = 0x1
 
-.field public X:Z
+.field public static ColorStateListItem_android_color:I = 0x0
 
-.field public Y:I
+.field public static ColorStateListItem_android_lStar:I = 0x2
 
+.field public static ColorStateListItem_lStar:I = 0x4
 
-# virtual methods
-.method public final A(J)V
-    .locals 3
+.field public static FontFamily:[I = null
 
-    .line 1
-    iput-wide p1, p0, Lg5/p;->w:J
+.field public static FontFamilyFont:[I = null
 
-    .line 2
-    .line 3
-    const-wide/16 v0, 0x0
+.field public static FontFamilyFont_android_font:I = 0x0
 
-    .line 4
-    .line 5
-    cmp-long v0, p1, v0
+.field public static FontFamilyFont_android_fontStyle:I = 0x2
 
-    .line 6
-    .line 7
-    if-ltz v0, :cond_0
+.field public static FontFamilyFont_android_fontVariationSettings:I = 0x4
 
-    .line 8
-    .line 9
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
+.field public static FontFamilyFont_android_fontWeight:I = 0x1
 
-    .line 10
-    .line 11
-    if-eqz v0, :cond_0
+.field public static FontFamilyFont_android_ttcIndex:I = 0x3
 
-    .line 12
-    .line 13
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+.field public static FontFamilyFont_font:I = 0x5
 
-    .line 14
-    .line 15
-    .line 16
-    move-result v0
+.field public static FontFamilyFont_fontStyle:I = 0x6
 
-    .line 17
-    const/4 v1, 0x0
+.field public static FontFamilyFont_fontVariationSettings:I = 0x7
 
-    .line 18
-    :goto_0
-    if-ge v1, v0, :cond_0
+.field public static FontFamilyFont_fontWeight:I = 0x8
 
-    .line 19
-    .line 20
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
+.field public static FontFamilyFont_ttcIndex:I = 0x9
 
-    .line 21
-    .line 22
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+.field public static FontFamily_fontProviderAuthority:I = 0x0
 
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v2
+.field public static FontFamily_fontProviderCerts:I = 0x1
 
-    .line 26
-    check-cast v2, Lg5/p;
+.field public static FontFamily_fontProviderFallbackQuery:I = 0x2
 
-    .line 27
-    .line 28
-    invoke-virtual {v2, p1, p2}, Lg5/p;->A(J)V
+.field public static FontFamily_fontProviderFetchStrategy:I = 0x3
 
-    .line 29
-    .line 30
-    .line 31
-    add-int/lit8 v1, v1, 0x1
+.field public static FontFamily_fontProviderFetchTimeout:I = 0x4
 
-    .line 32
-    .line 33
-    goto :goto_0
+.field public static FontFamily_fontProviderPackage:I = 0x5
 
-    .line 34
-    :cond_0
-    return-void
-.end method
+.field public static FontFamily_fontProviderQuery:I = 0x6
 
-.method public final B(Lz7/a;)V
-    .locals 3
+.field public static FontFamily_fontProviderSystemFontFamily:I = 0x7
 
-    .line 1
-    iget v0, p0, Lg5/a;->Y:I
+.field public static GradientColor:[I = null
 
-    .line 2
-    .line 3
-    or-int/lit8 v0, v0, 0x8
-
-    .line 4
-    .line 5
-    iput v0, p0, Lg5/a;->Y:I
-
-    .line 6
-    .line 7
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 8
-    .line 9
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v0
+.field public static GradientColorItem:[I = null
 
-    .line 13
-    const/4 v1, 0x0
-
-    .line 14
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 15
-    .line 16
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 17
-    .line 18
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v2
-
-    .line 22
-    check-cast v2, Lg5/p;
-
-    .line 23
-    .line 24
-    invoke-virtual {v2, p1}, Lg5/p;->B(Lz7/a;)V
-
-    .line 25
-    .line 26
-    .line 27
-    add-int/lit8 v1, v1, 0x1
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    return-void
-.end method
-
-.method public final C(Landroid/animation/TimeInterpolator;)V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lg5/a;->Y:I
-
-    .line 2
-    .line 3
-    or-int/lit8 v0, v0, 0x1
-
-    .line 4
-    .line 5
-    iput v0, p0, Lg5/a;->Y:I
-
-    .line 6
-    .line 7
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 8
-    .line 9
-    if-eqz v0, :cond_0
-
-    .line 10
-    .line 11
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    const/4 v1, 0x0
-
-    .line 16
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 17
-    .line 18
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 19
-    .line 20
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v2
-
-    .line 24
-    check-cast v2, Lg5/p;
-
-    .line 25
-    .line 26
-    invoke-virtual {v2, p1}, Lg5/p;->C(Landroid/animation/TimeInterpolator;)V
-
-    .line 27
-    .line 28
-    .line 29
-    add-int/lit8 v1, v1, 0x1
-
-    .line 30
-    .line 31
-    goto :goto_0
-
-    .line 32
-    :cond_0
-    iput-object p1, p0, Lg5/p;->x:Landroid/animation/TimeInterpolator;
-
-    .line 33
-    .line 34
-    return-void
-.end method
-
-.method public final D(Llb/e;)V
-    .locals 2
-
-    .line 1
-    invoke-super {p0, p1}, Lg5/p;->D(Llb/e;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget v0, p0, Lg5/a;->Y:I
-
-    .line 5
-    .line 6
-    or-int/lit8 v0, v0, 0x4
-
-    .line 7
-    .line 8
-    iput v0, p0, Lg5/a;->Y:I
-
-    .line 9
-    .line 10
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 11
-    .line 12
-    if-eqz v0, :cond_0
-
-    .line 13
-    .line 14
-    const/4 v0, 0x0
-
-    .line 15
-    :goto_0
-    iget-object v1, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 16
-    .line 17
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v1
-
-    .line 21
-    if-ge v0, v1, :cond_0
-
-    .line 22
-    .line 23
-    iget-object v1, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 24
-    .line 25
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v1
-
-    .line 29
-    check-cast v1, Lg5/p;
-
-    .line 30
-    .line 31
-    invoke-virtual {v1, p1}, Lg5/p;->D(Llb/e;)V
-
-    .line 32
-    .line 33
-    .line 34
-    add-int/lit8 v0, v0, 0x1
-
-    .line 35
-    .line 36
-    goto :goto_0
-
-    .line 37
-    :cond_0
-    return-void
-.end method
-
-.method public final E()V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lg5/a;->Y:I
-
-    .line 2
-    .line 3
-    or-int/lit8 v0, v0, 0x2
-
-    .line 4
-    .line 5
-    iput v0, p0, Lg5/a;->Y:I
-
-    .line 6
-    .line 7
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 8
-    .line 9
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v0
-
-    .line 13
-    const/4 v1, 0x0
-
-    .line 14
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 15
-    .line 16
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 17
-    .line 18
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v2
-
-    .line 22
-    check-cast v2, Lg5/p;
-
-    .line 23
-    .line 24
-    invoke-virtual {v2}, Lg5/p;->E()V
-
-    .line 25
-    .line 26
-    .line 27
-    add-int/lit8 v1, v1, 0x1
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    return-void
-.end method
-
-.method public final F(J)V
-    .locals 0
-
-    .line 1
-    iput-wide p1, p0, Lg5/p;->v:J
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final H(Ljava/lang/String;)Ljava/lang/String;
+.field public static GradientColorItem_android_color:I = 0x0
+
+.field public static GradientColorItem_android_offset:I = 0x1
+
+.field public static GradientColor_android_centerColor:I = 0x7
+
+.field public static GradientColor_android_centerX:I = 0x3
+
+.field public static GradientColor_android_centerY:I = 0x4
+
+.field public static GradientColor_android_endColor:I = 0x1
+
+.field public static GradientColor_android_endX:I = 0xa
+
+.field public static GradientColor_android_endY:I = 0xb
+
+.field public static GradientColor_android_gradientRadius:I = 0x5
+
+.field public static GradientColor_android_startColor:I = 0x0
+
+.field public static GradientColor_android_startX:I = 0x8
+
+.field public static GradientColor_android_startY:I = 0x9
+
+.field public static GradientColor_android_tileMode:I = 0x6
+
+.field public static GradientColor_android_type:I = 0x2
+
+.field public static SwipeRefreshLayout:[I
+
+.field public static SwipeRefreshLayout_swipeRefreshLayoutProgressSpinnerBackgroundColor:I
+
+
+# direct methods
+.method public static constructor <clinit>()V
     .locals 5
 
     .line 1
-    invoke-super {p0, p1}, Lg5/p;->H(Ljava/lang/String;)Ljava/lang/String;
+    const v0, 0x7f040030
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const v1, 0x7f040290
 
     .line 5
-    const/4 v1, 0x0
-
     .line 6
-    :goto_0
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
     .line 7
-    .line 8
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    const v2, 0x10101a5
 
+    .line 8
     .line 9
     .line 10
+    const v3, 0x101031f
+
     .line 11
-    move-result v2
-
     .line 12
-    if-ge v1, v2, :cond_0
-
     .line 13
-    .line 14
-    new-instance v2, Ljava/lang/StringBuilder;
+    const v4, 0x1010647
 
+    .line 14
     .line 15
     .line 16
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    filled-new-array {v2, v3, v4, v0, v1}, [I
 
     .line 17
     .line 18
     .line 19
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v0
 
     .line 20
+    sput-object v0, Lg5/a;->ColorStateListItem:[I
+
     .line 21
     .line 22
-    const-string v0, "\n"
+    const/16 v0, 0x8
 
     .line 23
     .line 24
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-array v0, v0, [I
 
     .line 25
     .line 26
-    .line 27
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
+    fill-array-data v0, :array_0
 
+    .line 27
     .line 28
     .line 29
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    sput-object v0, Lg5/a;->FontFamily:[I
 
     .line 30
     .line 31
-    .line 32
-    move-result-object v0
+    const/16 v0, 0xa
 
+    .line 32
     .line 33
-    check-cast v0, Lg5/p;
+    new-array v0, v0, [I
 
     .line 34
     .line 35
-    new-instance v3, Ljava/lang/StringBuilder;
+    fill-array-data v0, :array_1
 
     .line 36
     .line 37
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
     .line 38
+    sput-object v0, Lg5/a;->FontFamilyFont:[I
+
     .line 39
     .line 40
-    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/16 v0, 0xc
 
     .line 41
     .line 42
+    new-array v0, v0, [I
+
     .line 43
-    const-string v4, "  "
-
     .line 44
-    .line 45
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    fill-array-data v0, :array_2
 
+    .line 45
     .line 46
     .line 47
-    .line 48
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    sput-object v0, Lg5/a;->GradientColor:[I
 
+    .line 48
     .line 49
+    const v0, 0x1010514
+
     .line 50
     .line 51
-    move-result-object v3
-
     .line 52
-    invoke-virtual {v0, v3}, Lg5/p;->H(Ljava/lang/String;)Ljava/lang/String;
+    filled-new-array {v2, v0}, [I
 
     .line 53
     .line 54
@@ -506,1111 +198,116 @@
     move-result-object v0
 
     .line 56
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    sput-object v0, Lg5/a;->GradientColorItem:[I
 
     .line 57
     .line 58
-    .line 59
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const v0, 0x7f040460
 
+    .line 59
     .line 60
     .line 61
-    .line 62
-    move-result-object v0
+    filled-new-array {v0}, [I
 
-    .line 63
-    add-int/lit8 v1, v1, 0x1
-
-    .line 64
-    .line 65
-    goto :goto_0
-
-    .line 66
-    :cond_0
-    return-object v0
-.end method
-
-.method public final I(Lg5/p;)V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    iput-object p0, p1, Lg5/p;->C:Lg5/a;
-
-    .line 7
-    .line 8
-    iget-wide v0, p0, Lg5/p;->w:J
-
-    .line 9
-    .line 10
-    const-wide/16 v2, 0x0
-
-    .line 11
-    .line 12
-    cmp-long v2, v0, v2
-
-    .line 13
-    .line 14
-    if-ltz v2, :cond_0
-
-    .line 15
-    .line 16
-    invoke-virtual {p1, v0, v1}, Lg5/p;->A(J)V
-
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    iget v0, p0, Lg5/a;->Y:I
-
-    .line 20
-    .line 21
-    and-int/lit8 v0, v0, 0x1
-
-    .line 22
-    .line 23
-    if-eqz v0, :cond_1
-
-    .line 24
-    .line 25
-    iget-object v0, p0, Lg5/p;->x:Landroid/animation/TimeInterpolator;
-
-    .line 26
-    .line 27
-    invoke-virtual {p1, v0}, Lg5/p;->C(Landroid/animation/TimeInterpolator;)V
-
-    .line 28
-    .line 29
-    .line 30
-    :cond_1
-    iget v0, p0, Lg5/a;->Y:I
-
-    .line 31
-    .line 32
-    and-int/lit8 v0, v0, 0x2
-
-    .line 33
-    .line 34
-    if-eqz v0, :cond_2
-
-    .line 35
-    .line 36
-    invoke-virtual {p1}, Lg5/p;->E()V
-
-    .line 37
-    .line 38
-    .line 39
-    :cond_2
-    iget v0, p0, Lg5/a;->Y:I
-
-    .line 40
-    .line 41
-    and-int/lit8 v0, v0, 0x4
-
-    .line 42
-    .line 43
-    if-eqz v0, :cond_3
-
-    .line 44
-    .line 45
-    iget-object v0, p0, Lg5/p;->P:Llb/e;
-
-    .line 46
-    .line 47
-    invoke-virtual {p1, v0}, Lg5/p;->D(Llb/e;)V
-
-    .line 48
-    .line 49
-    .line 50
-    :cond_3
-    iget v0, p0, Lg5/a;->Y:I
-
-    .line 51
-    .line 52
-    and-int/lit8 v0, v0, 0x8
-
-    .line 53
-    .line 54
-    if-eqz v0, :cond_4
-
-    .line 55
-    .line 56
-    const/4 v0, 0x0
-
-    .line 57
-    invoke-virtual {p1, v0}, Lg5/p;->B(Lz7/a;)V
-
-    .line 58
-    .line 59
-    .line 60
-    :cond_4
-    return-void
-.end method
-
-.method public final c()V
-    .locals 3
-
-    .line 1
-    invoke-super {p0}, Lg5/p;->c()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 5
-    .line 6
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 7
-    .line 8
-    .line 9
-    move-result v0
-
-    .line 10
-    const/4 v1, 0x0
-
-    .line 11
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 12
-    .line 13
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 14
-    .line 15
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v2
-
-    .line 19
-    check-cast v2, Lg5/p;
-
-    .line 20
-    .line 21
-    invoke-virtual {v2}, Lg5/p;->c()V
-
-    .line 22
-    .line 23
-    .line 24
-    add-int/lit8 v1, v1, 0x1
-
-    .line 25
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    return-void
-.end method
-
-.method public final bridge synthetic clone()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lg5/a;->j()Lg5/p;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    return-object v0
-.end method
-
-.method public final d(Lg5/x;)V
-    .locals 6
-
-    .line 1
-    iget-object v0, p1, Lg5/x;->b:Landroid/view/View;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0}, Lg5/p;->t(Landroid/view/View;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    if-eqz v1, :cond_1
-
-    .line 8
-    .line 9
-    iget-object v1, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v2
-
-    .line 15
-    const/4 v3, 0x0
-
-    .line 16
-    :cond_0
-    :goto_0
-    if-ge v3, v2, :cond_1
-
-    .line 17
-    .line 18
-    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v4
-
-    .line 22
-    add-int/lit8 v3, v3, 0x1
-
-    .line 23
-    .line 24
-    check-cast v4, Lg5/p;
-
-    .line 25
-    .line 26
-    invoke-virtual {v4, v0}, Lg5/p;->t(Landroid/view/View;)Z
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v5
-
-    .line 30
-    if-eqz v5, :cond_0
-
-    .line 31
-    .line 32
-    invoke-virtual {v4, p1}, Lg5/p;->d(Lg5/x;)V
-
-    .line 33
-    .line 34
-    .line 35
-    iget-object v5, p1, Lg5/x;->c:Ljava/util/ArrayList;
-
-    .line 36
-    .line 37
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 38
-    .line 39
-    .line 40
-    goto :goto_0
-
-    .line 41
-    :cond_1
-    return-void
-.end method
-
-.method public final f(Lg5/x;)V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/4 v1, 0x0
-
-    .line 8
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 9
-    .line 10
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 11
-    .line 12
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v2
-
-    .line 16
-    check-cast v2, Lg5/p;
-
-    .line 17
-    .line 18
-    invoke-virtual {v2, p1}, Lg5/p;->f(Lg5/x;)V
-
-    .line 19
-    .line 20
-    .line 21
-    add-int/lit8 v1, v1, 0x1
-
-    .line 22
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    return-void
-.end method
-
-.method public final g(Lg5/x;)V
-    .locals 6
-
-    .line 1
-    iget-object v0, p1, Lg5/x;->b:Landroid/view/View;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0}, Lg5/p;->t(Landroid/view/View;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    if-eqz v1, :cond_1
-
-    .line 8
-    .line 9
-    iget-object v1, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v2
-
-    .line 15
-    const/4 v3, 0x0
-
-    .line 16
-    :cond_0
-    :goto_0
-    if-ge v3, v2, :cond_1
-
-    .line 17
-    .line 18
-    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v4
-
-    .line 22
-    add-int/lit8 v3, v3, 0x1
-
-    .line 23
-    .line 24
-    check-cast v4, Lg5/p;
-
-    .line 25
-    .line 26
-    invoke-virtual {v4, v0}, Lg5/p;->t(Landroid/view/View;)Z
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v5
-
-    .line 30
-    if-eqz v5, :cond_0
-
-    .line 31
-    .line 32
-    invoke-virtual {v4, p1}, Lg5/p;->g(Lg5/x;)V
-
-    .line 33
-    .line 34
-    .line 35
-    iget-object v5, p1, Lg5/x;->c:Ljava/util/ArrayList;
-
-    .line 36
-    .line 37
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 38
-    .line 39
-    .line 40
-    goto :goto_0
-
-    .line 41
-    :cond_1
-    return-void
-.end method
-
-.method public final j()Lg5/p;
-    .locals 5
-
-    .line 1
-    invoke-super {p0}, Lg5/p;->j()Lg5/p;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    check-cast v0, Lg5/a;
-
-    .line 6
-    .line 7
-    new-instance v1, Ljava/util/ArrayList;
-
-    .line 8
-    .line 9
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 10
-    .line 11
-    .line 12
-    iput-object v1, v0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 13
-    .line 14
-    iget-object v1, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 15
-    .line 16
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v1
-
-    .line 20
-    const/4 v2, 0x0
-
-    .line 21
-    :goto_0
-    if-ge v2, v1, :cond_0
-
-    .line 22
-    .line 23
-    iget-object v3, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 24
-    .line 25
-    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v3
-
-    .line 29
-    check-cast v3, Lg5/p;
-
-    .line 30
-    .line 31
-    invoke-virtual {v3}, Lg5/p;->j()Lg5/p;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v3
-
-    .line 35
-    iget-object v4, v0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 36
-    .line 37
-    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 38
-    .line 39
-    .line 40
-    iput-object v0, v3, Lg5/p;->C:Lg5/a;
-
-    .line 41
-    .line 42
-    add-int/lit8 v2, v2, 0x1
-
-    .line 43
-    .line 44
-    goto :goto_0
-
-    .line 45
-    :cond_0
-    return-object v0
-.end method
-
-.method public final l(Landroid/view/ViewGroup;Lub/o;Lub/o;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-    .locals 11
-
-    .line 1
-    iget-wide v0, p0, Lg5/p;->v:J
-
-    .line 2
-    .line 3
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 4
-    .line 5
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v2
-
-    .line 9
-    const/4 v3, 0x0
-
-    .line 10
-    :goto_0
-    if-ge v3, v2, :cond_3
-
-    .line 11
-    .line 12
-    iget-object v4, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 13
-    .line 14
-    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v4
-
-    .line 18
-    move-object v5, v4
-
-    .line 19
-    check-cast v5, Lg5/p;
-
-    .line 20
-    .line 21
-    const-wide/16 v6, 0x0
-
-    .line 22
-    .line 23
-    cmp-long v4, v0, v6
-
-    .line 24
-    .line 25
-    if-lez v4, :cond_0
-
-    .line 26
-    .line 27
-    iget-boolean v4, p0, Lg5/a;->V:Z
-
-    .line 28
-    .line 29
-    if-nez v4, :cond_1
-
-    .line 30
-    .line 31
-    if-nez v3, :cond_0
-
-    .line 32
-    .line 33
-    goto :goto_2
-
-    .line 34
-    :cond_0
-    :goto_1
-    move-object v6, p1
-
-    .line 35
-    move-object v7, p2
-
-    .line 36
-    move-object v8, p3
-
-    .line 37
-    move-object v9, p4
-
-    .line 38
-    move-object/from16 v10, p5
-
-    .line 39
-    .line 40
-    goto :goto_3
-
-    .line 41
-    :cond_1
-    :goto_2
-    iget-wide v8, v5, Lg5/p;->v:J
-
-    .line 42
-    .line 43
-    cmp-long v4, v8, v6
-
-    .line 44
-    .line 45
-    if-lez v4, :cond_2
-
-    .line 46
-    .line 47
-    add-long/2addr v8, v0
-
-    .line 48
-    invoke-virtual {v5, v8, v9}, Lg5/p;->F(J)V
-
-    .line 49
-    .line 50
-    .line 51
-    goto :goto_1
-
-    .line 52
-    :cond_2
-    invoke-virtual {v5, v0, v1}, Lg5/p;->F(J)V
-
-    .line 53
-    .line 54
-    .line 55
-    goto :goto_1
-
-    .line 56
-    :goto_3
-    invoke-virtual/range {v5 .. v10}, Lg5/p;->l(Landroid/view/ViewGroup;Lub/o;Lub/o;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-
-    .line 57
-    .line 58
-    .line 59
-    add-int/lit8 v3, v3, 0x1
-
-    .line 60
-    .line 61
-    goto :goto_0
-
-    .line 62
-    :cond_3
-    return-void
-.end method
-
-.method public final w(Landroid/view/View;)V
-    .locals 3
-
-    .line 1
-    invoke-super {p0, p1}, Lg5/p;->w(Landroid/view/View;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 5
-    .line 6
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 7
-    .line 8
-    .line 9
-    move-result v0
-
-    .line 10
-    const/4 v1, 0x0
-
-    .line 11
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 12
-    .line 13
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 14
-    .line 15
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v2
-
-    .line 19
-    check-cast v2, Lg5/p;
-
-    .line 20
-    .line 21
-    invoke-virtual {v2, p1}, Lg5/p;->w(Landroid/view/View;)V
-
-    .line 22
-    .line 23
-    .line 24
-    add-int/lit8 v1, v1, 0x1
-
-    .line 25
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    return-void
-.end method
-
-.method public final x(Lg5/n;)Lg5/p;
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1}, Lg5/p;->x(Lg5/n;)Lg5/p;
-
-    .line 2
-    .line 3
-    .line 4
-    return-object p0
-.end method
-
-.method public final y(Landroid/view/View;)V
-    .locals 3
-
-    .line 1
-    invoke-super {p0, p1}, Lg5/p;->y(Landroid/view/View;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 5
-    .line 6
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 7
-    .line 8
-    .line 9
-    move-result v0
-
-    .line 10
-    const/4 v1, 0x0
-
-    .line 11
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    .line 12
-    .line 13
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 14
-    .line 15
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v2
-
-    .line 19
-    check-cast v2, Lg5/p;
-
-    .line 20
-    .line 21
-    invoke-virtual {v2, p1}, Lg5/p;->y(Landroid/view/View;)V
-
-    .line 22
-    .line 23
-    .line 24
-    add-int/lit8 v1, v1, 0x1
-
-    .line 25
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_0
-    return-void
-.end method
-
-.method public final z()V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    if-eqz v0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-virtual {p0}, Lg5/p;->G()V
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-virtual {p0}, Lg5/p;->m()V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-
-    .line 16
-    :cond_0
-    new-instance v0, Lg5/u;
-
-    .line 17
-    .line 18
-    invoke-direct {v0}, Lg5/u;-><init>()V
-
-    .line 19
-    .line 20
-    .line 21
-    iput-object p0, v0, Lg5/u;->b:Lg5/p;
-
-    .line 22
-    .line 23
-    iget-object v1, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 24
-    .line 25
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v2
-
-    .line 29
-    const/4 v3, 0x0
-
-    .line 30
-    move v4, v3
-
-    .line 31
-    :goto_0
-    if-ge v4, v2, :cond_1
-
-    .line 32
-    .line 33
-    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v5
-
-    .line 37
-    add-int/lit8 v4, v4, 0x1
-
-    .line 38
-    .line 39
-    check-cast v5, Lg5/p;
-
-    .line 40
-    .line 41
-    invoke-virtual {v5, v0}, Lg5/p;->a(Lg5/n;)V
-
-    .line 42
-    .line 43
-    .line 44
-    goto :goto_0
-
-    .line 45
-    :cond_1
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 46
-    .line 47
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 48
-    .line 49
-    .line 50
-    move-result v0
-
-    .line 51
-    iput v0, p0, Lg5/a;->W:I
-
-    .line 52
-    .line 53
-    iget-boolean v0, p0, Lg5/a;->V:Z
-
-    .line 54
-    .line 55
-    if-nez v0, :cond_3
-
-    .line 56
-    .line 57
-    const/4 v0, 0x1
-
-    .line 58
-    :goto_1
-    iget-object v1, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
-    .line 59
-    .line 60
-    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
-
-    .line 61
     .line 62
     .line 63
-    move-result v1
-
     .line 64
-    if-ge v0, v1, :cond_2
+    move-result-object v0
 
     .line 65
-    .line 66
-    iget-object v1, p0, Lg5/a;->U:Ljava/util/ArrayList;
+    sput-object v0, Lg5/a;->SwipeRefreshLayout:[I
 
+    .line 66
     .line 67
+    return-void
+
     .line 68
-    add-int/lit8 v2, v0, -0x1
+    nop
 
     .line 69
-    .line 70
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    :array_0
+    .array-data 4
+        0x7f040223
+        0x7f040224
+        0x7f040225
+        0x7f040226
+        0x7f040227
+        0x7f040228
+        0x7f040229
+        0x7f04022a
+    .end array-data
 
+    .line 70
     .line 71
     .line 72
     .line 73
-    move-result-object v1
-
     .line 74
-    check-cast v1, Lg5/p;
-
     .line 75
     .line 76
-    iget-object v2, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
     .line 77
     .line 78
-    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 79
     .line 80
     .line 81
-    move-result-object v2
-
     .line 82
-    check-cast v2, Lg5/p;
-
     .line 83
     .line 84
-    new-instance v4, Lg5/u;
-
     .line 85
     .line 86
-    invoke-direct {v4, v2}, Lg5/u;-><init>(Lg5/p;)V
-
     .line 87
     .line 88
     .line 89
-    invoke-virtual {v1, v4}, Lg5/p;->a(Lg5/n;)V
+    :array_1
+    .array-data 4
+        0x1010532
+        0x1010533
+        0x101053f
+        0x101056f
+        0x1010570
+        0x7f040221
+        0x7f04022b
+        0x7f04022c
+        0x7f04022d
+        0x7f040519
+    .end array-data
 
     .line 90
     .line 91
     .line 92
-    add-int/lit8 v0, v0, 0x1
-
     .line 93
     .line 94
-    goto :goto_1
-
     .line 95
-    :cond_2
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
     .line 96
     .line 97
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
     .line 98
     .line 99
     .line 100
-    move-result-object v0
-
     .line 101
-    check-cast v0, Lg5/p;
-
     .line 102
     .line 103
-    if-eqz v0, :cond_4
-
     .line 104
     .line 105
-    invoke-virtual {v0}, Lg5/p;->z()V
-
     .line 106
     .line 107
     .line 108
-    return-void
-
     .line 109
-    :cond_3
-    iget-object v0, p0, Lg5/a;->U:Ljava/util/ArrayList;
-
     .line 110
     .line 111
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
     .line 112
     .line 113
-    .line 114
-    move-result v1
-
-    .line 115
-    :goto_2
-    if-ge v3, v1, :cond_4
-
-    .line 116
-    .line 117
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 118
-    .line 119
-    .line 120
-    move-result-object v2
-
-    .line 121
-    add-int/lit8 v3, v3, 0x1
-
-    .line 122
-    .line 123
-    check-cast v2, Lg5/p;
-
-    .line 124
-    .line 125
-    invoke-virtual {v2}, Lg5/p;->z()V
-
-    .line 126
-    .line 127
-    .line 128
-    goto :goto_2
-
-    .line 129
-    :cond_4
-    return-void
+    :array_2
+    .array-data 4
+        0x101019d
+        0x101019e
+        0x10101a1
+        0x10101a2
+        0x10101a3
+        0x10101a4
+        0x1010201
+        0x101020b
+        0x1010510
+        0x1010511
+        0x1010512
+        0x1010513
+    .end array-data
 .end method

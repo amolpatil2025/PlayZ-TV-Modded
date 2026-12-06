@@ -1,407 +1,608 @@
-.class public abstract synthetic Lb2/l;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lb2/l;
+.super Ljava/lang/Thread;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# instance fields
+.field public final synthetic u:I
+
+.field public final synthetic v:Ljava/lang/Object;
 
 
 # direct methods
-.method public static bridge synthetic A(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/metrics/PlaybackMetrics$Builder;->setNetworkBytesRead(J)Landroid/media/metrics/PlaybackMetrics$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic B(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/TrackChangeEvent$Builder;->setLanguageRegion(Ljava/lang/String;)Landroid/media/metrics/TrackChangeEvent$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic C(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackMetrics$Builder;->setPlaybackType(I)Landroid/media/metrics/PlaybackMetrics$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic D(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/metrics/PlaybackMetrics$Builder;->setMediaDurationMillis(J)Landroid/media/metrics/PlaybackMetrics$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic a(Landroid/media/AudioProfile;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/AudioProfile;->getEncapsulationType()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic b(Ljava/lang/Object;)Landroid/media/AudioProfile;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/media/AudioProfile;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic c()Landroid/media/metrics/LogSessionId;
+.method public constructor <init>(Lb2/m;)V
     .locals 1
 
-    .line 1
-    sget-object v0, Landroid/media/metrics/LogSessionId;->LOG_SESSION_ID_NONE:Landroid/media/metrics/LogSessionId;
+    const/4 v0, 0x0
+
+    iput v0, p0, Lb2/l;->u:I
 
     .line 2
-    .line 3
-    return-object v0
+    iput-object p1, p0, Lb2/l;->v:Ljava/lang/Object;
+
+    const-string p1, "ExoPlayer:SimpleDecoder"
+
+    invoke-direct {p0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/String;)V
+
+    return-void
 .end method
 
-.method public static bridge synthetic d(Landroid/media/metrics/PlaybackSession;)Landroid/media/metrics/LogSessionId;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/metrics/PlaybackSession;->getSessionId()Landroid/media/metrics/LogSessionId;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic e(Ljava/lang/Object;)Landroid/media/metrics/MediaMetricsManager;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/media/metrics/MediaMetricsManager;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static synthetic f()Landroid/media/metrics/PlaybackErrorEvent$Builder;
+.method public constructor <init>(Ljava/util/HashMap;)V
     .locals 1
 
+    const/4 v0, 0x1
+
+    iput v0, p0, Lb2/l;->u:I
+
+    iput-object p1, p0, Lb2/l;->v:Ljava/lang/Object;
+
     .line 1
-    new-instance v0, Landroid/media/metrics/PlaybackErrorEvent$Builder;
+    invoke-direct {p0}, Ljava/lang/Thread;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 7
+
+    .line 1
+    iget v0, p0, Lb2/l;->u:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/media/metrics/PlaybackErrorEvent$Builder;-><init>()V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    return-object v0
-.end method
-
-.method public static synthetic g()Landroid/media/metrics/PlaybackMetrics$Builder;
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/media/metrics/PlaybackMetrics$Builder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Landroid/media/metrics/PlaybackMetrics$Builder;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
-
-.method public static bridge synthetic h(Landroid/media/metrics/PlaybackMetrics$Builder;)Landroid/media/metrics/PlaybackMetrics;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/metrics/PlaybackMetrics$Builder;->build()Landroid/media/metrics/PlaybackMetrics;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic i(Landroid/media/metrics/MediaMetricsManager;)Landroid/media/metrics/PlaybackSession;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/metrics/MediaMetricsManager;->createPlaybackSession()Landroid/media/metrics/PlaybackSession;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic j(Landroid/media/metrics/PlaybackStateEvent$Builder;I)Landroid/media/metrics/PlaybackStateEvent$Builder;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackStateEvent$Builder;->setState(I)Landroid/media/metrics/PlaybackStateEvent$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic k(Landroid/media/metrics/PlaybackStateEvent$Builder;J)Landroid/media/metrics/PlaybackStateEvent$Builder;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/metrics/PlaybackStateEvent$Builder;->setTimeSinceCreatedMillis(J)Landroid/media/metrics/PlaybackStateEvent$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic l(Landroid/media/metrics/PlaybackStateEvent$Builder;)Landroid/media/metrics/PlaybackStateEvent;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/metrics/PlaybackStateEvent$Builder;->build()Landroid/media/metrics/PlaybackStateEvent;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic m(Landroid/media/metrics/TrackChangeEvent$Builder;J)Landroid/media/metrics/TrackChangeEvent$Builder;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/metrics/TrackChangeEvent$Builder;->setTimeSinceCreatedMillis(J)Landroid/media/metrics/TrackChangeEvent$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic n(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackMetrics$Builder;->setStreamSource(I)Landroid/media/metrics/PlaybackMetrics$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic o(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/metrics/PlaybackMetrics$Builder;->setNetworkTransferDurationMillis(J)Landroid/media/metrics/PlaybackMetrics$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic p(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/NetworkEvent;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackSession;->reportNetworkEvent(Landroid/media/metrics/NetworkEvent;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic q(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackErrorEvent;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackSession;->reportPlaybackErrorEvent(Landroid/media/metrics/PlaybackErrorEvent;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic r(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackMetrics;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackSession;->reportPlaybackMetrics(Landroid/media/metrics/PlaybackMetrics;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic s(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackStateEvent;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackSession;->reportPlaybackStateEvent(Landroid/media/metrics/PlaybackStateEvent;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic t(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/TrackChangeEvent;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackSession;->reportTrackChangeEvent(Landroid/media/metrics/TrackChangeEvent;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic u(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/TrackChangeEvent$Builder;->setAudioSampleRate(I)Landroid/media/metrics/TrackChangeEvent$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic v(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/TrackChangeEvent$Builder;->setLanguage(Ljava/lang/String;)Landroid/media/metrics/TrackChangeEvent$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic w(Landroid/media/metrics/LogSessionId;)Z
-    .locals 1
-
-    .line 1
-    sget-object v0, Landroid/media/metrics/LogSessionId;->LOG_SESSION_ID_NONE:Landroid/media/metrics/LogSessionId;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0}, Landroid/media/metrics/LogSessionId;->equals(Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p0
+    iget-object v0, p0, Lb2/l;->v:Ljava/lang/Object;
 
     .line 7
-    return p0
-.end method
+    .line 8
+    check-cast v0, Ljava/util/HashMap;
 
-.method public static bridge synthetic x(Landroid/media/AudioProfile;)[I
-    .locals 0
+    .line 9
+    .line 10
+    const-string v1, "https://pagead2.googlesyndication.com/pagead/gen_204?id=gmob-apps"
 
-    .line 1
-    invoke-virtual {p0}, Landroid/media/AudioProfile;->getChannelMasks()[I
+    .line 11
+    .line 12
+    invoke-static {v1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
 
-    .line 5
-    return-object p0
-.end method
+    .line 16
+    invoke-virtual {v1}, Landroid/net/Uri;->buildUpon()Landroid/net/Uri$Builder;
 
-.method public static bridge synthetic y(Landroid/media/AudioProfile;)I
-    .locals 0
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
 
-    .line 1
-    invoke-virtual {p0}, Landroid/media/AudioProfile;->getFormat()I
+    .line 20
+    invoke-virtual {v0}, Ljava/util/HashMap;->keySet()Ljava/util/Set;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v2
 
-    .line 5
-    return p0
-.end method
+    .line 24
+    invoke-interface {v2}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
-.method public static bridge synthetic z(Landroid/media/metrics/PlaybackMetrics$Builder;I)V
-    .locals 0
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v2
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackMetrics$Builder;->setStreamType(I)Landroid/media/metrics/PlaybackMetrics$Builder;
+    .line 28
+    :goto_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 2
-    .line 3
-    .line 4
+    .line 29
+    .line 30
+    .line 31
+    move-result v3
+
+    .line 32
+    if-eqz v3, :cond_0
+
+    .line 33
+    .line 34
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v3
+
+    .line 38
+    check-cast v3, Ljava/lang/String;
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v4
+
+    .line 44
+    check-cast v4, Ljava/lang/String;
+
+    .line 45
+    .line 46
+    invoke-virtual {v1, v3, v4}, Landroid/net/Uri$Builder;->appendQueryParameter(Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri$Builder;
+
+    .line 47
+    .line 48
+    .line 49
+    goto :goto_0
+
+    .line 50
+    :cond_0
+    invoke-virtual {v1}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v0
+
+    .line 54
+    invoke-virtual {v0}, Landroid/net/Uri;->toString()Ljava/lang/String;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v0
+
+    .line 58
+    const-string v1, ". "
+
+    .line 59
+    .line 60
+    const-string v2, "HttpUrlPinger"
+
+    .line 61
+    .line 62
+    :try_start_0
+    new-instance v3, Ljava/net/URL;
+
+    .line 63
+    .line 64
+    invoke-direct {v3, v0}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-virtual {v3}, Ljava/net/URL;->openConnection()Ljava/net/URLConnection;
+
+    .line 68
+    .line 69
+    .line 70
+    move-result-object v3
+
+    .line 71
+    check-cast v3, Ljava/net/HttpURLConnection;
+    :try_end_0
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 72
+    .line 73
+    :try_start_1
+    invoke-virtual {v3}, Ljava/net/HttpURLConnection;->getResponseCode()I
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v4
+
+    .line 77
+    const/16 v5, 0xc8
+
+    .line 78
+    .line 79
+    if-lt v4, v5, :cond_1
+
+    .line 80
+    .line 81
+    const/16 v5, 0x12c
+
+    .line 82
+    .line 83
+    if-lt v4, v5, :cond_2
+
+    .line 84
+    .line 85
+    :cond_1
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v5
+
+    .line 89
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    .line 90
+    .line 91
+    .line 92
+    move-result v5
+
+    .line 93
+    add-int/lit8 v5, v5, 0x41
+
+    .line 94
+    .line 95
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    .line 96
+    .line 97
+    invoke-direct {v6, v5}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 98
+    .line 99
+    .line 100
+    const-string v5, "Received non-success response code "
+
+    .line 101
+    .line 102
+    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 103
+    .line 104
+    .line 105
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 106
+    .line 107
+    .line 108
+    const-string v4, " from pinging URL: "
+
+    .line 109
+    .line 110
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 111
+    .line 112
+    .line 113
+    invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 114
+    .line 115
+    .line 116
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-object v4
+
+    .line 120
+    invoke-static {v2, v4}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 121
+    .line 122
+    .line 123
+    :cond_2
+    :try_start_2
+    invoke-virtual {v3}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 124
+    .line 125
+    .line 126
+    goto :goto_4
+
+    .line 127
+    :catchall_0
+    move-exception v0
+
+    .line 128
+    goto :goto_1
+
+    .line 129
+    :catch_0
+    move-exception v3
+
+    .line 130
+    goto :goto_2
+
+    .line 131
+    :catch_1
+    move-exception v3
+
+    .line 132
+    goto :goto_2
+
+    .line 133
+    :catch_2
+    move-exception v3
+
+    .line 134
+    goto :goto_3
+
+    .line 135
+    :catchall_1
+    move-exception v4
+
+    .line 136
+    invoke-virtual {v3}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 137
+    .line 138
+    .line 139
+    throw v4
+    :try_end_2
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 140
+    :goto_1
+    throw v0
+
+    .line 141
+    :goto_2
+    invoke-virtual {v3}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    .line 142
+    .line 143
+    .line 144
+    move-result-object v4
+
+    .line 145
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 146
+    .line 147
+    .line 148
+    move-result-object v5
+
+    .line 149
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    .line 150
+    .line 151
+    .line 152
+    move-result v5
+
+    .line 153
+    add-int/lit8 v5, v5, 0x1b
+
+    .line 154
+    .line 155
+    invoke-static {v4}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 156
+    .line 157
+    .line 158
+    move-result-object v6
+
+    .line 159
+    invoke-virtual {v6}, Ljava/lang/String;->length()I
+
+    .line 160
+    .line 161
+    .line 162
+    move-result v6
+
+    .line 163
+    add-int/2addr v6, v5
+
+    .line 164
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    .line 165
+    .line 166
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 167
+    .line 168
+    .line 169
+    const-string v6, "Error while pinging URL: "
+
+    .line 170
+    .line 171
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 172
+    .line 173
+    .line 174
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 175
+    .line 176
+    .line 177
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 178
+    .line 179
+    .line 180
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 181
+    .line 182
+    .line 183
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 184
+    .line 185
+    .line 186
+    move-result-object v0
+
+    .line 187
+    invoke-static {v2, v0, v3}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 188
+    .line 189
+    .line 190
+    goto :goto_4
+
+    .line 191
+    :goto_3
+    invoke-virtual {v3}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    .line 192
+    .line 193
+    .line 194
+    move-result-object v4
+
+    .line 195
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 196
+    .line 197
+    .line 198
+    move-result-object v5
+
+    .line 199
+    invoke-virtual {v5}, Ljava/lang/String;->length()I
+
+    .line 200
+    .line 201
+    .line 202
+    move-result v5
+
+    .line 203
+    add-int/lit8 v5, v5, 0x20
+
+    .line 204
+    .line 205
+    invoke-static {v4}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 206
+    .line 207
+    .line 208
+    move-result-object v6
+
+    .line 209
+    invoke-virtual {v6}, Ljava/lang/String;->length()I
+
+    .line 210
+    .line 211
+    .line 212
+    move-result v6
+
+    .line 213
+    add-int/2addr v6, v5
+
+    .line 214
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    .line 215
+    .line 216
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    .line 217
+    .line 218
+    .line 219
+    const-string v6, "Error while parsing ping URL: "
+
+    .line 220
+    .line 221
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 222
+    .line 223
+    .line 224
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 225
+    .line 226
+    .line 227
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 228
+    .line 229
+    .line 230
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 231
+    .line 232
+    .line 233
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 234
+    .line 235
+    .line 236
+    move-result-object v0
+
+    .line 237
+    invoke-static {v2, v0, v3}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 238
+    .line 239
+    .line 240
+    :goto_4
     return-void
+
+    .line 241
+    :pswitch_0
+    iget-object v0, p0, Lb2/l;->v:Ljava/lang/Object;
+
+    .line 242
+    .line 243
+    check-cast v0, Lb2/m;
+
+    .line 244
+    .line 245
+    :goto_5
+    :try_start_3
+    invoke-virtual {v0}, Lb2/m;->f()Z
+
+    .line 246
+    .line 247
+    .line 248
+    move-result v1
+    :try_end_3
+    .catch Ljava/lang/InterruptedException; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 249
+    if-eqz v1, :cond_3
+
+    .line 250
+    .line 251
+    goto :goto_5
+
+    .line 252
+    :cond_3
+    return-void
+
+    .line 253
+    :catch_3
+    move-exception v0
+
+    .line 254
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    .line 255
+    .line 256
+    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/Throwable;)V
+
+    .line 257
+    .line 258
+    .line 259
+    throw v1
+
+    .line 260
+    nop
+
+    .line 261
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,11 +1,49 @@
-.class public interface abstract Lcom/google/android/gms/internal/measurement/a6;
+.class public abstract synthetic Lcom/google/android/gms/internal/measurement/a6;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# virtual methods
-.method public abstract a(Ljava/lang/Class;)Lcom/google/android/gms/internal/measurement/i6;
-.end method
+# static fields
+.field public static final synthetic a:[I
 
-.method public abstract b(Ljava/lang/Class;)Z
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x3
+
+    .line 2
+    invoke-static {v0}, Lw/e;->d(I)[I
+
+    .line 3
+    .line 4
+    .line 5
+    move-result-object v0
+
+    .line 6
+    array-length v0, v0
+
+    .line 7
+    new-array v0, v0, [I
+
+    .line 8
+    .line 9
+    sput-object v0, Lcom/google/android/gms/internal/measurement/a6;->a:[I
+
+    .line 10
+    .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    :try_start_0
+    aput v1, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    .line 14
+    :catch_0
+    return-void
 .end method

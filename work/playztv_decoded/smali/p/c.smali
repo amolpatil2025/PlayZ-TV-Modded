@@ -1,212 +1,210 @@
 .class public final Lp/c;
-.super Lga/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
-.field public final e:Ljava/lang/Object;
+.field public final synthetic a:I
 
-.field public final f:Ljava/util/concurrent/ExecutorService;
-
-.field public volatile g:Landroid/os/Handler;
+.field public final b:Ljava/lang/Number;
 
 
 # direct methods
 .method public constructor <init>()V
     .locals 2
 
+    const/4 v0, 0x0
+
+    iput v0, p0, Lp/c;->a:I
+
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    .line 3
-    .line 4
-    new-instance v0, Ljava/lang/Object;
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
 
-    .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x0
 
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lp/c;->e:Ljava/lang/Object;
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
 
-    .line 10
-    .line 11
-    new-instance v0, Lp/b;
+    iput-object v0, p0, Lp/c;->b:Ljava/lang/Number;
 
-    .line 12
-    .line 13
-    invoke-direct {v0}, Lp/b;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    const/4 v1, 0x4
-
-    .line 17
-    invoke-static {v1, v0}, Ljava/util/concurrent/Executors;->newFixedThreadPool(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v0
-
-    .line 21
-    iput-object v0, p0, Lp/c;->f:Ljava/util/concurrent/ExecutorService;
-
-    .line 22
-    .line 23
     return-void
 .end method
 
-.method public static I(Landroid/os/Looper;)Landroid/os/Handler;
-    .locals 7
+.method public constructor <init>(Ljava/util/concurrent/atomic/AtomicLong;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Lp/c;->a:I
+
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lp/c;->b:Ljava/lang/Number;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 3
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    iget v0, p0, Lp/c;->a:I
 
     .line 2
     .line 3
-    const/16 v1, 0x1c
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    if-lt v0, v1, :cond_0
-
     .line 6
-    .line 7
-    invoke-static {p0}, Lh0/a;->a(Landroid/os/Looper;)Landroid/os/Handler;
+    invoke-static {}, Ljava/util/concurrent/Executors;->defaultThreadFactory()Ljava/util/concurrent/ThreadFactory;
 
+    .line 7
     .line 8
     .line 9
+    move-result-object v0
+
     .line 10
-    move-result-object p0
+    new-instance v1, Lza/r;
 
     .line 11
-    return-object p0
-
     .line 12
-    :cond_0
-    :try_start_0
-    const-class v0, Landroid/os/Handler;
+    invoke-direct {v1, p1}, Lza/r;-><init>(Ljava/lang/Runnable;)V
 
     .line 13
     .line 14
-    const/4 v1, 0x3
-
     .line 15
-    new-array v2, v1, [Ljava/lang/Class;
+    invoke-interface {v0, v1}, Ljava/util/concurrent/ThreadFactory;->newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
 
     .line 16
     .line 17
-    const-class v3, Landroid/os/Looper;
-
     .line 18
+    move-result-object p1
+
     .line 19
-    const/4 v4, 0x0
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 20
-    aput-object v3, v2, v4
-
     .line 21
+    const-string v1, "awaitEvenIfOnMainThread task continuation executor"
+
     .line 22
-    const-class v3, Landroid/os/Handler$Callback;
-
     .line 23
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 24
-    const/4 v5, 0x1
-
     .line 25
-    aput-object v3, v2, v5
-
     .line 26
+    iget-object v1, p0, Lp/c;->b:Ljava/lang/Number;
+
     .line 27
-    sget-object v3, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
-
     .line 28
-    .line 29
-    const/4 v6, 0x2
+    check-cast v1, Ljava/util/concurrent/atomic/AtomicLong;
 
+    .line 29
     .line 30
-    aput-object v3, v2, v6
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicLong;->getAndIncrement()J
 
     .line 31
     .line 32
-    invoke-virtual {v0, v2}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
-
     .line 33
+    move-result-wide v1
+
     .line 34
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
     .line 35
-    move-result-object v0
-
     .line 36
-    new-array v1, v1, [Ljava/lang/Object;
-
     .line 37
-    .line 38
-    aput-object p0, v1, v4
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 38
     .line 39
     .line 40
-    const/4 v2, 0x0
+    move-result-object v0
 
     .line 41
-    aput-object v2, v1, v5
+    invoke-virtual {p1, v0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
 
     .line 42
     .line 43
-    sget-object v2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
     .line 44
+    return-object p1
+
     .line 45
-    aput-object v2, v1, v6
+    :pswitch_0
+    new-instance v0, Ljava/lang/Thread;
 
     .line 46
     .line 47
-    invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
     .line 48
     .line 49
     .line 50
-    move-result-object v0
+    new-instance p1, Ljava/lang/StringBuilder;
 
     .line 51
-    check-cast v0, Landroid/os/Handler;
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 52
-    .line 53
-    return-object v0
+    const-string v1, "arch_disk_io_"
 
+    .line 53
     .line 54
-    :catch_0
-    new-instance v0, Landroid/os/Handler;
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 55
     .line 56
-    invoke-direct {v0, p0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
-
     .line 57
+    iget-object v1, p0, Lp/c;->b:Ljava/lang/Number;
+
     .line 58
     .line 59
-    return-object v0
+    check-cast v1, Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 60
-    :catch_1
-    new-instance v0, Landroid/os/Handler;
-
     .line 61
-    .line 62
-    invoke-direct {v0, p0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
 
+    .line 62
     .line 63
     .line 64
+    move-result v1
+
     .line 65
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 69
+    .line 70
+    .line 71
+    move-result-object p1
+
+    .line 72
+    invoke-virtual {v0, p1}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
+
+    .line 73
+    .line 74
+    .line 75
     return-object v0
+
+    .line 76
+    nop
+
+    .line 77
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

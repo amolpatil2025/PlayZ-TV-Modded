@@ -1,6 +1,6 @@
 .class public final Lcom/bumptech/glide/e;
 .super Landroid/content/ContextWrapper;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -8,25 +8,25 @@
 
 
 # instance fields
-.field public final a:Lf6/f;
+.field public final a:Li6/f;
 
-.field public final b:Lq7/h;
+.field public final b:Lv7/h;
 
-.field public final c:Ltc/b;
+.field public final c:Lwd/f;
 
-.field public final d:Llb/e;
+.field public final d:Lv9/e;
 
 .field public final e:Ljava/util/List;
 
 .field public final f:Lt/e;
 
-.field public final g:Le6/m;
+.field public final g:Lh6/l;
 
-.field public final h:Lu5/e;
+.field public final h:Lcc/c;
 
 .field public final i:I
 
-.field public j:Lt6/g;
+.field public j:Lx6/g;
 
 
 # direct methods
@@ -43,11 +43,11 @@
     .line 4
     .line 5
     .line 6
-    sget-object v1, Lv6/b;->a:Lv6/a;
+    sget-object v1, Lz6/b;->a:Lz6/a;
 
     .line 7
     .line 8
-    iput-object v1, v0, Lcom/bumptech/glide/a;->u:Lv6/a;
+    iput-object v1, v0, Lcom/bumptech/glide/a;->u:Lz6/a;
 
     .line 9
     .line 10
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lf6/f;Lcom/bumptech/glide/manager/t;Ltc/b;Llb/e;Lt/e;Ljava/util/List;Le6/m;Lu5/e;)V
+.method public constructor <init>(Landroid/content/Context;Li6/f;Lu6/q;Lwd/f;Lv9/e;Lt/e;Ljava/util/List;Lh6/l;Lcc/c;)V
     .locals 0
 
     .line 1
@@ -75,15 +75,15 @@
     .line 6
     .line 7
     .line 8
-    iput-object p2, p0, Lcom/bumptech/glide/e;->a:Lf6/f;
+    iput-object p2, p0, Lcom/bumptech/glide/e;->a:Li6/f;
 
     .line 9
     .line 10
-    iput-object p4, p0, Lcom/bumptech/glide/e;->c:Ltc/b;
+    iput-object p4, p0, Lcom/bumptech/glide/e;->c:Lwd/f;
 
     .line 11
     .line 12
-    iput-object p5, p0, Lcom/bumptech/glide/e;->d:Llb/e;
+    iput-object p5, p0, Lcom/bumptech/glide/e;->d:Lv9/e;
 
     .line 13
     .line 14
@@ -95,11 +95,11 @@
 
     .line 17
     .line 18
-    iput-object p8, p0, Lcom/bumptech/glide/e;->g:Le6/m;
+    iput-object p8, p0, Lcom/bumptech/glide/e;->g:Lh6/l;
 
     .line 19
     .line 20
-    iput-object p9, p0, Lcom/bumptech/glide/e;->h:Lu5/e;
+    iput-object p9, p0, Lcom/bumptech/glide/e;->h:Lcc/c;
 
     .line 21
     .line 22
@@ -110,16 +110,16 @@
 
     .line 24
     .line 25
-    new-instance p1, Lq7/h;
+    new-instance p1, Lv7/h;
 
     .line 26
     .line 27
-    invoke-direct {p1, p3}, Lq7/h;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p1, p3}, Lv7/h;-><init>(Ljava/lang/Object;)V
 
     .line 28
     .line 29
     .line 30
-    iput-object p1, p0, Lcom/bumptech/glide/e;->b:Lq7/h;
+    iput-object p1, p0, Lcom/bumptech/glide/e;->b:Lv7/h;
 
     .line 31
     .line 32
@@ -128,7 +128,7 @@
 
 
 # virtual methods
-.method public final declared-synchronized a()Lt6/g;
+.method public final declared-synchronized a()Lx6/g;
     .locals 2
 
     .line 1
@@ -136,7 +136,7 @@
 
     .line 2
     :try_start_0
-    iget-object v0, p0, Lcom/bumptech/glide/e;->j:Lt6/g;
+    iget-object v0, p0, Lcom/bumptech/glide/e;->j:Lx6/g;
 
     .line 3
     .line 4
@@ -144,7 +144,7 @@
 
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/bumptech/glide/e;->d:Llb/e;
+    iget-object v0, p0, Lcom/bumptech/glide/e;->d:Lv9/e;
 
     .line 7
     .line 8
@@ -153,11 +153,11 @@
     .line 9
     .line 10
     .line 11
-    new-instance v0, Lt6/g;
+    new-instance v0, Lx6/g;
 
     .line 12
     .line 13
-    invoke-direct {v0}, Lt6/a;-><init>()V
+    invoke-direct {v0}, Lx6/a;-><init>()V
 
     .line 14
     .line 15
@@ -165,11 +165,11 @@
     const/4 v1, 0x1
 
     .line 17
-    iput-boolean v1, v0, Lt6/a;->F:Z
+    iput-boolean v1, v0, Lx6/a;->F:Z
 
     .line 18
     .line 19
-    iput-object v0, p0, Lcom/bumptech/glide/e;->j:Lt6/g;
+    iput-object v0, p0, Lcom/bumptech/glide/e;->j:Lx6/g;
 
     .line 20
     .line 21
@@ -185,7 +185,7 @@
     .line 24
     :cond_0
     :goto_0
-    iget-object v0, p0, Lcom/bumptech/glide/e;->j:Lt6/g;
+    iget-object v0, p0, Lcom/bumptech/glide/e;->j:Lx6/g;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -207,15 +207,15 @@
     throw v0
 .end method
 
-.method public final b()Lcom/bumptech/glide/j;
+.method public final b()Lcom/bumptech/glide/i;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/bumptech/glide/e;->b:Lq7/h;
+    iget-object v0, p0, Lcom/bumptech/glide/e;->b:Lv7/h;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lq7/h;->get()Ljava/lang/Object;
+    invoke-virtual {v0}, Lv7/h;->get()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -223,7 +223,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lcom/bumptech/glide/j;
+    check-cast v0, Lcom/bumptech/glide/i;
 
     .line 8
     .line 9

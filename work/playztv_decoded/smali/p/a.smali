@@ -1,241 +1,94 @@
-.class public final Lp/a;
-.super Lga/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final synthetic Lp/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
-
-# static fields
-.field public static volatile f:Lp/a;
-
-.field public static final g:Ln4/b;
+# interfaces
+.implements Ljava/util/concurrent/Executor;
 
 
 # instance fields
-.field public final e:Lp/c;
+.field public final synthetic u:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ln4/b;
+    iput p1, p0, Lp/a;->u:I
 
     .line 2
     .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    invoke-direct {v0, v1}, Ln4/b;-><init>(I)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lp/a;->g:Ln4/b;
-
-    .line 8
-    .line 9
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 1
-
-    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
     .line 4
-    new-instance v0, Lp/c;
-
     .line 5
     .line 6
-    invoke-direct {v0}, Lp/c;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object v0, p0, Lp/a;->e:Lp/c;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
-.method public static I()Lp/a;
-    .locals 2
+.method private final a(Ljava/lang/Runnable;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lp/a;->f:Lp/a;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    sget-object v0, Lp/a;->f:Lp/a;
-
-    .line 6
-    .line 7
-    return-object v0
-
-    .line 8
-    :cond_0
-    const-class v0, Lp/a;
-
-    .line 9
-    .line 10
-    monitor-enter v0
-
-    .line 11
-    :try_start_0
-    sget-object v1, Lp/a;->f:Lp/a;
-
-    .line 12
-    .line 13
-    if-nez v1, :cond_1
-
-    .line 14
-    .line 15
-    new-instance v1, Lp/a;
-
-    .line 16
-    .line 17
-    invoke-direct {v1}, Lp/a;-><init>()V
-
-    .line 18
-    .line 19
-    .line 20
-    sput-object v1, Lp/a;->f:Lp/a;
-
-    .line 21
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :catchall_0
-    move-exception v1
-
-    .line 24
-    goto :goto_1
-
-    .line 25
-    :cond_1
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 26
-    sget-object v0, Lp/a;->f:Lp/a;
-
-    .line 27
-    .line 28
-    return-object v0
-
-    .line 29
-    :goto_1
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 30
-    throw v1
+    return-void
 .end method
 
 
 # virtual methods
-.method public final J(Ljava/lang/Runnable;)V
-    .locals 3
+.method public final execute(Ljava/lang/Runnable;)V
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lp/a;->e:Lp/c;
+    iget v0, p0, Lp/a;->u:I
 
     .line 2
     .line 3
-    iget-object v1, v0, Lp/c;->g:Landroid/os/Handler;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    if-nez v1, :cond_1
-
     .line 6
+    return-void
+
     .line 7
-    iget-object v1, v0, Lp/c;->e:Ljava/lang/Object;
+    :pswitch_0
+    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
 
     .line 8
     .line 9
-    monitor-enter v1
-
     .line 10
-    :try_start_0
-    iget-object v2, v0, Lp/c;->g:Landroid/os/Handler;
+    return-void
 
     .line 11
-    .line 12
-    if-nez v2, :cond_0
+    :pswitch_1
+    invoke-static {}, Lp/b;->Q()Lp/b;
 
+    .line 12
     .line 13
     .line 14
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+    move-result-object v0
 
     .line 15
+    iget-object v0, v0, Lp/b;->c:Lp/d;
+
     .line 16
     .line 17
-    move-result-object v2
+    iget-object v0, v0, Lp/d;->d:Ljava/util/concurrent/ExecutorService;
 
     .line 18
-    invoke-static {v2}, Lp/c;->I(Landroid/os/Looper;)Landroid/os/Handler;
-
     .line 19
+    invoke-interface {v0, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
     .line 20
     .line 21
-    move-result-object v2
-
     .line 22
-    iput-object v2, v0, Lp/c;->g:Landroid/os/Handler;
+    return-void
 
     .line 23
-    .line 24
-    goto :goto_0
-
-    .line 25
-    :catchall_0
-    move-exception p1
-
-    .line 26
-    goto :goto_1
-
-    .line 27
-    :cond_0
-    :goto_0
-    monitor-exit v1
-
-    .line 28
-    goto :goto_2
-
-    .line 29
-    :goto_1
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 30
-    throw p1
-
-    .line 31
-    :cond_1
-    :goto_2
-    iget-object v0, v0, Lp/c;->g:Landroid/os/Handler;
-
-    .line 32
-    .line 33
-    invoke-virtual {v0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    .line 34
-    .line 35
-    .line 36
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

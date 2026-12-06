@@ -1,49 +1,94 @@
-.class public abstract Ls9/c;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Ls9/c;
+.super Lma/b;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public final synthetic b:Landroid/content/Context;
+
+.field public final synthetic c:Landroid/text/TextPaint;
+
+.field public final synthetic d:Lma/b;
+
+.field public final synthetic e:Ls9/d;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Ls9/d;Landroid/content/Context;Landroid/text/TextPaint;Lma/b;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lq8/a;->a:Landroid/view/animation/LinearInterpolator;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    new-instance v0, Landroid/os/Handler;
+    .line 4
+    iput-object p1, p0, Ls9/c;->e:Ls9/d;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Ls9/c;->b:Landroid/content/Context;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Ls9/c;->c:Landroid/text/TextPaint;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Ls9/c;->d:Lma/b;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public final M(I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ls9/c;->d:Lma/b;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lma/b;->M(I)V
 
     .line 4
     .line 5
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+    .line 6
+    return-void
+.end method
+
+.method public final N(Landroid/graphics/Typeface;Z)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Ls9/c;->b:Landroid/content/Context;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Ls9/c;->c:Landroid/text/TextPaint;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Ls9/c;->e:Ls9/d;
 
     .line 6
     .line 7
+    invoke-virtual {v2, v0, v1, p1}, Ls9/d;->g(Landroid/content/Context;Landroid/text/TextPaint;Landroid/graphics/Typeface;)V
+
     .line 8
-    move-result-object v1
-
     .line 9
-    new-instance v2, Le6/d0;
-
     .line 10
-    .line 11
-    const/4 v3, 0x1
+    iget-object v0, p0, Ls9/c;->d:Lma/b;
 
+    .line 11
     .line 12
-    invoke-direct {v2, v3}, Le6/d0;-><init>(I)V
+    invoke-virtual {v0, p1, p2}, Lma/b;->N(Landroid/graphics/Typeface;Z)V
 
     .line 13
     .line 14
     .line 15
-    invoke-direct {v0, v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;Landroid/os/Handler$Callback;)V
-
-    .line 16
-    .line 17
-    .line 18
     return-void
 .end method

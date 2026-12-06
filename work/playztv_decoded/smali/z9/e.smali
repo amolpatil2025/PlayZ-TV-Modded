@@ -1,44 +1,74 @@
-.class public abstract Lz9/e;
+.class public final Lz9/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
-# static fields
-.field public static final a:Ljava/nio/charset/Charset;
+# instance fields
+.field public final synthetic a:Landroid/view/View;
+
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Lz9/f;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Lz9/f;Landroid/view/View;Landroid/view/View;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Ljava/nio/charset/StandardCharsets;->US_ASCII:Ljava/nio/charset/Charset;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    sget-object v0, Ljava/nio/charset/StandardCharsets;->ISO_8859_1:Ljava/nio/charset/Charset;
+    .line 4
+    iput-object p1, p0, Lz9/e;->c:Lz9/f;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lz9/e;->a:Landroid/view/View;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lz9/e;->b:Landroid/view/View;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lz9/e;->b:Landroid/view/View;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
 
     .line 4
     .line 5
-    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
-
     .line 6
+    move-result p1
+
     .line 7
-    sput-object v0, Lz9/e;->a:Ljava/nio/charset/Charset;
+    iget-object v1, p0, Lz9/e;->c:Lz9/f;
 
     .line 8
     .line 9
-    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16BE:Ljava/nio/charset/Charset;
+    iget-object v2, p0, Lz9/e;->a:Landroid/view/View;
 
     .line 10
     .line 11
-    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16LE:Ljava/nio/charset/Charset;
+    invoke-virtual {v1, v2, v0, p1}, Lz9/f;->c(Landroid/view/View;Landroid/view/View;F)V
 
     .line 12
     .line 13
-    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_16:Ljava/nio/charset/Charset;
-
     .line 14
-    .line 15
     return-void
 .end method

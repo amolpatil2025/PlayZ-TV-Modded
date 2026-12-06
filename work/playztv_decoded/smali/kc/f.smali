@@ -1,113 +1,191 @@
 .class public final Lkc/f;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Loe/h;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lne/l;
 
 
-# instance fields
-.field public final a:Landroid/widget/LinearLayout;
-
-.field public final b:Landroid/widget/ImageButton;
-
-.field public final c:Landroid/widget/ImageButton;
-
-.field public final d:Landroid/widget/ImageButton;
-
-.field public final e:Landroid/widget/ImageButton;
-
-.field public final f:Landroid/widget/ImageButton;
-
-.field public final g:Landroid/widget/ImageButton;
-
-.field public final h:Landroid/widget/ImageButton;
-
-.field public final i:Landroid/widget/LinearLayout;
-
-.field public final j:Landroid/widget/ImageButton;
-
-.field public final k:Landroid/widget/ImageButton;
-
-.field public final l:Landroid/widget/ImageButton;
-
-.field public final m:Landroid/widget/ImageButton;
-
-.field public final n:Landroid/widget/LinearLayout;
-
-.field public final o:Landroid/widget/TextView;
+# static fields
+.field public static final v:Lkc/f;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/widget/LinearLayout;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/LinearLayout;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/ImageButton;Landroid/widget/LinearLayout;Landroid/widget/TextView;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lkc/f;
 
     .line 2
     .line 3
+    const/4 v1, 0x1
+
     .line 4
-    iput-object p2, p0, Lkc/f;->a:Landroid/widget/LinearLayout;
+    invoke-direct {v0, v1}, Loe/h;-><init>(I)V
 
     .line 5
     .line 6
-    iput-object p3, p0, Lkc/f;->b:Landroid/widget/ImageButton;
+    .line 7
+    sput-object v0, Lkc/f;->v:Lkc/f;
 
+    .line 8
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    check-cast p1, La1/a;
+
+    .line 2
+    .line 3
+    const-string v0, "ex"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
     .line 7
     .line 8
-    iput-object p4, p0, Lkc/f;->c:Landroid/widget/ImageButton;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 9
     .line 10
-    iput-object p5, p0, Lkc/f;->d:Landroid/widget/ImageButton;
+    const-string v1, "CorruptionException in settings DataStore in "
 
     .line 11
     .line 12
-    iput-object p6, p0, Lkc/f;->e:Landroid/widget/ImageButton;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 13
     .line 14
-    iput-object p7, p0, Lkc/f;->f:Landroid/widget/ImageButton;
-
     .line 15
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 16
-    iput-object p8, p0, Lkc/f;->g:Landroid/widget/ImageButton;
-
     .line 17
+    const/16 v2, 0x21
+
     .line 18
-    iput-object p9, p0, Lkc/f;->h:Landroid/widget/ImageButton;
-
     .line 19
+    if-lt v1, v2, :cond_0
+
     .line 20
-    iput-object p10, p0, Lkc/f;->i:Landroid/widget/LinearLayout;
-
     .line 21
-    .line 22
-    iput-object p11, p0, Lkc/f;->j:Landroid/widget/ImageButton;
+    invoke-static {}, Lc/a;->k()Ljava/lang/String;
 
+    .line 22
     .line 23
     .line 24
-    iput-object p12, p0, Lkc/f;->k:Landroid/widget/ImageButton;
+    move-result-object v1
 
     .line 25
+    const-string v2, "myProcessName()"
+
     .line 26
-    iput-object p13, p0, Lkc/f;->l:Landroid/widget/ImageButton;
-
     .line 27
-    .line 28
-    iput-object p14, p0, Lkc/f;->m:Landroid/widget/ImageButton;
+    invoke-static {v1, v2}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 28
     .line 29
     .line 30
-    iput-object p15, p0, Lkc/f;->n:Landroid/widget/LinearLayout;
+    goto :goto_0
 
     .line 31
+    :cond_0
+    const/16 v2, 0x1c
+
     .line 32
-    move-object/from16 p1, p16
-
     .line 33
-    .line 34
-    iput-object p1, p0, Lkc/f;->o:Landroid/widget/TextView;
+    if-lt v1, v2, :cond_1
 
+    .line 34
     .line 35
+    invoke-static {}, Lc/r;->p()Ljava/lang/String;
+
     .line 36
-    return-void
+    .line 37
+    .line 38
+    move-result-object v1
+
+    .line 39
+    if-eqz v1, :cond_1
+
+    .line 40
+    .line 41
+    goto :goto_0
+
+    .line 42
+    :cond_1
+    invoke-static {}, Lc8/b;->b()Ljava/lang/String;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v1
+
+    .line 46
+    if-eqz v1, :cond_2
+
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_2
+    const-string v1, ""
+
+    .line 50
+    .line 51
+    :goto_0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 52
+    .line 53
+    .line 54
+    const/16 v1, 0x2e
+
+    .line 55
+    .line 56
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    const-string v1, "SessionsSettings"
+
+    .line 64
+    .line 65
+    invoke-static {v1, v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 66
+    .line 67
+    .line 68
+    new-instance p1, Ld1/b;
+
+    .line 69
+    .line 70
+    const/4 v0, 0x1
+
+    .line 71
+    invoke-direct {p1, v0}, Ld1/b;-><init>(Z)V
+
+    .line 72
+    .line 73
+    .line 74
+    return-object p1
 .end method

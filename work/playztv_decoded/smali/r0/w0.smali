@@ -1,45 +1,50 @@
 .class public final Lr0/w0;
-.super Landroid/view/WindowInsetsAnimation$Callback;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final a:Lc3/e;
+.field public final synthetic a:Lr0/c1;
 
-.field public b:Ljava/util/List;
+.field public final synthetic b:Lr0/t1;
 
-.field public c:Ljava/util/ArrayList;
+.field public final synthetic c:Lr0/t1;
 
-.field public final d:Ljava/util/HashMap;
+.field public final synthetic d:I
+
+.field public final synthetic e:Landroid/view/View;
 
 
 # direct methods
-.method public constructor <init>(Lc3/e;)V
-    .locals 1
+.method public constructor <init>(Lr0/c1;Lr0/t1;Lr0/t1;ILandroid/view/View;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-direct {p0, v0}, Landroid/view/WindowInsetsAnimation$Callback;-><init>(I)V
-
     .line 3
     .line 4
+    iput-object p1, p0, Lr0/w0;->a:Lr0/c1;
+
     .line 5
-    new-instance v0, Ljava/util/HashMap;
-
     .line 6
-    .line 7
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    iput-object p2, p0, Lr0/w0;->b:Lr0/t1;
 
+    .line 7
     .line 8
+    iput-object p3, p0, Lr0/w0;->c:Lr0/t1;
+
     .line 9
     .line 10
-    iput-object v0, p0, Lr0/w0;->d:Ljava/util/HashMap;
+    iput p4, p0, Lr0/w0;->d:I
 
     .line 11
     .line 12
-    iput-object p1, p0, Lr0/w0;->a:Lc3/e;
+    iput-object p5, p0, Lr0/w0;->e:Landroid/view/View;
 
     .line 13
     .line 14
@@ -48,395 +53,353 @@
 
 
 # virtual methods
-.method public final a(Landroid/view/WindowInsetsAnimation;)Lr0/z0;
-    .locals 5
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 14
 
     .line 1
-    iget-object v0, p0, Lr0/w0;->d:Ljava/util/HashMap;
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    move-result p1
 
+    .line 5
+    iget-object v0, p0, Lr0/w0;->a:Lr0/c1;
+
+    .line 6
     .line 7
-    check-cast v0, Lr0/z0;
+    iget-object v1, v0, Lr0/c1;->a:Lr0/b1;
 
     .line 8
     .line 9
-    if-nez v0, :cond_1
+    invoke-virtual {v1, p1}, Lr0/b1;->e(F)V
 
     .line 10
     .line 11
-    new-instance v0, Lr0/z0;
-
     .line 12
-    .line 13
-    const/4 v1, 0x0
+    iget-object p1, p0, Lr0/w0;->b:Lr0/t1;
 
+    .line 13
     .line 14
-    const-wide/16 v2, 0x0
+    iget-object v2, p1, Lr0/t1;->a:Lr0/q1;
 
     .line 15
     .line 16
-    const/4 v4, 0x0
+    invoke-virtual {v1}, Lr0/b1;->c()F
 
     .line 17
-    invoke-direct {v0, v4, v1, v2, v3}, Lr0/z0;-><init>(ILandroid/view/animation/Interpolator;J)V
-
     .line 18
     .line 19
-    .line 20
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 21
-    .line 22
-    const/16 v2, 0x1e
-
-    .line 23
-    .line 24
-    if-lt v1, v2, :cond_0
-
-    .line 25
-    .line 26
-    new-instance v1, Lr0/x0;
-
-    .line 27
-    .line 28
-    invoke-direct {v1, p1}, Lr0/x0;-><init>(Landroid/view/WindowInsetsAnimation;)V
-
-    .line 29
-    .line 30
-    .line 31
-    iput-object v1, v0, Lr0/z0;->a:Lr0/y0;
-
-    .line 32
-    .line 33
-    :cond_0
-    iget-object v1, p0, Lr0/w0;->d:Ljava/util/HashMap;
-
-    .line 34
-    .line 35
-    invoke-virtual {v1, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    .line 38
-    :cond_1
-    return-object v0
-.end method
-
-.method public final onEnd(Landroid/view/WindowInsetsAnimation;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lr0/w0;->a:Lc3/e;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lr0/w0;->a(Landroid/view/WindowInsetsAnimation;)Lr0/z0;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    invoke-virtual {v0, v1}, Lc3/e;->f1(Lr0/z0;)V
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object v0, p0, Lr0/w0;->d:Ljava/util/HashMap;
-
-    .line 11
-    .line 12
-    invoke-virtual {v0, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public final onPrepare(Landroid/view/WindowInsetsAnimation;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lr0/w0;->a:Lc3/e;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, p1}, Lr0/w0;->a(Landroid/view/WindowInsetsAnimation;)Lr0/z0;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    invoke-virtual {v0, p1}, Lc3/e;->g1(Lr0/z0;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public final onProgress(Landroid/view/WindowInsets;Ljava/util/List;)Landroid/view/WindowInsets;
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lr0/w0;->c:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 6
-    .line 7
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
-    .line 8
-    .line 9
-    .line 10
     move-result v1
 
-    .line 11
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 12
-    .line 13
-    .line 14
-    iput-object v0, p0, Lr0/w0;->c:Ljava/util/ArrayList;
-
-    .line 15
-    .line 16
-    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
     .line 20
-    iput-object v0, p0, Lr0/w0;->b:Ljava/util/List;
+    sget-object v3, Lr0/y0;->e:Landroid/view/animation/PathInterpolator;
 
     .line 21
     .line 22
-    goto :goto_0
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 23
-    :cond_0
-    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
-
     .line 24
+    const/16 v4, 0x22
+
     .line 25
     .line 26
-    :goto_0
-    invoke-interface {p2}, Ljava/util/List;->size()I
+    if-lt v3, v4, :cond_0
 
     .line 27
     .line 28
-    .line 29
-    move-result v0
+    new-instance v3, Lr0/g1;
 
+    .line 29
     .line 30
-    add-int/lit8 v0, v0, -0x1
+    invoke-direct {v3, p1}, Lr0/g1;-><init>(Lr0/t1;)V
 
     .line 31
     .line 32
-    :goto_1
-    if-ltz v0, :cond_1
-
     .line 33
+    goto :goto_0
+
     .line 34
-    invoke-interface {p2, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    :cond_0
+    const/16 v4, 0x1e
 
     .line 35
     .line 36
-    .line 37
-    move-result-object v1
+    if-lt v3, v4, :cond_1
 
+    .line 37
     .line 38
-    invoke-static {v1}, La2/o;->k(Ljava/lang/Object;)Landroid/view/WindowInsetsAnimation;
+    new-instance v3, Lr0/f1;
 
     .line 39
     .line 40
+    invoke-direct {v3, p1}, Lr0/f1;-><init>(Lr0/t1;)V
+
     .line 41
-    move-result-object v1
-
     .line 42
-    invoke-virtual {p0, v1}, Lr0/w0;->a(Landroid/view/WindowInsetsAnimation;)Lr0/z0;
-
     .line 43
-    .line 44
-    .line 45
-    move-result-object v2
+    goto :goto_0
 
+    .line 44
+    :cond_1
+    const/16 v4, 0x1d
+
+    .line 45
     .line 46
-    invoke-static {v1}, La2/o;->A(Landroid/view/WindowInsetsAnimation;)F
+    if-lt v3, v4, :cond_2
 
     .line 47
     .line 48
-    .line 49
-    move-result v1
+    new-instance v3, Lr0/e1;
 
+    .line 49
     .line 50
-    iget-object v3, v2, Lr0/z0;->a:Lr0/y0;
+    invoke-direct {v3, p1}, Lr0/e1;-><init>(Lr0/t1;)V
 
     .line 51
     .line 52
-    invoke-virtual {v3, v1}, Lr0/y0;->e(F)V
-
     .line 53
+    goto :goto_0
+
     .line 54
+    :cond_2
+    new-instance v3, Lr0/d1;
+
     .line 55
-    iget-object v1, p0, Lr0/w0;->c:Ljava/util/ArrayList;
-
     .line 56
-    .line 57
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-direct {v3, p1}, Lr0/d1;-><init>(Lr0/t1;)V
 
+    .line 57
     .line 58
     .line 59
+    :goto_0
+    const/4 p1, 0x1
+
     .line 60
-    add-int/lit8 v0, v0, -0x1
+    :goto_1
+    const/16 v4, 0x200
 
     .line 61
     .line 62
-    goto :goto_1
+    if-gt p1, v4, :cond_4
 
     .line 63
-    :cond_1
-    const/4 p2, 0x0
-
     .line 64
-    invoke-static {p2, p1}, Lr0/p1;->h(Landroid/view/View;Landroid/view/WindowInsets;)Lr0/p1;
+    iget v4, p0, Lr0/w0;->d:I
 
     .line 65
     .line 66
+    and-int/2addr v4, p1
+
     .line 67
-    move-result-object p1
+    if-nez v4, :cond_3
 
     .line 68
-    iget-object p2, p0, Lr0/w0;->b:Ljava/util/List;
-
     .line 69
-    .line 70
-    iget-object v0, p0, Lr0/w0;->a:Lc3/e;
+    invoke-virtual {v2, p1}, Lr0/q1;->f(I)Lj0/c;
 
+    .line 70
     .line 71
     .line 72
-    invoke-virtual {v0, p1, p2}, Lc3/e;->h1(Lr0/p1;Ljava/util/List;)Lr0/p1;
+    move-result-object v4
 
     .line 73
+    invoke-virtual {v3, p1, v4}, Lr0/h1;->c(ILj0/c;)V
+
     .line 74
     .line 75
-    move-result-object p1
-
     .line 76
-    invoke-virtual {p1}, Lr0/p1;->g()Landroid/view/WindowInsets;
+    goto :goto_2
 
     .line 77
+    :cond_3
+    invoke-virtual {v2, p1}, Lr0/q1;->f(I)Lj0/c;
+
     .line 78
     .line 79
-    move-result-object p1
-
     .line 80
-    return-object p1
-.end method
+    move-result-object v4
 
-.method public final onStart(Landroid/view/WindowInsetsAnimation;Landroid/view/WindowInsetsAnimation$Bounds;)Landroid/view/WindowInsetsAnimation$Bounds;
-    .locals 1
+    .line 81
+    iget-object v5, p0, Lr0/w0;->c:Lr0/t1;
 
-    .line 1
-    invoke-virtual {p0, p1}, Lr0/w0;->a(Landroid/view/WindowInsetsAnimation;)Lr0/z0;
+    .line 82
+    .line 83
+    iget-object v5, v5, Lr0/t1;->a:Lr0/q1;
 
-    .line 2
-    .line 3
-    .line 4
+    .line 84
+    .line 85
+    invoke-virtual {v5, p1}, Lr0/q1;->f(I)Lj0/c;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v5
+
+    .line 89
+    iget v6, v4, Lj0/c;->a:I
+
+    .line 90
+    .line 91
+    iget v7, v5, Lj0/c;->a:I
+
+    .line 92
+    .line 93
+    sub-int/2addr v6, v7
+
+    .line 94
+    int-to-float v6, v6
+
+    .line 95
+    const/high16 v7, 0x3f800000    # 1.0f
+
+    .line 96
+    .line 97
+    sub-float/2addr v7, v1
+
+    .line 98
+    mul-float/2addr v6, v7
+
+    .line 99
+    float-to-double v8, v6
+
+    .line 100
+    const-wide/high16 v10, 0x3fe0000000000000L    # 0.5
+
+    .line 101
+    .line 102
+    add-double/2addr v8, v10
+
+    .line 103
+    double-to-int v6, v8
+
+    .line 104
+    iget v8, v4, Lj0/c;->b:I
+
+    .line 105
+    .line 106
+    iget v9, v5, Lj0/c;->b:I
+
+    .line 107
+    .line 108
+    sub-int/2addr v8, v9
+
+    .line 109
+    int-to-float v8, v8
+
+    .line 110
+    mul-float/2addr v8, v7
+
+    .line 111
+    float-to-double v8, v8
+
+    .line 112
+    add-double/2addr v8, v10
+
+    .line 113
+    double-to-int v8, v8
+
+    .line 114
+    iget v9, v4, Lj0/c;->c:I
+
+    .line 115
+    .line 116
+    iget v12, v5, Lj0/c;->c:I
+
+    .line 117
+    .line 118
+    sub-int/2addr v9, v12
+
+    .line 119
+    int-to-float v9, v9
+
+    .line 120
+    mul-float/2addr v9, v7
+
+    .line 121
+    float-to-double v12, v9
+
+    .line 122
+    add-double/2addr v12, v10
+
+    .line 123
+    double-to-int v9, v12
+
+    .line 124
+    iget v12, v4, Lj0/c;->d:I
+
+    .line 125
+    .line 126
+    iget v5, v5, Lj0/c;->d:I
+
+    .line 127
+    .line 128
+    sub-int/2addr v12, v5
+
+    .line 129
+    int-to-float v5, v12
+
+    .line 130
+    mul-float/2addr v5, v7
+
+    .line 131
+    float-to-double v12, v5
+
+    .line 132
+    add-double/2addr v12, v10
+
+    .line 133
+    double-to-int v5, v12
+
+    .line 134
+    invoke-static {v4, v6, v8, v9, v5}, Lr0/t1;->e(Lj0/c;IIII)Lj0/c;
+
+    .line 135
+    .line 136
+    .line 137
+    move-result-object v4
+
+    .line 138
+    invoke-virtual {v3, p1, v4}, Lr0/h1;->c(ILj0/c;)V
+
+    .line 139
+    .line 140
+    .line 141
+    :goto_2
+    shl-int/lit8 p1, p1, 0x1
+
+    .line 142
+    .line 143
+    goto :goto_1
+
+    .line 144
+    :cond_4
+    invoke-virtual {v3}, Lr0/h1;->b()Lr0/t1;
+
+    .line 145
+    .line 146
+    .line 147
     move-result-object p1
 
-    .line 5
-    new-instance v0, Lob/b;
+    .line 148
+    invoke-static {v0}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
 
-    .line 6
-    .line 7
-    invoke-direct {v0, p2}, Lob/b;-><init>(Landroid/view/WindowInsetsAnimation$Bounds;)V
+    .line 149
+    .line 150
+    .line 151
+    move-result-object v0
 
-    .line 8
-    .line 9
-    .line 10
-    iget-object p2, p0, Lr0/w0;->a:Lc3/e;
+    .line 152
+    iget-object v1, p0, Lr0/w0;->e:Landroid/view/View;
 
-    .line 11
-    .line 12
-    invoke-virtual {p2, p1, v0}, Lc3/e;->i1(Lr0/z0;Lob/b;)Lob/b;
+    .line 153
+    .line 154
+    invoke-static {v1, p1, v0}, Lr0/y0;->h(Landroid/view/View;Lr0/t1;Ljava/util/List;)V
 
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
-
-    .line 16
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 17
-    .line 18
-    .line 19
-    invoke-static {}, La2/o;->x()V
-
-    .line 20
-    .line 21
-    .line 22
-    iget-object p2, p1, Lob/b;->v:Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    check-cast p2, Lj0/c;
-
-    .line 25
-    .line 26
-    invoke-virtual {p2}, Lj0/c;->e()Landroid/graphics/Insets;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p2
-
-    .line 30
-    iget-object p1, p1, Lob/b;->w:Ljava/lang/Object;
-
-    .line 31
-    .line 32
-    check-cast p1, Lj0/c;
-
-    .line 33
-    .line 34
-    invoke-virtual {p1}, Lj0/c;->e()Landroid/graphics/Insets;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p1
-
-    .line 38
-    invoke-static {p2, p1}, La2/o;->i(Landroid/graphics/Insets;Landroid/graphics/Insets;)Landroid/view/WindowInsetsAnimation$Bounds;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object p1
-
-    .line 42
-    return-object p1
+    .line 155
+    .line 156
+    .line 157
+    return-void
 .end method

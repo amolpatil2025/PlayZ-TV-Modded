@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/bottomappbar/BottomAppBar$Behavior;
 .super Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -21,11 +21,11 @@
     invoke-direct {p0}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;-><init>()V
 
     .line 2
-    new-instance v0, Lo/p2;
+    new-instance v0, Lo/n2;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1, p0}, Lo/p2;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lo/n2;-><init>(ILjava/lang/Object;)V
 
     .line 3
     new-instance v0, Landroid/graphics/Rect;
@@ -42,11 +42,11 @@
     invoke-direct {p0, p1, p2}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 5
-    new-instance p1, Lo/p2;
+    new-instance p1, Lo/n2;
 
     const/4 p2, 0x1
 
-    invoke-direct {p1, p2, p0}, Lo/p2;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, p2, p0}, Lo/n2;-><init>(ILjava/lang/Object;)V
 
     .line 6
     new-instance p1, Landroid/graphics/Rect;

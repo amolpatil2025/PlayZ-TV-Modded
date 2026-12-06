@@ -1,62 +1,192 @@
 .class public final Li2/e;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# static fields
-.field public static final c:Li2/e;
+.super Lr2/g;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:J
+.field public D:[B
 
-.field public final b:J
+.field public volatile E:Z
+
+.field public F:[B
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# virtual methods
+.method public final c()V
+    .locals 6
 
     .line 1
-    new-instance v0, Li2/e;
+    :try_start_0
+    iget-object v0, p0, Lr2/g;->C:Ly1/c0;
 
     .line 2
     .line 3
-    const-wide v1, -0x7fffffffffffffffL    # -4.9E-324
+    iget-object v1, p0, Lr2/g;->v:Ly1/m;
 
     .line 4
     .line 5
+    invoke-virtual {v0, v1}, Ly1/c0;->h(Ly1/m;)J
+
     .line 6
     .line 7
     .line 8
-    invoke-direct {v0, v1, v2, v1, v2}, Li2/e;-><init>(JJ)V
+    const/4 v0, 0x0
 
     .line 9
+    move v1, v0
+
     .line 10
+    :cond_0
+    :goto_0
+    const/4 v2, -0x1
+
     .line 11
-    sput-object v0, Li2/e;->c:Li2/e;
+    if-eq v0, v2, :cond_2
 
     .line 12
     .line 13
+    iget-boolean v0, p0, Li2/e;->E:Z
+
+    .line 14
+    .line 15
+    if-nez v0, :cond_2
+
+    .line 16
+    .line 17
+    iget-object v0, p0, Li2/e;->D:[B
+
+    .line 18
+    .line 19
+    array-length v3, v0
+
+    .line 20
+    add-int/lit16 v4, v1, 0x4000
+
+    .line 21
+    .line 22
+    const/16 v5, 0x4000
+
+    .line 23
+    .line 24
+    if-ge v3, v4, :cond_1
+
+    .line 25
+    .line 26
+    array-length v3, v0
+
+    .line 27
+    add-int/2addr v3, v5
+
+    .line 28
+    invoke-static {v0, v3}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    iput-object v0, p0, Li2/e;->D:[B
+
+    .line 33
+    .line 34
+    :cond_1
+    iget-object v0, p0, Lr2/g;->C:Ly1/c0;
+
+    .line 35
+    .line 36
+    iget-object v3, p0, Li2/e;->D:[B
+
+    .line 37
+    .line 38
+    invoke-virtual {v0, v3, v1, v5}, Ly1/c0;->read([BII)I
+
+    .line 39
+    .line 40
+    .line 41
+    move-result v0
+
+    .line 42
+    if-eq v0, v2, :cond_0
+
+    .line 43
+    .line 44
+    add-int/2addr v1, v0
+
+    .line 45
+    goto :goto_0
+
+    .line 46
+    :catchall_0
+    move-exception v0
+
+    .line 47
+    goto :goto_1
+
+    .line 48
+    :cond_2
+    iget-boolean v0, p0, Li2/e;->E:Z
+
+    .line 49
+    .line 50
+    if-nez v0, :cond_3
+
+    .line 51
+    .line 52
+    iget-object v0, p0, Li2/e;->D:[B
+
+    .line 53
+    .line 54
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v0
+
+    .line 58
+    iput-object v0, p0, Li2/e;->F:[B
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 59
+    .line 60
+    :cond_3
+    iget-object v0, p0, Lr2/g;->C:Ly1/c0;
+
+    .line 61
+    .line 62
+    invoke-static {v0}, Lcom/bumptech/glide/c;->i(Ly1/h;)V
+
+    .line 63
+    .line 64
+    .line 65
     return-void
+
+    .line 66
+    :goto_1
+    iget-object v1, p0, Lr2/g;->C:Ly1/c0;
+
+    .line 67
+    .line 68
+    invoke-static {v1}, Lcom/bumptech/glide/c;->i(Ly1/h;)V
+
+    .line 69
+    .line 70
+    .line 71
+    throw v0
 .end method
 
-.method public constructor <init>(JJ)V
-    .locals 0
+.method public final g()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x1
 
     .line 2
+    iput-boolean v0, p0, Li2/e;->E:Z
+
     .line 3
     .line 4
-    iput-wide p1, p0, Li2/e;->a:J
-
-    .line 5
-    .line 6
-    iput-wide p3, p0, Li2/e;->b:J
-
-    .line 7
-    .line 8
     return-void
 .end method

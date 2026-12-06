@@ -1,6 +1,6 @@
 .class public final Lc1/h;
 .super Landroidx/datastore/preferences/protobuf/w;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -125,7 +125,7 @@
     .line 20
     .line 21
     :goto_0
-    invoke-interface {v0, v1}, Landroidx/datastore/preferences/protobuf/y;->k(I)Landroidx/datastore/preferences/protobuf/y;
+    invoke-interface {v0, v1}, Landroidx/datastore/preferences/protobuf/y;->h(I)Landroidx/datastore/preferences/protobuf/y;
 
     .line 22
     .line 23
@@ -166,7 +166,7 @@
 
     .line 40
     .line 41
-    invoke-interface {p1}, Landroidx/datastore/preferences/protobuf/e0;->q()Ljava/util/List;
+    invoke-interface {p1}, Landroidx/datastore/preferences/protobuf/e0;->p()Ljava/util/List;
 
     .line 42
     .line 43
@@ -315,7 +315,7 @@
 
     .line 113
     .line 114
-    invoke-interface {v0, v3}, Landroidx/datastore/preferences/protobuf/e0;->m(Landroidx/datastore/preferences/protobuf/g;)V
+    invoke-interface {v0, v3}, Landroidx/datastore/preferences/protobuf/e0;->l(Landroidx/datastore/preferences/protobuf/g;)V
 
     .line 115
     .line 116

@@ -1,188 +1,144 @@
 .class public final Lcom/google/android/gms/internal/measurement/z4;
-.super Lcom/google/android/gms/internal/measurement/a5;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final y:I
+.field public a:J
 
-.field public final z:I
+.field public b:I
 
+.field public c:I
 
-# direct methods
-.method public constructor <init>([BII)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/measurement/a5;-><init>([B)V
-
-    .line 2
-    .line 3
-    .line 4
-    add-int v0, p2, p3
-
-    .line 5
-    .line 6
-    array-length p1, p1
-
-    .line 7
-    invoke-static {p2, v0, p1}, Lcom/google/android/gms/internal/measurement/a5;->d(III)I
-
-    .line 8
-    .line 9
-    .line 10
-    iput p2, p0, Lcom/google/android/gms/internal/measurement/z4;->y:I
-
-    .line 11
-    .line 12
-    iput p3, p0, Lcom/google/android/gms/internal/measurement/z4;->z:I
-
-    .line 13
-    .line 14
-    return-void
-.end method
+.field public d:Ljava/lang/Object;
 
 
 # virtual methods
-.method public final b(I)B
-    .locals 4
+.method public a()J
+    .locals 10
 
     .line 1
-    add-int/lit8 v0, p1, 0x1
+    iget-wide v0, p0, Lcom/google/android/gms/internal/measurement/z4;->a:J
 
     .line 2
     .line 3
-    iget v1, p0, Lcom/google/android/gms/internal/measurement/z4;->z:I
+    const-wide/16 v2, -0x1
 
     .line 4
     .line 5
-    sub-int v0, v1, v0
+    cmp-long v2, v0, v2
 
     .line 6
     .line 7
-    or-int/2addr v0, p1
+    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
 
     .line 8
-    if-gez v0, :cond_1
-
     .line 9
     .line 10
-    if-gez p1, :cond_0
-
     .line 11
     .line 12
-    new-instance v0, Ljava/lang/ArrayIndexOutOfBoundsException;
+    if-eqz v2, :cond_3
 
     .line 13
     .line 14
-    const-string v1, "Index < 0: "
+    const-wide/16 v5, 0x0
 
     .line 15
     .line 16
-    invoke-static {v1, p1}, Lef/b;->m(Ljava/lang/String;I)Ljava/lang/String;
+    cmp-long v2, v0, v5
 
     .line 17
     .line 18
-    .line 19
-    move-result-object p1
+    if-nez v2, :cond_0
 
+    .line 19
     .line 20
-    invoke-direct {v0, p1}, Ljava/lang/ArrayIndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+    goto :goto_0
 
     .line 21
+    :cond_0
+    iget-object v2, p0, Lcom/google/android/gms/internal/measurement/z4;->d:Ljava/lang/Object;
+
     .line 22
     .line 23
-    throw v0
+    check-cast v2, Lw1/u;
 
     .line 24
-    :cond_0
-    new-instance v0, Ljava/lang/ArrayIndexOutOfBoundsException;
-
     .line 25
-    .line 26
-    const-string v2, "Index > length: "
+    iget v7, v2, Lw1/u;->f:I
 
+    .line 26
     .line 27
+    int-to-long v7, v7
+
     .line 28
-    const-string v3, ", "
+    mul-long/2addr v0, v7
 
     .line 29
+    iget v7, p0, Lcom/google/android/gms/internal/measurement/z4;->b:I
+
     .line 30
-    invoke-static {p1, v1, v2, v3}, Ll4/a;->k(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
     .line 31
-    .line 32
-    .line 33
-    move-result-object p1
+    const/4 v8, -0x1
 
+    .line 32
+    if-eq v7, v8, :cond_1
+
+    .line 33
     .line 34
-    invoke-direct {v0, p1}, Ljava/lang/ArrayIndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+    iget v9, p0, Lcom/google/android/gms/internal/measurement/z4;->c:I
 
     .line 35
     .line 36
-    .line 37
-    throw v0
+    if-eq v9, v8, :cond_1
 
+    .line 37
     .line 38
-    :cond_1
-    iget v0, p0, Lcom/google/android/gms/internal/measurement/z4;->y:I
+    add-int/2addr v7, v9
 
     .line 39
+    int-to-long v7, v7
+
     .line 40
-    add-int/2addr v0, p1
+    sub-long/2addr v0, v7
 
     .line 41
-    iget-object p1, p0, Lcom/google/android/gms/internal/measurement/a5;->v:[B
+    :cond_1
+    cmp-long v5, v0, v5
 
     .line 42
     .line 43
-    aget-byte p1, p1, v0
+    if-gtz v5, :cond_2
 
     .line 44
     .line 45
-    return p1
-.end method
+    return-wide v3
 
-.method public final f(I)B
-    .locals 1
+    .line 46
+    :cond_2
+    const-wide/16 v3, 0x1
 
-    .line 1
-    iget v0, p0, Lcom/google/android/gms/internal/measurement/z4;->y:I
+    .line 47
+    .line 48
+    sub-long/2addr v0, v3
 
-    .line 2
-    .line 3
-    add-int/2addr v0, p1
+    .line 49
+    iget v2, v2, Lw1/u;->c:I
 
-    .line 4
-    iget-object p1, p0, Lcom/google/android/gms/internal/measurement/a5;->v:[B
+    .line 50
+    .line 51
+    invoke-static {v2, v0, v1}, Lv1/m0;->Z(IJ)J
 
-    .line 5
-    .line 6
-    aget-byte p1, p1, v0
+    .line 52
+    .line 53
+    .line 54
+    move-result-wide v0
 
-    .line 7
-    .line 8
-    return p1
-.end method
+    .line 55
+    return-wide v0
 
-.method public final h()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lcom/google/android/gms/internal/measurement/z4;->z:I
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public final i()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lcom/google/android/gms/internal/measurement/z4;->y:I
-
-    .line 2
-    .line 3
-    return v0
+    .line 56
+    :cond_3
+    :goto_0
+    return-wide v3
 .end method

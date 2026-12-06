@@ -1,143 +1,237 @@
-.class public final synthetic Lv9/b;
+.class public final Lv9/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Lv9/c;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:Lv9/c;
 
-.field public final synthetic b:Lv9/d;
+.field public final b:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lv9/d;I)V
-    .locals 0
+.method public constructor <init>(FLv9/c;)V
+    .locals 1
 
     .line 1
-    iput p2, p0, Lv9/b;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lv9/b;->b:Lv9/d;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    :goto_0
+    instance-of v0, p2, Lv9/b;
 
+    .line 5
     .line 6
+    if-eqz v0, :cond_0
+
     .line 7
     .line 8
+    check-cast p2, Lv9/b;
+
+    .line 9
+    .line 10
+    iget-object p2, p2, Lv9/b;->a:Lv9/c;
+
+    .line 11
+    .line 12
+    move-object v0, p2
+
+    .line 13
+    check-cast v0, Lv9/b;
+
+    .line 14
+    .line 15
+    iget v0, v0, Lv9/b;->b:F
+
+    .line 16
+    .line 17
+    add-float/2addr p1, v0
+
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :cond_0
+    iput-object p2, p0, Lv9/b;->a:Lv9/c;
+
+    .line 20
+    .line 21
+    iput p1, p0, Lv9/b;->b:F
+
+    .line 22
+    .line 23
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+.method public final a(Landroid/graphics/RectF;)F
     .locals 1
 
     .line 1
-    iget v0, p0, Lv9/b;->a:I
+    iget-object v0, p0, Lv9/b;->a:Lv9/c;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-interface {v0, p1}, Lv9/c;->a(Landroid/graphics/RectF;)F
 
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lv9/b;->b:Lv9/d;
+    move-result p1
 
     .line 7
-    .line 8
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v0, p0, Lv9/b;->b:F
 
+    .line 8
     .line 9
+    add-float/2addr p1, v0
+
     .line 10
+    const/4 v0, 0x0
+
     .line 11
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-static {v0, p1}, Ljava/lang/Math;->max(FF)F
 
     .line 12
     .line 13
     .line 14
-    move-result-object p1
+    move-result p1
 
     .line 15
-    check-cast p1, Ljava/lang/Float;
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lv9/b;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lv9/b;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, Lv9/b;->a:Lv9/c;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, Lv9/b;->a:Lv9/c;
 
     .line 16
     .line 17
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual {v1, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 18
     .line 19
     .line 20
-    move-result p1
+    move-result v1
 
     .line 21
-    iget-object v0, v0, Lv9/n;->d:Lcom/google/android/material/internal/CheckableImageButton;
+    if-eqz v1, :cond_2
 
     .line 22
     .line 23
-    invoke-virtual {v0, p1}, Landroid/view/View;->setScaleX(F)V
+    iget v1, p0, Lv9/b;->b:F
 
     .line 24
     .line 25
-    .line 26
-    invoke-virtual {v0, p1}, Landroid/view/View;->setScaleY(F)V
+    iget p1, p1, Lv9/b;->b:F
 
+    .line 26
     .line 27
+    cmpl-float p1, v1, p1
+
     .line 28
     .line 29
-    return-void
+    if-nez p1, :cond_2
 
     .line 30
-    :pswitch_0
-    iget-object v0, p0, Lv9/b;->b:Lv9/d;
-
     .line 31
+    return v0
+
     .line 32
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :cond_2
+    return v2
+.end method
 
-    .line 33
-    .line 34
-    .line 35
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+.method public final hashCode()I
+    .locals 4
 
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p1
+    .line 1
+    iget v0, p0, Lv9/b;->b:F
 
-    .line 39
-    check-cast p1, Ljava/lang/Float;
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    .line 40
-    .line 41
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 42
-    .line 43
-    .line 44
-    move-result p1
+    .line 7
+    const/4 v1, 0x2
 
-    .line 45
-    iget-object v0, v0, Lv9/n;->d:Lcom/google/android/material/internal/CheckableImageButton;
+    .line 8
+    new-array v1, v1, [Ljava/lang/Object;
 
-    .line 46
-    .line 47
-    invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
+    .line 9
+    .line 10
+    const/4 v2, 0x0
 
-    .line 48
-    .line 49
-    .line 50
-    return-void
+    .line 11
+    iget-object v3, p0, Lv9/b;->a:Lv9/c;
 
-    .line 51
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 12
+    .line 13
+    aput-object v3, v1, v2
+
+    .line 14
+    .line 15
+    const/4 v2, 0x1
+
+    .line 16
+    aput-object v0, v1, v2
+
+    .line 17
+    .line 18
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    return v0
 .end method

@@ -1,98 +1,79 @@
 .class public final Lw1/s;
-.super Ljava/lang/Thread;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ljava/lang/Comparable;
 
 
 # instance fields
-.field public final synthetic u:Landroid/os/ConditionVariable;
+.field public final u:Ljava/util/ArrayList;
 
-.field public final synthetic v:Lw1/t;
+.field public v:J
 
 
 # direct methods
-.method public constructor <init>(Lw1/t;Landroid/os/ConditionVariable;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lw1/s;->v:Lw1/t;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Lw1/s;->u:Landroid/os/ConditionVariable;
-
     .line 4
-    .line 5
-    const-string p1, "ExoPlayer:SimpleCacheInit"
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
+    .line 5
     .line 6
     .line 7
-    invoke-direct {p0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/String;)V
-
     .line 8
     .line 9
+    iput-wide v0, p0, Lw1/s;->v:J
+
     .line 10
+    .line 11
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object v0, p0, Lw1/s;->u:Ljava/util/ArrayList;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final compareTo(Ljava/lang/Object;)I
+    .locals 4
 
     .line 1
-    iget-object v0, p0, Lw1/s;->v:Lw1/t;
+    check-cast p1, Lw1/s;
 
     .line 2
     .line 3
-    monitor-enter v0
+    iget-wide v0, p0, Lw1/s;->v:J
 
     .line 4
-    :try_start_0
-    iget-object v1, p0, Lw1/s;->u:Landroid/os/ConditionVariable;
-
     .line 5
-    .line 6
-    invoke-virtual {v1}, Landroid/os/ConditionVariable;->open()V
+    iget-wide v2, p1, Lw1/s;->v:J
 
+    .line 6
     .line 7
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Long;->compare(JJ)I
+
     .line 8
     .line 9
-    iget-object v1, p0, Lw1/s;->v:Lw1/t;
-
     .line 10
+    move-result p1
+
     .line 11
-    invoke-static {v1}, Lw1/t;->a(Lw1/t;)V
-
-    .line 12
-    .line 13
-    .line 14
-    iget-object v1, p0, Lw1/s;->v:Lw1/t;
-
-    .line 15
-    .line 16
-    iget-object v1, v1, Lw1/t;->b:Lw1/q;
-
-    .line 17
-    .line 18
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 19
-    .line 20
-    .line 21
-    monitor-exit v0
-
-    .line 22
-    return-void
-
-    .line 23
-    :catchall_0
-    move-exception v1
-
-    .line 24
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 25
-    throw v1
+    return p1
 .end method

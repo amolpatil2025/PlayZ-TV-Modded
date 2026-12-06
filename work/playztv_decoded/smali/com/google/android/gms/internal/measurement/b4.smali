@@ -1,10 +1,10 @@
 .class public abstract Lcom/google/android/gms/internal/measurement/b4;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final a:Lc2/f;
+.field public static final a:Lcom/google/android/gms/internal/measurement/d4;
 
 
 # direct methods
@@ -20,7 +20,7 @@
 
     .line 4
     :try_start_0
-    sget-object v1, Lcom/google/android/gms/internal/measurement/c4;->a:Lc2/f;
+    sget-object v1, Lcom/google/android/gms/internal/measurement/c4;->a:Lcom/google/android/gms/internal/measurement/d4;
 
     .line 5
     .line 6
@@ -28,16 +28,16 @@
 
     .line 7
     .line 8
-    new-instance v1, Lc2/f;
+    new-instance v1, Lcom/google/android/gms/internal/measurement/d4;
 
     .line 9
     .line 10
-    invoke-direct {v1}, Lc2/f;-><init>()V
+    invoke-direct {v1}, Lcom/google/android/gms/internal/measurement/d4;-><init>()V
 
     .line 11
     .line 12
     .line 13
-    invoke-static {v1}, Lcom/google/android/gms/internal/measurement/c4;->g(Lc2/f;)V
+    invoke-static {v1}, Lcom/google/android/gms/internal/measurement/c4;->i(Lcom/google/android/gms/internal/measurement/d4;)V
 
     .line 14
     .line 15
@@ -54,7 +54,7 @@
     .line 19
     :cond_0
     :goto_0
-    sget-object v1, Lcom/google/android/gms/internal/measurement/c4;->a:Lc2/f;
+    sget-object v1, Lcom/google/android/gms/internal/measurement/c4;->a:Lcom/google/android/gms/internal/measurement/d4;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -63,7 +63,7 @@
     monitor-exit v0
 
     .line 22
-    sput-object v1, Lcom/google/android/gms/internal/measurement/b4;->a:Lc2/f;
+    sput-object v1, Lcom/google/android/gms/internal/measurement/b4;->a:Lcom/google/android/gms/internal/measurement/d4;
 
     .line 23
     .line 24

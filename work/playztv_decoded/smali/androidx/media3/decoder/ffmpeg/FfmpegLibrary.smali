@@ -1,10 +1,10 @@
-.class public abstract Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;
+.class public final Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final a:Landroidx/media3/decoder/ffmpeg/e;
+.field public static final a:Lv1/n;
 
 .field public static b:Ljava/lang/String;
 
@@ -13,19 +13,19 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
 
     .line 1
     const-string v0, "media3.decoder.ffmpeg"
 
     .line 2
     .line 3
-    invoke-static {v0}, Lp1/h0;->a(Ljava/lang/String;)V
+    invoke-static {v0}, Ls1/m0;->a(Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    new-instance v0, Landroidx/media3/decoder/ffmpeg/e;
+    new-instance v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary$1;
 
     .line 7
     .line 8
@@ -41,25 +41,22 @@
     move-result-object v1
 
     .line 14
-    const/4 v2, 0x0
+    invoke-direct {v0, v1}, Lv1/n;-><init>([Ljava/lang/String;)V
 
     .line 15
-    invoke-direct {v0, v1, v2}, Landroidx/media3/decoder/ffmpeg/e;-><init>([Ljava/lang/String;I)V
-
     .line 16
     .line 17
-    .line 18
-    sput-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Landroidx/media3/decoder/ffmpeg/e;
+    sput-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Lv1/n;
 
+    .line 18
     .line 19
-    .line 20
     const/4 v0, -0x1
 
-    .line 21
+    .line 20
     sput v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->c:I
 
+    .line 21
     .line 22
-    .line 23
     return-void
 .end method
 
@@ -114,7 +111,7 @@
     .line 23
     .line 24
     :cond_0
-    const/16 v1, 0x13
+    const/16 v1, 0x14
 
     .line 25
     .line 26
@@ -144,7 +141,7 @@
     .line 37
     .line 38
     :cond_1
-    const/16 v1, 0x12
+    const/16 v1, 0x13
 
     .line 39
     .line 40
@@ -174,7 +171,7 @@
     .line 51
     .line 52
     :cond_2
-    const/16 v1, 0x11
+    const/16 v1, 0x12
 
     .line 53
     .line 54
@@ -204,7 +201,7 @@
     .line 65
     .line 66
     :cond_3
-    const/16 v1, 0x10
+    const/16 v1, 0x11
 
     .line 67
     .line 68
@@ -234,7 +231,7 @@
     .line 79
     .line 80
     :cond_4
-    const/16 v1, 0xf
+    const/16 v1, 0x10
 
     .line 81
     .line 82
@@ -264,7 +261,7 @@
     .line 93
     .line 94
     :cond_5
-    const/16 v1, 0xe
+    const/16 v1, 0xf
 
     .line 95
     .line 96
@@ -294,7 +291,7 @@
     .line 107
     .line 108
     :cond_6
-    const/16 v1, 0xd
+    const/16 v1, 0xe
 
     .line 109
     .line 110
@@ -324,7 +321,7 @@
     .line 121
     .line 122
     :cond_7
-    const/16 v1, 0xc
+    const/16 v1, 0xd
 
     .line 123
     .line 124
@@ -354,7 +351,7 @@
     .line 135
     .line 136
     :cond_8
-    const/16 v1, 0xb
+    const/16 v1, 0xc
 
     .line 137
     .line 138
@@ -384,7 +381,7 @@
     .line 149
     .line 150
     :cond_9
-    const/16 v1, 0xa
+    const/16 v1, 0xb
 
     .line 151
     .line 152
@@ -414,7 +411,7 @@
     .line 163
     .line 164
     :cond_a
-    const/16 v1, 0x9
+    const/16 v1, 0xa
 
     .line 165
     .line 166
@@ -444,7 +441,7 @@
     .line 177
     .line 178
     :cond_b
-    const/16 v1, 0x8
+    const/16 v1, 0x9
 
     .line 179
     .line 180
@@ -469,350 +466,381 @@
 
     .line 189
     .line 190
-    goto :goto_0
+    goto/16 :goto_0
 
     .line 191
-    :cond_c
-    const/4 v1, 0x7
-
     .line 192
-    goto :goto_0
+    :cond_c
+    const/16 v1, 0x8
 
     .line 193
+    .line 194
+    goto/16 :goto_0
+
+    .line 195
+    .line 196
     :sswitch_d
     const-string v0, "audio/mpeg-L2"
 
-    .line 194
-    .line 195
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 196
     .line 197
     .line 198
-    move-result p0
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 199
-    if-nez p0, :cond_d
-
     .line 200
     .line 201
-    goto :goto_0
+    move-result p0
 
     .line 202
-    :cond_d
-    const/4 v1, 0x6
+    if-nez p0, :cond_d
 
     .line 203
+    .line 204
     goto :goto_0
 
-    .line 204
+    .line 205
+    :cond_d
+    const/4 v1, 0x7
+
+    .line 206
+    goto :goto_0
+
+    .line 207
     :sswitch_e
     const-string v0, "audio/mpeg-L1"
 
-    .line 205
-    .line 206
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 207
     .line 208
     .line 209
-    move-result p0
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 210
-    if-nez p0, :cond_e
-
     .line 211
     .line 212
-    goto :goto_0
+    move-result p0
 
     .line 213
-    :cond_e
-    const/4 v1, 0x5
+    if-nez p0, :cond_e
 
     .line 214
+    .line 215
     goto :goto_0
 
-    .line 215
+    .line 216
+    :cond_e
+    const/4 v1, 0x6
+
+    .line 217
+    goto :goto_0
+
+    .line 218
     :sswitch_f
     const-string v0, "audio/vorbis"
 
-    .line 216
-    .line 217
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 218
     .line 219
     .line 220
-    move-result p0
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 221
-    if-nez p0, :cond_f
-
     .line 222
     .line 223
-    goto :goto_0
+    move-result p0
 
     .line 224
-    :cond_f
-    const/4 v1, 0x4
+    if-nez p0, :cond_f
 
     .line 225
+    .line 226
     goto :goto_0
 
-    .line 226
+    .line 227
+    :cond_f
+    const/4 v1, 0x5
+
+    .line 228
+    goto :goto_0
+
+    .line 229
     :sswitch_10
     const-string v0, "audio/vnd.dts"
 
-    .line 227
-    .line 228
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 229
     .line 230
     .line 231
-    move-result p0
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 232
-    if-nez p0, :cond_10
-
     .line 233
     .line 234
-    goto :goto_0
+    move-result p0
 
     .line 235
-    :cond_10
-    const/4 v1, 0x3
+    if-nez p0, :cond_10
 
     .line 236
-    goto :goto_0
-
     .line 237
-    :sswitch_11
-    const-string v0, "audio/amr-wb"
+    goto :goto_0
 
     .line 238
+    :cond_10
+    const/4 v1, 0x4
+
     .line 239
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    goto :goto_0
 
     .line 240
+    :sswitch_11
+    const-string v0, "audio/vnd.dts.hd;profile=lbr"
+
     .line 241
     .line 242
-    move-result p0
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     .line 243
-    if-nez p0, :cond_11
-
     .line 244
     .line 245
-    goto :goto_0
+    move-result p0
 
     .line 246
-    :cond_11
-    const/4 v1, 0x2
+    if-nez p0, :cond_11
 
     .line 247
-    goto :goto_0
-
     .line 248
-    :sswitch_12
-    const-string v0, "video/hevc"
+    goto :goto_0
 
     .line 249
+    :cond_11
+    const/4 v1, 0x3
+
     .line 250
-    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    goto :goto_0
 
     .line 251
+    :sswitch_12
+    const-string v0, "audio/amr-wb"
+
     .line 252
     .line 253
-    move-result p0
-
-    .line 254
-    if-nez p0, :cond_12
-
-    .line 255
-    .line 256
-    goto :goto_0
-
-    .line 257
-    :cond_12
-    const/4 v1, 0x1
-
-    .line 258
-    goto :goto_0
-
-    .line 259
-    :sswitch_13
-    const-string v0, "audio/eac3-joc"
-
-    .line 260
-    .line 261
     invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 262
-    .line 263
-    .line 264
+    .line 254
+    .line 255
+    .line 256
     move-result p0
 
-    .line 265
-    if-nez p0, :cond_13
+    .line 257
+    if-nez p0, :cond_12
 
-    .line 266
-    .line 267
+    .line 258
+    .line 259
     goto :goto_0
 
+    .line 260
+    :cond_12
+    const/4 v1, 0x2
+
+    .line 261
+    goto :goto_0
+
+    .line 262
+    :sswitch_13
+    const-string v0, "video/hevc"
+
+    .line 263
+    .line 264
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 265
+    .line 266
+    .line 267
+    move-result p0
+
     .line 268
-    :cond_13
-    const/4 v1, 0x0
+    if-nez p0, :cond_13
 
     .line 269
+    .line 270
+    goto :goto_0
+
+    .line 271
+    :cond_13
+    const/4 v1, 0x1
+
+    .line 272
+    goto :goto_0
+
+    .line 273
+    :sswitch_14
+    const-string v0, "audio/eac3-joc"
+
+    .line 274
+    .line 275
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 276
+    .line 277
+    .line 278
+    move-result p0
+
+    .line 279
+    if-nez p0, :cond_14
+
+    .line 280
+    .line 281
+    goto :goto_0
+
+    .line 282
+    :cond_14
+    const/4 v1, 0x0
+
+    .line 283
     :goto_0
     packed-switch v1, :pswitch_data_0
 
-    .line 270
-    .line 271
-    .line 272
+    .line 284
+    .line 285
+    .line 286
     const/4 p0, 0x0
 
-    .line 273
+    .line 287
     return-object p0
 
-    .line 274
+    .line 288
     :pswitch_0
     const-string p0, "pcm_mulaw"
 
-    .line 275
-    .line 276
+    .line 289
+    .line 290
     return-object p0
 
-    .line 277
+    .line 291
     :pswitch_1
     const-string p0, "pcm_alaw"
 
-    .line 278
-    .line 279
+    .line 292
+    .line 293
     return-object p0
 
-    .line 280
+    .line 294
     :pswitch_2
     const-string p0, "truehd"
 
-    .line 281
-    .line 282
+    .line 295
+    .line 296
     return-object p0
 
-    .line 283
+    .line 297
     :pswitch_3
     const-string p0, "opus"
 
-    .line 284
-    .line 285
+    .line 298
+    .line 299
     return-object p0
 
-    .line 286
+    .line 300
     :pswitch_4
     const-string p0, "flac"
 
-    .line 287
-    .line 288
+    .line 301
+    .line 302
     return-object p0
 
-    .line 289
+    .line 303
     :pswitch_5
     const-string p0, "alac"
 
-    .line 290
-    .line 291
+    .line 304
+    .line 305
     return-object p0
 
-    .line 292
+    .line 306
     :pswitch_6
     const-string p0, "amrnb"
 
-    .line 293
-    .line 294
+    .line 307
+    .line 308
     return-object p0
 
-    .line 295
+    .line 309
     :pswitch_7
     const-string p0, "h264"
 
-    .line 296
-    .line 297
+    .line 310
+    .line 311
     return-object p0
 
-    .line 298
+    .line 312
     :pswitch_8
     const-string p0, "ac3"
 
-    .line 299
-    .line 300
+    .line 313
+    .line 314
     return-object p0
 
-    .line 301
+    .line 315
     :pswitch_9
     const-string p0, "aac"
 
-    .line 302
-    .line 303
+    .line 316
+    .line 317
     return-object p0
 
-    .line 304
+    .line 318
     :pswitch_a
     const-string p0, "mp3"
 
-    .line 305
-    .line 306
+    .line 319
+    .line 320
     return-object p0
 
-    .line 307
+    .line 321
     :pswitch_b
     const-string p0, "vorbis"
 
-    .line 308
-    .line 309
+    .line 322
+    .line 323
     return-object p0
 
-    .line 310
+    .line 324
     :pswitch_c
     const-string p0, "dca"
 
-    .line 311
-    .line 312
+    .line 325
+    .line 326
     return-object p0
 
-    .line 313
+    .line 327
     :pswitch_d
     const-string p0, "amrwb"
 
-    .line 314
-    .line 315
+    .line 328
+    .line 329
     return-object p0
 
-    .line 316
+    .line 330
     :pswitch_e
     const-string p0, "hevc"
 
-    .line 317
-    .line 318
+    .line 331
+    .line 332
     return-object p0
 
-    .line 319
+    .line 333
     :pswitch_f
     const-string p0, "eac3"
 
-    .line 320
-    .line 321
+    .line 334
+    .line 335
     return-object p0
 
-    .line 322
+    .line 336
     nop
 
-    .line 323
+    .line 337
     :sswitch_data_0
     .sparse-switch
-        -0x7e929daa -> :sswitch_13
-        -0x63185e82 -> :sswitch_12
-        -0x5fc6f775 -> :sswitch_11
+        -0x7e929daa -> :sswitch_14
+        -0x63185e82 -> :sswitch_13
+        -0x5fc6f775 -> :sswitch_12
+        -0x51617051 -> :sswitch_11
         -0x41455b98 -> :sswitch_10
         -0x3bd43e14 -> :sswitch_f
         -0x19cc928c -> :sswitch_e
@@ -832,20 +860,6 @@
         0x717677f9 -> :sswitch_0
     .end sparse-switch
 
-    .line 324
-    .line 325
-    .line 326
-    .line 327
-    .line 328
-    .line 329
-    .line 330
-    .line 331
-    .line 332
-    .line 333
-    .line 334
-    .line 335
-    .line 336
-    .line 337
     .line 338
     .line 339
     .line 340
@@ -904,21 +918,12 @@
     .line 393
     .line 394
     .line 395
-    .line 396
-    .line 397
-    .line 398
-    .line 399
-    .line 400
-    .line 401
-    .line 402
-    .line 403
-    .line 404
-    .line 405
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_f
         :pswitch_e
         :pswitch_d
+        :pswitch_c
         :pswitch_c
         :pswitch_b
         :pswitch_a
@@ -943,11 +948,11 @@
     .locals 2
 
     .line 1
-    sget-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Landroidx/media3/decoder/ffmpeg/e;
+    sget-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Lv1/n;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroidx/media3/decoder/ffmpeg/e;->a()Z
+    invoke-virtual {v0}, Lv1/n;->a()Z
 
     .line 4
     .line 5
@@ -998,11 +1003,11 @@
     .locals 1
 
     .line 1
-    sget-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Landroidx/media3/decoder/ffmpeg/e;
+    sget-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Lv1/n;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroidx/media3/decoder/ffmpeg/e;->a()Z
+    invoke-virtual {v0}, Lv1/n;->a()Z
 
     .line 4
     .line 5
@@ -1053,11 +1058,11 @@
     .locals 3
 
     .line 1
-    sget-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Landroidx/media3/decoder/ffmpeg/e;
+    sget-object v0, Landroidx/media3/decoder/ffmpeg/FfmpegLibrary;->a:Lv1/n;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroidx/media3/decoder/ffmpeg/e;->a()Z
+    invoke-virtual {v0}, Lv1/n;->a()Z
 
     .line 4
     .line 5
@@ -1072,7 +1077,7 @@
 
     .line 9
     .line 10
-    goto :goto_0
+    return v1
 
     .line 11
     :cond_0
@@ -1088,7 +1093,6 @@
 
     .line 16
     .line 17
-    :goto_0
     return v1
 
     .line 18
@@ -1144,7 +1148,7 @@
 
     .line 44
     .line 45
-    invoke-static {v0, p0}, Ls1/b;->p(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, Lv1/b;->l(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 46
     .line 47

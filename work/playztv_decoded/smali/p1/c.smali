@@ -1,172 +1,68 @@
-.class public abstract synthetic Lp1/c;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lp1/c;
+.super Lf0/n;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/media/Spatializer;)I
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/media/Spatializer;->getImmersiveAudioLevel()I
+    sget-object p1, Lp1/a;->w:Lp1/a;
+
+    invoke-direct {p0, p1}, Lp1/c;-><init>(Lf0/n;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lf0/n;)V
+    .locals 1
+
+    const-string v0, "initialExtras"
+
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v0, 0x3
 
     .line 2
+    invoke-direct {p0, v0}, Lf0/n;-><init>(I)V
+
     .line 3
+    iget-object v0, p0, Lf0/n;->v:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/LinkedHashMap;
+
+    iget-object p1, p1, Lf0/n;->v:Ljava/lang/Object;
+
+    check-cast p1, Ljava/util/LinkedHashMap;
+
     .line 4
-    move-result p0
+    invoke-interface {v0, p1}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
 
-    .line 5
-    return p0
+    return-void
 .end method
 
-.method public static bridge synthetic b(Landroid/media/AudioManager;)Landroid/media/Spatializer;
-    .locals 0
 
-    .line 1
-    invoke-virtual {p0}, Landroid/media/AudioManager;->getSpatializer()Landroid/media/Spatializer;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic c(Ljava/lang/Object;)Landroid/media/Spatializer;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/media/Spatializer;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic d()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+# virtual methods
+.method public final d1(Lp1/b;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_DRAG_START:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+    iget-object v0, p0, Lf0/n;->v:Ljava/lang/Object;
 
     .line 2
     .line 3
-    return-object v0
-.end method
+    check-cast v0, Ljava/util/LinkedHashMap;
 
-.method public static bridge synthetic e(Landroid/media/AudioAttributes$Builder;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/AudioAttributes$Builder;->setSpatializationBehavior(I)Landroid/media/AudioAttributes$Builder;
-
-    .line 2
-    .line 3
     .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic f(Landroid/media/AudioAttributes$Builder;Z)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/AudioAttributes$Builder;->setIsContentSpatialized(Z)Landroid/media/AudioAttributes$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic g(Landroid/media/Spatializer;Lc2/d0;Lr2/k;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/Spatializer;->addOnSpatializerStateChangedListener(Ljava/util/concurrent/Executor;Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic h(Landroid/media/Spatializer;Lr2/k;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/Spatializer;->removeOnSpatializerStateChangedListener(Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic i(Landroid/media/Spatializer;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/Spatializer;->isAvailable()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
     .line 5
-    return p0
-.end method
+    invoke-virtual {v0, p1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-.method public static bridge synthetic j(Landroid/media/Spatializer;Landroid/media/AudioAttributes;Landroid/media/AudioFormat;)Z
-    .locals 0
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
 
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/Spatializer;->canBeSpatialized(Landroid/media/AudioAttributes;Landroid/media/AudioFormat;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic k()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
-    .locals 1
-
-    .line 1
-    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_DRAG_DROP:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public static bridge synthetic l(Landroid/media/Spatializer;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/Spatializer;->isEnabled()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic m()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
-    .locals 1
-
-    .line 1
-    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_DRAG_CANCEL:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
-
-    .line 2
-    .line 3
-    return-object v0
+    .line 9
+    return-object p1
 .end method

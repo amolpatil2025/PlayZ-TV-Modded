@@ -192,6 +192,7 @@
     <attr name="behavior_significantVelocityThreshold" format="dimension" />
     <attr name="behavior_skipCollapsed" format="boolean" />
     <attr name="blendSrc" format="reference" />
+    <attr name="blurOverlayColor" format="color" />
     <attr name="borderRound" format="dimension" />
     <attr name="borderRoundPercent" format="float" />
     <attr name="borderWidth" format="dimension" />

@@ -1,6 +1,6 @@
 .class public final Lf0/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Landroid/app/Application$ActivityLifecycleCallbacks;
@@ -191,14 +191,14 @@
 
     .line 39
     .line 40
-    new-instance v2, Lea/t;
+    new-instance v2, Lka/v;
 
     .line 41
     .line 42
-    const/4 v3, 0x5
+    const/4 v3, 0x4
 
     .line 43
-    invoke-direct {v2, p1, v3, v1}, Lea/t;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v2, p1, v1, v3}, Lka/v;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 44
     .line 45

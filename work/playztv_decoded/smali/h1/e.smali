@@ -1,112 +1,237 @@
 .class public final Lh1/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Landroid/text/method/KeyListener;
 
 
 # instance fields
-.field public final a:J
+.field public final a:Landroid/text/method/KeyListener;
 
-.field public final b:J
+.field public final b:Ly7/k;
 
 
 # direct methods
-.method public constructor <init>(JJ)V
-    .locals 3
+.method public constructor <init>(Landroid/text/method/KeyListener;)V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ly7/k;
 
     .line 2
     .line 3
+    const/16 v1, 0x8
+
     .line 4
-    const-wide/16 v0, 0x0
-
     .line 5
-    .line 6
-    cmp-long v2, p3, v0
+    invoke-direct {v0, v1}, Ly7/k;-><init>(I)V
 
+    .line 6
     .line 7
     .line 8
-    if-nez v2, :cond_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 9
     .line 10
-    iput-wide v0, p0, Lh1/e;->a:J
-
     .line 11
+    iput-object p1, p0, Lh1/e;->a:Landroid/text/method/KeyListener;
+
     .line 12
-    const-wide/16 p1, 0x1
-
     .line 13
+    iput-object v0, p0, Lh1/e;->b:Ly7/k;
+
     .line 14
-    iput-wide p1, p0, Lh1/e;->b:J
-
     .line 15
-    .line 16
-    return-void
-
-    .line 17
-    :cond_0
-    iput-wide p1, p0, Lh1/e;->a:J
-
-    .line 18
-    .line 19
-    iput-wide p3, p0, Lh1/e;->b:J
-
-    .line 20
-    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 3
+.method public final clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lh1/e;->a:Landroid/text/method/KeyListener;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-interface {v0, p1, p2, p3}, Landroid/text/method/KeyListener;->clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
 
     .line 4
     .line 5
     .line 6
-    iget-wide v1, p0, Lh1/e;->a:J
+    return-void
+.end method
+
+.method public final getInputType()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lh1/e;->a:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/text/method/KeyListener;->getInputType()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lh1/e;->b:Ly7/k;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    const/16 v0, 0x43
 
     .line 7
     .line 8
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    const/4 v1, 0x1
 
     .line 9
+    const/4 v2, 0x0
+
     .line 10
+    if-eq p3, v0, :cond_1
+
     .line 11
-    const-string v1, "/"
-
     .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/16 v0, 0x70
 
+    .line 13
     .line 14
+    if-eq p3, v0, :cond_0
+
     .line 15
     .line 16
-    iget-wide v1, p0, Lh1/e;->b:J
+    move v0, v2
 
     .line 17
+    goto :goto_0
+
     .line 18
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    :cond_0
+    invoke-static {p2, p4, v1}, Lbd/g;->y(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
 
     .line 19
     .line 20
     .line 21
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result v0
 
     .line 22
-    .line 23
-    .line 24
-    move-result-object v0
+    goto :goto_0
 
+    .line 23
+    :cond_1
+    invoke-static {p2, p4, v2}, Lbd/g;->y(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
+
+    .line 24
     .line 25
-    return-object v0
+    .line 26
+    move-result v0
+
+    .line 27
+    :goto_0
+    if-eqz v0, :cond_2
+
+    .line 28
+    .line 29
+    invoke-static {p2}, Landroid/text/method/MetaKeyKeyListener;->adjustMetaAfterKeypress(Landroid/text/Spannable;)V
+
+    .line 30
+    .line 31
+    .line 32
+    move v0, v1
+
+    .line 33
+    goto :goto_1
+
+    .line 34
+    :cond_2
+    move v0, v2
+
+    .line 35
+    :goto_1
+    if-nez v0, :cond_4
+
+    .line 36
+    .line 37
+    iget-object v0, p0, Lh1/e;->a:Landroid/text/method/KeyListener;
+
+    .line 38
+    .line 39
+    invoke-interface {v0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+
+    .line 40
+    .line 41
+    .line 42
+    move-result p1
+
+    .line 43
+    if-eqz p1, :cond_3
+
+    .line 44
+    .line 45
+    goto :goto_2
+
+    .line 46
+    :cond_3
+    return v2
+
+    .line 47
+    :cond_4
+    :goto_2
+    return v1
+.end method
+
+.method public final onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lh1/e;->a:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1, p2, p3}, Landroid/text/method/KeyListener;->onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method
+
+.method public final onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lh1/e;->a:Landroid/text/method/KeyListener;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
 .end method

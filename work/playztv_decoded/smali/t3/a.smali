@@ -1,84 +1,43 @@
 .class public final Lt3/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Laa/j0;
+.field public a:J
 
-.field public final b:J
-
-.field public final c:J
-
-.field public final d:J
+.field public b:J
 
 
 # direct methods
-.method public constructor <init>(JJLjava/util/List;)V
+.method public constructor <init>()V
     .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {p5}, Laa/j0;->r(Ljava/util/Collection;)Laa/j0;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p5
-
-    .line 8
-    iput-object p5, p0, Lt3/a;->a:Laa/j0;
-
-    .line 9
-    .line 10
-    iput-wide p1, p0, Lt3/a;->b:J
-
-    .line 11
-    .line 12
-    iput-wide p3, p0, Lt3/a;->c:J
-
-    .line 13
-    .line 14
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    .line 15
-    .line 16
-    .line 17
-    .line 18
-    .line 19
-    cmp-long p5, p1, v0
+    .line 2
+    iput-wide v0, p0, Lt3/a;->a:J
 
-    .line 20
-    .line 21
-    if-eqz p5, :cond_1
+    .line 3
+    iput-wide v0, p0, Lt3/a;->b:J
 
-    .line 22
-    .line 23
-    cmp-long p5, p3, v0
+    return-void
+.end method
 
-    .line 24
-    .line 25
-    if-nez p5, :cond_0
+.method public constructor <init>(JJ)V
+    .locals 0
 
-    .line 26
-    .line 27
-    goto :goto_0
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 28
-    :cond_0
-    add-long v0, p1, p3
+    .line 5
+    iput-wide p1, p0, Lt3/a;->a:J
 
-    .line 29
-    .line 30
-    :cond_1
-    :goto_0
-    iput-wide v0, p0, Lt3/a;->d:J
+    .line 6
+    iput-wide p3, p0, Lt3/a;->b:J
 
-    .line 31
-    .line 32
     return-void
 .end method

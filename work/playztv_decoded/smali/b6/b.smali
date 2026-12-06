@@ -1,273 +1,414 @@
 .class public final Lb6/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Li6/s;
-
-
-# static fields
-.field public static volatile c:Lxe/s;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public a:F
 
-.field public final b:Ljava/lang/Object;
+.field public b:F
+
+.field public c:F
+
+.field public d:F
+
+.field public e:F
+
+.field public f:Ljava/lang/Object;
+
+.field public g:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(I)V
+.method public constructor <init>()V
     .locals 2
 
     .line 1
-    iput p1, p0, Lb6/b;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    packed-switch p1, :pswitch_data_0
-
     .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 5
     .line 6
-    sget-object p1, Lb6/b;->c:Lxe/s;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 7
     .line 8
-    if-nez p1, :cond_1
-
     .line 9
+    iput-object v0, p0, Lb6/b;->f:Ljava/lang/Object;
+
     .line 10
-    const-class p1, Lb6/b;
-
     .line 11
-    .line 12
-    monitor-enter p1
+    new-instance v0, Ljava/util/ArrayList;
 
+    .line 12
     .line 13
-    :try_start_0
-    sget-object v0, Lb6/b;->c:Lxe/s;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 14
     .line 15
-    if-nez v0, :cond_0
-
     .line 16
-    .line 17
-    new-instance v0, Lxe/s;
+    iput-object v0, p0, Lb6/b;->g:Ljava/lang/Object;
 
+    .line 17
     .line 18
+    const/4 v0, 0x0
+
     .line 19
-    new-instance v1, Lxe/r;
+    const/high16 v1, 0x43870000    # 270.0f
 
     .line 20
     .line 21
-    invoke-direct {v1}, Lxe/r;-><init>()V
+    invoke-virtual {p0, v0, v1, v0}, Lb6/b;->d(FFF)V
 
     .line 22
     .line 23
     .line 24
-    invoke-direct {v0, v1}, Lxe/s;-><init>(Lxe/r;)V
-
-    .line 25
-    .line 26
-    .line 27
-    sput-object v0, Lb6/b;->c:Lxe/s;
-
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :catchall_0
-    move-exception v0
-
-    .line 31
-    goto :goto_1
-
-    .line 32
-    :cond_0
-    :goto_0
-    monitor-exit p1
-
-    .line 33
-    goto :goto_2
-
-    .line 34
-    :goto_1
-    monitor-exit p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 35
-    throw v0
-
-    .line 36
-    :cond_1
-    :goto_2
-    sget-object p1, Lb6/b;->c:Lxe/s;
-
-    .line 37
-    .line 38
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 39
-    .line 40
-    .line 41
-    iput-object p1, p0, Lb6/b;->b:Ljava/lang/Object;
-
-    .line 42
-    .line 43
     return-void
-
-    .line 44
-    :pswitch_0
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 45
-    .line 46
-    .line 47
-    new-instance p1, Ltc/c;
-
-    .line 48
-    .line 49
-    const/16 v0, 0x15
-
-    .line 50
-    .line 51
-    invoke-direct {p1, v0}, Ltc/c;-><init>(I)V
-
-    .line 52
-    .line 53
-    .line 54
-    iput-object p1, p0, Lb6/b;->b:Ljava/lang/Object;
-
-    .line 55
-    .line 56
-    return-void
-
-    .line 57
-    :pswitch_1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 58
-    .line 59
-    .line 60
-    new-instance p1, Li6/c;
-
-    .line 61
-    .line 62
-    const/4 v0, 0x3
-
-    .line 63
-    invoke-direct {p1, v0}, Li6/c;-><init>(I)V
-
-    .line 64
-    .line 65
-    .line 66
-    iput-object p1, p0, Lb6/b;->b:Ljava/lang/Object;
-
-    .line 67
-    .line 68
-    return-void
-
-    .line 69
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method
 
 
 # virtual methods
-.method public final a(Li6/x;)Li6/r;
-    .locals 2
+.method public a(F)V
+    .locals 4
 
     .line 1
-    iget p1, p0, Lb6/b;->a:I
+    iget v0, p0, Lb6/b;->d:F
 
     .line 2
     .line 3
-    packed-switch p1, :pswitch_data_0
+    cmpl-float v1, v0, p1
 
     .line 4
     .line 5
-    .line 6
-    new-instance p1, Lj6/a;
+    if-nez v1, :cond_0
 
+    .line 6
     .line 7
+    goto :goto_0
+
     .line 8
-    iget-object v0, p0, Lb6/b;->b:Ljava/lang/Object;
+    :cond_0
+    sub-float v0, p1, v0
 
     .line 9
     .line 10
-    check-cast v0, Ltc/c;
+    const/high16 v1, 0x43b40000    # 360.0f
 
     .line 11
     .line 12
-    invoke-direct {p1, v0}, Lj6/a;-><init>(Ltc/c;)V
+    add-float/2addr v0, v1
+
+    .line 13
+    rem-float/2addr v0, v1
+
+    .line 14
+    const/high16 v1, 0x43340000    # 180.0f
+
+    .line 15
+    .line 16
+    cmpl-float v1, v0, v1
+
+    .line 17
+    .line 18
+    if-lez v1, :cond_1
+
+    .line 19
+    .line 20
+    :goto_0
+    return-void
+
+    .line 21
+    :cond_1
+    new-instance v1, Lv9/o;
+
+    .line 22
+    .line 23
+    iget v2, p0, Lb6/b;->b:F
+
+    .line 24
+    .line 25
+    iget v3, p0, Lb6/b;->c:F
+
+    .line 26
+    .line 27
+    invoke-direct {v1, v2, v3, v2, v3}, Lv9/o;-><init>(FFFF)V
+
+    .line 28
+    .line 29
+    .line 30
+    iget v2, p0, Lb6/b;->d:F
+
+    .line 31
+    .line 32
+    iput v2, v1, Lv9/o;->f:F
+
+    .line 33
+    .line 34
+    iput v0, v1, Lv9/o;->g:F
+
+    .line 35
+    .line 36
+    iget-object v0, p0, Lb6/b;->g:Ljava/lang/Object;
+
+    .line 37
+    .line 38
+    check-cast v0, Ljava/util/ArrayList;
+
+    .line 39
+    .line 40
+    new-instance v2, Lv9/m;
+
+    .line 41
+    .line 42
+    invoke-direct {v2, v1}, Lv9/m;-><init>(Lv9/o;)V
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 46
+    .line 47
+    .line 48
+    iput p1, p0, Lb6/b;->d:F
+
+    .line 49
+    .line 50
+    return-void
+.end method
+
+.method public b(Landroid/graphics/Matrix;Landroid/graphics/Path;)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lb6/b;->f:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Ljava/util/ArrayList;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v1
+
+    .line 9
+    const/4 v2, 0x0
+
+    .line 10
+    :goto_0
+    if-ge v2, v1, :cond_0
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 13
     .line 14
     .line 15
-    return-object p1
+    move-result-object v3
 
     .line 16
-    :pswitch_0
-    new-instance p1, Lb6/c;
+    check-cast v3, Lv9/q;
 
     .line 17
     .line 18
-    iget-object v0, p0, Lb6/b;->b:Ljava/lang/Object;
+    invoke-virtual {v3, p1, p2}, Lv9/q;->a(Landroid/graphics/Matrix;Landroid/graphics/Path;)V
 
     .line 19
     .line 20
-    check-cast v0, Li6/c;
-
     .line 21
-    .line 22
-    const/4 v1, 0x2
+    add-int/lit8 v2, v2, 0x1
 
+    .line 22
     .line 23
-    invoke-direct {p1, v1, v0}, Lb6/c;-><init>(ILjava/lang/Object;)V
+    goto :goto_0
+
+    .line 24
+    :cond_0
+    return-void
+.end method
+
+.method public c(FF)V
+    .locals 4
+
+    .line 1
+    new-instance v0, Lv9/p;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lv9/q;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    iput p1, v0, Lv9/p;->b:F
+
+    .line 7
+    .line 8
+    iput p2, v0, Lv9/p;->c:F
+
+    .line 9
+    .line 10
+    iget-object v1, p0, Lb6/b;->f:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    check-cast v1, Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 15
+    .line 16
+    .line 17
+    new-instance v1, Lv9/n;
+
+    .line 18
+    .line 19
+    iget v2, p0, Lb6/b;->b:F
+
+    .line 20
+    .line 21
+    iget v3, p0, Lb6/b;->c:F
+
+    .line 22
+    .line 23
+    invoke-direct {v1, v0, v2, v3}, Lv9/n;-><init>(Lv9/p;FF)V
 
     .line 24
     .line 25
     .line 26
-    return-object p1
+    invoke-virtual {v1}, Lv9/n;->b()F
 
     .line 27
-    :pswitch_1
-    new-instance p1, Lb6/c;
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    const/high16 v2, 0x43870000    # 270.0f
+
+    .line 31
+    .line 32
+    add-float/2addr v0, v2
+
+    .line 33
+    invoke-virtual {v1}, Lv9/n;->b()F
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v3
+
+    .line 37
+    add-float/2addr v3, v2
+
+    .line 38
+    invoke-virtual {p0, v0}, Lb6/b;->a(F)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v0, p0, Lb6/b;->g:Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    check-cast v0, Ljava/util/ArrayList;
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 46
+    .line 47
+    .line 48
+    iput v3, p0, Lb6/b;->d:F
+
+    .line 49
+    .line 50
+    iput p1, p0, Lb6/b;->b:F
+
+    .line 51
+    .line 52
+    iput p2, p0, Lb6/b;->c:F
+
+    .line 53
+    .line 54
+    return-void
+.end method
+
+.method public d(FFF)V
+    .locals 1
+
+    .line 1
+    iput p1, p0, Lb6/b;->a:F
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    iput v0, p0, Lb6/b;->b:F
+
+    .line 5
+    .line 6
+    iput p1, p0, Lb6/b;->c:F
+
+    .line 7
+    .line 8
+    iput p2, p0, Lb6/b;->d:F
+
+    .line 9
+    .line 10
+    add-float/2addr p2, p3
+
+    .line 11
+    const/high16 p1, 0x43b40000    # 360.0f
+
+    .line 12
+    .line 13
+    rem-float/2addr p2, p1
+
+    .line 14
+    iput p2, p0, Lb6/b;->e:F
+
+    .line 15
+    .line 16
+    iget-object p1, p0, Lb6/b;->f:Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    check-cast p1, Ljava/util/ArrayList;
+
+    .line 19
+    .line 20
+    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
+
+    .line 21
+    .line 22
+    .line 23
+    iget-object p1, p0, Lb6/b;->g:Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    check-cast p1, Ljava/util/ArrayList;
+
+    .line 26
+    .line 27
+    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
 
     .line 28
     .line 29
-    iget-object v0, p0, Lb6/b;->b:Ljava/lang/Object;
-
     .line 30
-    .line 31
-    check-cast v0, Lxe/d;
-
-    .line 32
-    .line 33
-    const/4 v1, 0x0
-
-    .line 34
-    invoke-direct {p1, v1, v0}, Lb6/c;-><init>(ILjava/lang/Object;)V
-
-    .line 35
-    .line 36
-    .line 37
-    return-object p1
-
-    .line 38
-    nop
-
-    .line 39
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

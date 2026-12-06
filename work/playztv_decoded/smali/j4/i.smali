@@ -1,20 +1,141 @@
 .class public final Lj4/i;
-.super Lj4/d;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# static fields
+.field public static final f:Ljava/lang/String;
+
+.field public static final g:Ljava/lang/String;
+
+.field public static final h:Ljava/lang/String;
+
+.field public static final i:Ljava/lang/String;
+
+.field public static final j:Ljava/lang/String;
+
+.field public static final k:Ljava/lang/String;
 
 
 # instance fields
-.field public final c:Landroid/window/OnBackInvokedDispatcher;
+.field public final a:I
+
+.field public final b:I
+
+.field public final c:Ljava/lang/String;
 
 .field public final d:I
 
-.field public final e:Landroid/window/OnBackInvokedCallback;
-
-.field public f:Z
+.field public final e:Landroid/os/Bundle;
 
 
 # direct methods
-.method public constructor <init>(Landroid/window/OnBackInvokedDispatcher;I)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    sget v0, Lv1/m0;->a:I
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    const/16 v1, 0x24
+
+    .line 5
+    .line 6
+    invoke-static {v0, v1}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    sput-object v0, Lj4/i;->f:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x1
+
+    .line 13
+    invoke-static {v0, v1}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    sput-object v0, Lj4/i;->g:Ljava/lang/String;
+
+    .line 18
+    .line 19
+    const/4 v0, 0x2
+
+    .line 20
+    invoke-static {v0, v1}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    sput-object v0, Lj4/i;->h:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    const/4 v0, 0x3
+
+    .line 27
+    invoke-static {v0, v1}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    sput-object v0, Lj4/i;->i:Ljava/lang/String;
+
+    .line 32
+    .line 33
+    const/4 v0, 0x4
+
+    .line 34
+    invoke-static {v0, v1}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    sput-object v0, Lj4/i;->j:Ljava/lang/String;
+
+    .line 39
+    .line 40
+    const/4 v0, 0x5
+
+    .line 41
+    invoke-static {v0, v1}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    sput-object v0, Lj4/i;->k:Ljava/lang/String;
+
+    .line 46
+    .line 47
+    return-void
+.end method
+
+.method public constructor <init>(IILjava/lang/String;ILandroid/os/Bundle;I)V
     .locals 0
 
     .line 1
@@ -23,137 +144,146 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lj4/i;->c:Landroid/window/OnBackInvokedDispatcher;
+    iput p1, p0, Lj4/i;->a:I
 
     .line 5
     .line 6
-    iput p2, p0, Lj4/i;->d:I
+    iput p2, p0, Lj4/i;->b:I
 
     .line 7
     .line 8
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
+    iput-object p3, p0, Lj4/i;->c:Ljava/lang/String;
 
     .line 9
     .line 10
-    const/16 p2, 0x21
+    iput p4, p0, Lj4/i;->d:I
 
     .line 11
     .line 12
-    if-ne p1, p2, :cond_0
+    iput-object p5, p0, Lj4/i;->e:Landroid/os/Bundle;
 
     .line 13
     .line 14
-    new-instance p1, Lh/u;
-
-    .line 15
-    .line 16
-    const/4 p2, 0x1
-
-    .line 17
-    invoke-direct {p1, p2, p0}, Lh/u;-><init>(ILjava/lang/Object;)V
-
-    .line 18
-    .line 19
-    .line 20
-    goto :goto_0
-
-    .line 21
-    :cond_0
-    new-instance p1, Lj4/j;
-
-    .line 22
-    .line 23
-    invoke-direct {p1, p0}, Lj4/j;-><init>(Lj4/i;)V
-
-    .line 24
-    .line 25
-    .line 26
-    :goto_0
-    iput-object p1, p0, Lj4/i;->e:Landroid/window/OnBackInvokedCallback;
-
-    .line 27
-    .line 28
     return-void
 .end method
 
-
-# virtual methods
-.method public final b(Z)V
-    .locals 2
+.method public static a(Landroid/os/Bundle;)Lj4/i;
+    .locals 9
 
     .line 1
-    if-eqz p1, :cond_0
+    sget-object v0, Lj4/i;->f:Ljava/lang/String;
 
     .line 2
     .line 3
-    iget-boolean v0, p0, Lj4/i;->f:Z
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    if-nez v0, :cond_0
+    invoke-virtual {p0, v0, v1}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;I)I
 
+    .line 5
     .line 6
     .line 7
-    iget-object p1, p0, Lj4/i;->c:Landroid/window/OnBackInvokedDispatcher;
+    move-result v3
 
     .line 8
+    sget-object v0, Lj4/i;->j:Ljava/lang/String;
+
     .line 9
-    iget v0, p0, Lj4/i;->d:I
-
     .line 10
-    .line 11
-    iget-object v1, p0, Lj4/i;->e:Landroid/window/OnBackInvokedCallback;
+    invoke-virtual {p0, v0, v1}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;I)I
 
+    .line 11
     .line 12
     .line 13
-    invoke-static {p1, v0, v1}, Lc/a;->j(Landroid/window/OnBackInvokedDispatcher;ILandroid/window/OnBackInvokedCallback;)V
+    move-result v4
 
     .line 14
+    sget-object v0, Lj4/i;->g:Ljava/lang/String;
+
     .line 15
     .line 16
-    const/4 p1, 0x1
+    invoke-virtual {p0, v0}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     .line 17
-    iput-boolean p1, p0, Lj4/i;->f:Z
-
     .line 18
     .line 19
-    return-void
+    move-result-object v5
 
     .line 20
-    :cond_0
-    if-nez p1, :cond_1
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 21
     .line 22
-    iget-boolean p1, p0, Lj4/i;->f:Z
-
     .line 23
+    sget-object v0, Lj4/i;->h:Ljava/lang/String;
+
     .line 24
-    if-eqz p1, :cond_1
-
     .line 25
-    .line 26
-    iget-object p1, p0, Lj4/i;->c:Landroid/window/OnBackInvokedDispatcher;
+    invoke-virtual {p0, v0}, Landroid/os/BaseBundle;->containsKey(Ljava/lang/String;)Z
 
+    .line 26
     .line 27
     .line 28
-    iget-object v0, p0, Lj4/i;->e:Landroid/window/OnBackInvokedCallback;
+    move-result v2
 
     .line 29
-    .line 30
-    invoke-static {p1, v0}, Lc/a;->k(Landroid/window/OnBackInvokedDispatcher;Landroid/window/OnBackInvokedCallback;)V
+    invoke-static {v2}, Lma/b;->i(Z)V
 
+    .line 30
     .line 31
     .line 32
+    invoke-virtual {p0, v0}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;)I
+
     .line 33
-    const/4 p1, 0x0
-
     .line 34
-    iput-boolean p1, p0, Lj4/i;->f:Z
-
     .line 35
+    move-result v6
+
     .line 36
-    :cond_1
-    return-void
+    sget-object v0, Lj4/i;->i:Ljava/lang/String;
+
+    .line 37
+    .line 38
+    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getBundle(Ljava/lang/String;)Landroid/os/Bundle;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v0
+
+    .line 42
+    sget-object v2, Lj4/i;->k:Ljava/lang/String;
+
+    .line 43
+    .line 44
+    invoke-virtual {p0, v2, v1}, Landroid/os/BaseBundle;->getInt(Ljava/lang/String;I)I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v8
+
+    .line 48
+    new-instance v2, Lj4/i;
+
+    .line 49
+    .line 50
+    if-nez v0, :cond_0
+
+    .line 51
+    .line 52
+    sget-object v0, Landroid/os/Bundle;->EMPTY:Landroid/os/Bundle;
+
+    .line 53
+    .line 54
+    :cond_0
+    move-object v7, v0
+
+    .line 55
+    invoke-direct/range {v2 .. v8}, Lj4/i;-><init>(IILjava/lang/String;ILandroid/os/Bundle;I)V
+
+    .line 56
+    .line 57
+    .line 58
+    return-object v2
 .end method

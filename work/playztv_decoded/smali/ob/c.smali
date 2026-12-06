@@ -1,400 +1,91 @@
-.class public final synthetic Lob/c;
+.class public final Lob/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lmb/f;
 
 
-# instance fields
-.field public final synthetic u:I
-
-.field public final synthetic v:Lob/d;
+# static fields
+.field public static final a:Ljava/text/SimpleDateFormat;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lob/d;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    iput p2, p0, Lob/c;->u:I
+    new-instance v0, Ljava/text/SimpleDateFormat;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lob/c;->v:Lob/d;
+    const-string v1, "yyyy-MM-dd\'T\'HH:mm:ss.SSS\'Z\'"
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
     .line 6
     .line 7
+    invoke-direct {v0, v1, v2}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
+
     .line 8
+    .line 9
+    .line 10
+    sput-object v0, Lob/c;->a:Ljava/text/SimpleDateFormat;
+
+    .line 11
+    .line 12
+    const-string v1, "UTC"
+
+    .line 13
+    .line 14
+    invoke-static {v1}, Ljava/util/TimeZone;->getTimeZone(Ljava/lang/String;)Ljava/util/TimeZone;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v1
+
+    .line 18
+    invoke-virtual {v0, v1}, Ljava/text/DateFormat;->setTimeZone(Ljava/util/TimeZone;)V
+
+    .line 19
+    .line 20
+    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 7
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
 
     .line 1
-    iget v0, p0, Lob/c;->u:I
+    check-cast p1, Ljava/util/Date;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Lmb/g;
 
     .line 4
     .line 5
+    sget-object v0, Lob/c;->a:Ljava/text/SimpleDateFormat;
+
     .line 6
-    iget-object v0, p0, Lob/c;->v:Lob/d;
-
     .line 7
-    .line 8
-    sget-object v1, Lob/d;->m:Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
 
+    .line 8
     .line 9
     .line 10
-    monitor-enter v1
+    move-result-object p1
 
     .line 11
-    :try_start_0
-    iget-object v2, v0, Lob/d;->a:Lga/g;
+    invoke-interface {p2, p1}, Lmb/g;->b(Ljava/lang/String;)Lmb/g;
 
     .line 12
     .line 13
-    invoke-virtual {v2}, Lga/g;->a()V
-
     .line 14
-    .line 15
-    .line 16
-    iget-object v2, v2, Lga/g;->a:Landroid/content/Context;
-
-    .line 17
-    .line 18
-    invoke-static {v2}, Lob/b;->c(Landroid/content/Context;)Lob/b;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v2
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 22
-    :try_start_1
-    iget-object v3, v0, Lob/d;->c:Lob/b;
-
-    .line 23
-    .line 24
-    invoke-virtual {v3}, Lob/b;->n()Lpb/a;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v3
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    .line 28
-    if-eqz v2, :cond_0
-
-    .line 29
-    .line 30
-    :try_start_2
-    invoke-virtual {v2}, Lob/b;->o()V
-
-    .line 31
-    .line 32
-    .line 33
-    goto :goto_0
-
-    .line 34
-    :catchall_0
-    move-exception v0
-
-    .line 35
-    goto/16 :goto_7
-
-    .line 36
-    .line 37
-    :cond_0
-    :goto_0
-    monitor-exit v1
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 38
-    :try_start_3
-    iget v1, v3, Lpb/a;->b:I
-
-    .line 39
-    .line 40
-    const/4 v2, 0x0
-
-    .line 41
-    const/4 v4, 0x5
-
-    .line 42
-    const/4 v5, 0x1
-
-    .line 43
-    if-ne v1, v4, :cond_1
-
-    .line 44
-    .line 45
-    move v6, v5
-
-    .line 46
-    goto :goto_1
-
-    .line 47
-    :cond_1
-    move v6, v2
-
-    .line 48
-    :goto_1
-    if-nez v6, :cond_4
-
-    .line 49
-    .line 50
-    const/4 v6, 0x3
-
-    .line 51
-    if-ne v1, v6, :cond_2
-
-    .line 52
-    .line 53
-    move v2, v5
-
-    .line 54
-    :cond_2
-    if-eqz v2, :cond_3
-
-    .line 55
-    .line 56
-    goto :goto_2
-
-    .line 57
-    :cond_3
-    iget-object v1, v0, Lob/d;->d:Lob/k;
-
-    .line 58
-    .line 59
-    invoke-virtual {v1, v3}, Lob/k;->a(Lpb/a;)Z
-
-    .line 60
-    .line 61
-    .line 62
-    move-result v1
-
-    .line 63
-    if-eqz v1, :cond_9
-
-    .line 64
-    .line 65
-    invoke-virtual {v0, v3}, Lob/d;->c(Lpb/a;)Lpb/a;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object v1
-
-    .line 69
-    goto :goto_3
-
-    .line 70
-    :catch_0
-    move-exception v1
-
-    .line 71
-    goto :goto_5
-
-    .line 72
-    :cond_4
-    :goto_2
-    invoke-virtual {v0, v3}, Lob/d;->i(Lpb/a;)Lpb/a;
-
-    .line 73
-    .line 74
-    .line 75
-    move-result-object v1
-    :try_end_3
-    .catch Lob/f; {:try_start_3 .. :try_end_3} :catch_0
-
-    .line 76
-    :goto_3
-    invoke-virtual {v0, v1}, Lob/d;->f(Lpb/a;)V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-virtual {v0, v3, v1}, Lob/d;->m(Lpb/a;Lpb/a;)V
-
-    .line 80
-    .line 81
-    .line 82
-    iget v2, v1, Lpb/a;->b:I
-
-    .line 83
-    .line 84
-    const/4 v3, 0x4
-
-    .line 85
-    if-ne v2, v3, :cond_5
-
-    .line 86
-    .line 87
-    iget-object v2, v1, Lpb/a;->a:Ljava/lang/String;
-
-    .line 88
-    .line 89
-    invoke-virtual {v0, v2}, Lob/d;->l(Ljava/lang/String;)V
-
-    .line 90
-    .line 91
-    .line 92
-    :cond_5
-    iget v2, v1, Lpb/a;->b:I
-
-    .line 93
-    .line 94
-    if-ne v2, v4, :cond_6
-
-    .line 95
-    .line 96
-    new-instance v1, Lob/f;
-
-    .line 97
-    .line 98
-    invoke-direct {v1}, Ljava/lang/Exception;-><init>()V
-
-    .line 99
-    .line 100
-    .line 101
-    invoke-virtual {v0, v1}, Lob/d;->j(Ljava/lang/Exception;)V
-
-    .line 102
-    .line 103
-    .line 104
-    goto :goto_6
-
-    .line 105
-    :cond_6
-    const/4 v3, 0x2
-
-    .line 106
-    if-eq v2, v3, :cond_8
-
-    .line 107
-    .line 108
-    if-ne v2, v5, :cond_7
-
-    .line 109
-    .line 110
-    goto :goto_4
-
-    .line 111
-    :cond_7
-    invoke-virtual {v0, v1}, Lob/d;->k(Lpb/a;)V
-
-    .line 112
-    .line 113
-    .line 114
-    goto :goto_6
-
-    .line 115
-    :cond_8
-    :goto_4
-    new-instance v1, Ljava/io/IOException;
-
-    .line 116
-    .line 117
-    const-string v2, "Installation ID could not be validated with the Firebase servers (maybe it was deleted). Firebase Installations will need to create a new Installation ID and auth token. Please retry your last request."
-
-    .line 118
-    .line 119
-    invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    .line 120
-    .line 121
-    .line 122
-    invoke-virtual {v0, v1}, Lob/d;->j(Ljava/lang/Exception;)V
-
-    .line 123
-    .line 124
-    .line 125
-    goto :goto_6
-
-    .line 126
-    :goto_5
-    invoke-virtual {v0, v1}, Lob/d;->j(Ljava/lang/Exception;)V
-
-    .line 127
-    .line 128
-    .line 129
-    :cond_9
-    :goto_6
     return-void
-
-    .line 130
-    :catchall_1
-    move-exception v0
-
-    .line 131
-    if-eqz v2, :cond_a
-
-    .line 132
-    .line 133
-    :try_start_4
-    invoke-virtual {v2}, Lob/b;->o()V
-
-    .line 134
-    .line 135
-    .line 136
-    :cond_a
-    throw v0
-
-    .line 137
-    :goto_7
-    monitor-exit v1
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_0
-
-    .line 138
-    throw v0
-
-    .line 139
-    :pswitch_0
-    iget-object v0, p0, Lob/c;->v:Lob/d;
-
-    .line 140
-    .line 141
-    invoke-virtual {v0}, Lob/d;->b()V
-
-    .line 142
-    .line 143
-    .line 144
-    return-void
-
-    .line 145
-    :pswitch_1
-    iget-object v0, p0, Lob/c;->v:Lob/d;
-
-    .line 146
-    .line 147
-    invoke-virtual {v0}, Lob/d;->b()V
-
-    .line 148
-    .line 149
-    .line 150
-    return-void
-
-    .line 151
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -1,159 +1,315 @@
 .class public final Lo/g2;
-.super Lo/b2;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lo/c2;
-
-
-# static fields
-.field public static final Y:Ljava/lang/reflect/Method;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public X:Lu5/d;
+.field public final synthetic a:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
     .line 1
-    :try_start_0
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    iput p1, p0, Lo/g2;->a:I
 
     .line 2
     .line 3
-    const/16 v1, 0x1c
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    if-gt v0, v1, :cond_0
-
     .line 6
-    .line 7
-    const-class v0, Landroid/widget/PopupWindow;
-
-    .line 8
-    .line 9
-    const-string v1, "setTouchModal"
-
-    .line 10
-    .line 11
-    const/4 v2, 0x1
-
-    .line 12
-    new-array v2, v2, [Ljava/lang/Class;
-
-    .line 13
-    .line 14
-    sget-object v3, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
-
-    .line 15
-    .line 16
-    const/4 v4, 0x0
-
-    .line 17
-    aput-object v3, v2, v4
-
-    .line 18
-    .line 19
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v0
-
-    .line 23
-    sput-object v0, Lo/g2;->Y:Ljava/lang/reflect/Method;
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 24
-    .line 25
-    :cond_0
-    return-void
-
-    .line 26
-    :catch_0
-    const-string v0, "MenuPopupWindow"
-
-    .line 27
-    .line 28
-    const-string v1, "Could not find method setTouchModal() on PopupWindow. Oh well."
-
-    .line 29
-    .line 30
-    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 31
-    .line 32
-    .line 33
     return-void
 .end method
 
 
 # virtual methods
-.method public final e(Ln/l;Landroid/view/MenuItem;)V
-    .locals 1
+.method public final a(Landroid/content/Context;Landroid/content/res/XmlResourceParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lo/g2;->X:Lu5/d;
+    iget v0, p0, Lo/g2;->a:I
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {v0, p1, p2}, Lu5/d;->e(Ln/l;Landroid/view/MenuItem;)V
-
-    .line 6
-    .line 7
-    .line 8
-    :cond_0
-    return-void
-.end method
-
-.method public final p(Landroid/content/Context;Z)Lo/q1;
-    .locals 1
-
-    .line 1
-    new-instance v0, Lo/f2;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p1, p2}, Lo/f2;-><init>(Landroid/content/Context;Z)V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {v0, p0}, Lo/f2;->setHoverListener(Lo/c2;)V
+    :try_start_0
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     .line 7
     .line 8
     .line 9
+    move-result-object p1
+
+    .line 10
+    new-instance v0, Lk5/q;
+
+    .line 11
+    .line 12
+    invoke-direct {v0}, Lk5/q;-><init>()V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {v0, p1, p2, p3, p4}, Lk5/q;->inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 16
+    .line 17
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :catch_0
+    move-exception p1
+
+    .line 20
+    const-string p2, "VdcInflateDelegate"
+
+    .line 21
+    .line 22
+    const-string p3, "Exception while inflating <vector>"
+
+    .line 23
+    .line 24
+    invoke-static {p2, p3, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 25
+    .line 26
+    .line 27
+    const/4 v0, 0x0
+
+    .line 28
+    :goto_0
     return-object v0
-.end method
 
-.method public final s(Ln/l;Ln/n;)V
-    .locals 1
+    .line 29
+    :pswitch_0
+    :try_start_1
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    .line 1
-    iget-object v0, p0, Lo/g2;->X:Lu5/d;
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
 
-    .line 2
-    .line 3
+    .line 33
+    new-instance v1, Lk5/e;
+
+    .line 34
+    .line 35
+    const/4 v2, 0x0
+
+    .line 36
+    invoke-direct {v1, p1, v2}, Lk5/e;-><init>(Landroid/content/Context;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {v1, v0, p2, p3, p4}, Lk5/e;->inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 40
+    .line 41
+    .line 42
+    goto :goto_1
+
+    .line 43
+    :catch_1
+    move-exception p1
+
+    .line 44
+    const-string p2, "AvdcInflateDelegate"
+
+    .line 45
+    .line 46
+    const-string p3, "Exception while inflating <animated-vector>"
+
+    .line 47
+    .line 48
+    invoke-static {p2, p3, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 49
+    .line 50
+    .line 51
+    const/4 v1, 0x0
+
+    .line 52
+    :goto_1
+    return-object v1
+
+    .line 53
+    :pswitch_1
+    :try_start_2
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object v0
+
+    .line 57
+    invoke-static {p1, v0, p2, p3, p4}, Lj/e;->c(Landroid/content/Context;Landroid/content/res/Resources;Landroid/content/res/XmlResourceParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)Lj/e;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p1
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 61
+    goto :goto_2
+
+    .line 62
+    :catch_2
+    move-exception p1
+
+    .line 63
+    const-string p2, "AsldcInflateDelegate"
+
+    .line 64
+    .line 65
+    const-string p3, "Exception while inflating <animated-selector>"
+
+    .line 66
+    .line 67
+    invoke-static {p2, p3, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 68
+    .line 69
+    .line 70
+    const/4 p1, 0x0
+
+    .line 71
+    :goto_2
+    return-object p1
+
+    .line 72
+    :pswitch_2
+    invoke-interface {p3}, Landroid/util/AttributeSet;->getClassAttribute()Ljava/lang/String;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object v0
+
+    .line 76
+    const/4 v1, 0x0
+
+    .line 77
     if-eqz v0, :cond_0
 
-    .line 4
-    .line 5
-    invoke-virtual {v0, p1, p2}, Lu5/d;->s(Ln/l;Ln/n;)V
+    .line 78
+    .line 79
+    :try_start_3
+    const-class v2, Lo/g2;
 
-    .line 6
-    .line 7
-    .line 8
+    .line 80
+    .line 81
+    invoke-virtual {v2}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object v2
+
+    .line 85
+    invoke-virtual {v2, v0}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v0
+
+    .line 89
+    const-class v2, Landroid/graphics/drawable/Drawable;
+
+    .line 90
+    .line 91
+    invoke-virtual {v0, v2}, Ljava/lang/Class;->asSubclass(Ljava/lang/Class;)Ljava/lang/Class;
+
+    .line 92
+    .line 93
+    .line 94
+    move-result-object v0
+
+    .line 95
+    invoke-virtual {v0, v1}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    .line 96
+    .line 97
+    .line 98
+    move-result-object v0
+
+    .line 99
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 100
+    .line 101
+    .line 102
+    move-result-object v0
+
+    .line 103
+    check-cast v0, Landroid/graphics/drawable/Drawable;
+
+    .line 104
+    .line 105
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 106
+    .line 107
+    .line 108
+    move-result-object p1
+
+    .line 109
+    invoke-static {v0, p1, p2, p3, p4}, Lk/a;->c(Landroid/graphics/drawable/Drawable;Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
+    :try_end_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 110
+    .line 111
+    .line 112
+    move-object v1, v0
+
+    .line 113
+    goto :goto_3
+
+    .line 114
+    :catch_3
+    move-exception p1
+
+    .line 115
+    const-string p2, "DrawableDelegate"
+
+    .line 116
+    .line 117
+    const-string p3, "Exception while inflating <drawable>"
+
+    .line 118
+    .line 119
+    invoke-static {p2, p3, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 120
+    .line 121
+    .line 122
     :cond_0
-    return-void
+    :goto_3
+    return-object v1
+
+    .line 123
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

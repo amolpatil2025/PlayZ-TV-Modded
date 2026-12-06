@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/android/material/transformation/ExpandableTransformationBehavior;
 .super Lcom/google/android/material/transformation/ExpandableBehavior;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -78,46 +78,45 @@
 
     .line 18
     .line 19
-    new-instance p2, Lg5/l;
+    new-instance p2, Laa/n;
 
     .line 20
     .line 21
-    const/16 p3, 0x8
+    const/4 p3, 0x1
 
     .line 22
-    .line 23
-    invoke-direct {p2, p3, p0}, Lg5/l;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p2, p3, p0}, Laa/n;-><init>(ILjava/lang/Object;)V
 
+    .line 23
     .line 24
     .line 25
-    .line 26
     invoke-virtual {p1, p2}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
+    .line 26
     .line 27
     .line 28
-    .line 29
     iget-object p1, p0, Lcom/google/android/material/transformation/ExpandableTransformationBehavior;->b:Landroid/animation/AnimatorSet;
 
+    .line 29
     .line 30
-    .line 31
     invoke-virtual {p1}, Landroid/animation/AnimatorSet;->start()V
 
+    .line 31
     .line 32
     .line 33
-    .line 34
     if-nez p4, :cond_2
 
+    .line 34
     .line 35
-    .line 36
     iget-object p1, p0, Lcom/google/android/material/transformation/ExpandableTransformationBehavior;->b:Landroid/animation/AnimatorSet;
 
+    .line 36
     .line 37
-    .line 38
     invoke-virtual {p1}, Landroid/animation/AnimatorSet;->end()V
 
+    .line 38
     .line 39
     .line 40
-    .line 41
     :cond_2
     return-void
 .end method

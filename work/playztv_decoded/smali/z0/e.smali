@@ -1,10 +1,10 @@
 .class public final Lz0/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final v:Lk5/b;
+.field public static final v:Ln5/b;
 
 
 # instance fields
@@ -40,7 +40,7 @@
 
 .field public final p:Landroid/widget/OverScroller;
 
-.field public final q:Li5/a;
+.field public final q:Lg8/g;
 
 .field public r:Landroid/view/View;
 
@@ -56,27 +56,27 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lk5/b;
+    new-instance v0, Ln5/b;
 
     .line 2
     .line 3
     const/4 v1, 0x2
 
     .line 4
-    invoke-direct {v0, v1}, Lk5/b;-><init>(I)V
+    invoke-direct {v0, v1}, Ln5/b;-><init>(I)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lz0/e;->v:Lk5/b;
+    sput-object v0, Lz0/e;->v:Ln5/b;
 
     .line 8
     .line 9
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroidx/coordinatorlayout/widget/CoordinatorLayout;Li5/a;)V
-    .locals 2
+.method public constructor <init>(Landroid/content/Context;Landroidx/coordinatorlayout/widget/CoordinatorLayout;Lg8/g;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -95,155 +95,152 @@
 
     .line 8
     .line 9
-    const/4 v1, 0x0
+    invoke-direct {v0, p0}, Lz0/d;-><init>(Lz0/e;)V
 
     .line 10
-    invoke-direct {v0, v1, p0}, Lz0/d;-><init>(ILjava/lang/Object;)V
-
     .line 11
     .line 12
-    .line 13
     iput-object v0, p0, Lz0/e;->u:Lz0/d;
 
+    .line 13
     .line 14
-    .line 15
     if-eqz p3, :cond_0
 
+    .line 15
     .line 16
-    .line 17
     iput-object p2, p0, Lz0/e;->t:Landroidx/coordinatorlayout/widget/CoordinatorLayout;
 
+    .line 17
     .line 18
-    .line 19
-    iput-object p3, p0, Lz0/e;->q:Li5/a;
+    iput-object p3, p0, Lz0/e;->q:Lg8/g;
 
+    .line 19
     .line 20
-    .line 21
     invoke-static {p1}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
 
+    .line 21
     .line 22
     .line 23
-    .line 24
     move-result-object p2
 
-    .line 25
+    .line 24
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
+    .line 25
     .line 26
     .line 27
-    .line 28
     move-result-object p3
 
-    .line 29
+    .line 28
     invoke-virtual {p3}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
+    .line 29
     .line 30
     .line 31
-    .line 32
     move-result-object p3
 
-    .line 33
+    .line 32
     iget p3, p3, Landroid/util/DisplayMetrics;->density:F
 
+    .line 33
     .line 34
-    .line 35
     const/high16 v0, 0x41a00000    # 20.0f
 
+    .line 35
     .line 36
-    .line 37
     mul-float/2addr p3, v0
 
-    .line 38
+    .line 37
     const/high16 v0, 0x3f000000    # 0.5f
 
+    .line 38
     .line 39
-    .line 40
     add-float/2addr p3, v0
 
-    .line 41
+    .line 40
     float-to-int p3, p3
 
-    .line 42
+    .line 41
     iput p3, p0, Lz0/e;->o:I
 
+    .line 42
     .line 43
-    .line 44
     invoke-virtual {p2}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
 
+    .line 44
     .line 45
     .line 46
-    .line 47
     move-result p3
 
-    .line 48
+    .line 47
     iput p3, p0, Lz0/e;->b:I
 
+    .line 48
     .line 49
-    .line 50
     invoke-virtual {p2}, Landroid/view/ViewConfiguration;->getScaledMaximumFlingVelocity()I
 
+    .line 50
     .line 51
     .line 52
-    .line 53
     move-result p3
 
-    .line 54
+    .line 53
     int-to-float p3, p3
 
-    .line 55
+    .line 54
     iput p3, p0, Lz0/e;->m:F
 
+    .line 55
     .line 56
-    .line 57
     invoke-virtual {p2}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
 
+    .line 57
     .line 58
     .line 59
-    .line 60
     move-result p2
 
-    .line 61
+    .line 60
     int-to-float p2, p2
 
-    .line 62
+    .line 61
     iput p2, p0, Lz0/e;->n:F
 
+    .line 62
     .line 63
-    .line 64
     new-instance p2, Landroid/widget/OverScroller;
 
+    .line 64
     .line 65
-    .line 66
-    sget-object p3, Lz0/e;->v:Lk5/b;
+    sget-object p3, Lz0/e;->v:Ln5/b;
 
+    .line 66
     .line 67
-    .line 68
     invoke-direct {p2, p1, p3}, Landroid/widget/OverScroller;-><init>(Landroid/content/Context;Landroid/view/animation/Interpolator;)V
 
+    .line 68
     .line 69
     .line 70
-    .line 71
     iput-object p2, p0, Lz0/e;->p:Landroid/widget/OverScroller;
 
+    .line 71
     .line 72
-    .line 73
     return-void
 
-    .line 74
+    .line 73
     :cond_0
     new-instance p1, Ljava/lang/IllegalArgumentException;
 
+    .line 74
     .line 75
-    .line 76
     const-string p2, "Callback may not be null"
 
+    .line 76
     .line 77
-    .line 78
     invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
+    .line 78
     .line 79
     .line 80
-    .line 81
     throw p1
 .end method
 
@@ -394,11 +391,11 @@
 
     .line 12
     .line 13
-    iget-object v0, p0, Lz0/e;->q:Li5/a;
+    iget-object v0, p0, Lz0/e;->q:Lg8/g;
 
     .line 14
     .line 15
-    invoke-virtual {v0, p1, p2}, Li5/a;->P(Landroid/view/View;I)V
+    invoke-virtual {v0, p1, p2}, Lg8/g;->w(Landroid/view/View;I)V
 
     .line 16
     .line 17
@@ -477,11 +474,11 @@
 
     .line 5
     :cond_0
-    iget-object v1, p0, Lz0/e;->q:Li5/a;
+    iget-object v1, p0, Lz0/e;->q:Lg8/g;
 
     .line 6
     .line 7
-    invoke-virtual {v1, p1}, Li5/a;->A(Landroid/view/View;)I
+    invoke-virtual {v1, p1}, Lg8/g;->r(Landroid/view/View;)I
 
     .line 8
     .line 9
@@ -507,7 +504,7 @@
 
     .line 17
     :goto_0
-    invoke-virtual {v1}, Li5/a;->B()I
+    invoke-virtual {v1}, Lg8/g;->s()I
 
     .line 18
     .line 19
@@ -1017,7 +1014,7 @@
 
     .line 40
     .line 41
-    sget-object v9, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v9, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 42
     .line 43
@@ -1035,7 +1032,7 @@
 
     .line 49
     .line 50
-    sget-object v9, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v9, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 51
     .line 52
@@ -1054,7 +1051,7 @@
     .line 58
     .line 59
     :cond_2
-    iget-object v6, p0, Lz0/e;->q:Li5/a;
+    iget-object v6, p0, Lz0/e;->q:Lg8/g;
 
     .line 60
     .line 61
@@ -1062,7 +1059,7 @@
 
     .line 62
     .line 63
-    invoke-virtual {v6, v7, v4, v5}, Li5/a;->R(Landroid/view/View;II)V
+    invoke-virtual {v6, v7, v4, v5}, Lg8/g;->y(Landroid/view/View;II)V
 
     .line 64
     .line 65
@@ -1166,7 +1163,7 @@
 
     .line 10
     .line 11
-    iget-object v2, p0, Lz0/e;->q:Li5/a;
+    iget-object v2, p0, Lz0/e;->q:Lg8/g;
 
     .line 12
     .line 13
@@ -1506,11 +1503,11 @@
 
     .line 107
     :goto_5
-    iget-object v6, p0, Lz0/e;->q:Li5/a;
+    iget-object v6, p0, Lz0/e;->q:Lg8/g;
 
     .line 108
     .line 109
-    invoke-virtual {v6, p2}, Li5/a;->A(Landroid/view/View;)I
+    invoke-virtual {v6, p2}, Lg8/g;->r(Landroid/view/View;)I
 
     .line 110
     .line 111
@@ -1526,7 +1523,7 @@
     move-result p2
 
     .line 117
-    invoke-virtual {v6}, Li5/a;->B()I
+    invoke-virtual {v6}, Lg8/g;->s()I
 
     .line 118
     .line 119
@@ -1732,7 +1729,7 @@
     const/4 v4, 0x2
 
     .line 36
-    iget-object v5, p0, Lz0/e;->q:Li5/a;
+    iget-object v5, p0, Lz0/e;->q:Lg8/g;
 
     .line 37
     .line 38
@@ -2091,7 +2088,7 @@
     const/4 v0, 0x0
 
     .line 201
-    invoke-virtual {v5, p1, v0, v0}, Li5/a;->S(Landroid/view/View;FF)V
+    invoke-virtual {v5, p1, v0, v0}, Lg8/g;->z(Landroid/view/View;FF)V
 
     .line 202
     .line 203
@@ -2275,7 +2272,7 @@
 
     .line 287
     .line 288
-    invoke-virtual {v5, v7, v2}, Li5/a;->g(Landroid/view/View;I)I
+    invoke-virtual {v5, v7, v2}, Lg8/g;->e(Landroid/view/View;I)I
 
     .line 289
     .line 290
@@ -2291,7 +2288,7 @@
 
     .line 295
     .line 296
-    sget-object v8, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v8, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 297
     .line 298
@@ -2309,7 +2306,7 @@
 
     .line 304
     .line 305
-    invoke-virtual {v5, v4, v3}, Li5/a;->h(Landroid/view/View;I)I
+    invoke-virtual {v5, v4, v3}, Lg8/g;->f(Landroid/view/View;I)I
 
     .line 306
     .line 307
@@ -2325,7 +2322,7 @@
 
     .line 312
     .line 313
-    sget-object v7, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v7, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 314
     .line 315
@@ -2348,7 +2345,7 @@
 
     .line 323
     .line 324
-    invoke-virtual {v5, v0, v2, v3}, Li5/a;->R(Landroid/view/View;II)V
+    invoke-virtual {v5, v0, v2, v3}, Lg8/g;->y(Landroid/view/View;II)V
 
     .line 325
     .line 326
@@ -2839,7 +2836,7 @@
 
     .line 74
     .line 75
-    iget-object v3, p0, Lz0/e;->q:Li5/a;
+    iget-object v3, p0, Lz0/e;->q:Lg8/g;
 
     .line 76
     .line 77
@@ -2847,7 +2844,7 @@
 
     .line 78
     .line 79
-    invoke-virtual {v3, v4, v0, v2}, Li5/a;->S(Landroid/view/View;FF)V
+    invoke-virtual {v3, v4, v0, v2}, Lg8/g;->z(Landroid/view/View;FF)V
 
     .line 80
     .line 81
@@ -3316,11 +3313,11 @@
 
     .line 13
     .line 14
-    iget-object v0, p0, Lz0/e;->q:Li5/a;
+    iget-object v0, p0, Lz0/e;->q:Lg8/g;
 
     .line 15
     .line 16
-    invoke-virtual {v0, p1}, Li5/a;->Q(I)V
+    invoke-virtual {v0, p1}, Lg8/g;->x(I)V
 
     .line 17
     .line 18
@@ -3802,11 +3799,11 @@
     add-int/2addr v12, v11
 
     .line 178
-    iget-object v13, v0, Lz0/e;->q:Li5/a;
+    iget-object v13, v0, Lz0/e;->q:Lg8/g;
 
     .line 179
     .line 180
-    invoke-virtual {v13, v7, v12}, Li5/a;->g(Landroid/view/View;I)I
+    invoke-virtual {v13, v7, v12}, Lg8/g;->e(Landroid/view/View;I)I
 
     .line 181
     .line 182
@@ -3828,7 +3825,7 @@
     add-int/2addr v15, v14
 
     .line 190
-    invoke-virtual {v13, v7, v15}, Li5/a;->h(Landroid/view/View;I)I
+    invoke-virtual {v13, v7, v15}, Lg8/g;->f(Landroid/view/View;I)I
 
     .line 191
     .line 192
@@ -3836,7 +3833,7 @@
     move-result v15
 
     .line 194
-    invoke-virtual {v13, v7}, Li5/a;->A(Landroid/view/View;)I
+    invoke-virtual {v13, v7}, Lg8/g;->r(Landroid/view/View;)I
 
     .line 195
     .line 196
@@ -3844,7 +3841,7 @@
     move-result v16
 
     .line 198
-    invoke-virtual {v13}, Li5/a;->B()I
+    invoke-virtual {v13}, Lg8/g;->s()I
 
     .line 199
     .line 200
@@ -4135,11 +4132,11 @@
 
     .line 12
     .line 13
-    iget-object v0, p0, Lz0/e;->q:Li5/a;
+    iget-object v0, p0, Lz0/e;->q:Lg8/g;
 
     .line 14
     .line 15
-    invoke-virtual {v0, p1, p2}, Li5/a;->Y(Landroid/view/View;I)Z
+    invoke-virtual {v0, p1, p2}, Lg8/g;->I(Landroid/view/View;I)Z
 
     .line 16
     .line 17

@@ -1,16 +1,16 @@
 .class public Lcom/airbnb/lottie/LottieAnimationView;
 .super Landroidx/appcompat/widget/AppCompatImageView;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final K:Ll5/e;
+.field public static final K:Lo5/d;
 
 
 # instance fields
 .field public A:I
 
-.field public final B:Ll5/w;
+.field public final B:Lo5/v;
 
 .field public C:Ljava/lang/String;
 
@@ -26,13 +26,13 @@
 
 .field public final I:Ljava/util/HashSet;
 
-.field public J:Ll5/c0;
+.field public J:Lo5/b0;
 
-.field public final x:Ll5/i;
+.field public final x:Lo5/h;
 
-.field public final y:Ll5/i;
+.field public final y:Lo5/h;
 
-.field public z:Ll5/y;
+.field public z:Lo5/x;
 
 
 # direct methods
@@ -40,7 +40,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Ll5/e;
+    new-instance v0, Lo5/d;
 
     .line 2
     .line 3
@@ -49,7 +49,7 @@
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lcom/airbnb/lottie/LottieAnimationView;->K:Ll5/e;
+    sput-object v0, Lcom/airbnb/lottie/LottieAnimationView;->K:Lo5/d;
 
     .line 7
     .line 8
@@ -65,35 +65,35 @@
     .line 2
     .line 3
     .line 4
-    new-instance p1, Ll5/i;
+    new-instance p1, Lo5/h;
 
     .line 5
     .line 6
     const/4 v0, 0x1
 
     .line 7
-    invoke-direct {p1, p0, v0}, Ll5/i;-><init>(Lcom/airbnb/lottie/LottieAnimationView;I)V
+    invoke-direct {p1, p0, v0}, Lo5/h;-><init>(Lcom/airbnb/lottie/LottieAnimationView;I)V
 
     .line 8
     .line 9
     .line 10
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->x:Ll5/i;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->x:Lo5/h;
 
     .line 11
     .line 12
-    new-instance p1, Ll5/i;
+    new-instance p1, Lo5/h;
 
     .line 13
     .line 14
     const/4 v1, 0x0
 
     .line 15
-    invoke-direct {p1, p0, v1}, Ll5/i;-><init>(Lcom/airbnb/lottie/LottieAnimationView;I)V
+    invoke-direct {p1, p0, v1}, Lo5/h;-><init>(Lcom/airbnb/lottie/LottieAnimationView;I)V
 
     .line 16
     .line 17
     .line 18
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->y:Ll5/i;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->y:Lo5/h;
 
     .line 19
     .line 20
@@ -101,16 +101,16 @@
 
     .line 21
     .line 22
-    new-instance p1, Ll5/w;
+    new-instance p1, Lo5/v;
 
     .line 23
     .line 24
-    invoke-direct {p1}, Ll5/w;-><init>()V
+    invoke-direct {p1}, Lo5/v;-><init>()V
 
     .line 25
     .line 26
     .line 27
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 28
     .line 29
@@ -152,7 +152,7 @@
 
     .line 48
     .line 49
-    sget v3, Ll5/e0;->lottieAnimationViewStyle:I
+    sget v3, Lo5/d0;->lottieAnimationViewStyle:I
 
     .line 50
     .line 51
@@ -164,7 +164,7 @@
     move-result-object v4
 
     .line 55
-    sget-object v5, Ll5/f0;->LottieAnimationView:[I
+    sget-object v5, Lo5/e0;->LottieAnimationView:[I
 
     .line 56
     .line 57
@@ -176,7 +176,7 @@
     move-result-object p2
 
     .line 61
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_cacheComposition:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_cacheComposition:I
 
     .line 62
     .line 63
@@ -192,7 +192,7 @@
 
     .line 68
     .line 69
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_rawRes:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_rawRes:I
 
     .line 70
     .line 71
@@ -204,7 +204,7 @@
     move-result v3
 
     .line 75
-    sget v4, Ll5/f0;->LottieAnimationView_lottie_fileName:I
+    sget v4, Lo5/e0;->LottieAnimationView_lottie_fileName:I
 
     .line 76
     .line 77
@@ -216,7 +216,7 @@
     move-result v4
 
     .line 81
-    sget v5, Ll5/f0;->LottieAnimationView_lottie_url:I
+    sget v5, Lo5/e0;->LottieAnimationView_lottie_url:I
 
     .line 82
     .line 83
@@ -262,7 +262,7 @@
 
     .line 101
     .line 102
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_rawRes:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_rawRes:I
 
     .line 103
     .line 104
@@ -291,7 +291,7 @@
 
     .line 115
     .line 116
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_fileName:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_fileName:I
 
     .line 117
     .line 118
@@ -320,7 +320,7 @@
 
     .line 129
     .line 130
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_url:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_url:I
 
     .line 131
     .line 132
@@ -343,7 +343,7 @@
     .line 141
     :cond_4
     :goto_1
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_fallbackRes:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_fallbackRes:I
 
     .line 142
     .line 143
@@ -360,7 +360,7 @@
     .line 148
     .line 149
     .line 150
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_autoPlay:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_autoPlay:I
 
     .line 151
     .line 152
@@ -381,7 +381,7 @@
     .line 159
     .line 160
     :cond_5
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_loop:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_loop:I
 
     .line 161
     .line 162
@@ -400,7 +400,7 @@
 
     .line 168
     .line 169
-    iget-object v3, p1, Ll5/w;->v:Lx5/d;
+    iget-object v3, p1, Lo5/v;->v:La6/e;
 
     .line 170
     .line 171
@@ -410,7 +410,7 @@
     .line 173
     .line 174
     :cond_6
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_repeatMode:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_repeatMode:I
 
     .line 175
     .line 176
@@ -426,7 +426,7 @@
 
     .line 181
     .line 182
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_repeatMode:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_repeatMode:I
 
     .line 183
     .line 184
@@ -444,7 +444,7 @@
     .line 190
     .line 191
     :cond_7
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_repeatCount:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_repeatCount:I
 
     .line 192
     .line 193
@@ -460,7 +460,7 @@
 
     .line 198
     .line 199
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_repeatCount:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_repeatCount:I
 
     .line 200
     .line 201
@@ -478,7 +478,7 @@
     .line 207
     .line 208
     :cond_8
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_speed:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_speed:I
 
     .line 209
     .line 210
@@ -498,7 +498,7 @@
 
     .line 217
     .line 218
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_speed:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_speed:I
 
     .line 219
     .line 220
@@ -516,7 +516,7 @@
     .line 226
     .line 227
     :cond_9
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_clipToCompositionBounds:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_clipToCompositionBounds:I
 
     .line 228
     .line 229
@@ -532,7 +532,7 @@
 
     .line 234
     .line 235
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_clipToCompositionBounds:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_clipToCompositionBounds:I
 
     .line 236
     .line 237
@@ -550,7 +550,7 @@
     .line 243
     .line 244
     :cond_a
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_clipTextToBoundingBox:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_clipTextToBoundingBox:I
 
     .line 245
     .line 246
@@ -566,7 +566,7 @@
 
     .line 251
     .line 252
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_clipTextToBoundingBox:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_clipTextToBoundingBox:I
 
     .line 253
     .line 254
@@ -584,7 +584,7 @@
     .line 260
     .line 261
     :cond_b
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_defaultFontFileExtension:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_defaultFontFileExtension:I
 
     .line 262
     .line 263
@@ -600,7 +600,7 @@
 
     .line 268
     .line 269
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_defaultFontFileExtension:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_defaultFontFileExtension:I
 
     .line 270
     .line 271
@@ -618,7 +618,7 @@
     .line 277
     .line 278
     :cond_c
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_imageAssetsFolder:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_imageAssetsFolder:I
 
     .line 279
     .line 280
@@ -635,7 +635,7 @@
     .line 285
     .line 286
     .line 287
-    sget v3, Ll5/f0;->LottieAnimationView_lottie_progress:I
+    sget v3, Lo5/e0;->LottieAnimationView_lottie_progress:I
 
     .line 288
     .line 289
@@ -647,7 +647,7 @@
     move-result v3
 
     .line 293
-    sget v6, Ll5/f0;->LottieAnimationView_lottie_progress:I
+    sget v6, Lo5/e0;->LottieAnimationView_lottie_progress:I
 
     .line 294
     .line 295
@@ -666,7 +666,7 @@
 
     .line 301
     .line 302
-    sget-object v3, Ll5/h;->v:Ll5/h;
+    sget-object v3, Lo5/g;->v:Lo5/g;
 
     .line 303
     .line 304
@@ -676,12 +676,12 @@
     .line 306
     .line 307
     :cond_d
-    invoke-virtual {p1, v6}, Ll5/w;->s(F)V
+    invoke-virtual {p1, v6}, Lo5/v;->s(F)V
 
     .line 308
     .line 309
     .line 310
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_enableMergePathsForKitKatAndAbove:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_enableMergePathsForKitKatAndAbove:I
 
     .line 311
     .line 312
@@ -693,7 +693,7 @@
     move-result v2
 
     .line 316
-    iget-boolean v3, p1, Ll5/w;->F:Z
+    iget-boolean v3, p1, Lo5/v;->F:Z
 
     .line 317
     .line 318
@@ -705,11 +705,11 @@
 
     .line 321
     :cond_e
-    iput-boolean v2, p1, Ll5/w;->F:Z
+    iput-boolean v2, p1, Lo5/v;->F:Z
 
     .line 322
     .line 323
-    iget-object v2, p1, Ll5/w;->u:Ll5/j;
+    iget-object v2, p1, Lo5/v;->u:Lo5/i;
 
     .line 324
     .line 325
@@ -717,14 +717,14 @@
 
     .line 326
     .line 327
-    invoke-virtual {p1}, Ll5/w;->c()V
+    invoke-virtual {p1}, Lo5/v;->c()V
 
     .line 328
     .line 329
     .line 330
     :cond_f
     :goto_2
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_colorFilter:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_colorFilter:I
 
     .line 331
     .line 332
@@ -740,7 +740,7 @@
 
     .line 337
     .line 338
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_colorFilter:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_colorFilter:I
 
     .line 339
     .line 340
@@ -768,7 +768,7 @@
     move-result-object v2
 
     .line 352
-    new-instance v3, Ll5/h0;
+    new-instance v3, Lo5/g0;
 
     .line 353
     .line 354
@@ -789,7 +789,7 @@
     .line 361
     .line 362
     .line 363
-    new-instance v2, Lq5/e;
+    new-instance v2, Lt5/e;
 
     .line 364
     .line 365
@@ -805,31 +805,31 @@
     move-result-object v4
 
     .line 371
-    invoke-direct {v2, v4}, Lq5/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {v2, v4}, Lt5/e;-><init>([Ljava/lang/String;)V
 
     .line 372
     .line 373
     .line 374
-    new-instance v4, Lq4/g1;
+    new-instance v4, Lk4/v;
 
     .line 375
     .line 376
-    invoke-direct {v4, v3}, Lq4/g1;-><init>(Ll5/h0;)V
+    invoke-direct {v4, v3}, Lk4/v;-><init>(Lo5/g0;)V
 
     .line 377
     .line 378
     .line 379
-    sget-object v3, Ll5/z;->F:Landroid/graphics/ColorFilter;
+    sget-object v3, Lo5/y;->F:Landroid/graphics/ColorFilter;
 
     .line 380
     .line 381
-    invoke-virtual {p1, v2, v3, v4}, Ll5/w;->a(Lq5/e;Ljava/lang/Object;Lq4/g1;)V
+    invoke-virtual {p1, v2, v3, v4}, Lo5/v;->a(Lt5/e;Ljava/lang/Object;Lk4/v;)V
 
     .line 382
     .line 383
     .line 384
     :cond_10
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_renderMode:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_renderMode:I
 
     .line 385
     .line 386
@@ -845,7 +845,7 @@
 
     .line 391
     .line 392
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_renderMode:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_renderMode:I
 
     .line 393
     .line 394
@@ -857,7 +857,7 @@
     move-result v2
 
     .line 398
-    invoke-static {}, Ll5/g0;->values()[Ll5/g0;
+    invoke-static {}, Lo5/f0;->values()[Lo5/f0;
 
     .line 399
     .line 400
@@ -876,7 +876,7 @@
 
     .line 406
     :cond_11
-    invoke-static {}, Ll5/g0;->values()[Ll5/g0;
+    invoke-static {}, Lo5/f0;->values()[Lo5/f0;
 
     .line 407
     .line 408
@@ -888,13 +888,13 @@
 
     .line 411
     .line 412
-    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setRenderMode(Ll5/g0;)V
+    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setRenderMode(Lo5/f0;)V
 
     .line 413
     .line 414
     .line 415
     :cond_12
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_asyncUpdates:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_asyncUpdates:I
 
     .line 416
     .line 417
@@ -910,7 +910,7 @@
 
     .line 422
     .line 423
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_asyncUpdates:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_asyncUpdates:I
 
     .line 424
     .line 425
@@ -922,7 +922,7 @@
     move-result v2
 
     .line 429
-    invoke-static {}, Ll5/g0;->values()[Ll5/g0;
+    invoke-static {}, Lo5/f0;->values()[Lo5/f0;
 
     .line 430
     .line 431
@@ -941,7 +941,7 @@
 
     .line 437
     :cond_13
-    invoke-static {}, Ll5/a;->values()[Ll5/a;
+    invoke-static {}, Lo5/a;->values()[Lo5/a;
 
     .line 438
     .line 439
@@ -953,13 +953,13 @@
 
     .line 442
     .line 443
-    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setAsyncUpdates(Ll5/a;)V
+    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setAsyncUpdates(Lo5/a;)V
 
     .line 444
     .line 445
     .line 446
     :cond_14
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_ignoreDisabledSystemAnimations:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_ignoreDisabledSystemAnimations:I
 
     .line 447
     .line 448
@@ -976,7 +976,7 @@
     .line 453
     .line 454
     .line 455
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_useCompositionFrameRate:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_useCompositionFrameRate:I
 
     .line 456
     .line 457
@@ -992,7 +992,7 @@
 
     .line 462
     .line 463
-    sget v2, Ll5/f0;->LottieAnimationView_lottie_useCompositionFrameRate:I
+    sget v2, Lo5/e0;->LottieAnimationView_lottie_useCompositionFrameRate:I
 
     .line 464
     .line 465
@@ -1023,7 +1023,7 @@
     move-result-object p2
 
     .line 479
-    sget-object v2, Lx5/g;->a:Lb8/j;
+    sget-object v2, La6/i;->a:La6/h;
 
     .line 480
     .line 481
@@ -1063,29 +1063,29 @@
 
     .line 497
     :goto_3
-    iput-boolean v0, p1, Ll5/w;->w:Z
+    iput-boolean v0, p1, Lo5/v;->w:Z
 
     .line 498
     .line 499
     return-void
 .end method
 
-.method private setCompositionTask(Ll5/c0;)V
+.method private setCompositionTask(Lo5/b0;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ll5/c0;",
+            "Lo5/b0;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p1, Ll5/c0;->d:Ll5/a0;
+    iget-object v0, p1, Lo5/b0;->d:Lo5/z;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 4
     .line 5
@@ -1105,11 +1105,11 @@
 
     .line 12
     .line 13
-    iget-object v1, v1, Ll5/w;->u:Ll5/j;
+    iget-object v1, v1, Lo5/v;->u:Lo5/i;
 
     .line 14
     .line 15
-    iget-object v0, v0, Ll5/a0;->a:Ll5/j;
+    iget-object v0, v0, Lo5/z;->a:Lo5/i;
 
     .line 16
     .line 17
@@ -1125,7 +1125,7 @@
 
     .line 21
     .line 22
-    sget-object v1, Ll5/h;->u:Ll5/h;
+    sget-object v1, Lo5/g;->u:Lo5/g;
 
     .line 23
     .line 24
@@ -1134,11 +1134,11 @@
     .line 25
     .line 26
     .line 27
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 28
     .line 29
-    invoke-virtual {v0}, Ll5/w;->d()V
+    invoke-virtual {v0}, Lo5/v;->d()V
 
     .line 30
     .line 31
@@ -1148,25 +1148,25 @@
     .line 33
     .line 34
     .line 35
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->x:Ll5/i;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->x:Lo5/h;
 
     .line 36
     .line 37
-    invoke-virtual {p1, v0}, Ll5/c0;->b(Ll5/y;)V
+    invoke-virtual {p1, v0}, Lo5/b0;->b(Lo5/x;)V
 
     .line 38
     .line 39
     .line 40
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->y:Ll5/i;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->y:Lo5/h;
 
     .line 41
     .line 42
-    invoke-virtual {p1, v0}, Ll5/c0;->a(Ll5/y;)V
+    invoke-virtual {p1, v0}, Lo5/b0;->a(Lo5/x;)V
 
     .line 43
     .line 44
     .line 45
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->J:Ll5/c0;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->J:Lo5/b0;
 
     .line 46
     .line 47
@@ -1179,7 +1179,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->J:Ll5/c0;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->J:Lo5/b0;
 
     .line 2
     .line 3
@@ -1187,7 +1187,7 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->x:Ll5/i;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->x:Lo5/h;
 
     .line 6
     .line 7
@@ -1195,7 +1195,7 @@
 
     .line 8
     :try_start_0
-    iget-object v2, v0, Ll5/c0;->a:Ljava/util/LinkedHashSet;
+    iget-object v2, v0, Lo5/b0;->a:Ljava/util/LinkedHashSet;
 
     .line 9
     .line 10
@@ -1209,15 +1209,15 @@
     monitor-exit v0
 
     .line 14
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->J:Ll5/c0;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->J:Lo5/b0;
 
     .line 15
     .line 16
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->y:Ll5/i;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->y:Lo5/h;
 
     .line 17
     .line 18
-    invoke-virtual {v0, v1}, Ll5/c0;->e(Ll5/i;)V
+    invoke-virtual {v0, v1}, Lo5/b0;->e(Lo5/h;)V
 
     .line 19
     .line 20
@@ -1242,15 +1242,15 @@
     return-void
 .end method
 
-.method public getAsyncUpdates()Ll5/a;
+.method public getAsyncUpdates()Lo5/a;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->d0:Ll5/a;
+    iget-object v0, v0, Lo5/v;->d0:Lo5/a;
 
     .line 4
     .line 5
@@ -1262,7 +1262,7 @@
 
     .line 8
     :cond_0
-    sget-object v0, Ll5/a;->u:Ll5/a;
+    sget-object v0, Lo5/a;->u:Lo5/a;
 
     .line 9
     .line 10
@@ -1273,11 +1273,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->d0:Ll5/a;
+    iget-object v0, v0, Lo5/v;->d0:Lo5/a;
 
     .line 4
     .line 5
@@ -1289,12 +1289,12 @@
 
     .line 8
     :cond_0
-    sget-object v0, Ll5/a;->u:Ll5/a;
+    sget-object v0, Lo5/a;->u:Lo5/a;
 
     .line 9
     .line 10
     :goto_0
-    sget-object v1, Ll5/a;->v:Ll5/a;
+    sget-object v1, Lo5/a;->v:Lo5/a;
 
     .line 11
     .line 12
@@ -1319,11 +1319,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-boolean v0, v0, Ll5/w;->N:Z
+    iget-boolean v0, v0, Lo5/v;->N:Z
 
     .line 4
     .line 5
@@ -1334,18 +1334,18 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-boolean v0, v0, Ll5/w;->H:Z
+    iget-boolean v0, v0, Lo5/v;->H:Z
 
     .line 4
     .line 5
     return v0
 .end method
 
-.method public getComposition()Ll5/j;
+.method public getComposition()Lo5/i;
     .locals 2
 
     .line 1
@@ -1357,7 +1357,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 6
     .line 7
@@ -1365,7 +1365,7 @@
 
     .line 8
     .line 9
-    iget-object v0, v1, Ll5/w;->u:Ll5/j;
+    iget-object v0, v1, Lo5/v;->u:Lo5/i;
 
     .line 10
     .line 11
@@ -1383,7 +1383,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lcom/airbnb/lottie/LottieAnimationView;->getComposition()Ll5/j;
+    invoke-virtual {p0}, Lcom/airbnb/lottie/LottieAnimationView;->getComposition()Lo5/i;
 
     .line 2
     .line 3
@@ -1395,7 +1395,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {v0}, Ll5/j;->b()F
+    invoke-virtual {v0}, Lo5/i;->b()F
 
     .line 8
     .line 9
@@ -1421,15 +1421,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
-    iget v0, v0, Lx5/d;->B:F
+    iget v0, v0, La6/e;->B:F
 
     .line 6
     .line 7
@@ -1443,11 +1443,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->B:Ljava/lang/String;
+    iget-object v0, v0, Lo5/v;->B:Ljava/lang/String;
 
     .line 4
     .line 5
@@ -1458,11 +1458,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-boolean v0, v0, Ll5/w;->G:Z
+    iget-boolean v0, v0, Lo5/v;->G:Z
 
     .line 4
     .line 5
@@ -1473,15 +1473,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lx5/d;->b()F
+    invoke-virtual {v0}, La6/e;->b()F
 
     .line 6
     .line 7
@@ -1496,15 +1496,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lx5/d;->c()F
+    invoke-virtual {v0}, La6/e;->c()F
 
     .line 6
     .line 7
@@ -1515,15 +1515,15 @@
     return v0
 .end method
 
-.method public getPerformanceTracker()Ll5/d0;
+.method public getPerformanceTracker()Lo5/c0;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->u:Ll5/j;
+    iget-object v0, v0, Lo5/v;->u:Lo5/i;
 
     .line 4
     .line 5
@@ -1531,7 +1531,7 @@
 
     .line 6
     .line 7
-    iget-object v0, v0, Ll5/j;->a:Ll5/d0;
+    iget-object v0, v0, Lo5/i;->a:Lo5/c0;
 
     .line 8
     .line 9
@@ -1549,15 +1549,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lx5/d;->a()F
+    invoke-virtual {v0}, La6/e;->a()F
 
     .line 6
     .line 7
@@ -1568,15 +1568,15 @@
     return v0
 .end method
 
-.method public getRenderMode()Ll5/g0;
+.method public getRenderMode()Lo5/f0;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-boolean v0, v0, Ll5/w;->P:Z
+    iget-boolean v0, v0, Lo5/v;->P:Z
 
     .line 4
     .line 5
@@ -1584,7 +1584,7 @@
 
     .line 6
     .line 7
-    sget-object v0, Ll5/g0;->w:Ll5/g0;
+    sget-object v0, Lo5/f0;->w:Lo5/f0;
 
     .line 8
     .line 9
@@ -1592,7 +1592,7 @@
 
     .line 10
     :cond_0
-    sget-object v0, Ll5/g0;->v:Ll5/g0;
+    sget-object v0, Lo5/f0;->v:Lo5/f0;
 
     .line 11
     .line 12
@@ -1603,11 +1603,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
@@ -1626,11 +1626,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
@@ -1649,15 +1649,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
-    iget v0, v0, Lx5/d;->x:F
+    iget v0, v0, La6/e;->x:F
 
     .line 6
     .line 7
@@ -1681,7 +1681,7 @@
     move-result-object v0
 
     .line 8
-    instance-of v1, v0, Ll5/w;
+    instance-of v1, v0, Lo5/v;
 
     .line 9
     .line 10
@@ -1689,15 +1689,15 @@
 
     .line 11
     .line 12
-    check-cast v0, Ll5/w;
+    check-cast v0, Lo5/v;
 
     .line 13
     .line 14
-    iget-boolean v0, v0, Ll5/w;->P:Z
+    iget-boolean v0, v0, Lo5/v;->P:Z
 
     .line 15
     .line 16
-    sget-object v1, Ll5/g0;->w:Ll5/g0;
+    sget-object v1, Lo5/f0;->w:Lo5/f0;
 
     .line 17
     .line 18
@@ -1712,7 +1712,7 @@
 
     .line 22
     :cond_0
-    sget-object v0, Ll5/g0;->v:Ll5/g0;
+    sget-object v0, Lo5/f0;->v:Lo5/f0;
 
     .line 23
     .line 24
@@ -1721,11 +1721,11 @@
 
     .line 25
     .line 26
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 27
     .line 28
-    invoke-virtual {v0}, Ll5/w;->invalidateSelf()V
+    invoke-virtual {v0}, Lo5/v;->invalidateSelf()V
 
     .line 29
     .line 30
@@ -1746,7 +1746,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 6
     .line 7
@@ -1800,11 +1800,11 @@
 
     .line 13
     .line 14
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 15
     .line 16
-    invoke-virtual {v0}, Ll5/w;->j()V
+    invoke-virtual {v0}, Lo5/v;->j()V
 
     .line 17
     .line 18
@@ -1817,7 +1817,7 @@
     .locals 4
 
     .line 1
-    instance-of v0, p1, Ll5/g;
+    instance-of v0, p1, Lo5/f;
 
     .line 2
     .line 3
@@ -1834,7 +1834,7 @@
 
     .line 9
     :cond_0
-    check-cast p1, Ll5/g;
+    check-cast p1, Lo5/f;
 
     .line 10
     .line 11
@@ -1851,7 +1851,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object v0, p1, Ll5/g;->u:Ljava/lang/String;
+    iget-object v0, p1, Lo5/f;->u:Ljava/lang/String;
 
     .line 19
     .line 20
@@ -1863,7 +1863,7 @@
 
     .line 23
     .line 24
-    sget-object v1, Ll5/h;->u:Ll5/h;
+    sget-object v1, Lo5/g;->u:Lo5/g;
 
     .line 25
     .line 26
@@ -1905,7 +1905,7 @@
     .line 44
     .line 45
     :cond_1
-    iget v2, p1, Ll5/g;->v:I
+    iget v2, p1, Lo5/f;->v:I
 
     .line 46
     .line 47
@@ -1939,7 +1939,7 @@
     .line 61
     .line 62
     :cond_2
-    sget-object v1, Ll5/h;->v:Ll5/h;
+    sget-object v1, Lo5/g;->v:Lo5/g;
 
     .line 63
     .line 64
@@ -1951,7 +1951,7 @@
     move-result v1
 
     .line 68
-    iget-object v2, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v2, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 69
     .line 70
@@ -1959,17 +1959,17 @@
 
     .line 71
     .line 72
-    iget v1, p1, Ll5/g;->w:F
+    iget v1, p1, Lo5/f;->w:F
 
     .line 73
     .line 74
-    invoke-virtual {v2, v1}, Ll5/w;->s(F)V
+    invoke-virtual {v2, v1}, Lo5/v;->s(F)V
 
     .line 75
     .line 76
     .line 77
     :cond_3
-    sget-object v1, Ll5/h;->z:Ll5/h;
+    sget-object v1, Lo5/g;->z:Lo5/g;
 
     .line 78
     .line 79
@@ -1985,7 +1985,7 @@
 
     .line 84
     .line 85
-    iget-boolean v3, p1, Ll5/g;->x:Z
+    iget-boolean v3, p1, Lo5/f;->x:Z
 
     .line 86
     .line 87
@@ -1998,13 +1998,13 @@
     .line 90
     .line 91
     .line 92
-    invoke-virtual {v2}, Ll5/w;->j()V
+    invoke-virtual {v2}, Lo5/v;->j()V
 
     .line 93
     .line 94
     .line 95
     :cond_4
-    sget-object v1, Ll5/h;->y:Ll5/h;
+    sget-object v1, Lo5/g;->y:Lo5/g;
 
     .line 96
     .line 97
@@ -2020,7 +2020,7 @@
 
     .line 102
     .line 103
-    iget-object v1, p1, Ll5/g;->y:Ljava/lang/String;
+    iget-object v1, p1, Lo5/f;->y:Ljava/lang/String;
 
     .line 104
     .line 105
@@ -2030,7 +2030,7 @@
     .line 107
     .line 108
     :cond_5
-    sget-object v1, Ll5/h;->w:Ll5/h;
+    sget-object v1, Lo5/g;->w:Lo5/g;
 
     .line 109
     .line 110
@@ -2046,7 +2046,7 @@
 
     .line 115
     .line 116
-    iget v1, p1, Ll5/g;->z:I
+    iget v1, p1, Lo5/f;->z:I
 
     .line 117
     .line 118
@@ -2056,7 +2056,7 @@
     .line 120
     .line 121
     :cond_6
-    sget-object v1, Ll5/h;->x:Ll5/h;
+    sget-object v1, Lo5/g;->x:Lo5/g;
 
     .line 122
     .line 123
@@ -2072,7 +2072,7 @@
 
     .line 128
     .line 129
-    iget p1, p1, Ll5/g;->A:I
+    iget p1, p1, Lo5/f;->A:I
 
     .line 130
     .line 131
@@ -2097,7 +2097,7 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Ll5/g;
+    new-instance v1, Lo5/f;
 
     .line 6
     .line 7
@@ -2110,7 +2110,7 @@
 
     .line 11
     .line 12
-    iput-object v0, v1, Ll5/g;->u:Ljava/lang/String;
+    iput-object v0, v1, Lo5/f;->u:Ljava/lang/String;
 
     .line 13
     .line 14
@@ -2118,23 +2118,23 @@
 
     .line 15
     .line 16
-    iput v0, v1, Ll5/g;->v:I
+    iput v0, v1, Lo5/f;->v:I
 
     .line 17
     .line 18
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 19
     .line 20
-    iget-object v2, v0, Ll5/w;->v:Lx5/d;
+    iget-object v2, v0, Lo5/v;->v:La6/e;
 
     .line 21
     .line 22
-    iget-object v3, v0, Ll5/w;->v:Lx5/d;
+    iget-object v3, v0, Lo5/v;->v:La6/e;
 
     .line 23
     .line 24
-    invoke-virtual {v2}, Lx5/d;->a()F
+    invoke-virtual {v2}, La6/e;->a()F
 
     .line 25
     .line 26
@@ -2142,7 +2142,7 @@
     move-result v2
 
     .line 28
-    iput v2, v1, Ll5/g;->w:F
+    iput v2, v1, Lo5/f;->w:F
 
     .line 29
     .line 30
@@ -2158,7 +2158,7 @@
 
     .line 35
     .line 36
-    iget-boolean v2, v3, Lx5/d;->G:Z
+    iget-boolean v2, v3, La6/e;->G:Z
 
     .line 37
     .line 38
@@ -2166,7 +2166,7 @@
 
     .line 39
     :cond_0
-    iget v2, v0, Ll5/w;->j0:I
+    iget v2, v0, Lo5/v;->j0:I
 
     .line 40
     .line 41
@@ -2200,15 +2200,15 @@
 
     .line 51
     :goto_1
-    iput-boolean v2, v1, Ll5/g;->x:Z
+    iput-boolean v2, v1, Lo5/f;->x:Z
 
     .line 52
     .line 53
-    iget-object v0, v0, Ll5/w;->B:Ljava/lang/String;
+    iget-object v0, v0, Lo5/v;->B:Ljava/lang/String;
 
     .line 54
     .line 55
-    iput-object v0, v1, Ll5/g;->y:Ljava/lang/String;
+    iput-object v0, v1, Lo5/f;->y:Ljava/lang/String;
 
     .line 56
     .line 57
@@ -2220,7 +2220,7 @@
     move-result v0
 
     .line 61
-    iput v0, v1, Ll5/g;->z:I
+    iput v0, v1, Lo5/f;->z:I
 
     .line 62
     .line 63
@@ -2232,7 +2232,7 @@
     move-result v0
 
     .line 67
-    iput v0, v1, Ll5/g;->A:I
+    iput v0, v1, Lo5/f;->A:I
 
     .line 68
     .line 69
@@ -2258,15 +2258,15 @@
     if-eqz v1, :cond_0
 
     .line 4
-    new-instance v0, Ll5/c0;
+    new-instance v0, Lo5/b0;
 
-    new-instance v1, Ll5/f;
+    new-instance v1, Lo5/e;
 
-    invoke-direct {v1, p0, p1}, Ll5/f;-><init>(Lcom/airbnb/lottie/LottieAnimationView;I)V
+    invoke-direct {v1, p0, p1}, Lo5/e;-><init>(Lcom/airbnb/lottie/LottieAnimationView;I)V
 
     const/4 p1, 0x1
 
-    invoke-direct {v0, v1, p1}, Ll5/c0;-><init>(Ljava/util/concurrent/Callable;Z)V
+    invoke-direct {v0, v1, p1}, Lo5/b0;-><init>(Ljava/util/concurrent/Callable;Z)V
 
     goto :goto_0
 
@@ -2282,7 +2282,7 @@
     move-result-object v1
 
     .line 7
-    invoke-static {v1, p1}, Ll5/n;->j(Landroid/content/Context;I)Ljava/lang/String;
+    invoke-static {v1, p1}, Lo5/m;->j(Landroid/content/Context;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2297,11 +2297,11 @@
     move-result-object v1
 
     .line 10
-    new-instance v4, Ll5/m;
+    new-instance v4, Lo5/l;
 
-    invoke-direct {v4, v3, v1, p1, v2}, Ll5/m;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;ILjava/lang/String;)V
+    invoke-direct {v4, v3, v1, p1, v2}, Lo5/l;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;ILjava/lang/String;)V
 
-    invoke-static {v2, v4, v0}, Ll5/n;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;La2/a;)Ll5/c0;
+    invoke-static {v2, v4, v0}, Lo5/m;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lnc/s;)Lo5/b0;
 
     move-result-object v0
 
@@ -2313,7 +2313,7 @@
 
     move-result-object v1
 
-    sget-object v2, Ll5/n;->a:Ljava/util/HashMap;
+    sget-object v2, Lo5/m;->a:Ljava/util/HashMap;
 
     .line 12
     new-instance v2, Ljava/lang/ref/WeakReference;
@@ -2326,17 +2326,17 @@
     move-result-object v1
 
     .line 14
-    new-instance v3, Ll5/m;
+    new-instance v3, Lo5/l;
 
-    invoke-direct {v3, v2, v1, p1, v0}, Ll5/m;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;ILjava/lang/String;)V
+    invoke-direct {v3, v2, v1, p1, v0}, Lo5/l;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;ILjava/lang/String;)V
 
-    invoke-static {v0, v3, v0}, Ll5/n;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;La2/a;)Ll5/c0;
+    invoke-static {v0, v3, v0}, Lo5/m;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lnc/s;)Lo5/b0;
 
     move-result-object v0
 
     .line 15
     :goto_0
-    invoke-direct {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Ll5/c0;)V
+    invoke-direct {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lo5/b0;)V
 
     return-void
 .end method
@@ -2355,20 +2355,22 @@
     .line 18
     invoke-virtual {p0}, Landroid/view/View;->isInEditMode()Z
 
-    move-result v1
+    move-result v0
 
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     .line 19
-    new-instance v1, Ll5/c0;
+    new-instance v0, Lo5/b0;
 
-    new-instance v3, Ll5/d;
+    new-instance v2, Lac/j;
 
-    invoke-direct {v3, p0, v0, p1}, Ll5/d;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    const/4 v3, 0x3
 
-    invoke-direct {v1, v3, v2}, Ll5/c0;-><init>(Ljava/util/concurrent/Callable;Z)V
+    invoke-direct {v2, p0, p1, v3}, Lac/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    invoke-direct {v0, v2, v1}, Lo5/b0;-><init>(Ljava/util/concurrent/Callable;Z)V
 
     goto :goto_0
 
@@ -2376,7 +2378,7 @@
     :cond_0
     iget-boolean v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->G:Z
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
     if-eqz v0, :cond_1
 
@@ -2385,13 +2387,13 @@
 
     move-result-object v0
 
-    sget-object v3, Ll5/n;->a:Ljava/util/HashMap;
+    sget-object v3, Lo5/m;->a:Ljava/util/HashMap;
 
     .line 22
     const-string v3, "asset_"
 
     .line 23
-    invoke-static {v3, p1}, Ll4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p1}, Lo4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -2401,13 +2403,13 @@
     move-result-object v0
 
     .line 25
-    new-instance v4, Ll5/k;
+    new-instance v4, Lo5/j;
 
-    invoke-direct {v4, v0, p1, v3, v2}, Ll5/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v4, v0, p1, v3, v1}, Lo5/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
-    invoke-static {v3, v4, v1}, Ll5/n;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;La2/a;)Ll5/c0;
+    invoke-static {v3, v4, v2}, Lo5/m;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lnc/s;)Lo5/b0;
 
-    move-result-object v1
+    move-result-object v0
 
     goto :goto_0
 
@@ -2417,7 +2419,7 @@
 
     move-result-object v0
 
-    sget-object v3, Ll5/n;->a:Ljava/util/HashMap;
+    sget-object v3, Lo5/m;->a:Ljava/util/HashMap;
 
     .line 27
     invoke-virtual {v0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
@@ -2425,17 +2427,17 @@
     move-result-object v0
 
     .line 28
-    new-instance v3, Ll5/k;
+    new-instance v3, Lo5/j;
 
-    invoke-direct {v3, v0, p1, v1, v2}, Ll5/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v3, v0, p1, v2, v1}, Lo5/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
-    invoke-static {v1, v3, v1}, Ll5/n;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;La2/a;)Ll5/c0;
+    invoke-static {v2, v3, v2}, Lo5/m;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lnc/s;)Lo5/b0;
 
-    move-result-object v1
+    move-result-object v0
 
     .line 29
     :goto_0
-    invoke-direct {p0, v1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Ll5/c0;)V
+    invoke-direct {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lo5/b0;)V
 
     return-void
 .end method
@@ -2463,47 +2465,46 @@
     .line 8
     .line 9
     .line 10
-    new-instance p1, Lbb/c;
+    new-instance p1, Ldc/h;
 
     .line 11
     .line 12
-    const/4 v1, 0x1
+    const/4 v1, 0x3
 
     .line 13
-    invoke-direct {p1, v1, v0}, Lbb/c;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v1, v0}, Ldc/h;-><init>(ILjava/lang/Object;)V
 
     .line 14
     .line 15
     .line 16
-    new-instance v1, La2/a;
+    new-instance v1, Lnc/s;
 
     .line 17
     .line 18
-    const/16 v2, 0x1b
+    const/4 v2, 0x4
 
     .line 19
-    .line 20
-    invoke-direct {v1, v2, v0}, La2/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, v0}, Lnc/s;-><init>(ILjava/lang/Object;)V
 
+    .line 20
     .line 21
     .line 22
-    .line 23
     const/4 v0, 0x0
 
-    .line 24
-    invoke-static {v0, p1, v1}, Ll5/n;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;La2/a;)Ll5/c0;
+    .line 23
+    invoke-static {v0, p1, v1}, Lo5/m;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lnc/s;)Lo5/b0;
 
+    .line 24
     .line 25
     .line 26
-    .line 27
     move-result-object p1
 
-    .line 28
-    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Ll5/c0;)V
+    .line 27
+    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lo5/b0;)V
 
+    .line 28
     .line 29
     .line 30
-    .line 31
     return-void
 .end method
 
@@ -2533,7 +2534,7 @@
     move-result-object v0
 
     .line 11
-    sget-object v3, Ll5/n;->a:Ljava/util/HashMap;
+    sget-object v3, Lo5/m;->a:Ljava/util/HashMap;
 
     .line 12
     .line 13
@@ -2541,7 +2542,7 @@
 
     .line 14
     .line 15
-    invoke-static {v3, p1}, Ll4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p1}, Lo4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 16
     .line 17
@@ -2549,16 +2550,16 @@
     move-result-object v3
 
     .line 19
-    new-instance v4, Ll5/k;
+    new-instance v4, Lo5/j;
 
     .line 20
     .line 21
-    invoke-direct {v4, v0, p1, v3, v1}, Ll5/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v4, v0, p1, v3, v1}, Lo5/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 22
     .line 23
     .line 24
-    invoke-static {v3, v4, v2}, Ll5/n;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;La2/a;)Ll5/c0;
+    invoke-static {v3, v4, v2}, Lo5/m;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lnc/s;)Lo5/b0;
 
     .line 25
     .line 26
@@ -2578,16 +2579,16 @@
     move-result-object v0
 
     .line 33
-    new-instance v3, Ll5/k;
+    new-instance v3, Lo5/j;
 
     .line 34
     .line 35
-    invoke-direct {v3, v0, p1, v2, v1}, Ll5/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v3, v0, p1, v2, v1}, Lo5/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 36
     .line 37
     .line 38
-    invoke-static {v2, v3, v2}, Ll5/n;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;La2/a;)Ll5/c0;
+    invoke-static {v2, v3, v2}, Lo5/m;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lnc/s;)Lo5/b0;
 
     .line 39
     .line 40
@@ -2596,7 +2597,7 @@
 
     .line 42
     :goto_0
-    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Ll5/c0;)V
+    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lo5/b0;)V
 
     .line 43
     .line 44
@@ -2608,26 +2609,26 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-boolean p1, v0, Ll5/w;->M:Z
+    iput-boolean p1, v0, Lo5/v;->M:Z
 
     .line 4
     .line 5
     return-void
 .end method
 
-.method public setAsyncUpdates(Ll5/a;)V
+.method public setAsyncUpdates(Lo5/a;)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-object p1, v0, Ll5/w;->d0:Ll5/a;
+    iput-object p1, v0, Lo5/v;->d0:Lo5/a;
 
     .line 4
     .line 5
@@ -2649,11 +2650,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-boolean v1, v0, Ll5/w;->N:Z
+    iget-boolean v1, v0, Lo5/v;->N:Z
 
     .line 4
     .line 5
@@ -2661,11 +2662,11 @@
 
     .line 6
     .line 7
-    iput-boolean p1, v0, Ll5/w;->N:Z
+    iput-boolean p1, v0, Lo5/v;->N:Z
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Ll5/w;->invalidateSelf()V
+    invoke-virtual {v0}, Lo5/v;->invalidateSelf()V
 
     .line 10
     .line 11
@@ -2678,11 +2679,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-boolean v1, v0, Ll5/w;->H:Z
+    iget-boolean v1, v0, Lo5/v;->H:Z
 
     .line 4
     .line 5
@@ -2690,11 +2691,11 @@
 
     .line 6
     .line 7
-    iput-boolean p1, v0, Ll5/w;->H:Z
+    iput-boolean p1, v0, Lo5/v;->H:Z
 
     .line 8
     .line 9
-    iget-object v1, v0, Ll5/w;->I:Lt5/c;
+    iget-object v1, v0, Lo5/v;->I:Lw5/c;
 
     .line 10
     .line 11
@@ -2702,12 +2703,12 @@
 
     .line 12
     .line 13
-    iput-boolean p1, v1, Lt5/c;->I:Z
+    iput-boolean p1, v1, Lw5/c;->I:Z
 
     .line 14
     .line 15
     :cond_0
-    invoke-virtual {v0}, Ll5/w;->invalidateSelf()V
+    invoke-virtual {v0}, Lo5/v;->invalidateSelf()V
 
     .line 16
     .line 17
@@ -2716,11 +2717,11 @@
     return-void
 .end method
 
-.method public setComposition(Ll5/j;)V
+.method public setComposition(Lo5/i;)V
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
@@ -2736,15 +2737,15 @@
 
     .line 8
     .line 9
-    iget-object v2, v0, Ll5/w;->z:Ljava/util/ArrayList;
+    iget-object v2, v0, Lo5/v;->z:Ljava/util/ArrayList;
 
     .line 10
     .line 11
-    iget-object v3, v0, Ll5/w;->v:Lx5/d;
+    iget-object v3, v0, Lo5/v;->v:La6/e;
 
     .line 12
     .line 13
-    iget-object v4, v0, Ll5/w;->u:Ll5/j;
+    iget-object v4, v0, Lo5/v;->u:Lo5/i;
 
     .line 14
     .line 15
@@ -2766,25 +2767,25 @@
     .line 21
     .line 22
     :cond_0
-    iput-boolean v1, v0, Ll5/w;->c0:Z
+    iput-boolean v1, v0, Lo5/v;->c0:Z
 
     .line 23
     .line 24
-    invoke-virtual {v0}, Ll5/w;->d()V
+    invoke-virtual {v0}, Lo5/v;->d()V
 
     .line 25
     .line 26
     .line 27
-    iput-object p1, v0, Ll5/w;->u:Ll5/j;
+    iput-object p1, v0, Lo5/v;->u:Lo5/i;
 
     .line 28
     .line 29
-    invoke-virtual {v0}, Ll5/w;->c()V
+    invoke-virtual {v0}, Lo5/v;->c()V
 
     .line 30
     .line 31
     .line 32
-    iget-object v4, v3, Lx5/d;->F:Ll5/j;
+    iget-object v4, v3, La6/e;->F:Lo5/i;
 
     .line 33
     .line 34
@@ -2803,7 +2804,7 @@
 
     .line 39
     :goto_0
-    iput-object p1, v3, Lx5/d;->F:Ll5/j;
+    iput-object p1, v3, La6/e;->F:Lo5/i;
 
     .line 40
     .line 41
@@ -2811,11 +2812,11 @@
 
     .line 42
     .line 43
-    iget v4, v3, Lx5/d;->D:F
+    iget v4, v3, La6/e;->D:F
 
     .line 44
     .line 45
-    iget v7, p1, Ll5/j;->l:F
+    iget v7, p1, Lo5/i;->l:F
 
     .line 46
     .line 47
@@ -2827,11 +2828,11 @@
     move-result v4
 
     .line 51
-    iget v7, v3, Lx5/d;->E:F
+    iget v7, v3, La6/e;->E:F
 
     .line 52
     .line 53
-    iget v8, p1, Ll5/j;->m:F
+    iget v8, p1, Lo5/i;->m:F
 
     .line 54
     .line 55
@@ -2843,7 +2844,7 @@
     move-result v7
 
     .line 59
-    invoke-virtual {v3, v4, v7}, Lx5/d;->i(FF)V
+    invoke-virtual {v3, v4, v7}, La6/e;->i(FF)V
 
     .line 60
     .line 61
@@ -2852,7 +2853,7 @@
 
     .line 63
     :cond_2
-    iget v4, p1, Ll5/j;->l:F
+    iget v4, p1, Lo5/i;->l:F
 
     .line 64
     .line 65
@@ -2862,7 +2863,7 @@
     int-to-float v4, v4
 
     .line 67
-    iget v7, p1, Ll5/j;->m:F
+    iget v7, p1, Lo5/i;->m:F
 
     .line 68
     .line 69
@@ -2872,24 +2873,24 @@
     int-to-float v7, v7
 
     .line 71
-    invoke-virtual {v3, v4, v7}, Lx5/d;->i(FF)V
+    invoke-virtual {v3, v4, v7}, La6/e;->i(FF)V
 
     .line 72
     .line 73
     .line 74
     :goto_1
-    iget v4, v3, Lx5/d;->B:F
+    iget v4, v3, La6/e;->B:F
 
     .line 75
     .line 76
     const/4 v7, 0x0
 
     .line 77
-    iput v7, v3, Lx5/d;->B:F
+    iput v7, v3, La6/e;->B:F
 
     .line 78
     .line 79
-    iput v7, v3, Lx5/d;->A:F
+    iput v7, v3, La6/e;->A:F
 
     .line 80
     .line 81
@@ -2899,17 +2900,17 @@
     int-to-float v4, v4
 
     .line 83
-    invoke-virtual {v3, v4}, Lx5/d;->h(F)V
+    invoke-virtual {v3, v4}, La6/e;->h(F)V
 
     .line 84
     .line 85
     .line 86
-    invoke-virtual {v3}, Lx5/d;->f()V
+    invoke-virtual {v3}, La6/e;->f()V
 
     .line 87
     .line 88
     .line 89
-    invoke-virtual {v3}, Lx5/d;->getAnimatedFraction()F
+    invoke-virtual {v3}, La6/e;->getAnimatedFraction()F
 
     .line 90
     .line 91
@@ -2917,7 +2918,7 @@
     move-result v4
 
     .line 93
-    invoke-virtual {v0, v4}, Ll5/w;->s(F)V
+    invoke-virtual {v0, v4}, Lo5/v;->s(F)V
 
     .line 94
     .line 95
@@ -2960,7 +2961,7 @@
     move-result-object v7
 
     .line 115
-    check-cast v7, Ll5/v;
+    check-cast v7, Lo5/u;
 
     .line 116
     .line 117
@@ -2968,7 +2969,7 @@
 
     .line 118
     .line 119
-    invoke-interface {v7}, Ll5/v;->run()V
+    invoke-interface {v7}, Lo5/u;->run()V
 
     .line 120
     .line 121
@@ -2988,19 +2989,19 @@
     .line 127
     .line 128
     .line 129
-    iget-boolean v2, v0, Ll5/w;->K:Z
+    iget-boolean v2, v0, Lo5/v;->K:Z
 
     .line 130
     .line 131
-    iget-object p1, p1, Ll5/j;->a:Ll5/d0;
+    iget-object p1, p1, Lo5/i;->a:Lo5/c0;
 
     .line 132
     .line 133
-    iput-boolean v2, p1, Ll5/d0;->a:Z
+    iput-boolean v2, p1, Lo5/c0;->a:Z
 
     .line 134
     .line 135
-    invoke-virtual {v0}, Ll5/w;->e()V
+    invoke-virtual {v0}, Lo5/v;->e()V
 
     .line 136
     .line 137
@@ -3045,7 +3046,7 @@
 
     .line 157
     .line 158
-    invoke-virtual {v0}, Ll5/w;->j()V
+    invoke-virtual {v0}, Lo5/v;->j()V
 
     .line 159
     .line 160
@@ -3087,7 +3088,7 @@
 
     .line 177
     :cond_8
-    iget-boolean v6, v3, Lx5/d;->G:Z
+    iget-boolean v6, v3, La6/e;->G:Z
 
     .line 178
     .line 179
@@ -3106,7 +3107,7 @@
 
     .line 186
     .line 187
-    invoke-virtual {v0}, Ll5/w;->l()V
+    invoke-virtual {v0}, Lo5/v;->l()V
 
     .line 188
     .line 189
@@ -3159,7 +3160,7 @@
 
     .line 213
     :cond_a
-    invoke-static {p1}, Lef/b;->i(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
+    invoke-static {p1}, Lo4/a;->j(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
 
     .line 214
     .line 215
@@ -3174,15 +3175,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-object p1, v0, Ll5/w;->E:Ljava/lang/String;
+    iput-object p1, v0, Lo5/v;->E:Ljava/lang/String;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Ll5/w;->h()Lcd/c;
+    invoke-virtual {v0}, Lo5/v;->h()Lkd/c;
 
     .line 6
     .line 7
@@ -3194,7 +3195,7 @@
 
     .line 10
     .line 11
-    iput-object p1, v0, Lcd/c;->y:Ljava/lang/Object;
+    iput-object p1, v0, Lkd/c;->y:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -3202,18 +3203,18 @@
     return-void
 .end method
 
-.method public setFailureListener(Ll5/y;)V
+.method public setFailureListener(Lo5/x;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ll5/y;",
+            "Lo5/x;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->z:Ll5/y;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->z:Lo5/x;
 
     .line 2
     .line 3
@@ -3231,15 +3232,15 @@
     return-void
 .end method
 
-.method public setFontAssetDelegate(Ll5/b;)V
+.method public setFontAssetDelegate(Lo5/b;)V
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object p1, p1, Ll5/w;->C:Lcd/c;
+    iget-object p1, p1, Lo5/v;->C:Lkd/c;
 
     .line 4
     .line 5
@@ -3259,11 +3260,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v1, v0, Ll5/w;->D:Ljava/util/Map;
+    iget-object v1, v0, Lo5/v;->D:Ljava/util/Map;
 
     .line 4
     .line 5
@@ -3275,11 +3276,11 @@
 
     .line 8
     :cond_0
-    iput-object p1, v0, Ll5/w;->D:Ljava/util/Map;
+    iput-object p1, v0, Lo5/v;->D:Ljava/util/Map;
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Ll5/w;->invalidateSelf()V
+    invoke-virtual {v0}, Lo5/v;->invalidateSelf()V
 
     .line 11
     .line 12
@@ -3291,11 +3292,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Ll5/w;->m(I)V
+    invoke-virtual {v0, p1}, Lo5/v;->m(I)V
 
     .line 4
     .line 5
@@ -3307,26 +3308,26 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-boolean p1, v0, Ll5/w;->x:Z
+    iput-boolean p1, v0, Lo5/v;->x:Z
 
     .line 4
     .line 5
     return-void
 .end method
 
-.method public setImageAssetDelegate(Ll5/c;)V
+.method public setImageAssetDelegate(Lo5/c;)V
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object p1, p1, Ll5/w;->A:Lp5/a;
+    iget-object p1, p1, Lo5/v;->A:Ls5/a;
 
     .line 4
     .line 5
@@ -3337,11 +3338,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-object p1, v0, Ll5/w;->B:Ljava/lang/String;
+    iput-object p1, v0, Lo5/v;->B:Ljava/lang/String;
 
     .line 4
     .line 5
@@ -3445,11 +3446,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-boolean p1, v0, Ll5/w;->G:Z
+    iput-boolean p1, v0, Lo5/v;->G:Z
 
     .line 4
     .line 5
@@ -3460,9 +3461,9 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
-    invoke-virtual {v0, p1}, Ll5/w;->n(I)V
+    invoke-virtual {v0, p1}, Lo5/v;->n(I)V
 
     return-void
 .end method
@@ -3471,9 +3472,9 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
-    invoke-virtual {v0, p1}, Ll5/w;->o(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lo5/v;->o(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -3482,11 +3483,11 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v1, v0, Ll5/w;->u:Ll5/j;
+    iget-object v1, v0, Lo5/v;->u:Lo5/i;
 
     .line 4
     .line 5
@@ -3494,18 +3495,18 @@
 
     .line 6
     .line 7
-    iget-object v1, v0, Ll5/w;->z:Ljava/util/ArrayList;
+    iget-object v1, v0, Lo5/v;->z:Ljava/util/ArrayList;
 
     .line 8
     .line 9
-    new-instance v2, Ll5/r;
+    new-instance v2, Lo5/q;
 
     .line 10
     .line 11
     const/4 v3, 0x0
 
     .line 12
-    invoke-direct {v2, v0, p1, v3}, Ll5/r;-><init>(Ll5/w;FI)V
+    invoke-direct {v2, v0, p1, v3}, Lo5/q;-><init>(Lo5/v;FI)V
 
     .line 13
     .line 14
@@ -3519,19 +3520,19 @@
 
     .line 19
     :cond_0
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 20
     .line 21
-    iget v2, v1, Ll5/j;->l:F
+    iget v2, v1, Lo5/i;->l:F
 
     .line 22
     .line 23
-    iget v1, v1, Ll5/j;->m:F
+    iget v1, v1, Lo5/i;->m:F
 
     .line 24
     .line 25
-    invoke-static {v2, v1, p1}, Lx5/f;->e(FFF)F
+    invoke-static {v2, v1, p1}, La6/g;->e(FFF)F
 
     .line 26
     .line 27
@@ -3539,11 +3540,11 @@
     move-result p1
 
     .line 29
-    iget v1, v0, Lx5/d;->D:F
+    iget v1, v0, La6/e;->D:F
 
     .line 30
     .line 31
-    invoke-virtual {v0, v1, p1}, Lx5/d;->i(FF)V
+    invoke-virtual {v0, v1, p1}, La6/e;->i(FF)V
 
     .line 32
     .line 33
@@ -3555,11 +3556,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Ll5/w;->p(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lo5/v;->p(Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -3571,9 +3572,9 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
-    invoke-virtual {v0, p1}, Ll5/w;->q(I)V
+    invoke-virtual {v0, p1}, Lo5/v;->q(I)V
 
     return-void
 .end method
@@ -3582,9 +3583,9 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
-    invoke-virtual {v0, p1}, Ll5/w;->r(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lo5/v;->r(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -3593,11 +3594,11 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v1, v0, Ll5/w;->u:Ll5/j;
+    iget-object v1, v0, Lo5/v;->u:Lo5/i;
 
     .line 4
     .line 5
@@ -3605,18 +3606,18 @@
 
     .line 6
     .line 7
-    iget-object v1, v0, Ll5/w;->z:Ljava/util/ArrayList;
+    iget-object v1, v0, Lo5/v;->z:Ljava/util/ArrayList;
 
     .line 8
     .line 9
-    new-instance v2, Ll5/r;
+    new-instance v2, Lo5/q;
 
     .line 10
     .line 11
     const/4 v3, 0x1
 
     .line 12
-    invoke-direct {v2, v0, p1, v3}, Ll5/r;-><init>(Ll5/w;FI)V
+    invoke-direct {v2, v0, p1, v3}, Lo5/q;-><init>(Lo5/v;FI)V
 
     .line 13
     .line 14
@@ -3630,15 +3631,15 @@
 
     .line 19
     :cond_0
-    iget v2, v1, Ll5/j;->l:F
+    iget v2, v1, Lo5/i;->l:F
 
     .line 20
     .line 21
-    iget v1, v1, Ll5/j;->m:F
+    iget v1, v1, Lo5/i;->m:F
 
     .line 22
     .line 23
-    invoke-static {v2, v1, p1}, Lx5/f;->e(FFF)F
+    invoke-static {v2, v1, p1}, La6/g;->e(FFF)F
 
     .line 24
     .line 25
@@ -3649,7 +3650,7 @@
     float-to-int p1, p1
 
     .line 28
-    invoke-virtual {v0, p1}, Ll5/w;->q(I)V
+    invoke-virtual {v0, p1}, Lo5/v;->q(I)V
 
     .line 29
     .line 30
@@ -3661,11 +3662,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-boolean v1, v0, Ll5/w;->L:Z
+    iget-boolean v1, v0, Lo5/v;->L:Z
 
     .line 4
     .line 5
@@ -3677,11 +3678,11 @@
 
     .line 8
     :cond_0
-    iput-boolean p1, v0, Ll5/w;->L:Z
+    iput-boolean p1, v0, Lo5/v;->L:Z
 
     .line 9
     .line 10
-    iget-object v0, v0, Ll5/w;->I:Lt5/c;
+    iget-object v0, v0, Lo5/v;->I:Lw5/c;
 
     .line 11
     .line 12
@@ -3689,7 +3690,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v0, p1}, Lt5/c;->r(Z)V
+    invoke-virtual {v0, p1}, Lw5/c;->r(Z)V
 
     .line 15
     .line 16
@@ -3703,15 +3704,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-boolean p1, v0, Ll5/w;->K:Z
+    iput-boolean p1, v0, Lo5/v;->K:Z
 
     .line 4
     .line 5
-    iget-object v0, v0, Ll5/w;->u:Ll5/j;
+    iget-object v0, v0, Lo5/v;->u:Lo5/i;
 
     .line 6
     .line 7
@@ -3719,11 +3720,11 @@
 
     .line 8
     .line 9
-    iget-object v0, v0, Ll5/j;->a:Ll5/d0;
+    iget-object v0, v0, Lo5/i;->a:Lo5/c0;
 
     .line 10
     .line 11
-    iput-boolean p1, v0, Ll5/d0;->a:Z
+    iput-boolean p1, v0, Lo5/c0;->a:Z
 
     .line 12
     .line 13
@@ -3739,7 +3740,7 @@
 
     .line 2
     .line 3
-    sget-object v1, Ll5/h;->v:Ll5/h;
+    sget-object v1, Lo5/g;->v:Lo5/g;
 
     .line 4
     .line 5
@@ -3748,11 +3749,11 @@
     .line 6
     .line 7
     .line 8
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, Ll5/w;->s(F)V
+    invoke-virtual {v0, p1}, Lo5/v;->s(F)V
 
     .line 11
     .line 12
@@ -3760,19 +3761,19 @@
     return-void
 .end method
 
-.method public setRenderMode(Ll5/g0;)V
+.method public setRenderMode(Lo5/f0;)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-object p1, v0, Ll5/w;->O:Ll5/g0;
+    iput-object p1, v0, Lo5/v;->O:Lo5/f0;
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Ll5/w;->e()V
+    invoke-virtual {v0}, Lo5/v;->e()V
 
     .line 6
     .line 7
@@ -3788,7 +3789,7 @@
 
     .line 2
     .line 3
-    sget-object v1, Ll5/h;->x:Ll5/h;
+    sget-object v1, Lo5/g;->x:Lo5/g;
 
     .line 4
     .line 5
@@ -3797,11 +3798,11 @@
     .line 6
     .line 7
     .line 8
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 9
     .line 10
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 11
     .line 12
@@ -3821,7 +3822,7 @@
 
     .line 2
     .line 3
-    sget-object v1, Ll5/h;->w:Ll5/h;
+    sget-object v1, Lo5/g;->w:Lo5/g;
 
     .line 4
     .line 5
@@ -3830,15 +3831,15 @@
     .line 6
     .line 7
     .line 8
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 9
     .line 10
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 11
     .line 12
-    invoke-virtual {v0, p1}, Lx5/d;->setRepeatMode(I)V
+    invoke-virtual {v0, p1}, La6/e;->setRepeatMode(I)V
 
     .line 13
     .line 14
@@ -3850,11 +3851,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iput-boolean p1, v0, Ll5/w;->y:Z
+    iput-boolean p1, v0, Lo5/v;->y:Z
 
     .line 4
     .line 5
@@ -3865,26 +3866,26 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
-    iput p1, v0, Lx5/d;->x:F
+    iput p1, v0, La6/e;->x:F
 
     .line 6
     .line 7
     return-void
 .end method
 
-.method public setTextDelegate(Ll5/i0;)V
+.method public setTextDelegate(Lo5/h0;)V
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
@@ -3900,15 +3901,15 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, Ll5/w;->v:Lx5/d;
+    iget-object v0, v0, Lo5/v;->v:La6/e;
 
     .line 4
     .line 5
-    iput-boolean p1, v0, Lx5/d;->H:Z
+    iput-boolean p1, v0, La6/e;->H:Z
 
     .line 6
     .line 7
@@ -3930,7 +3931,7 @@
 
     .line 5
     .line 6
-    iget-object v2, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Ll5/w;
+    iget-object v2, p0, Lcom/airbnb/lottie/LottieAnimationView;->B:Lo5/v;
 
     .line 7
     .line 8
@@ -3938,7 +3939,7 @@
 
     .line 9
     .line 10
-    iget-object v3, v2, Ll5/w;->v:Lx5/d;
+    iget-object v3, v2, Lo5/v;->v:La6/e;
 
     .line 11
     .line 12
@@ -3953,7 +3954,7 @@
 
     .line 16
     :cond_0
-    iget-boolean v3, v3, Lx5/d;->G:Z
+    iget-boolean v3, v3, La6/e;->G:Z
 
     .line 17
     .line 18
@@ -3966,7 +3967,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {v2}, Ll5/w;->i()V
+    invoke-virtual {v2}, Lo5/v;->i()V
 
     .line 23
     .line 24
@@ -3979,7 +3980,7 @@
 
     .line 27
     .line 28
-    instance-of v0, p1, Ll5/w;
+    instance-of v0, p1, Lo5/v;
 
     .line 29
     .line 30
@@ -3990,11 +3991,11 @@
     move-object v0, p1
 
     .line 33
-    check-cast v0, Ll5/w;
+    check-cast v0, Lo5/v;
 
     .line 34
     .line 35
-    iget-object v2, v0, Ll5/w;->v:Lx5/d;
+    iget-object v2, v0, Lo5/v;->v:La6/e;
 
     .line 36
     .line 37
@@ -4006,7 +4007,7 @@
 
     .line 40
     :cond_2
-    iget-boolean v1, v2, Lx5/d;->G:Z
+    iget-boolean v1, v2, La6/e;->G:Z
 
     .line 41
     .line 42
@@ -4015,7 +4016,7 @@
 
     .line 43
     .line 44
-    invoke-virtual {v0}, Ll5/w;->i()V
+    invoke-virtual {v0}, Lo5/v;->i()V
 
     .line 45
     .line 46

@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton$ExtendedFloatingActionButtonBehavior;
 .super Ld0/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -31,7 +31,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 3
-    sget-object v0, Lp8/m;->ExtendedFloatingActionButton_Behavior_Layout:[I
+    sget-object v0, Lu8/m;->ExtendedFloatingActionButton_Behavior_Layout:[I
 
     .line 4
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
@@ -39,7 +39,7 @@
     move-result-object p1
 
     .line 5
-    sget p2, Lp8/m;->ExtendedFloatingActionButton_Behavior_Layout_behavior_autoHide:I
+    sget p2, Lu8/m;->ExtendedFloatingActionButton_Behavior_Layout_behavior_autoHide:I
 
     const/4 v0, 0x0
 
@@ -47,7 +47,7 @@
     invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     .line 7
-    sget p2, Lp8/m;->ExtendedFloatingActionButton_Behavior_Layout_behavior_autoShrink:I
+    sget p2, Lu8/m;->ExtendedFloatingActionButton_Behavior_Layout_behavior_autoShrink:I
 
     const/4 v0, 0x1
 

@@ -1,6 +1,6 @@
 .class public Lcom/playz/tv/view/TrackSelectionView;
 .super Landroid/widget/LinearLayout;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -10,13 +10,13 @@
 
 .field public C:Z
 
-.field public D:Li4/u0;
+.field public D:Ll4/t0;
 
 .field public E:[[Landroid/widget/CheckedTextView;
 
 .field public F:Z
 
-.field public G:Llc/r$a;
+.field public G:Lsc/q$a;
 
 .field public final u:I
 
@@ -57,7 +57,7 @@
     .line 10
     .line 11
     .line 12
-    sget v1, Lgc/i;->track_selection_item_background:I
+    sget v1, Lmc/i;->track_selection_item_background:I
 
     .line 13
     .line 14
@@ -81,7 +81,7 @@
 
     .line 23
     .line 24
-    const/4 v3, 0x4
+    const/4 v3, 0x1
 
     .line 25
     invoke-direct {v2, v3, p0}, Lcom/google/android/material/datepicker/l;-><init>(ILjava/lang/Object;)V
@@ -93,7 +93,7 @@
 
     .line 29
     .line 30
-    new-instance v3, Lu5/e;
+    new-instance v3, Ll4/e;
 
     .line 31
     .line 32
@@ -105,172 +105,175 @@
     move-result-object v4
 
     .line 36
-    invoke-direct {v3, v4}, Lu5/e;-><init>(Landroid/content/res/Resources;)V
+    const/4 v5, 0x0
 
     .line 37
+    invoke-direct {v3, v4, v5}, Ll4/e;-><init>(Landroid/content/res/Resources;I)V
+
     .line 38
     .line 39
-    iput-object v3, p0, Lcom/playz/tv/view/TrackSelectionView;->D:Li4/u0;
-
     .line 40
+    iput-object v3, p0, Lcom/playz/tv/view/TrackSelectionView;->D:Ll4/t0;
+
     .line 41
+    .line 42
     new-instance v3, Ljava/util/ArrayList;
 
-    .line 42
     .line 43
+    .line 44
     invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    .line 44
     .line 45
     .line 46
+    .line 47
     iput-object v3, p0, Lcom/playz/tv/view/TrackSelectionView;->z:Ljava/util/ArrayList;
 
-    .line 47
     .line 48
+    .line 49
     new-instance v3, Ljava/util/HashMap;
 
-    .line 49
     .line 50
+    .line 51
     invoke-direct {v3}, Ljava/util/HashMap;-><init>()V
 
-    .line 51
     .line 52
     .line 53
+    .line 54
     iput-object v3, p0, Lcom/playz/tv/view/TrackSelectionView;->A:Ljava/util/HashMap;
 
-    .line 54
     .line 55
+    .line 56
     const v3, 0x109000f
 
-    .line 56
     .line 57
     .line 58
+    .line 59
     invoke-virtual {p1, v3, p0, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    .line 59
     .line 60
     .line 61
-    move-result-object v4
-
     .line 62
-    check-cast v4, Landroid/widget/CheckedTextView;
+    move-result-object v4
 
     .line 63
+    check-cast v4, Landroid/widget/CheckedTextView;
+
     .line 64
+    .line 65
     iput-object v4, p0, Lcom/playz/tv/view/TrackSelectionView;->w:Landroid/widget/CheckedTextView;
 
-    .line 65
     .line 66
+    .line 67
     invoke-virtual {v4, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
-    .line 67
     .line 68
     .line 69
-    sget v5, Li4/k0;->exo_track_selection_none:I
-
     .line 70
+    sget v5, Ll4/k0;->exo_track_selection_none:I
+
     .line 71
+    .line 72
     invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(I)V
 
-    .line 72
     .line 73
     .line 74
+    .line 75
     invoke-virtual {v4, v0}, Landroid/view/View;->setEnabled(Z)V
 
-    .line 75
     .line 76
     .line 77
+    .line 78
     invoke-virtual {v4, p2}, Landroid/view/View;->setFocusable(Z)V
 
-    .line 78
     .line 79
     .line 80
+    .line 81
     invoke-virtual {v4, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 81
     .line 82
     .line 83
+    .line 84
     const/16 v5, 0x8
 
-    .line 84
     .line 85
+    .line 86
     invoke-virtual {v4, v5}, Landroid/widget/CheckedTextView;->setVisibility(I)V
 
-    .line 86
     .line 87
     .line 88
+    .line 89
     invoke-virtual {p0, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    .line 89
     .line 90
     .line 91
-    sget v4, Li4/i0;->exo_list_divider:I
-
     .line 92
+    sget v4, Ll4/i0;->exo_list_divider:I
+
     .line 93
+    .line 94
     invoke-virtual {p1, v4, p0, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    .line 94
     .line 95
     .line 96
+    .line 97
     move-result-object v4
 
-    .line 97
+    .line 98
     invoke-virtual {p0, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    .line 98
     .line 99
     .line 100
+    .line 101
     invoke-virtual {p1, v3, p0, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    .line 101
     .line 102
     .line 103
+    .line 104
     move-result-object p1
 
-    .line 104
+    .line 105
     check-cast p1, Landroid/widget/CheckedTextView;
 
-    .line 105
     .line 106
+    .line 107
     iput-object p1, p0, Lcom/playz/tv/view/TrackSelectionView;->x:Landroid/widget/CheckedTextView;
 
-    .line 107
     .line 108
+    .line 109
     invoke-virtual {p1, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
-    .line 109
     .line 110
     .line 111
-    sget v1, Li4/k0;->exo_track_selection_auto:I
-
     .line 112
+    sget v1, Ll4/k0;->exo_track_selection_auto:I
+
     .line 113
+    .line 114
     invoke-virtual {p1, v1}, Landroid/widget/TextView;->setText(I)V
 
-    .line 114
     .line 115
     .line 116
+    .line 117
     invoke-virtual {p1, v0}, Landroid/view/View;->setEnabled(Z)V
 
-    .line 117
     .line 118
     .line 119
+    .line 120
     invoke-virtual {p1, p2}, Landroid/view/View;->setFocusable(Z)V
 
-    .line 120
     .line 121
     .line 122
+    .line 123
     invoke-virtual {p1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    .line 123
     .line 124
     .line 125
+    .line 126
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    .line 126
     .line 127
     .line 128
+    .line 129
     return-void
 .end method
 
@@ -316,11 +319,11 @@
 
     .line 18
     .line 19
-    check-cast v3, Lp1/m1;
+    check-cast v3, Ls1/r1;
 
     .line 20
     .line 21
-    iget-object v3, v3, Lp1/m1;->b:Lp1/g1;
+    iget-object v3, v3, Ls1/r1;->b:Ls1/l1;
 
     .line 22
     .line 23
@@ -332,7 +335,7 @@
     move-result-object v3
 
     .line 27
-    check-cast v3, Lp1/h1;
+    check-cast v3, Ls1/m1;
 
     .line 28
     .line 29
@@ -357,7 +360,7 @@
     .line 38
     .line 39
     :cond_1
-    iget-object v4, v3, Lp1/h1;->a:Lp1/g1;
+    iget-object v4, v3, Ls1/m1;->a:Ls1/l1;
 
     .line 40
     .line 41
@@ -466,11 +469,11 @@
     move-result-object v3
 
     .line 41
-    check-cast v3, Lp1/m1;
+    check-cast v3, Ls1/r1;
 
     .line 42
     .line 43
-    iget-object v3, v3, Lp1/m1;->b:Lp1/g1;
+    iget-object v3, v3, Ls1/r1;->b:Ls1/l1;
 
     .line 44
     .line 45
@@ -482,7 +485,7 @@
     move-result-object v3
 
     .line 49
-    check-cast v3, Lp1/h1;
+    check-cast v3, Ls1/m1;
 
     .line 50
     .line 51
@@ -535,15 +538,15 @@
     .line 72
     .line 73
     .line 74
-    check-cast v8, Lxc/a;
+    check-cast v8, Lfd/a;
 
     .line 75
     .line 76
-    iget-object v9, v3, Lp1/h1;->b:Laa/j0;
+    iget-object v9, v3, Ls1/m1;->b:Lfa/n0;
 
     .line 77
     .line 78
-    iget v8, v8, Lxc/a;->b:I
+    iget v8, v8, Lfd/a;->b:I
 
     .line 79
     .line 80
@@ -555,7 +558,7 @@
     move-result-object v8
 
     .line 84
-    invoke-virtual {v9, v8}, Laa/j0;->contains(Ljava/lang/Object;)Z
+    invoke-virtual {v9, v8}, Lfa/n0;->contains(Ljava/lang/Object;)Z
 
     .line 85
     .line 86
@@ -749,7 +752,7 @@
     move-result-object v4
 
     .line 74
-    check-cast v4, Lp1/m1;
+    check-cast v4, Ls1/r1;
 
     .line 75
     .line 76
@@ -761,7 +764,7 @@
 
     .line 79
     .line 80
-    iget-boolean v6, v4, Lp1/m1;->c:Z
+    iget-boolean v6, v4, Ls1/r1;->c:Z
 
     .line 81
     .line 82
@@ -784,7 +787,7 @@
 
     .line 88
     .line 89
-    iget v8, v4, Lp1/m1;->a:I
+    iget v8, v4, Ls1/r1;->a:I
 
     .line 90
     .line 91
@@ -796,7 +799,7 @@
 
     .line 94
     .line 95
-    new-array v7, v8, [Lxc/a;
+    new-array v7, v8, [Lfd/a;
 
     .line 96
     .line 97
@@ -804,7 +807,7 @@
 
     .line 98
     :goto_4
-    iget v10, v4, Lp1/m1;->a:I
+    iget v10, v4, Ls1/r1;->a:I
 
     .line 99
     .line 100
@@ -812,11 +815,11 @@
 
     .line 101
     .line 102
-    new-instance v10, Lxc/a;
+    new-instance v10, Lfd/a;
 
     .line 103
     .line 104
-    invoke-direct {v10, v4, v9}, Lxc/a;-><init>(Lp1/m1;I)V
+    invoke-direct {v10, v4, v9}, Lfd/a;-><init>(Ls1/r1;I)V
 
     .line 105
     .line 106
@@ -833,7 +836,7 @@
 
     .line 112
     :cond_4
-    sget v4, Li4/i0;->exo_list_divider:I
+    sget v4, Ll4/i0;->exo_list_divider:I
 
     .line 113
     .line 114
@@ -915,23 +918,23 @@
     .line 149
     .line 150
     .line 151
-    iget-object v12, p0, Lcom/playz/tv/view/TrackSelectionView;->D:Li4/u0;
+    iget-object v12, p0, Lcom/playz/tv/view/TrackSelectionView;->D:Ll4/t0;
 
     .line 152
     .line 153
-    iget-object v13, v11, Lxc/a;->a:Lp1/m1;
+    iget-object v13, v11, Lfd/a;->a:Ls1/r1;
 
     .line 154
     .line 155
-    iget v14, v11, Lxc/a;->b:I
+    iget v14, v11, Lfd/a;->b:I
 
     .line 156
     .line 157
-    iget-object v13, v13, Lp1/m1;->b:Lp1/g1;
+    iget-object v13, v13, Ls1/r1;->b:Ls1/l1;
 
     .line 158
     .line 159
-    iget-object v13, v13, Lp1/g1;->d:[Lp1/q;
+    iget-object v13, v13, Ls1/l1;->d:[Ls1/t;
 
     .line 160
     .line 161
@@ -939,11 +942,11 @@
 
     .line 162
     .line 163
-    check-cast v12, Lu5/e;
+    check-cast v12, Ll4/e;
 
     .line 164
     .line 165
-    invoke-virtual {v12, v13}, Lu5/e;->N(Lp1/q;)Ljava/lang/String;
+    invoke-virtual {v12, v13}, Ll4/e;->c(Ls1/t;)Ljava/lang/String;
 
     .line 166
     .line 167
@@ -1034,8 +1037,8 @@
         value = {
             "()",
             "Ljava/util/Map<",
-            "Lp1/g1;",
-            "Lp1/h1;",
+            "Ls1/l1;",
+            "Ls1/m1;",
             ">;"
         }
     .end annotation
@@ -1185,7 +1188,7 @@
     return-void
 .end method
 
-.method public setTrackNameProvider(Li4/u0;)V
+.method public setTrackNameProvider(Ll4/t0;)V
     .locals 0
 
     .line 1
@@ -1194,7 +1197,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/playz/tv/view/TrackSelectionView;->D:Li4/u0;
+    iput-object p1, p0, Lcom/playz/tv/view/TrackSelectionView;->D:Ll4/t0;
 
     .line 5
     .line 6

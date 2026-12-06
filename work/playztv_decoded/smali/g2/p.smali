@@ -1,313 +1,203 @@
 .class public final Lg2/p;
-.super Lo2/a1;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lg2/o;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final H:Ljava/util/Map;
-
-.field public I:Lp1/m;
+.field public final j:Ljava/util/List;
 
 
 # direct methods
-.method public constructor <init>(Ls2/e;Lf2/n;Lf2/k;Ljava/util/Map;)V
-    .locals 0
+.method public constructor <init>(Lg2/k;JJJJLjava/util/List;JLjava/util/List;JJ)V
+    .locals 17
 
     .line 1
-    invoke-direct {p0, p1, p2, p3}, Lo2/a1;-><init>(Ls2/e;Lf2/n;Lf2/k;)V
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    .line 4
-    iput-object p4, p0, Lg2/p;->H:Ljava/util/Map;
+    move-object/from16 v1, p1
 
+    .line 4
     .line 5
+    move-wide/from16 v2, p2
+
     .line 6
+    .line 7
+    move-wide/from16 v4, p4
+
+    .line 8
+    .line 9
+    move-wide/from16 v6, p6
+
+    .line 10
+    .line 11
+    move-wide/from16 v8, p8
+
+    .line 12
+    .line 13
+    move-object/from16 v10, p10
+
+    .line 14
+    .line 15
+    move-wide/from16 v11, p11
+
+    .line 16
+    .line 17
+    move-wide/from16 v13, p14
+
+    .line 18
+    .line 19
+    move-wide/from16 v15, p16
+
+    .line 20
+    .line 21
+    invoke-direct/range {v0 .. v16}, Lg2/o;-><init>(Lg2/k;JJJJLjava/util/List;JJJ)V
+
+    .line 22
+    .line 23
+    .line 24
+    move-object/from16 v1, p13
+
+    .line 25
+    .line 26
+    iput-object v1, v0, Lg2/p;->j:Ljava/util/List;
+
+    .line 27
+    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final p(Lp1/q;)Lp1/q;
-    .locals 10
+.method public final a()Lg2/t;
+    .locals 19
 
     .line 1
-    iget-object v0, p0, Lg2/p;->I:Lp1/m;
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    new-instance v1, Lg2/p;
 
     .line 4
     .line 5
-    goto :goto_0
+    iget-wide v2, v0, Lg2/o;->g:J
 
     .line 6
-    :cond_0
-    iget-object v0, p1, Lp1/q;->r:Lp1/m;
-
     .line 7
-    .line 8
-    :goto_0
-    if-eqz v0, :cond_1
+    iget-wide v4, v0, Lg2/o;->h:J
 
+    .line 8
     .line 9
+    move-wide v15, v2
+
     .line 10
-    iget-object v1, p0, Lg2/p;->H:Ljava/util/Map;
+    iget-object v2, v0, Lg2/t;->a:Lg2/k;
 
     .line 11
     .line 12
-    iget-object v2, v0, Lp1/m;->w:Ljava/lang/String;
+    move-wide/from16 v17, v4
 
     .line 13
     .line 14
-    invoke-interface {v1, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-wide v3, v0, Lg2/t;->b:J
 
     .line 15
     .line 16
-    .line 17
-    move-result-object v1
+    const-wide/16 v5, 0x0
 
+    .line 17
     .line 18
-    check-cast v1, Lp1/m;
+    iget-wide v7, v0, Lg2/o;->d:J
 
     .line 19
     .line 20
-    if-eqz v1, :cond_1
+    iget-wide v9, v0, Lg2/o;->e:J
 
     .line 21
     .line 22
-    move-object v0, v1
+    iget-object v11, v0, Lg2/o;->f:Ljava/util/List;
 
     .line 23
-    :cond_1
-    iget-object v1, p1, Lp1/q;->l:Lp1/l0;
-
     .line 24
-    .line 25
-    const/4 v2, 0x0
+    iget-wide v12, v0, Lg2/o;->i:J
 
+    .line 25
     .line 26
-    if-nez v1, :cond_2
+    iget-object v14, v0, Lg2/p;->j:Ljava/util/List;
 
     .line 27
     .line 28
-    :goto_1
-    move-object v1, v2
+    invoke-direct/range {v1 .. v18}, Lg2/p;-><init>(Lg2/k;JJJJLjava/util/List;JLjava/util/List;JJ)V
 
     .line 29
-    goto :goto_6
-
     .line 30
-    :cond_2
-    iget-object v3, v1, Lp1/l0;->a:[Lp1/k0;
-
     .line 31
-    .line 32
-    array-length v4, v3
+    return-object v1
+.end method
 
-    .line 33
-    const/4 v5, 0x0
+.method public final e(J)J
+    .locals 0
 
-    .line 34
-    move v6, v5
+    .line 1
+    iget-object p1, p0, Lg2/p;->j:Ljava/util/List;
 
-    .line 35
-    :goto_2
-    const/4 v7, -0x1
+    .line 2
+    .line 3
+    invoke-interface {p1}, Ljava/util/List;->size()I
 
-    .line 36
-    if-ge v6, v4, :cond_4
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
 
-    .line 37
-    .line 38
-    aget-object v8, v3, v6
+    .line 7
+    int-to-long p1, p1
 
-    .line 39
-    .line 40
-    instance-of v9, v8, Lk3/m;
+    .line 8
+    return-wide p1
+.end method
 
-    .line 41
-    .line 42
-    if-eqz v9, :cond_3
+.method public final i(Lg2/l;J)Lg2/k;
+    .locals 2
 
-    .line 43
-    .line 44
-    check-cast v8, Lk3/m;
+    .line 1
+    iget-wide v0, p0, Lg2/o;->d:J
 
-    .line 45
-    .line 46
-    const-string v9, "com.apple.streaming.transportStreamTimestamp"
+    .line 2
+    .line 3
+    sub-long/2addr p2, v0
 
-    .line 47
-    .line 48
-    iget-object v8, v8, Lk3/m;->b:Ljava/lang/String;
+    .line 4
+    long-to-int p1, p2
 
-    .line 49
-    .line 50
-    invoke-virtual {v9, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    .line 5
+    iget-object p2, p0, Lg2/p;->j:Ljava/util/List;
 
-    .line 51
-    .line 52
-    .line 53
-    move-result v8
+    .line 6
+    .line 7
+    invoke-interface {p2, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    .line 54
-    if-eqz v8, :cond_3
-
-    .line 55
-    .line 56
-    goto :goto_3
-
-    .line 57
-    :cond_3
-    add-int/lit8 v6, v6, 0x1
-
-    .line 58
-    .line 59
-    goto :goto_2
-
-    .line 60
-    :cond_4
-    move v6, v7
-
-    .line 61
-    :goto_3
-    if-ne v6, v7, :cond_5
-
-    .line 62
-    .line 63
-    goto :goto_6
-
-    .line 64
-    :cond_5
-    const/4 v1, 0x1
-
-    .line 65
-    if-ne v4, v1, :cond_6
-
-    .line 66
-    .line 67
-    goto :goto_1
-
-    .line 68
-    :cond_6
-    add-int/lit8 v1, v4, -0x1
-
-    .line 69
-    .line 70
-    new-array v1, v1, [Lp1/k0;
-
-    .line 71
-    .line 72
-    :goto_4
-    if-ge v5, v4, :cond_9
-
-    .line 73
-    .line 74
-    if-eq v5, v6, :cond_8
-
-    .line 75
-    .line 76
-    if-ge v5, v6, :cond_7
-
-    .line 77
-    .line 78
-    move v2, v5
-
-    .line 79
-    goto :goto_5
-
-    .line 80
-    :cond_7
-    add-int/lit8 v2, v5, -0x1
-
-    .line 81
-    .line 82
-    :goto_5
-    aget-object v7, v3, v5
-
-    .line 83
-    .line 84
-    aput-object v7, v1, v2
-
-    .line 85
-    .line 86
-    :cond_8
-    add-int/lit8 v5, v5, 0x1
-
-    .line 87
-    .line 88
-    goto :goto_4
-
-    .line 89
-    :cond_9
-    new-instance v2, Lp1/l0;
-
-    .line 90
-    .line 91
-    invoke-direct {v2, v1}, Lp1/l0;-><init>([Lp1/k0;)V
-
-    .line 92
-    .line 93
-    .line 94
-    goto :goto_1
-
-    .line 95
-    :goto_6
-    iget-object v2, p1, Lp1/q;->r:Lp1/m;
-
-    .line 96
-    .line 97
-    if-ne v0, v2, :cond_a
-
-    .line 98
-    .line 99
-    iget-object v2, p1, Lp1/q;->l:Lp1/l0;
-
-    .line 100
-    .line 101
-    if-eq v1, v2, :cond_b
-
-    .line 102
-    .line 103
-    :cond_a
-    invoke-virtual {p1}, Lp1/q;->a()Lp1/p;
-
-    .line 104
-    .line 105
-    .line 106
+    .line 8
+    .line 9
+    .line 10
     move-result-object p1
 
-    .line 107
-    iput-object v0, p1, Lp1/p;->q:Lp1/m;
+    .line 11
+    check-cast p1, Lg2/k;
 
-    .line 108
-    .line 109
-    iput-object v1, p1, Lp1/p;->k:Lp1/l0;
-
-    .line 110
-    .line 111
-    new-instance v0, Lp1/q;
-
-    .line 112
-    .line 113
-    invoke-direct {v0, p1}, Lp1/q;-><init>(Lp1/p;)V
-
-    .line 114
-    .line 115
-    .line 116
-    move-object p1, v0
-
-    .line 117
-    :cond_b
-    invoke-super {p0, p1}, Lo2/a1;->p(Lp1/q;)Lp1/q;
-
-    .line 118
-    .line 119
-    .line 120
-    move-result-object p1
-
-    .line 121
+    .line 12
+    .line 13
     return-object p1
+.end method
+
+.method public final j()Z
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    return v0
 .end method

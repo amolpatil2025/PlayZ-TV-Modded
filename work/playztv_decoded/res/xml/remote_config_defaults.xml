@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <defaultsMap>
     <entry>
-        <key>proxy_url</key>
-        <value />
+        <key>player_user_agent</key>
+        <value>Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36</value>
     </entry>
     <entry>
         <key>backup_config</key>

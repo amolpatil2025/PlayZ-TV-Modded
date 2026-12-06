@@ -1,112 +1,67 @@
-.class public Lj2/o;
-.super Ly1/e;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lj2/o;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final u:I
+.field public final a:Landroid/net/Uri;
+
+.field public final b:Ls1/t;
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:Ljava/lang/String;
+
+.field public final e:Ljava/lang/String;
+
+.field public final f:Ljava/lang/String;
+
+.field public final g:Ljava/lang/String;
+
+.field public final h:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/IllegalStateException;Lj2/p;)V
-    .locals 2
+.method public constructor <init>(Landroid/net/Uri;Ls1/t;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "Decoder failed: "
-
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput-object p1, p0, Lj2/o;->a:Landroid/net/Uri;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lj2/o;->b:Ls1/t;
+
     .line 7
     .line 8
-    if-nez p2, :cond_0
+    iput-object p3, p0, Lj2/o;->c:Ljava/lang/String;
 
     .line 9
     .line 10
-    const/4 p2, 0x0
+    iput-object p4, p0, Lj2/o;->d:Ljava/lang/String;
 
     .line 11
-    goto :goto_0
-
     .line 12
-    :cond_0
-    iget-object p2, p2, Lj2/p;->a:Ljava/lang/String;
+    iput-object p5, p0, Lj2/o;->e:Ljava/lang/String;
 
     .line 13
     .line 14
-    :goto_0
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object p6, p0, Lj2/o;->f:Ljava/lang/String;
 
     .line 15
     .line 16
-    .line 17
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iput-object p7, p0, Lj2/o;->g:Ljava/lang/String;
 
+    .line 17
     .line 18
+    iput-object p8, p0, Lj2/o;->h:Ljava/lang/String;
+
     .line 19
     .line 20
-    move-result-object p2
-
-    .line 21
-    invoke-direct {p0, p2, p1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 22
-    .line 23
-    .line 24
-    instance-of p2, p1, Landroid/media/MediaCodec$CodecException;
-
-    .line 25
-    .line 26
-    if-eqz p2, :cond_1
-
-    .line 27
-    .line 28
-    move-object v0, p1
-
-    .line 29
-    check-cast v0, Landroid/media/MediaCodec$CodecException;
-
-    .line 30
-    .line 31
-    invoke-virtual {v0}, Landroid/media/MediaCodec$CodecException;->getDiagnosticInfo()Ljava/lang/String;
-
-    .line 32
-    .line 33
-    .line 34
-    :cond_1
-    if-eqz p2, :cond_2
-
-    .line 35
-    .line 36
-    check-cast p1, Landroid/media/MediaCodec$CodecException;
-
-    .line 37
-    .line 38
-    invoke-virtual {p1}, Landroid/media/MediaCodec$CodecException;->getErrorCode()I
-
-    .line 39
-    .line 40
-    .line 41
-    move-result p1
-
-    .line 42
-    goto :goto_1
-
-    .line 43
-    :cond_2
-    const/4 p1, 0x0
-
-    .line 44
-    :goto_1
-    iput p1, p0, Lj2/o;->u:I
-
-    .line 45
-    .line 46
     return-void
 .end method

@@ -1,10 +1,10 @@
 .class public final Lcom/google/android/gms/measurement/AppMeasurementReceiver;
-.super Ll1/a;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ln1/a;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public c:Ltc/c;
+.field public c:Lo/a3;
 
 
 # direct methods
@@ -26,7 +26,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/gms/measurement/AppMeasurementReceiver;->c:Ltc/c;
+    iget-object v0, p0, Lcom/google/android/gms/measurement/AppMeasurementReceiver;->c:Lo/a3;
 
     .line 2
     .line 3
@@ -34,360 +34,363 @@
 
     .line 4
     .line 5
-    new-instance v0, Ltc/c;
+    new-instance v0, Lo/a3;
 
     .line 6
     .line 7
-    invoke-direct {v0, p0}, Ltc/c;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x6
 
     .line 8
+    invoke-direct {v0, v1, p0}, Lo/a3;-><init>(ILjava/lang/Object;)V
+
     .line 9
     .line 10
-    iput-object v0, p0, Lcom/google/android/gms/measurement/AppMeasurementReceiver;->c:Ltc/c;
-
     .line 11
-    .line 12
-    :cond_0
-    iget-object v0, p0, Lcom/google/android/gms/measurement/AppMeasurementReceiver;->c:Ltc/c;
+    iput-object v0, p0, Lcom/google/android/gms/measurement/AppMeasurementReceiver;->c:Lo/a3;
 
+    .line 12
     .line 13
+    :cond_0
+    iget-object v0, p0, Lcom/google/android/gms/measurement/AppMeasurementReceiver;->c:Lo/a3;
+
     .line 14
+    .line 15
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 15
     .line 16
     .line 17
+    .line 18
     const/4 v1, 0x0
 
-    .line 18
-    invoke-static {p1, v1, v1}, Lk8/h1;->c(Landroid/content/Context;Lcom/google/android/gms/internal/measurement/d1;Ljava/lang/Long;)Lk8/h1;
-
     .line 19
+    invoke-static {p1, v1, v1}, Lp8/g1;->c(Landroid/content/Context;Lcom/google/android/gms/internal/measurement/d1;Ljava/lang/Long;)Lp8/g1;
+
     .line 20
     .line 21
+    .line 22
     move-result-object v1
 
-    .line 22
-    iget-object v1, v1, Lk8/h1;->C:Lk8/o0;
-
     .line 23
-    .line 24
-    invoke-static {v1}, Lk8/h1;->f(Lk8/u1;)V
+    iget-object v1, v1, Lp8/g1;->C:Lp8/o0;
 
+    .line 24
     .line 25
+    invoke-static {v1}, Lp8/g1;->f(Lp8/t1;)V
+
     .line 26
     .line 27
+    .line 28
     if-nez p2, :cond_1
 
-    .line 28
     .line 29
-    iget-object p1, v1, Lk8/o0;->D:Lbf/b;
-
     .line 30
+    iget-object p1, v1, Lp8/o0;->D:Lmf/b;
+
     .line 31
+    .line 32
     const-string p2, "Receiver called with null intent"
 
-    .line 32
     .line 33
-    invoke-virtual {p1, p2}, Lbf/b;->d(Ljava/lang/String;)V
-
     .line 34
+    invoke-virtual {p1, p2}, Lmf/b;->d(Ljava/lang/String;)V
+
     .line 35
     .line 36
+    .line 37
     return-void
 
-    .line 37
+    .line 38
     :cond_1
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
-    .line 38
     .line 39
     .line 40
-    move-result-object p2
-
     .line 41
-    iget-object v2, v1, Lk8/o0;->I:Lbf/b;
+    move-result-object p2
 
     .line 42
+    iget-object v2, v1, Lp8/o0;->I:Lmf/b;
+
     .line 43
+    .line 44
     const-string v3, "Local receiver got"
 
-    .line 44
     .line 45
-    invoke-virtual {v2, p2, v3}, Lbf/b;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 46
+    invoke-virtual {v2, p2, v3}, Lmf/b;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 47
     .line 48
+    .line 49
     const-string v2, "com.google.android.gms.measurement.UPLOAD"
 
-    .line 49
     .line 50
+    .line 51
     invoke-virtual {v2, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 51
     .line 52
     .line 53
+    .line 54
     move-result v2
 
-    .line 54
+    .line 55
     if-eqz v2, :cond_4
 
-    .line 55
     .line 56
+    .line 57
     new-instance p2, Landroid/content/Intent;
 
-    .line 57
     .line 58
+    .line 59
     invoke-direct {p2}, Landroid/content/Intent;-><init>()V
 
-    .line 59
     .line 60
     .line 61
+    .line 62
     const-string v2, "com.google.android.gms.measurement.AppMeasurementService"
 
-    .line 62
     .line 63
+    .line 64
     invoke-virtual {p2, p1, v2}, Landroid/content/Intent;->setClassName(Landroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 64
     .line 65
     .line 66
+    .line 67
     move-result-object p2
 
-    .line 67
+    .line 68
     const-string v2, "com.google.android.gms.measurement.UPLOAD"
 
-    .line 68
     .line 69
+    .line 70
     invoke-virtual {p2, v2}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    .line 70
     .line 71
     .line 72
-    iget-object v1, v1, Lk8/o0;->I:Lbf/b;
-
     .line 73
+    iget-object v1, v1, Lp8/o0;->I:Lmf/b;
+
     .line 74
+    .line 75
     const-string v2, "Starting wakeful intent."
 
-    .line 75
     .line 76
-    invoke-virtual {v1, v2}, Lbf/b;->d(Ljava/lang/String;)V
-
     .line 77
+    invoke-virtual {v1, v2}, Lmf/b;->d(Ljava/lang/String;)V
+
     .line 78
     .line 79
-    iget-object v0, v0, Ltc/c;->u:Ljava/lang/Object;
-
     .line 80
+    iget-object v0, v0, Lo/a3;->v:Ljava/lang/Object;
+
     .line 81
+    .line 82
     check-cast v0, Lcom/google/android/gms/measurement/AppMeasurementReceiver;
 
-    .line 82
     .line 83
+    .line 84
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 84
     .line 85
     .line 86
+    .line 87
     const-string v0, "androidx.core:wake:"
 
-    .line 87
     .line 88
-    sget-object v2, Ll1/a;->a:Landroid/util/SparseArray;
-
     .line 89
+    sget-object v2, Ln1/a;->a:Landroid/util/SparseArray;
+
     .line 90
+    .line 91
     monitor-enter v2
 
-    .line 91
-    :try_start_0
-    sget v1, Ll1/a;->b:I
-
     .line 92
+    :try_start_0
+    sget v1, Ln1/a;->b:I
+
     .line 93
+    .line 94
     add-int/lit8 v3, v1, 0x1
 
-    .line 94
     .line 95
-    sput v3, Ll1/a;->b:I
-
     .line 96
+    sput v3, Ln1/a;->b:I
+
     .line 97
+    .line 98
     const/4 v4, 0x1
 
-    .line 98
+    .line 99
     if-gtz v3, :cond_2
 
-    .line 99
     .line 100
-    sput v4, Ll1/a;->b:I
-
     .line 101
+    sput v4, Ln1/a;->b:I
+
     .line 102
+    .line 103
     goto :goto_0
 
-    .line 103
+    .line 104
     :catchall_0
     move-exception p1
 
-    .line 104
+    .line 105
     goto :goto_1
 
-    .line 105
+    .line 106
     :cond_2
     :goto_0
     const-string v3, "androidx.contentpager.content.wakelockid"
 
-    .line 106
     .line 107
+    .line 108
     invoke-virtual {p2, v3, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    .line 108
     .line 109
     .line 110
+    .line 111
     invoke-virtual {p1, p2}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
 
-    .line 111
     .line 112
     .line 113
+    .line 114
     move-result-object p2
 
-    .line 114
+    .line 115
     if-nez p2, :cond_3
 
-    .line 115
     .line 116
+    .line 117
     monitor-exit v2
 
-    .line 117
+    .line 118
     return-void
 
-    .line 118
+    .line 119
     :cond_3
     const-string v3, "power"
 
-    .line 119
     .line 120
+    .line 121
     invoke-virtual {p1, v3}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
-    .line 121
     .line 122
     .line 123
-    move-result-object p1
-
     .line 124
-    check-cast p1, Landroid/os/PowerManager;
+    move-result-object p1
 
     .line 125
+    check-cast p1, Landroid/os/PowerManager;
+
     .line 126
+    .line 127
     new-instance v3, Ljava/lang/StringBuilder;
 
-    .line 127
     .line 128
+    .line 129
     invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 129
     .line 130
     .line 131
+    .line 132
     invoke-virtual {p2}, Landroid/content/ComponentName;->flattenToShortString()Ljava/lang/String;
 
-    .line 132
     .line 133
     .line 134
-    move-result-object p2
-
     .line 135
-    invoke-virtual {v3, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object p2
 
     .line 136
+    invoke-virtual {v3, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 137
     .line 138
+    .line 139
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 139
     .line 140
     .line 141
+    .line 142
     move-result-object p2
 
-    .line 142
+    .line 143
     invoke-virtual {p1, v4, p2}, Landroid/os/PowerManager;->newWakeLock(ILjava/lang/String;)Landroid/os/PowerManager$WakeLock;
 
-    .line 143
     .line 144
     .line 145
+    .line 146
     move-result-object p1
 
-    .line 146
+    .line 147
     const/4 p2, 0x0
 
-    .line 147
+    .line 148
     invoke-virtual {p1, p2}, Landroid/os/PowerManager$WakeLock;->setReferenceCounted(Z)V
 
-    .line 148
     .line 149
     .line 150
+    .line 151
     const-wide/32 v3, 0xea60
 
-    .line 151
     .line 152
     .line 153
+    .line 154
     invoke-virtual {p1, v3, v4}, Landroid/os/PowerManager$WakeLock;->acquire(J)V
 
-    .line 154
     .line 155
     .line 156
+    .line 157
     invoke-virtual {v2, v1, p1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    .line 157
     .line 158
     .line 159
+    .line 160
     monitor-exit v2
 
-    .line 160
+    .line 161
     return-void
 
-    .line 161
+    .line 162
     :goto_1
     monitor-exit v2
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 162
+    .line 163
     throw p1
 
-    .line 163
+    .line 164
     :cond_4
     const-string p1, "com.android.vending.INSTALL_REFERRER"
 
-    .line 164
     .line 165
+    .line 166
     invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    .line 166
     .line 167
     .line 168
+    .line 169
     move-result p1
 
-    .line 169
+    .line 170
     if-eqz p1, :cond_5
 
-    .line 170
     .line 171
-    iget-object p1, v1, Lk8/o0;->D:Lbf/b;
-
     .line 172
+    iget-object p1, v1, Lp8/o0;->D:Lmf/b;
+
     .line 173
+    .line 174
     const-string p2, "Install Referrer Broadcasts are deprecated"
 
-    .line 174
     .line 175
-    invoke-virtual {p1, p2}, Lbf/b;->d(Ljava/lang/String;)V
-
     .line 176
+    invoke-virtual {p1, p2}, Lmf/b;->d(Ljava/lang/String;)V
+
     .line 177
     .line 178
+    .line 179
     :cond_5
     return-void
 .end method

@@ -1,9 +1,9 @@
 .class public Lcom/google/android/material/internal/NavigationMenuView;
 .super Landroidx/recyclerview/widget/RecyclerView;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ln/z;
+.implements Ln/a0;
 
 
 # direct methods
@@ -31,7 +31,7 @@
     .line 9
     .line 10
     .line 11
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lq4/j0;)V
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lt4/h0;)V
 
     .line 12
     .line 13
@@ -41,7 +41,7 @@
 
 
 # virtual methods
-.method public final b(Ln/l;)V
+.method public final b(Ln/m;)V
     .locals 0
 
     .line 1

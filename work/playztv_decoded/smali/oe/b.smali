@@ -1,207 +1,109 @@
-.class public final Loe/b;
-.super Lud/a;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public abstract Loe/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lud/f;
+.implements Lte/a;
+.implements Ljava/io/Serializable;
 
 
 # instance fields
-.field private volatile _preHandler:Ljava/lang/Object;
+.field public transient u:Lte/a;
+
+.field public final v:Ljava/lang/Object;
+
+.field public final w:Ljava/lang/Class;
+
+.field public final x:Ljava/lang/String;
+
+.field public final y:Ljava/lang/String;
+
+.field public final z:Z
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lne/s;->u:Lne/s;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, v0}, Lud/a;-><init>(Lud/g;)V
-
     .line 4
+    iput-object p1, p0, Loe/b;->v:Ljava/lang/Object;
+
     .line 5
     .line 6
-    iput-object p0, p0, Loe/b;->_preHandler:Ljava/lang/Object;
+    iput-object p2, p0, Loe/b;->w:Ljava/lang/Class;
 
     .line 7
     .line 8
+    iput-object p3, p0, Loe/b;->x:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Loe/b;->y:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    iput-boolean p5, p0, Loe/b;->z:Z
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final h0(Ljava/lang/Throwable;)V
-    .locals 3
+.method public abstract b()Lte/a;
+.end method
+
+.method public final e()Loe/c;
+    .locals 2
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    iget-boolean v0, p0, Loe/b;->z:Z
 
     .line 2
     .line 3
-    const/16 v1, 0x1a
+    iget-object v1, p0, Loe/b;->w:Ljava/lang/Class;
 
     .line 4
     .line 5
-    if-gt v1, v0, :cond_4
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    const/16 v1, 0x1c
+    sget-object v0, Loe/n;->a:Loe/o;
 
     .line 8
     .line 9
-    if-ge v0, v1, :cond_4
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 10
     .line 11
-    iget-object v0, p0, Loe/b;->_preHandler:Ljava/lang/Object;
-
     .line 12
-    .line 13
-    const/4 v1, 0x0
+    new-instance v0, Loe/i;
 
+    .line 13
     .line 14
-    if-eq v0, p0, :cond_0
+    invoke-direct {v0, v1}, Loe/i;-><init>(Ljava/lang/Class;)V
 
     .line 15
     .line 16
-    check-cast v0, Ljava/lang/reflect/Method;
-
     .line 17
+    return-object v0
+
     .line 18
-    goto :goto_1
+    :cond_0
+    invoke-static {v1}, Loe/n;->a(Ljava/lang/Class;)Loe/d;
 
     .line 19
-    :cond_0
-    :try_start_0
-    const-class v0, Ljava/lang/Thread;
-
     .line 20
     .line 21
-    const-string v2, "getUncaughtExceptionPreHandler"
+    move-result-object v0
 
     .line 22
-    .line 23
-    invoke-virtual {v0, v2, v1}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v0
-
-    .line 27
-    invoke-virtual {v0}, Ljava/lang/reflect/Method;->getModifiers()I
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v2
-
-    .line 31
-    invoke-static {v2}, Ljava/lang/reflect/Modifier;->isPublic(I)Z
-
-    .line 32
-    .line 33
-    .line 34
-    move-result v2
-
-    .line 35
-    if-eqz v2, :cond_1
-
-    .line 36
-    .line 37
-    invoke-virtual {v0}, Ljava/lang/reflect/Method;->getModifiers()I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v2
-
-    .line 41
-    invoke-static {v2}, Ljava/lang/reflect/Modifier;->isStatic(I)Z
-
-    .line 42
-    .line 43
-    .line 44
-    move-result v2
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 45
-    if-eqz v2, :cond_1
-
-    .line 46
-    .line 47
-    goto :goto_0
-
-    .line 48
-    :catchall_0
-    :cond_1
-    move-object v0, v1
-
-    .line 49
-    :goto_0
-    iput-object v0, p0, Loe/b;->_preHandler:Ljava/lang/Object;
-
-    .line 50
-    .line 51
-    :goto_1
-    if-eqz v0, :cond_2
-
-    .line 52
-    .line 53
-    invoke-virtual {v0, v1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 54
-    .line 55
-    .line 56
-    move-result-object v0
-
-    .line 57
-    goto :goto_2
-
-    .line 58
-    :cond_2
-    move-object v0, v1
-
-    .line 59
-    :goto_2
-    instance-of v2, v0, Ljava/lang/Thread$UncaughtExceptionHandler;
-
-    .line 60
-    .line 61
-    if-eqz v2, :cond_3
-
-    .line 62
-    .line 63
-    move-object v1, v0
-
-    .line 64
-    check-cast v1, Ljava/lang/Thread$UncaughtExceptionHandler;
-
-    .line 65
-    .line 66
-    :cond_3
-    if-eqz v1, :cond_4
-
-    .line 67
-    .line 68
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v0
-
-    .line 72
-    invoke-interface {v1, v0, p1}, Ljava/lang/Thread$UncaughtExceptionHandler;->uncaughtException(Ljava/lang/Thread;Ljava/lang/Throwable;)V
-
-    .line 73
-    .line 74
-    .line 75
-    :cond_4
-    return-void
+    return-object v0
 .end method

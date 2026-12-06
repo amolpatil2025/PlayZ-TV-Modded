@@ -72,6 +72,7 @@
     <color name="error_color_material_dark">#ffff7043</color>
     <color name="error_color_material_light">#ffff5722</color>
     <color name="event_background">#ff121a27</color>
+    <color name="event_cat_bg_active">#ff001742</color>
     <color name="exo_black_opacity_30">#66000000</color>
     <color name="exo_black_opacity_60">#98000000</color>
     <color name="exo_black_opacity_70">#b3000000</color>

@@ -1,143 +1,208 @@
 .class public final Lbb/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lmb/d;
 
 
-# instance fields
-.field public a:Z
+# static fields
+.field public static final a:Lbb/a;
 
-.field public b:Z
+.field public static final b:Lmb/c;
 
-.field public c:Z
+.field public static final c:Lmb/c;
+
+.field public static final d:Lmb/c;
+
+.field public static final e:Lmb/c;
+
+.field public static final f:Lmb/c;
 
 
 # direct methods
-.method public synthetic constructor <init>(ZZZ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-boolean p1, p0, Lbb/a;->a:Z
+    new-instance v0, Lbb/a;
 
     .line 2
     .line 3
-    iput-boolean p2, p0, Lbb/a;->b:Z
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    iput-boolean p3, p0, Lbb/a;->c:Z
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, Lbb/a;->a:Lbb/a;
 
+    .line 7
     .line 8
+    const-string v0, "rolloutId"
+
     .line 9
     .line 10
+    invoke-static {v0}, Lmb/c;->a(Ljava/lang/String;)Lmb/c;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    sput-object v0, Lbb/a;->b:Lmb/c;
+
+    .line 15
+    .line 16
+    const-string v0, "parameterKey"
+
+    .line 17
+    .line 18
+    invoke-static {v0}, Lmb/c;->a(Ljava/lang/String;)Lmb/c;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    sput-object v0, Lbb/a;->c:Lmb/c;
+
+    .line 23
+    .line 24
+    const-string v0, "parameterValue"
+
+    .line 25
+    .line 26
+    invoke-static {v0}, Lmb/c;->a(Ljava/lang/String;)Lmb/c;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    sput-object v0, Lbb/a;->d:Lmb/c;
+
+    .line 31
+    .line 32
+    const-string v0, "variantId"
+
+    .line 33
+    .line 34
+    invoke-static {v0}, Lmb/c;->a(Ljava/lang/String;)Lmb/c;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    sput-object v0, Lbb/a;->e:Lmb/c;
+
+    .line 39
+    .line 40
+    const-string v0, "templateVersion"
+
+    .line 41
+    .line 42
+    invoke-static {v0}, Lmb/c;->a(Ljava/lang/String;)Lmb/c;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v0
+
+    .line 46
+    sput-object v0, Lbb/a;->f:Lmb/c;
+
+    .line 47
+    .line 48
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Lc2/g;
-    .locals 2
+.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lbb/a;->a:Z
+    check-cast p1, Lbb/m;
 
     .line 2
     .line 3
-    if-nez v0, :cond_1
+    check-cast p2, Lmb/e;
 
     .line 4
     .line 5
-    iget-boolean v0, p0, Lbb/a;->b:Z
+    check-cast p1, Lbb/b;
 
     .line 6
     .line 7
-    if-nez v0, :cond_0
+    iget-object v0, p1, Lbb/b;->b:Ljava/lang/String;
 
     .line 8
     .line 9
-    iget-boolean v0, p0, Lbb/a;->c:Z
+    sget-object v1, Lbb/a;->b:Lmb/c;
 
     .line 10
     .line 11
-    if-nez v0, :cond_0
+    invoke-interface {p2, v1, v0}, Lmb/e;->a(Lmb/c;Ljava/lang/Object;)Lmb/e;
 
     .line 12
     .line 13
-    goto :goto_0
-
     .line 14
-    :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
+    sget-object v0, Lbb/a;->c:Lmb/c;
 
     .line 15
     .line 16
-    const-string v1, "Secondary offload attribute fields are true but primary isFormatSupported is false"
+    iget-object v1, p1, Lbb/b;->c:Ljava/lang/String;
 
     .line 17
     .line 18
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-interface {p2, v0, v1}, Lmb/e;->a(Lmb/c;Ljava/lang/Object;)Lmb/e;
 
     .line 19
     .line 20
     .line 21
-    throw v0
+    sget-object v0, Lbb/a;->d:Lmb/c;
 
     .line 22
-    :cond_1
-    :goto_0
-    new-instance v0, Lc2/g;
-
     .line 23
-    .line 24
-    invoke-direct {v0, p0}, Lc2/g;-><init>(Lbb/a;)V
+    iget-object v1, p1, Lbb/b;->d:Ljava/lang/String;
 
+    .line 24
     .line 25
+    invoke-interface {p2, v0, v1}, Lmb/e;->a(Lmb/c;Ljava/lang/Object;)Lmb/e;
+
     .line 26
     .line 27
-    return-object v0
-.end method
+    .line 28
+    sget-object v0, Lbb/a;->e:Lmb/c;
 
-.method public b()Z
-    .locals 1
+    .line 29
+    .line 30
+    iget-object v1, p1, Lbb/b;->e:Ljava/lang/String;
 
-    .line 1
-    iget-boolean v0, p0, Lbb/a;->c:Z
+    .line 31
+    .line 32
+    invoke-interface {p2, v0, v1}, Lmb/e;->a(Lmb/c;Ljava/lang/Object;)Lmb/e;
 
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
+    .line 33
+    .line 34
+    .line 35
+    sget-object v0, Lbb/a;->f:Lmb/c;
 
-    .line 4
-    .line 5
-    iget-boolean v0, p0, Lbb/a;->b:Z
+    .line 36
+    .line 37
+    iget-wide v1, p1, Lbb/b;->f:J
 
-    .line 6
-    .line 7
-    if-eqz v0, :cond_1
+    .line 38
+    .line 39
+    invoke-interface {p2, v0, v1, v2}, Lmb/e;->d(Lmb/c;J)Lmb/e;
 
-    .line 8
-    .line 9
-    :cond_0
-    iget-boolean v0, p0, Lbb/a;->a:Z
-
-    .line 10
-    .line 11
-    if-eqz v0, :cond_1
-
-    .line 12
-    .line 13
-    const/4 v0, 0x1
-
-    .line 14
-    return v0
-
-    .line 15
-    :cond_1
-    const/4 v0, 0x0
-
-    .line 16
-    return v0
+    .line 40
+    .line 41
+    .line 42
+    return-void
 .end method

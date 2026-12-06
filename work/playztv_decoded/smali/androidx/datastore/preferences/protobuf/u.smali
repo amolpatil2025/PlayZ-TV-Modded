@@ -1,6 +1,6 @@
 .class public abstract Landroidx/datastore/preferences/protobuf/u;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Ljava/lang/Cloneable;
@@ -124,11 +124,11 @@
 
     .line 12
     :cond_0
-    new-instance v0, La2/y0;
+    new-instance v0, Lae/e;
 
     .line 13
     .line 14
-    invoke-direct {v0}, La2/y0;-><init>()V
+    invoke-direct {v0}, Lae/e;-><init>()V
 
     .line 15
     .line 16

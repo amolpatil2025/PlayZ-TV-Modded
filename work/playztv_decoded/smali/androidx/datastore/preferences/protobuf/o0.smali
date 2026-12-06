@@ -1,14 +1,14 @@
 .class public final Landroidx/datastore/preferences/protobuf/o0;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public static a(Ljava/lang/Object;ILjava/lang/Object;)I
+.method public static a(ILjava/lang/Object;Ljava/lang/Object;)I
     .locals 19
 
     .line 1
-    move-object/from16 v0, p0
+    move-object/from16 v0, p1
 
     .line 2
     .line 3
@@ -105,7 +105,7 @@
     .line 46
     .line 47
     .line 48
-    invoke-static/range {p1 .. p1}, Landroidx/datastore/preferences/protobuf/k;->y(I)I
+    invoke-static/range {p0 .. p0}, Landroidx/datastore/preferences/protobuf/k;->y(I)I
 
     .line 49
     .line 50
@@ -1135,7 +1135,7 @@
     add-int/2addr v8, v4
 
     .line 526
-    invoke-static {v8, v8, v5, v3}, Ll4/a;->j(IIII)I
+    invoke-static {v8, v8, v5, v3}, Lo4/a;->h(IIII)I
 
     .line 527
     .line 528

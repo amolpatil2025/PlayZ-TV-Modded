@@ -1,6 +1,6 @@
 .class public Landroidx/appcompat/widget/SearchView;
-.super Lo/v1;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lo/s1;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lm/b;
@@ -15,11 +15,11 @@
 
 
 # static fields
-.field public static final C0:Lgf/i;
+.field public static final C0:Lge/f;
 
 
 # instance fields
-.field public final A0:Lo/n2;
+.field public final A0:Lo/l2;
 
 .field public final B0:Ljava/util/WeakHashMap;
 
@@ -41,7 +41,7 @@
 
 .field public final R:Landroid/view/View;
 
-.field public S:Lo/v2;
+.field public S:Lo/t2;
 
 .field public final T:Landroid/graphics/Rect;
 
@@ -65,7 +65,7 @@
 
 .field public final g0:Ljava/lang/CharSequence;
 
-.field public h0:Lo/s2;
+.field public h0:Lo/q2;
 
 .field public i0:Landroid/view/View$OnFocusChangeListener;
 
@@ -101,7 +101,7 @@
 
 .field public y0:Landroid/os/Bundle;
 
-.field public final z0:Lo/n2;
+.field public final z0:Lo/l2;
 
 
 # direct methods
@@ -124,7 +124,7 @@
 
     .line 7
     .line 8
-    new-instance v0, Lgf/i;
+    new-instance v0, Lge/f;
 
     .line 9
     .line 10
@@ -137,19 +137,19 @@
     .line 13
     .line 14
     .line 15
-    iput-object v2, v0, Lgf/i;->a:Ljava/lang/reflect/Method;
+    iput-object v2, v0, Lge/f;->a:Ljava/lang/reflect/Method;
 
     .line 16
     .line 17
-    iput-object v2, v0, Lgf/i;->b:Ljava/lang/reflect/Method;
+    iput-object v2, v0, Lge/f;->b:Ljava/lang/reflect/Method;
 
     .line 18
     .line 19
-    iput-object v2, v0, Lgf/i;->c:Ljava/lang/reflect/Method;
+    iput-object v2, v0, Lge/f;->c:Ljava/lang/reflect/Method;
 
     .line 20
     .line 21
-    invoke-static {}, Lgf/i;->a()V
+    invoke-static {}, Lge/f;->a()V
 
     .line 22
     .line 23
@@ -170,7 +170,7 @@
     move-result-object v4
 
     .line 31
-    iput-object v4, v0, Lgf/i;->a:Ljava/lang/reflect/Method;
+    iput-object v4, v0, Lge/f;->a:Ljava/lang/reflect/Method;
 
     .line 32
     .line 33
@@ -195,7 +195,7 @@
     move-result-object v2
 
     .line 42
-    iput-object v2, v0, Lgf/i;->b:Ljava/lang/reflect/Method;
+    iput-object v2, v0, Lge/f;->b:Ljava/lang/reflect/Method;
 
     .line 43
     .line 44
@@ -235,7 +235,7 @@
     move-result-object v1
 
     .line 60
-    iput-object v1, v0, Lgf/i;->c:Ljava/lang/reflect/Method;
+    iput-object v1, v0, Lge/f;->c:Ljava/lang/reflect/Method;
 
     .line 61
     .line 62
@@ -251,7 +251,7 @@
 
     .line 66
     :cond_0
-    sput-object v2, Landroidx/appcompat/widget/SearchView;->C0:Lgf/i;
+    sput-object v2, Landroidx/appcompat/widget/SearchView;->C0:Lge/f;
 
     .line 67
     .line 68
@@ -277,7 +277,7 @@
     const/4 v3, 0x0
 
     .line 8
-    invoke-direct {v0, v1, v3, v5}, Lo/v1;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v0, v1, v3, v5}, Lo/s1;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 9
     .line 10
@@ -327,35 +327,35 @@
 
     .line 33
     .line 34
-    new-instance v2, Lo/n2;
+    new-instance v2, Lo/l2;
 
     .line 35
     .line 36
     const/4 v4, 0x0
 
     .line 37
-    invoke-direct {v2, v0, v4}, Lo/n2;-><init>(Landroidx/appcompat/widget/SearchView;I)V
+    invoke-direct {v2, v0, v4}, Lo/l2;-><init>(Landroidx/appcompat/widget/SearchView;I)V
 
     .line 38
     .line 39
     .line 40
-    iput-object v2, v0, Landroidx/appcompat/widget/SearchView;->z0:Lo/n2;
+    iput-object v2, v0, Landroidx/appcompat/widget/SearchView;->z0:Lo/l2;
 
     .line 41
     .line 42
-    new-instance v2, Lo/n2;
+    new-instance v2, Lo/l2;
 
     .line 43
     .line 44
     const/4 v4, 0x1
 
     .line 45
-    invoke-direct {v2, v0, v4}, Lo/n2;-><init>(Landroidx/appcompat/widget/SearchView;I)V
+    invoke-direct {v2, v0, v4}, Lo/l2;-><init>(Landroidx/appcompat/widget/SearchView;I)V
 
     .line 46
     .line 47
     .line 48
-    iput-object v2, v0, Landroidx/appcompat/widget/SearchView;->A0:Lo/n2;
+    iput-object v2, v0, Landroidx/appcompat/widget/SearchView;->A0:Lo/l2;
 
     .line 49
     .line 50
@@ -390,44 +390,44 @@
     .line 65
     .line 66
     .line 67
-    new-instance v8, Lo/q2;
+    new-instance v8, Lo/o2;
 
     .line 68
     .line 69
-    invoke-direct {v8, v0}, Lo/q2;-><init>(Landroidx/appcompat/widget/SearchView;)V
+    invoke-direct {v8, v0}, Lo/o2;-><init>(Landroidx/appcompat/widget/SearchView;)V
 
     .line 70
     .line 71
     .line 72
-    new-instance v9, Lo/h0;
+    new-instance v9, Laa/y;
 
     .line 73
     .line 74
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
     .line 75
-    invoke-direct {v9, v2, v0}, Lo/h0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v9, v2, v0}, Laa/y;-><init>(ILjava/lang/Object;)V
 
     .line 76
     .line 77
     .line 78
-    new-instance v10, Lnc/r;
+    new-instance v10, Lo/t1;
 
     .line 79
     .line 80
-    const/4 v2, 0x2
+    const/4 v2, 0x1
 
     .line 81
-    invoke-direct {v10, v2, v0}, Lnc/r;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v10, v2, v0}, Lo/t1;-><init>(ILjava/lang/Object;)V
 
     .line 82
     .line 83
     .line 84
-    new-instance v11, Lhc/a0;
+    new-instance v11, Lnc/w;
 
     .line 85
     .line 86
-    invoke-direct {v11, v2, v0}, Lhc/a0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v11, v2, v0}, Lnc/w;-><init>(ILjava/lang/Object;)V
 
     .line 87
     .line 88
@@ -436,7 +436,7 @@
 
     .line 90
     .line 91
-    new-instance v12, Lkc/c;
+    new-instance v12, Lj4/t0;
 
     .line 92
     .line 93
@@ -451,7 +451,7 @@
     move-result-object v4
 
     .line 98
-    invoke-direct {v12, v1, v4}, Lkc/c;-><init>(Landroid/content/Context;Landroid/content/res/TypedArray;)V
+    invoke-direct {v12, v1, v4}, Lj4/t0;-><init>(Landroid/content/Context;Landroid/content/res/TypedArray;)V
 
     .line 99
     .line 100
@@ -460,7 +460,7 @@
 
     .line 102
     .line 103
-    invoke-static/range {v0 .. v5}, Lr0/n0;->m(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+    invoke-static/range {v0 .. v5}, Lr0/p0;->m(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
 
     .line 104
     .line 105
@@ -682,7 +682,7 @@
 
     .line 214
     .line 215
-    invoke-virtual {v12, v10}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v10}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 216
     .line 217
@@ -699,7 +699,7 @@
 
     .line 223
     .line 224
-    invoke-virtual {v12, v2}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v2}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 225
     .line 226
@@ -716,7 +716,7 @@
 
     .line 232
     .line 233
-    invoke-virtual {v12, v2}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v2}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 234
     .line 235
@@ -733,7 +733,7 @@
 
     .line 241
     .line 242
-    invoke-virtual {v12, v2}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v2}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 243
     .line 244
@@ -750,7 +750,7 @@
 
     .line 250
     .line 251
-    invoke-virtual {v12, v2}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v2}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 252
     .line 253
@@ -767,7 +767,7 @@
 
     .line 259
     .line 260
-    invoke-virtual {v12, v2}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v2}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 261
     .line 262
@@ -784,7 +784,7 @@
 
     .line 268
     .line 269
-    invoke-virtual {v12, v2}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v2}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 270
     .line 271
@@ -801,7 +801,7 @@
 
     .line 277
     .line 278
-    invoke-virtual {v12, v2}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v12, v2}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 279
     .line 280
@@ -833,7 +833,7 @@
     move-result-object v2
 
     .line 294
-    invoke-static {v14, v2}, Lff/d;->o(Landroid/view/View;Ljava/lang/CharSequence;)V
+    invoke-static {v14, v2}, La/a;->z(Landroid/view/View;Ljava/lang/CharSequence;)V
 
     .line 295
     .line 296
@@ -935,11 +935,11 @@
     .line 348
     .line 349
     .line 350
-    new-instance v2, Lo/o2;
+    new-instance v2, Lo/m2;
 
     .line 351
     .line 352
-    invoke-direct {v2, v0}, Lo/o2;-><init>(Landroidx/appcompat/widget/SearchView;)V
+    invoke-direct {v2, v0}, Lo/m2;-><init>(Landroidx/appcompat/widget/SearchView;)V
 
     .line 353
     .line 354
@@ -1090,7 +1090,7 @@
     .line 426
     .line 427
     .line 428
-    invoke-virtual {v12}, Lkc/c;->H()V
+    invoke-virtual {v12}, Lj4/t0;->F()V
 
     .line 429
     .line 430
@@ -1180,14 +1180,14 @@
 
     .line 475
     .line 476
-    new-instance v2, Lo/p2;
+    new-instance v2, Lo/n2;
 
     .line 477
     .line 478
     const/4 v3, 0x0
 
     .line 479
-    invoke-direct {v2, v3, v0}, Lo/p2;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, v0}, Lo/n2;-><init>(ILjava/lang/Object;)V
 
     .line 480
     .line 481
@@ -2012,7 +2012,7 @@
 
     .line 13
     :cond_0
-    sget-object v0, Landroidx/appcompat/widget/SearchView;->C0:Lgf/i;
+    sget-object v0, Landroidx/appcompat/widget/SearchView;->C0:Lge/f;
 
     .line 14
     .line 15
@@ -2021,12 +2021,12 @@
     .line 16
     .line 17
     .line 18
-    invoke-static {}, Lgf/i;->a()V
+    invoke-static {}, Lge/f;->a()V
 
     .line 19
     .line 20
     .line 21
-    iget-object v1, v0, Lgf/i;->a:Ljava/lang/reflect/Method;
+    iget-object v1, v0, Lge/f;->a:Ljava/lang/reflect/Method;
 
     .line 22
     .line 23
@@ -2052,12 +2052,12 @@
     .line 30
     .line 31
     .line 32
-    invoke-static {}, Lgf/i;->a()V
+    invoke-static {}, Lge/f;->a()V
 
     .line 33
     .line 34
     .line 35
-    iget-object v0, v0, Lgf/i;->b:Ljava/lang/reflect/Method;
+    iget-object v0, v0, Lge/f;->b:Ljava/lang/reflect/Method;
 
     .line 36
     .line 37
@@ -2190,7 +2190,7 @@
 
     .line 16
     :try_start_0
-    sget v2, Lo/x2;->R:I
+    sget v2, Lo/v2;->R:I
 
     .line 17
     .line 18
@@ -2206,7 +2206,7 @@
     move-result v2
 
     .line 24
-    invoke-static {v1, v2}, Lo/x2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
+    invoke-static {v1, v2}, Lo/v2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
 
     .line 25
     .line 26
@@ -2263,7 +2263,7 @@
     move-result v3
 
     .line 49
-    invoke-static {v1, v3}, Lo/x2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
+    invoke-static {v1, v3}, Lo/v2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
 
     .line 50
     .line 51
@@ -2304,7 +2304,7 @@
     move-result v4
 
     .line 69
-    invoke-static {v1, v4}, Lo/x2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
+    invoke-static {v1, v4}, Lo/v2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
 
     .line 70
     .line 71
@@ -2393,7 +2393,7 @@
     move-result v4
 
     .line 113
-    invoke-static {v1, v4}, Lo/x2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
+    invoke-static {v1, v4}, Lo/v2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
 
     .line 114
     .line 115
@@ -2413,7 +2413,7 @@
     move-result v5
 
     .line 123
-    invoke-static {v1, v5}, Lo/x2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
+    invoke-static {v1, v5}, Lo/v2;->h(Landroid/database/Cursor;I)Ljava/lang/String;
 
     .line 124
     .line 125
@@ -2807,7 +2807,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/appcompat/widget/SearchView;->z0:Lo/n2;
+    iget-object v0, p0, Landroidx/appcompat/widget/SearchView;->z0:Lo/l2;
 
     .line 2
     .line 3
@@ -2816,7 +2816,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Landroidx/appcompat/widget/SearchView;->A0:Lo/n2;
+    iget-object v0, p0, Landroidx/appcompat/widget/SearchView;->A0:Lo/l2;
 
     .line 7
     .line 8
@@ -2837,7 +2837,7 @@
     .locals 5
 
     .line 1
-    invoke-super/range {p0 .. p5}, Lo/v1;->onLayout(ZIIII)V
+    invoke-super/range {p0 .. p5}, Lo/s1;->onLayout(ZIIII)V
 
     .line 2
     .line 3
@@ -2953,7 +2953,7 @@
     .line 55
     .line 56
     .line 57
-    iget-object p4, p1, Landroidx/appcompat/widget/SearchView;->S:Lo/v2;
+    iget-object p4, p1, Landroidx/appcompat/widget/SearchView;->S:Lo/t2;
 
     .line 58
     .line 59
@@ -2961,16 +2961,16 @@
 
     .line 60
     .line 61
-    new-instance p4, Lo/v2;
+    new-instance p4, Lo/t2;
 
     .line 62
     .line 63
-    invoke-direct {p4, p2, p3, v4}, Lo/v2;-><init>(Landroid/view/View;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
+    invoke-direct {p4, p2, p3, v4}, Lo/t2;-><init>(Landroid/view/View;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
 
     .line 64
     .line 65
     .line 66
-    iput-object p4, p1, Landroidx/appcompat/widget/SearchView;->S:Lo/v2;
+    iput-object p4, p1, Landroidx/appcompat/widget/SearchView;->S:Lo/t2;
 
     .line 67
     .line 68
@@ -2983,7 +2983,7 @@
 
     .line 72
     :cond_0
-    iget-object p2, p4, Lo/v2;->b:Landroid/graphics/Rect;
+    iget-object p2, p4, Lo/t2;->b:Landroid/graphics/Rect;
 
     .line 73
     .line 74
@@ -2992,7 +2992,7 @@
     .line 75
     .line 76
     .line 77
-    iget-object p2, p4, Lo/v2;->d:Landroid/graphics/Rect;
+    iget-object p2, p4, Lo/t2;->d:Landroid/graphics/Rect;
 
     .line 78
     .line 79
@@ -3001,7 +3001,7 @@
     .line 80
     .line 81
     .line 82
-    iget p3, p4, Lo/v2;->e:I
+    iget p3, p4, Lo/t2;->e:I
 
     .line 83
     .line 84
@@ -3013,7 +3013,7 @@
     .line 86
     .line 87
     .line 88
-    iget-object p2, p4, Lo/v2;->c:Landroid/graphics/Rect;
+    iget-object p2, p4, Lo/t2;->c:Landroid/graphics/Rect;
 
     .line 89
     .line 90
@@ -3038,7 +3038,7 @@
 
     .line 4
     .line 5
-    invoke-super {p0, p1, p2}, Lo/v1;->onMeasure(II)V
+    invoke-super {p0, p1, p2}, Lo/s1;->onMeasure(II)V
 
     .line 6
     .line 7
@@ -3242,7 +3242,7 @@
     move-result p2
 
     .line 98
-    invoke-super {p0, p1, p2}, Lo/v1;->onMeasure(II)V
+    invoke-super {p0, p1, p2}, Lo/s1;->onMeasure(II)V
 
     .line 99
     .line 100
@@ -3254,7 +3254,7 @@
     .locals 1
 
     .line 1
-    instance-of v0, p1, Lo/u2;
+    instance-of v0, p1, Lo/s2;
 
     .line 2
     .line 3
@@ -3271,7 +3271,7 @@
 
     .line 9
     :cond_0
-    check-cast p1, Lo/u2;
+    check-cast p1, Lo/s2;
 
     .line 10
     .line 11
@@ -3284,7 +3284,7 @@
     .line 14
     .line 15
     .line 16
-    iget-boolean p1, p1, Lo/u2;->w:Z
+    iget-boolean p1, p1, Lo/s2;->w:Z
 
     .line 17
     .line 18
@@ -3313,7 +3313,7 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lo/u2;
+    new-instance v1, Lo/s2;
 
     .line 6
     .line 7
@@ -3326,7 +3326,7 @@
 
     .line 11
     .line 12
-    iput-boolean v0, v1, Lo/u2;->w:Z
+    iput-boolean v0, v1, Lo/s2;->w:Z
 
     .line 13
     .line 14
@@ -3342,7 +3342,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Landroidx/appcompat/widget/SearchView;->z0:Lo/n2;
+    iget-object p1, p0, Landroidx/appcompat/widget/SearchView;->z0:Lo/l2;
 
     .line 5
     .line 6
@@ -3398,7 +3398,7 @@
 
     .line 14
     .line 15
-    iget-object v2, p0, Landroidx/appcompat/widget/SearchView;->h0:Lo/s2;
+    iget-object v2, p0, Landroidx/appcompat/widget/SearchView;->h0:Lo/q2;
 
     .line 16
     .line 17
@@ -3414,11 +3414,11 @@
     move-result-object v0
 
     .line 23
-    check-cast v2, Lu5/e;
+    check-cast v2, Lcc/c;
 
     .line 24
     .line 25
-    iget-object v1, v2, Lu5/e;->v:Ljava/lang/Object;
+    iget-object v1, v2, Lcc/c;->u:Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -3426,7 +3426,7 @@
 
     .line 28
     .line 29
-    invoke-static {v1, v0}, Lcom/playz/tv/activities/MainActivity;->w(Lcom/playz/tv/activities/MainActivity;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lcom/playz/tv/activities/MainActivity;->v(Lcom/playz/tv/activities/MainActivity;Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -3922,7 +3922,7 @@
     return-void
 .end method
 
-.method public setOnCloseListener(Lo/r2;)V
+.method public setOnCloseListener(Lo/p2;)V
     .locals 0
 
     .line 1
@@ -3940,11 +3940,11 @@
     return-void
 .end method
 
-.method public setOnQueryTextListener(Lo/s2;)V
+.method public setOnQueryTextListener(Lo/q2;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Landroidx/appcompat/widget/SearchView;->h0:Lo/s2;
+    iput-object p1, p0, Landroidx/appcompat/widget/SearchView;->h0:Lo/q2;
 
     .line 2
     .line 3
@@ -3962,7 +3962,7 @@
     return-void
 .end method
 
-.method public setOnSuggestionListener(Lo/t2;)V
+.method public setOnSuggestionListener(Lo/r2;)V
     .locals 0
 
     .line 1
@@ -3997,7 +3997,7 @@
 
     .line 4
     .line 5
-    instance-of v1, v0, Lo/x2;
+    instance-of v1, v0, Lo/v2;
 
     .line 6
     .line 7
@@ -4005,7 +4005,7 @@
 
     .line 8
     .line 9
-    check-cast v0, Lo/x2;
+    check-cast v0, Lo/v2;
 
     .line 10
     .line 11
@@ -4024,7 +4024,7 @@
 
     .line 16
     :goto_0
-    iput p1, v0, Lo/x2;->J:I
+    iput p1, v0, Lo/v2;->J:I
 
     .line 17
     .line 18
@@ -4171,7 +4171,7 @@
 
     .line 67
     .line 68
-    new-instance p1, Lo/x2;
+    new-instance p1, Lo/v2;
 
     .line 69
     .line 70
@@ -4191,7 +4191,7 @@
 
     .line 77
     .line 78
-    invoke-direct {p1, v3, p0, v4, v5}, Lo/x2;-><init>(Landroid/content/Context;Landroidx/appcompat/widget/SearchView;Landroid/app/SearchableInfo;Ljava/util/WeakHashMap;)V
+    invoke-direct {p1, v3, p0, v4, v5}, Lo/v2;-><init>(Landroid/content/Context;Landroidx/appcompat/widget/SearchView;Landroid/app/SearchableInfo;Ljava/util/WeakHashMap;)V
 
     .line 79
     .line 80
@@ -4209,7 +4209,7 @@
 
     .line 87
     .line 88
-    check-cast p1, Lo/x2;
+    check-cast p1, Lo/v2;
 
     .line 89
     .line 90
@@ -4232,7 +4232,7 @@
 
     .line 97
     :goto_0
-    iput v3, p1, Lo/x2;->J:I
+    iput v3, p1, Lo/v2;->J:I
 
     .line 98
     .line 99

@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/behavior/SwipeDismissBehavior;
 .super Ld0/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -27,7 +27,7 @@
 
 .field public f:F
 
-.field public final g:Lt8/a;
+.field public final g:Ly8/a;
 
 
 # direct methods
@@ -62,16 +62,16 @@
 
     .line 13
     .line 14
-    new-instance v0, Lt8/a;
+    new-instance v0, Ly8/a;
 
     .line 15
     .line 16
-    invoke-direct {v0, p0}, Lt8/a;-><init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;)V
+    invoke-direct {v0, p0}, Ly8/a;-><init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;)V
 
     .line 17
     .line 18
     .line 19
-    iput-object v0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g:Lt8/a;
+    iput-object v0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g:Ly8/a;
 
     .line 20
     .line 21
@@ -188,11 +188,11 @@
     move-result-object v0
 
     .line 48
-    iget-object v1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g:Lt8/a;
+    iget-object v1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g:Ly8/a;
 
     .line 49
     .line 50
-    invoke-direct {p2, v0, p1, v1}, Lz0/e;-><init>(Landroid/content/Context;Landroidx/coordinatorlayout/widget/CoordinatorLayout;Li5/a;)V
+    invoke-direct {p2, v0, p1, v1}, Lz0/e;-><init>(Landroid/content/Context;Landroidx/coordinatorlayout/widget/CoordinatorLayout;Lg8/g;)V
 
     .line 51
     .line 52
@@ -237,7 +237,7 @@
     .locals 1
 
     .line 1
-    sget-object p1, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -268,12 +268,12 @@
 
     .line 15
     .line 16
-    invoke-static {p2, p1}, Lr0/n0;->k(Landroid/view/View;I)V
+    invoke-static {p2, p1}, Lr0/p0;->k(Landroid/view/View;I)V
 
     .line 17
     .line 18
     .line 19
-    invoke-static {p2, p3}, Lr0/n0;->h(Landroid/view/View;I)V
+    invoke-static {p2, p3}, Lr0/p0;->h(Landroid/view/View;I)V
 
     .line 20
     .line 21
@@ -294,16 +294,16 @@
 
     .line 29
     .line 30
-    new-instance v0, Lqe/m;
+    new-instance v0, Ly8/b;
 
     .line 31
     .line 32
-    invoke-direct {v0, p0}, Lqe/m;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, Ly8/b;-><init>(Ljava/lang/Object;)V
 
     .line 33
     .line 34
     .line 35
-    invoke-static {p2, p1, v0}, Lr0/n0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+    invoke-static {p2, p1, v0}, Lr0/p0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
 
     .line 36
     .line 37

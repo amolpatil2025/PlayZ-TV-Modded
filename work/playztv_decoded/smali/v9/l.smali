@@ -1,172 +1,89 @@
 .class public final Lv9/l;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lv9/r;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic a:Lv9/m;
+.field public final synthetic c:Ljava/util/ArrayList;
+
+.field public final synthetic d:Landroid/graphics/Matrix;
 
 
 # direct methods
-.method public constructor <init>(Lv9/m;)V
+.method public constructor <init>(Ljava/util/ArrayList;Landroid/graphics/Matrix;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lv9/l;->c:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lv9/l;->a:Lv9/m;
+    iput-object p2, p0, Lv9/l;->d:Landroid/graphics/Matrix;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Lv9/r;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lcom/google/android/material/textfield/TextInputLayout;)V
+.method public final a(Landroid/graphics/Matrix;Lu9/a;ILandroid/graphics/Canvas;)V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lv9/l;->a:Lv9/m;
+    iget-object p1, p0, Lv9/l;->c:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lv9/m;->P:Lv9/k;
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
     .line 4
     .line 5
-    iget-object v2, v0, Lv9/m;->M:Landroid/widget/EditText;
-
     .line 6
+    move-result v0
+
     .line 7
-    invoke-virtual {p1}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
+    const/4 v1, 0x0
 
     .line 8
+    :goto_0
+    if-ge v1, v0, :cond_0
+
     .line 9
     .line 10
-    move-result-object v3
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 11
-    if-ne v2, v3, :cond_0
-
     .line 12
     .line 13
-    return-void
+    move-result-object v2
 
     .line 14
-    :cond_0
-    iget-object v2, v0, Lv9/m;->M:Landroid/widget/EditText;
+    add-int/lit8 v1, v1, 0x1
 
     .line 15
     .line 16
-    if-eqz v2, :cond_1
+    check-cast v2, Lv9/r;
 
     .line 17
     .line 18
-    invoke-virtual {v2, v1}, Landroid/widget/TextView;->removeTextChangedListener(Landroid/text/TextWatcher;)V
+    iget-object v3, p0, Lv9/l;->d:Landroid/graphics/Matrix;
 
     .line 19
     .line 20
-    .line 21
-    iget-object v2, v0, Lv9/m;->M:Landroid/widget/EditText;
+    invoke-virtual {v2, v3, p2, p3, p4}, Lv9/r;->a(Landroid/graphics/Matrix;Lu9/a;ILandroid/graphics/Canvas;)V
 
+    .line 21
     .line 22
     .line 23
-    invoke-virtual {v2}, Landroid/view/View;->getOnFocusChangeListener()Landroid/view/View$OnFocusChangeListener;
+    goto :goto_0
 
     .line 24
-    .line 25
-    .line 26
-    move-result-object v2
-
-    .line 27
-    invoke-virtual {v0}, Lv9/m;->b()Lv9/n;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v3
-
-    .line 31
-    invoke-virtual {v3}, Lv9/n;->e()Landroid/view/View$OnFocusChangeListener;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v3
-
-    .line 35
-    if-ne v2, v3, :cond_1
-
-    .line 36
-    .line 37
-    iget-object v2, v0, Lv9/m;->M:Landroid/widget/EditText;
-
-    .line 38
-    .line 39
-    const/4 v3, 0x0
-
-    .line 40
-    invoke-virtual {v2, v3}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
-
-    .line 41
-    .line 42
-    .line 43
-    :cond_1
-    invoke-virtual {p1}, Lcom/google/android/material/textfield/TextInputLayout;->getEditText()Landroid/widget/EditText;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object p1
-
-    .line 47
-    iput-object p1, v0, Lv9/m;->M:Landroid/widget/EditText;
-
-    .line 48
-    .line 49
-    if-eqz p1, :cond_2
-
-    .line 50
-    .line 51
-    invoke-virtual {p1, v1}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
-
-    .line 52
-    .line 53
-    .line 54
-    :cond_2
-    invoke-virtual {v0}, Lv9/m;->b()Lv9/n;
-
-    .line 55
-    .line 56
-    .line 57
-    move-result-object p1
-
-    .line 58
-    iget-object v1, v0, Lv9/m;->M:Landroid/widget/EditText;
-
-    .line 59
-    .line 60
-    invoke-virtual {p1, v1}, Lv9/n;->l(Landroid/widget/EditText;)V
-
-    .line 61
-    .line 62
-    .line 63
-    invoke-virtual {v0}, Lv9/m;->b()Lv9/n;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object p1
-
-    .line 67
-    invoke-virtual {v0, p1}, Lv9/m;->j(Lv9/n;)V
-
-    .line 68
-    .line 69
-    .line 70
+    :cond_0
     return-void
 .end method

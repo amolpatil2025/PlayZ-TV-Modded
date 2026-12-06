@@ -1,43 +1,32 @@
-.class public final Lbf/i;
-.super Llf/d;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public abstract Lbf/i;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final synthetic m:Lbf/j;
+# static fields
+.field public static final a:Lne/q;
 
 
 # direct methods
-.method public constructor <init>(Lbf/j;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Lbf/h;->C:Lbf/h;
 
     .line 2
     .line 3
+    const/4 v1, 0x3
+
     .line 4
-    iput-object p1, p0, Lbf/i;->m:Lbf/j;
+    invoke-static {v1, v0}, Loe/p;->a(ILjava/lang/Object;)V
 
     .line 5
     .line 6
-    return-void
-.end method
+    .line 7
+    sput-object v0, Lbf/i;->a:Lne/q;
 
-
-# virtual methods
-.method public final j()V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lbf/i;->m:Lbf/j;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lbf/j;->d()V
-
-    .line 4
-    .line 5
-    .line 6
+    .line 8
+    .line 9
     return-void
 .end method

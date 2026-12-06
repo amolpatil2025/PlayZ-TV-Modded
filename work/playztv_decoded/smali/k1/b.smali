@@ -1,162 +1,556 @@
-.class public abstract Lk1/b;
+.class public final Lk1/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/view/animation/Interpolator;
+.implements Landroid/os/Parcelable;
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lk1/b;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final a:[F
+.field public final A:I
 
-.field public final b:F
+.field public final B:I
+
+.field public final C:Ljava/lang/CharSequence;
+
+.field public final D:I
+
+.field public final E:Ljava/lang/CharSequence;
+
+.field public final F:Ljava/util/ArrayList;
+
+.field public final G:Ljava/util/ArrayList;
+
+.field public final H:Z
+
+.field public final u:[I
+
+.field public final v:Ljava/util/ArrayList;
+
+.field public final w:[I
+
+.field public final x:[I
+
+.field public final y:I
+
+.field public final z:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>([F)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lac/z;
+
+    .line 2
+    .line 3
+    const/16 v1, 0xd
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lac/z;-><init>(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, Lk1/b;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;)V
+    .locals 2
+
+    .line 29
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 30
+    invoke-virtual {p1}, Landroid/os/Parcel;->createIntArray()[I
+
+    move-result-object v0
+
+    iput-object v0, p0, Lk1/b;->u:[I
+
+    .line 31
+    invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lk1/b;->v:Ljava/util/ArrayList;
+
+    .line 32
+    invoke-virtual {p1}, Landroid/os/Parcel;->createIntArray()[I
+
+    move-result-object v0
+
+    iput-object v0, p0, Lk1/b;->w:[I
+
+    .line 33
+    invoke-virtual {p1}, Landroid/os/Parcel;->createIntArray()[I
+
+    move-result-object v0
+
+    iput-object v0, p0, Lk1/b;->x:[I
+
+    .line 34
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    move-result v0
+
+    iput v0, p0, Lk1/b;->y:I
+
+    .line 35
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lk1/b;->z:Ljava/lang/String;
+
+    .line 36
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    move-result v0
+
+    iput v0, p0, Lk1/b;->A:I
+
+    .line 37
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    move-result v0
+
+    iput v0, p0, Lk1/b;->B:I
+
+    .line 38
+    sget-object v0, Landroid/text/TextUtils;->CHAR_SEQUENCE_CREATOR:Landroid/os/Parcelable$Creator;
+
+    invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/CharSequence;
+
+    iput-object v1, p0, Lk1/b;->C:Ljava/lang/CharSequence;
+
+    .line 39
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    move-result v1
+
+    iput v1, p0, Lk1/b;->D:I
+
+    .line 40
+    invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/CharSequence;
+
+    iput-object v0, p0, Lk1/b;->E:Ljava/lang/CharSequence;
+
+    .line 41
+    invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lk1/b;->F:Ljava/util/ArrayList;
+
+    .line 42
+    invoke-virtual {p1}, Landroid/os/Parcel;->createStringArrayList()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lk1/b;->G:Ljava/util/ArrayList;
+
+    .line 43
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    iput-boolean p1, p0, Lk1/b;->H:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Lk1/a;)V
+    .locals 8
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
+    iget-object v0, p1, Lk1/a;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    mul-int/lit8 v1, v0, 0x6
+
     .line 3
+    new-array v1, v1, [I
+
+    iput-object v1, p0, Lk1/b;->u:[I
+
     .line 4
-    iput-object p1, p0, Lk1/b;->a:[F
+    iget-boolean v1, p1, Lk1/a;->g:Z
+
+    if-eqz v1, :cond_2
 
     .line 5
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1, v0}, Ljava/util/ArrayList;-><init>(I)V
+
+    iput-object v1, p0, Lk1/b;->v:Ljava/util/ArrayList;
+
     .line 6
-    array-length p1, p1
+    new-array v1, v0, [I
+
+    iput-object v1, p0, Lk1/b;->w:[I
 
     .line 7
-    add-int/lit8 p1, p1, -0x1
+    new-array v1, v0, [I
+
+    iput-object v1, p0, Lk1/b;->x:[I
+
+    const/4 v1, 0x0
+
+    move v2, v1
+
+    :goto_0
+    if-ge v1, v0, :cond_1
 
     .line 8
+    iget-object v3, p1, Lk1/a;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lk1/n0;
+
     .line 9
-    int-to-float p1, p1
+    iget-object v4, p0, Lk1/b;->u:[I
+
+    add-int/lit8 v5, v2, 0x1
+
+    iget v6, v3, Lk1/n0;->a:I
+
+    aput v6, v4, v2
 
     .line 10
-    const/high16 v0, 0x3f800000    # 1.0f
+    iget-object v4, p0, Lk1/b;->v:Ljava/util/ArrayList;
+
+    iget-object v6, v3, Lk1/n0;->b:Lk1/t;
+
+    if-eqz v6, :cond_0
+
+    iget-object v6, v6, Lk1/t;->z:Ljava/lang/String;
+
+    goto :goto_1
+
+    :cond_0
+    const/4 v6, 0x0
+
+    :goto_1
+    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 11
+    iget-object v4, p0, Lk1/b;->u:[I
+
+    add-int/lit8 v6, v2, 0x2
+
+    iget-boolean v7, v3, Lk1/n0;->c:Z
+
+    aput v7, v4, v5
+
+    add-int/lit8 v5, v2, 0x3
+
     .line 12
-    div-float/2addr v0, p1
+    iget v7, v3, Lk1/n0;->d:I
+
+    aput v7, v4, v6
+
+    add-int/lit8 v6, v2, 0x4
 
     .line 13
-    iput v0, p0, Lk1/b;->b:F
+    iget v7, v3, Lk1/n0;->e:I
+
+    aput v7, v4, v5
+
+    add-int/lit8 v5, v2, 0x5
 
     .line 14
+    iget v7, v3, Lk1/n0;->f:I
+
+    aput v7, v4, v6
+
+    add-int/lit8 v2, v2, 0x6
+
     .line 15
+    iget v6, v3, Lk1/n0;->g:I
+
+    aput v6, v4, v5
+
+    .line 16
+    iget-object v4, p0, Lk1/b;->w:[I
+
+    iget-object v5, v3, Lk1/n0;->h:Landroidx/lifecycle/n;
+
+    invoke-virtual {v5}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v5
+
+    aput v5, v4, v1
+
+    .line 17
+    iget-object v4, p0, Lk1/b;->x:[I
+
+    iget-object v3, v3, Lk1/n0;->i:Landroidx/lifecycle/n;
+
+    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v3
+
+    aput v3, v4, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    .line 18
+    :cond_1
+    iget v0, p1, Lk1/a;->f:I
+
+    iput v0, p0, Lk1/b;->y:I
+
+    .line 19
+    iget-object v0, p1, Lk1/a;->i:Ljava/lang/String;
+
+    iput-object v0, p0, Lk1/b;->z:Ljava/lang/String;
+
+    .line 20
+    iget v0, p1, Lk1/a;->s:I
+
+    iput v0, p0, Lk1/b;->A:I
+
+    .line 21
+    iget v0, p1, Lk1/a;->j:I
+
+    iput v0, p0, Lk1/b;->B:I
+
+    .line 22
+    iget-object v0, p1, Lk1/a;->k:Ljava/lang/CharSequence;
+
+    iput-object v0, p0, Lk1/b;->C:Ljava/lang/CharSequence;
+
+    .line 23
+    iget v0, p1, Lk1/a;->l:I
+
+    iput v0, p0, Lk1/b;->D:I
+
+    .line 24
+    iget-object v0, p1, Lk1/a;->m:Ljava/lang/CharSequence;
+
+    iput-object v0, p0, Lk1/b;->E:Ljava/lang/CharSequence;
+
+    .line 25
+    iget-object v0, p1, Lk1/a;->n:Ljava/util/ArrayList;
+
+    iput-object v0, p0, Lk1/b;->F:Ljava/util/ArrayList;
+
+    .line 26
+    iget-object v0, p1, Lk1/a;->o:Ljava/util/ArrayList;
+
+    iput-object v0, p0, Lk1/b;->G:Ljava/util/ArrayList;
+
+    .line 27
+    iget-boolean p1, p1, Lk1/a;->p:Z
+
+    iput-boolean p1, p0, Lk1/b;->H:Z
+
     return-void
+
+    .line 28
+    :cond_2
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "Not on back stack"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
 .end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 4
+.method public final describeContents()I
+    .locals 1
 
     .line 1
-    const/high16 v0, 0x3f800000    # 1.0f
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 1
+
+    .line 1
+    iget-object p2, p0, Lk1/b;->u:[I
 
     .line 2
     .line 3
-    cmpl-float v1, p1, v0
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
 
     .line 4
     .line 5
-    if-ltz v1, :cond_0
-
     .line 6
-    .line 7
-    return v0
+    iget-object p2, p0, Lk1/b;->v:Ljava/util/ArrayList;
 
+    .line 7
     .line 8
-    :cond_0
-    const/4 v0, 0x0
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
 
     .line 9
-    cmpg-float v1, p1, v0
-
     .line 10
     .line 11
-    if-gtz v1, :cond_1
+    iget-object p2, p0, Lk1/b;->w:[I
 
     .line 12
     .line 13
-    return v0
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
 
     .line 14
-    :cond_1
-    iget-object v0, p0, Lk1/b;->a:[F
-
     .line 15
     .line 16
-    array-length v1, v0
+    iget-object p2, p0, Lk1/b;->x:[I
 
     .line 17
-    add-int/lit8 v1, v1, -0x1
-
     .line 18
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeIntArray([I)V
+
     .line 19
-    int-to-float v1, v1
-
     .line 20
-    mul-float/2addr v1, p1
-
     .line 21
-    float-to-int v1, v1
+    iget p2, p0, Lk1/b;->y:I
 
     .line 22
-    array-length v2, v0
-
     .line 23
-    add-int/lit8 v2, v2, -0x2
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 24
     .line 25
-    invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
-
     .line 26
+    iget-object p2, p0, Lk1/b;->z:Ljava/lang/String;
+
     .line 27
     .line 28
-    move-result v1
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     .line 29
-    int-to-float v2, v1
-
     .line 30
-    iget v3, p0, Lk1/b;->b:F
-
     .line 31
-    .line 32
-    mul-float/2addr v2, v3
+    iget p2, p0, Lk1/b;->A:I
 
+    .line 32
     .line 33
-    sub-float/2addr p1, v2
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 34
-    div-float/2addr p1, v3
-
     .line 35
-    aget v2, v0, v1
-
     .line 36
+    iget p2, p0, Lk1/b;->B:I
+
     .line 37
-    add-int/lit8 v1, v1, 0x1
-
     .line 38
-    .line 39
-    aget v0, v0, v1
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
+    .line 39
     .line 40
     .line 41
-    invoke-static {v0, v2, p1, v2}, Lw5/a;->a(FFFF)F
+    iget-object p2, p0, Lk1/b;->C:Ljava/lang/CharSequence;
 
     .line 42
     .line 43
+    const/4 v0, 0x0
+
     .line 44
-    move-result p1
+    invoke-static {p2, p1, v0}, Landroid/text/TextUtils;->writeToParcel(Ljava/lang/CharSequence;Landroid/os/Parcel;I)V
 
     .line 45
-    return p1
+    .line 46
+    .line 47
+    iget p2, p0, Lk1/b;->D:I
+
+    .line 48
+    .line 49
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 50
+    .line 51
+    .line 52
+    iget-object p2, p0, Lk1/b;->E:Ljava/lang/CharSequence;
+
+    .line 53
+    .line 54
+    invoke-static {p2, p1, v0}, Landroid/text/TextUtils;->writeToParcel(Ljava/lang/CharSequence;Landroid/os/Parcel;I)V
+
+    .line 55
+    .line 56
+    .line 57
+    iget-object p2, p0, Lk1/b;->F:Ljava/util/ArrayList;
+
+    .line 58
+    .line 59
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+
+    .line 60
+    .line 61
+    .line 62
+    iget-object p2, p0, Lk1/b;->G:Ljava/util/ArrayList;
+
+    .line 63
+    .line 64
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeStringList(Ljava/util/List;)V
+
+    .line 65
+    .line 66
+    .line 67
+    iget-boolean p2, p0, Lk1/b;->H:Z
+
+    .line 68
+    .line 69
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 70
+    .line 71
+    .line 72
+    return-void
 .end method

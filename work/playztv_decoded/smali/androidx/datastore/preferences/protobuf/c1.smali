@@ -1,6 +1,6 @@
 .class public abstract Landroidx/datastore/preferences/protobuf/c1;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -2579,7 +2579,7 @@
 
     .line 26
     .line 27
-    invoke-interface {v0, v1}, Landroidx/datastore/preferences/protobuf/e0;->p(I)Ljava/lang/Object;
+    invoke-interface {v0, v1}, Landroidx/datastore/preferences/protobuf/e0;->o(I)Ljava/lang/Object;
 
     .line 28
     .line 29
@@ -4175,7 +4175,7 @@
 
     .line 21
     .line 22
-    invoke-interface {p1, v1}, Landroidx/datastore/preferences/protobuf/e0;->p(I)Ljava/lang/Object;
+    invoke-interface {p1, v1}, Landroidx/datastore/preferences/protobuf/e0;->o(I)Ljava/lang/Object;
 
     .line 23
     .line 24

@@ -1,18 +1,18 @@
 .class public final Lt0/d;
 .super Landroid/view/inputmethod/InputConnectionWrapper;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic a:Llc/k;
+.field public final synthetic a:Li2/j;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/inputmethod/InputConnection;Llc/k;)V
+.method public constructor <init>(Landroid/view/inputmethod/InputConnection;Li2/j;)V
     .locals 0
 
     .line 1
-    iput-object p2, p0, Lt0/d;->a:Llc/k;
+    iput-object p2, p0, Lt0/d;->a:Li2/j;
 
     .line 2
     .line 3
@@ -60,7 +60,7 @@
 
     .line 12
     :cond_1
-    new-instance v0, Lq4/a0;
+    new-instance v0, Lmf/o;
 
     .line 13
     .line 14
@@ -73,46 +73,42 @@
     .line 17
     .line 18
     .line 19
-    const/16 v2, 0x9
+    invoke-direct {v0, v1}, Lmf/o;-><init>(Ljava/lang/Object;)V
 
     .line 20
     .line 21
-    invoke-direct {v0, v2, v1}, Lq4/a0;-><init>(ILjava/lang/Object;)V
-
     .line 22
+    :goto_0
+    iget-object v1, p0, Lt0/d;->a:Li2/j;
+
     .line 23
     .line 24
-    :goto_0
-    iget-object v1, p0, Lt0/d;->a:Llc/k;
+    invoke-virtual {v1, v0, p2, p3}, Li2/j;->k(Lmf/o;ILandroid/os/Bundle;)Z
 
     .line 25
     .line 26
-    invoke-virtual {v1, v0, p2, p3}, Llc/k;->c(Lq4/a0;ILandroid/os/Bundle;)Z
-
     .line 27
-    .line 28
-    .line 29
     move-result v0
 
-    .line 30
+    .line 28
     if-eqz v0, :cond_2
 
-    .line 31
-    .line 32
+    .line 29
+    .line 30
     const/4 p1, 0x1
 
-    .line 33
+    .line 31
     return p1
 
-    .line 34
+    .line 32
     :cond_2
     invoke-super {p0, p1, p2, p3}, Landroid/view/inputmethod/InputConnectionWrapper;->commitContent(Landroid/view/inputmethod/InputContentInfo;ILandroid/os/Bundle;)Z
 
+    .line 33
+    .line 34
     .line 35
-    .line 36
-    .line 37
     move-result p1
 
-    .line 38
+    .line 36
     return p1
 .end method

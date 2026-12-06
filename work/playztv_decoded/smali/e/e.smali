@@ -1,16 +1,16 @@
 .class public final Le/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
 .field public final a:Le/b;
 
-.field public final b:Lb8/h;
+.field public final b:La/a;
 
 
 # direct methods
-.method public constructor <init>(Lb8/h;Le/b;)V
+.method public constructor <init>(La/a;Le/b;)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 5
     .line 6
-    iput-object p1, p0, Le/e;->b:Lb8/h;
+    iput-object p1, p0, Le/e;->b:La/a;
 
     .line 7
     .line 8

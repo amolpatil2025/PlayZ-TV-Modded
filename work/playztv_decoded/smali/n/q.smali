@@ -1,98 +1,82 @@
 .class public final Ln/q;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Landroid/widget/FrameLayout;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/view/MenuItem$OnActionExpandListener;
+.implements Lm/b;
 
 
 # instance fields
-.field public final a:Landroid/view/MenuItem$OnActionExpandListener;
-
-.field public final synthetic b:Ln/s;
+.field public final u:Landroid/view/CollapsibleActionView;
 
 
 # direct methods
-.method public constructor <init>(Ln/s;Landroid/view/MenuItem$OnActionExpandListener;)V
-    .locals 0
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ln/q;->b:Ln/s;
+    move-result-object v0
 
     .line 5
-    .line 6
-    iput-object p2, p0, Ln/q;->a:Landroid/view/MenuItem$OnActionExpandListener;
+    invoke-direct {p0, v0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
+    .line 6
     .line 7
     .line 8
+    move-object v0, p1
+
+    .line 9
+    check-cast v0, Landroid/view/CollapsibleActionView;
+
+    .line 10
+    .line 11
+    iput-object v0, p0, Ln/q;->u:Landroid/view/CollapsibleActionView;
+
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onMenuItemActionCollapse(Landroid/view/MenuItem;)Z
+.method public final onActionViewCollapsed()V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ln/q;->b:Ln/s;
+    iget-object v0, p0, Ln/q;->u:Landroid/view/CollapsibleActionView;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Landroidx/fragment/app/g;->h(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+    invoke-interface {v0}, Landroid/view/CollapsibleActionView;->onActionViewCollapsed()V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p1
-
-    .line 7
-    iget-object v0, p0, Ln/q;->a:Landroid/view/MenuItem$OnActionExpandListener;
-
-    .line 8
-    .line 9
-    invoke-interface {v0, p1}, Landroid/view/MenuItem$OnActionExpandListener;->onMenuItemActionCollapse(Landroid/view/MenuItem;)Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p1
-
-    .line 13
-    return p1
+    return-void
 .end method
 
-.method public final onMenuItemActionExpand(Landroid/view/MenuItem;)Z
+.method public final onActionViewExpanded()V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ln/q;->b:Ln/s;
+    iget-object v0, p0, Ln/q;->u:Landroid/view/CollapsibleActionView;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Landroidx/fragment/app/g;->h(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+    invoke-interface {v0}, Landroid/view/CollapsibleActionView;->onActionViewExpanded()V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p1
-
-    .line 7
-    iget-object v0, p0, Ln/q;->a:Landroid/view/MenuItem$OnActionExpandListener;
-
-    .line 8
-    .line 9
-    invoke-interface {v0, p1}, Landroid/view/MenuItem$OnActionExpandListener;->onMenuItemActionExpand(Landroid/view/MenuItem;)Z
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p1
-
-    .line 13
-    return p1
+    return-void
 .end method

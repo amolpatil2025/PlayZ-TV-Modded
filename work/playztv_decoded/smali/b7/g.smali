@@ -1,84 +1,114 @@
-.class public final Lb7/g;
+.class public abstract Lb7/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lgb/d;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final a:Lb7/g;
+.field public static final a:Lb7/f;
 
-.field public static final b:Lgb/c;
+.field public static final b:Lb7/f;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 2
 
     .line 1
-    new-instance v0, Lb7/g;
+    new-instance v0, Lb7/f;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x0
 
     .line 4
+    invoke-direct {v0, v1}, Lb7/f;-><init>(I)V
+
     .line 5
     .line 6
-    sput-object v0, Lb7/g;->a:Lb7/g;
-
     .line 7
+    sput-object v0, Lb7/g;->a:Lb7/f;
+
     .line 8
-    const-string v0, "originAssociatedProductId"
-
     .line 9
+    new-instance v0, Lb7/f;
+
     .line 10
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
     .line 11
+    const/4 v1, 0x1
+
     .line 12
+    invoke-direct {v0, v1}, Lb7/f;-><init>(I)V
+
     .line 13
-    move-result-object v0
-
     .line 14
-    sput-object v0, Lb7/g;->b:Lgb/c;
-
     .line 15
+    sput-object v0, Lb7/g;->b:Lb7/f;
+
     .line 16
+    .line 17
     return-void
 .end method
 
-
-# virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
+.method public static a(Ljava/lang/String;Z)V
+    .locals 0
 
     .line 1
-    check-cast p1, Lb7/d0;
+    if-eqz p1, :cond_0
 
     .line 2
     .line 3
-    check-cast p2, Lgb/e;
+    return-void
+
+    .line 4
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 5
+    .line 6
+    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 7
+    .line 8
+    .line 9
+    throw p1
+.end method
+
+.method public static b(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "Argument must not be null"
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Lb7/g;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    check-cast p1, Lb7/q;
-
     .line 6
-    .line 7
-    iget-object p1, p1, Lb7/q;->a:Ljava/lang/Integer;
+    return-void
+.end method
 
+.method public static c(Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    if-eqz p0, :cond_0
+
+    .line 2
+    .line 3
+    return-void
+
+    .line 4
+    :cond_0
+    new-instance p0, Ljava/lang/NullPointerException;
+
+    .line 5
+    .line 6
+    invoke-direct {p0, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    .line 7
     .line 8
     .line 9
-    sget-object v0, Lb7/g;->b:Lgb/c;
-
-    .line 10
-    .line 11
-    invoke-interface {p2, v0, p1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
+    throw p0
 .end method

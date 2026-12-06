@@ -1,151 +1,117 @@
 .class public final Lue/d;
-.super Lne/o0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ljava/util/concurrent/Executor;
+.implements Lue/e;
 
 
-# static fields
-.field public static final w:Lue/d;
+# instance fields
+.field public final synthetic a:I
 
-.field public static final x:Lne/r;
+.field public final b:Ljava/lang/Object;
+
+.field public final c:Lae/a;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Ljava/lang/CharSequence;Lbf/j;)V
+    .locals 1
 
-    .line 1
-    new-instance v0, Lue/d;
+    const/4 v0, 0x2
+
+    iput v0, p0, Lue/d;->a:I
+
+    const-string v0, "input"
+
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 3
-    invoke-direct {v0}, Lne/r;-><init>()V
+    iput-object p1, p0, Lue/d;->b:Ljava/lang/Object;
 
     .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lue/d;->w:Lue/d;
+    iput-object p2, p0, Lue/d;->c:Lae/a;
 
-    .line 7
-    .line 8
-    sget-object v0, Lue/l;->w:Lue/l;
+    return-void
+.end method
 
-    .line 9
-    .line 10
-    sget v1, Lse/t;->a:I
+.method public synthetic constructor <init>(Ljava/lang/Object;Lne/l;I)V
+    .locals 0
 
-    .line 11
-    .line 12
-    const/16 v2, 0x40
+    .line 1
+    iput p3, p0, Lue/d;->a:I
 
-    .line 13
-    .line 14
-    if-ge v2, v1, :cond_0
+    iput-object p1, p0, Lue/d;->b:Ljava/lang/Object;
 
-    .line 15
-    .line 16
-    goto :goto_0
+    iput-object p2, p0, Lue/d;->c:Lae/a;
 
-    .line 17
-    :cond_0
-    move v1, v2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 18
-    :goto_0
-    const/16 v2, 0xc
-
-    .line 19
-    .line 20
-    const-string v3, "kotlinx.coroutines.io.parallelism"
-
-    .line 21
-    .line 22
-    invoke-static {v1, v2, v3}, Lse/a;->j(IILjava/lang/String;)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v1
-
-    .line 26
-    invoke-virtual {v0, v1}, Lue/l;->j0(I)Lne/r;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v0
-
-    .line 30
-    sput-object v0, Lue/d;->x:Lne/r;
-
-    .line 31
-    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final close()V
-    .locals 2
+.method public final iterator()Ljava/util/Iterator;
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/IllegalStateException;
+    iget v0, p0, Lue/d;->a:I
 
     .line 2
     .line 3
-    const-string v1, "Cannot be invoked on Dispatchers.IO"
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
     .line 6
+    new-instance v0, Lve/b;
+
     .line 7
     .line 8
-    throw v0
-.end method
+    invoke-direct {v0, p0}, Lve/b;-><init>(Lue/d;)V
 
-.method public final execute(Ljava/lang/Runnable;)V
-    .locals 1
-
-    .line 1
-    sget-object v0, Lud/i;->u:Lud/i;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0, p1}, Lue/d;->h0(Lud/h;Ljava/lang/Runnable;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final h0(Lud/h;Ljava/lang/Runnable;)V
-    .locals 1
-
-    .line 1
-    sget-object v0, Lue/d;->x:Lne/r;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1, p2}, Lne/r;->h0(Lud/h;Ljava/lang/Runnable;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    const-string v0, "Dispatchers.IO"
-
-    .line 2
-    .line 3
+    .line 9
+    .line 10
+    .line 11
     return-object v0
+
+    .line 12
+    :pswitch_0
+    new-instance v0, Lr0/x;
+
+    .line 13
+    .line 14
+    invoke-direct {v0, p0}, Lr0/x;-><init>(Lue/d;)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object v0
+
+    .line 18
+    :pswitch_1
+    new-instance v0, Lue/c;
+
+    .line 19
+    .line 20
+    invoke-direct {v0, p0}, Lue/c;-><init>(Lue/d;)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-object v0
+
+    .line 24
+    nop
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

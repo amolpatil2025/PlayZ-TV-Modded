@@ -1,6 +1,6 @@
 .class public Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoSchedulerService;
 .super Landroid/app/job/JobService;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -23,7 +23,7 @@
 
 # virtual methods
 .method public final onStartJob(Landroid/app/job/JobParameters;)Z
-    .locals 5
+    .locals 11
 
     .line 1
     invoke-virtual {p1}, Landroid/app/job/JobParameters;->getExtras()Landroid/os/PersistableBundle;
@@ -103,7 +103,7 @@
     .line 38
     .line 39
     .line 40
-    move-result v3
+    move-result v8
 
     .line 41
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
@@ -111,28 +111,28 @@
     .line 42
     .line 43
     .line 44
-    move-result-object v4
+    move-result-object v3
 
     .line 45
-    invoke-static {v4}, Lc7/t;->b(Landroid/content/Context;)V
+    invoke-static {v3}, Lh7/s;->b(Landroid/content/Context;)V
 
     .line 46
     .line 47
     .line 48
-    invoke-static {}, Lc7/j;->a()La7/b;
+    invoke-static {}, Lh7/j;->a()Lbd/g;
 
     .line 49
     .line 50
     .line 51
-    move-result-object v4
+    move-result-object v3
 
     .line 52
-    invoke-virtual {v4, v0}, La7/b;->E(Ljava/lang/String;)V
+    invoke-virtual {v3, v0}, Lbd/g;->V(Ljava/lang/String;)V
 
     .line 53
     .line 54
     .line 55
-    invoke-static {v2}, Lm7/a;->b(I)Lz6/d;
+    invoke-static {v2}, Lr7/a;->b(I)Le7/d;
 
     .line 56
     .line 57
@@ -140,7 +140,7 @@
     move-result-object v0
 
     .line 59
-    iput-object v0, v4, La7/b;->w:Ljava/lang/Object;
+    iput-object v0, v3, Lbd/g;->x:Ljava/lang/Object;
 
     .line 60
     .line 61
@@ -159,12 +159,12 @@
     move-result-object v0
 
     .line 68
-    iput-object v0, v4, La7/b;->v:Ljava/lang/Object;
+    iput-object v0, v3, Lbd/g;->w:Ljava/lang/Object;
 
     .line 69
     .line 70
     :cond_0
-    invoke-static {}, Lc7/t;->a()Lc7/t;
+    invoke-static {}, Lh7/s;->a()Lh7/s;
 
     .line 71
     .line 72
@@ -172,32 +172,32 @@
     move-result-object v0
 
     .line 74
-    iget-object v0, v0, Lc7/t;->d:Lb7/s;
+    iget-object v6, v0, Lh7/s;->d:Lg7/s;
 
     .line 75
     .line 76
-    invoke-virtual {v4}, La7/b;->k()Lc7/j;
+    invoke-virtual {v3}, Lbd/g;->r()Lh7/j;
 
     .line 77
     .line 78
     .line 79
-    move-result-object v1
+    move-result-object v7
 
     .line 80
-    new-instance v2, La2/g0;
+    new-instance v9, Lac/m;
 
     .line 81
     .line 82
-    const/16 v4, 0x18
+    const/16 v0, 0x1b
 
     .line 83
     .line 84
-    invoke-direct {v2, p0, v4, p1}, La2/g0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v9, p0, p1, v0}, Lac/m;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 85
     .line 86
     .line 87
-    iget-object p1, v0, Lb7/s;->e:Ljava/lang/Object;
+    iget-object p1, v6, Lg7/s;->e:Ljava/lang/Object;
 
     .line 88
     .line 89
@@ -205,23 +205,26 @@
 
     .line 90
     .line 91
-    new-instance v4, Lg4/k0;
+    new-instance v5, Lj4/h1;
 
     .line 92
     .line 93
-    invoke-direct {v4, v0, v1, v3, v2}, Lg4/k0;-><init>(Lb7/s;Lc7/j;ILjava/lang/Runnable;)V
+    const/4 v10, 0x2
 
     .line 94
+    invoke-direct/range {v5 .. v10}, Lj4/h1;-><init>(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;I)V
+
     .line 95
     .line 96
-    invoke-interface {p1, v4}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-
     .line 97
+    invoke-interface {p1, v5}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
     .line 98
     .line 99
+    .line 100
     const/4 p1, 0x1
 
-    .line 100
+    .line 101
     return p1
 .end method
 

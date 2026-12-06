@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
 .super Ld0/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -45,7 +45,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lp8/c;->motionDurationLong2:I
+    sget v0, Lu8/c;->motionDurationLong2:I
 
     .line 2
     .line 3
@@ -53,7 +53,7 @@
 
     .line 4
     .line 5
-    sget v0, Lp8/c;->motionDurationMedium4:I
+    sget v0, Lu8/c;->motionDurationMedium4:I
 
     .line 6
     .line 7
@@ -61,7 +61,7 @@
 
     .line 8
     .line 9
-    sget v0, Lp8/c;->motionEasingEmphasizedInterpolator:I
+    sget v0, Lu8/c;->motionEasingEmphasizedInterpolator:I
 
     .line 10
     .line 11
@@ -177,7 +177,7 @@
 
     .line 23
     .line 24
-    invoke-static {p1, p3, v0}, Lz7/a;->n(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Le8/a;->y(Landroid/content/Context;II)I
 
     .line 25
     .line 26
@@ -205,7 +205,7 @@
 
     .line 37
     .line 38
-    invoke-static {p1, p3, v0}, Lz7/a;->n(Landroid/content/Context;II)I
+    invoke-static {p1, p3, v0}, Le8/a;->y(Landroid/content/Context;II)I
 
     .line 39
     .line 40
@@ -225,7 +225,7 @@
     move-result-object p1
 
     .line 48
-    sget-object p3, Lq8/a;->d:Lk1/a;
+    sget-object p3, Lv8/a;->d:Lm1/a;
 
     .line 49
     .line 50
@@ -233,7 +233,7 @@
 
     .line 51
     .line 52
-    invoke-static {p1, v0, p3}, Lz7/a;->o(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, p3}, Le8/a;->z(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 53
     .line 54
@@ -253,11 +253,11 @@
     move-result-object p1
 
     .line 62
-    sget-object p2, Lq8/a;->c:Lk1/a;
+    sget-object p2, Lv8/a;->c:Lm1/a;
 
     .line 63
     .line 64
-    invoke-static {p1, v0, p2}, Lz7/a;->o(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {p1, v0, p2}, Le8/a;->z(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 65
     .line 66
@@ -396,196 +396,198 @@
     move-result-object p1
 
     .line 58
-    new-instance p2, Lg5/l;
+    new-instance p2, Laa/n;
 
     .line 59
     .line 60
-    const/4 p3, 0x6
+    const/16 p3, 0x8
 
     .line 61
-    invoke-direct {p2, p3, p0}, Lg5/l;-><init>(ILjava/lang/Object;)V
-
     .line 62
+    invoke-direct {p2, p3, p0}, Laa/n;-><init>(ILjava/lang/Object;)V
+
     .line 63
     .line 64
+    .line 65
     invoke-virtual {p1, p2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
-    .line 65
     .line 66
     .line 67
-    move-result-object p1
-
     .line 68
-    iput-object p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Landroid/view/ViewPropertyAnimator;
+    move-result-object p1
 
     .line 69
+    iput-object p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Landroid/view/ViewPropertyAnimator;
+
     .line 70
+    .line 71
     return-void
 
-    .line 71
-    :cond_2
-    invoke-static {p1}, Lef/b;->i(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
-
     .line 72
+    :cond_2
+    invoke-static {p1}, Lo4/a;->j(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
+
     .line 73
     .line 74
+    .line 75
     move-result-object p1
 
-    .line 75
+    .line 76
     throw p1
 
-    .line 76
+    .line 77
     :cond_3
     if-gez p3, :cond_7
 
-    .line 77
     .line 78
+    .line 79
     iget p3, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->g:I
 
-    .line 79
     .line 80
+    .line 81
     const/4 p4, 0x2
 
-    .line 81
+    .line 82
     if-ne p3, p4, :cond_4
 
-    .line 82
     .line 83
+    .line 84
     goto :goto_0
 
-    .line 84
+    .line 85
     :cond_4
     iget-object p3, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Landroid/view/ViewPropertyAnimator;
 
-    .line 85
     .line 86
+    .line 87
     if-eqz p3, :cond_5
 
-    .line 87
     .line 88
+    .line 89
     invoke-virtual {p3}, Landroid/view/ViewPropertyAnimator;->cancel()V
 
-    .line 89
     .line 90
     .line 91
+    .line 92
     invoke-virtual {p2}, Landroid/view/View;->clearAnimation()V
 
-    .line 92
     .line 93
     .line 94
+    .line 95
     :cond_5
     iput p4, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->g:I
 
-    .line 95
     .line 96
+    .line 97
     invoke-virtual {p1}, Ljava/util/AbstractCollection;->iterator()Ljava/util/Iterator;
 
-    .line 97
     .line 98
     .line 99
-    move-result-object p1
-
     .line 100
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+    move-result-object p1
 
     .line 101
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
     .line 102
     .line 103
+    .line 104
     move-result p3
 
-    .line 104
+    .line 105
     if-nez p3, :cond_6
 
-    .line 105
     .line 106
+    .line 107
     iget p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->b:I
 
-    .line 107
     .line 108
+    .line 109
     int-to-long p3, p1
 
-    .line 109
+    .line 110
     iget-object p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->d:Landroid/animation/TimeInterpolator;
 
-    .line 110
     .line 111
+    .line 112
     invoke-virtual {p2}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
-    .line 112
     .line 113
     .line 114
-    move-result-object p2
-
     .line 115
-    const/4 p5, 0x0
+    move-result-object p2
 
     .line 116
-    int-to-float p5, p5
+    const/4 p5, 0x0
 
     .line 117
-    invoke-virtual {p2, p5}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
+    int-to-float p5, p5
 
     .line 118
+    invoke-virtual {p2, p5}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
+
     .line 119
     .line 120
+    .line 121
     move-result-object p2
 
-    .line 121
+    .line 122
     invoke-virtual {p2, p1}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
 
-    .line 122
     .line 123
     .line 124
-    move-result-object p1
-
     .line 125
-    invoke-virtual {p1, p3, p4}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    move-result-object p1
 
     .line 126
+    invoke-virtual {p1, p3, p4}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+
     .line 127
     .line 128
+    .line 129
     move-result-object p1
 
-    .line 129
-    new-instance p2, Lg5/l;
-
     .line 130
-    .line 131
-    const/4 p3, 0x6
+    new-instance p2, Laa/n;
 
+    .line 131
     .line 132
-    invoke-direct {p2, p3, p0}, Lg5/l;-><init>(ILjava/lang/Object;)V
+    const/16 p3, 0x8
 
     .line 133
     .line 134
-    .line 135
-    invoke-virtual {p1, p2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    invoke-direct {p2, p3, p0}, Laa/n;-><init>(ILjava/lang/Object;)V
 
+    .line 135
     .line 136
     .line 137
+    invoke-virtual {p1, p2}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+
     .line 138
+    .line 139
+    .line 140
     move-result-object p1
 
-    .line 139
+    .line 141
     iput-object p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Landroid/view/ViewPropertyAnimator;
 
-    .line 140
-    .line 141
+    .line 142
+    .line 143
     return-void
 
-    .line 142
-    :cond_6
-    invoke-static {p1}, Lef/b;->i(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
-
-    .line 143
     .line 144
+    :cond_6
+    invoke-static {p1}, Lo4/a;->j(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
+
     .line 145
+    .line 146
+    .line 147
     move-result-object p1
 
-    .line 146
+    .line 148
     throw p1
 
-    .line 147
+    .line 149
     :cond_7
     :goto_0
     return-void

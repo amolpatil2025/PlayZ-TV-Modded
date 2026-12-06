@@ -1,34 +1,16 @@
-.class public final Lj1/a;
-.super Ljava/lang/RuntimeException;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public abstract Lj1/a;
+.super Ljava/lang/Object;
 
 
-# instance fields
-.field public final u:Landroidx/fragment/app/t;
+# static fields
+.field public static fragment_close_enter:I = 0x7f020003
 
+.field public static fragment_close_exit:I = 0x7f020004
 
-# direct methods
-.method public constructor <init>(Landroidx/fragment/app/t;Ljava/lang/String;)V
-    .locals 1
+.field public static fragment_fade_enter:I = 0x7f020005
 
-    .line 1
-    const-string v0, "fragment"
+.field public static fragment_fade_exit:I = 0x7f020006
 
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+.field public static fragment_open_enter:I = 0x7f020007
 
-    .line 4
-    .line 5
-    .line 6
-    invoke-direct {p0, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object p1, p0, Lj1/a;->u:Landroidx/fragment/app/t;
-
-    .line 10
-    .line 11
-    return-void
-.end method
+.field public static fragment_open_exit:I = 0x7f020008

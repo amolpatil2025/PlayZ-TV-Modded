@@ -1,110 +1,409 @@
-.class public abstract Lda/c;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lda/c;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final a:[B
+# instance fields
+.field public final synthetic a:I
+
+.field public b:Z
+
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Landroid/view/View;Z)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lda/c;->a:I
 
     .line 1
-    const/16 v0, 0x80
+    iput-boolean p2, p0, Lda/c;->b:Z
+
+    iput-object p1, p0, Lda/c;->c:Ljava/lang/Object;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ll9/h;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Lda/c;->a:I
+
+    .line 2
+    iput-object p1, p0, Lda/c;->c:Ljava/lang/Object;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lt4/j;)V
+    .locals 1
+
+    const/4 v0, 0x2
+
+    iput v0, p0, Lda/c;->a:I
+
+    .line 3
+    iput-object p1, p0, Lda/c;->c:Ljava/lang/Object;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    const/4 p1, 0x0
+
+    .line 4
+    iput-boolean p1, p0, Lda/c;->b:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lda/c;->a:I
 
     .line 2
     .line 3
-    new-array v0, v0, [B
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    const/4 v1, -0x1
-
     .line 6
-    invoke-static {v0, v1}, Ljava/util/Arrays;->fill([BB)V
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationCancel(Landroid/animation/Animator;)V
 
     .line 7
     .line 8
     .line 9
-    const/4 v1, 0x0
+    return-void
 
     .line 10
-    move v2, v1
+    :pswitch_0
+    const/4 p1, 0x1
 
     .line 11
-    :goto_0
-    const/16 v3, 0xa
+    iput-boolean p1, p0, Lda/c;->b:Z
 
     .line 12
     .line 13
-    if-ge v2, v3, :cond_0
+    return-void
 
     .line 14
+    :pswitch_1
+    const/4 p1, 0x1
+
     .line 15
-    add-int/lit8 v3, v2, 0x30
+    iput-boolean p1, p0, Lda/c;->b:Z
 
     .line 16
     .line 17
-    int-to-byte v4, v2
+    return-void
 
     .line 18
-    aput-byte v4, v0, v3
+    nop
+
+    .line 19
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 3
+
+    .line 1
+    iget p1, p0, Lda/c;->a:I
+
+    .line 2
+    .line 3
+    packed-switch p1, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p1, p0, Lda/c;->c:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast p1, Lt4/j;
+
+    .line 9
+    .line 10
+    iget-boolean v0, p0, Lda/c;->b:Z
+
+    .line 11
+    .line 12
+    const/4 v1, 0x0
+
+    .line 13
+    if-eqz v0, :cond_0
+
+    .line 14
+    .line 15
+    iput-boolean v1, p0, Lda/c;->b:Z
+
+    .line 16
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    iget-object v0, p1, Lt4/j;->z:Landroid/animation/ValueAnimator;
 
     .line 19
     .line 20
-    add-int/lit8 v2, v2, 0x1
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     .line 21
     .line 22
-    goto :goto_0
-
     .line 23
-    :cond_0
-    :goto_1
-    const/16 v2, 0x1a
+    move-result-object v0
 
     .line 24
+    check-cast v0, Ljava/lang/Float;
+
     .line 25
-    if-ge v1, v2, :cond_1
-
     .line 26
-    .line 27
-    add-int/lit8 v2, v1, 0x41
+    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
 
+    .line 27
     .line 28
     .line 29
-    add-int/lit8 v3, v1, 0xa
+    move-result v0
 
     .line 30
+    const/4 v2, 0x0
+
     .line 31
-    int-to-byte v3, v3
+    cmpl-float v0, v0, v2
 
     .line 32
-    aput-byte v3, v0, v2
-
     .line 33
+    if-nez v0, :cond_1
+
     .line 34
-    add-int/lit8 v2, v1, 0x61
-
     .line 35
+    iput v1, p1, Lt4/j;->A:I
+
     .line 36
-    aput-byte v3, v0, v2
-
     .line 37
-    .line 38
-    add-int/lit8 v1, v1, 0x1
+    invoke-virtual {p1, v1}, Lt4/j;->f(I)V
 
+    .line 38
     .line 39
     .line 40
-    goto :goto_1
+    goto :goto_0
 
     .line 41
     :cond_1
-    sput-object v0, Lda/c;->a:[B
+    const/4 v0, 0x2
 
     .line 42
+    iput v0, p1, Lt4/j;->A:I
+
     .line 43
+    .line 44
+    iget-object p1, p1, Lt4/j;->s:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 45
+    .line 46
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+
+    .line 47
+    .line 48
+    .line 49
+    :goto_0
     return-void
+
+    .line 50
+    :pswitch_0
+    iget-object p1, p0, Lda/c;->c:Ljava/lang/Object;
+
+    .line 51
+    .line 52
+    check-cast p1, Ll9/h;
+
+    .line 53
+    .line 54
+    const/4 v0, 0x0
+
+    .line 55
+    iput v0, p1, Ll9/h;->r:I
+
+    .line 56
+    .line 57
+    const/4 v1, 0x0
+
+    .line 58
+    iput-object v1, p1, Ll9/h;->l:Landroid/animation/Animator;
+
+    .line 59
+    .line 60
+    iget-boolean v1, p0, Lda/c;->b:Z
+
+    .line 61
+    .line 62
+    if-nez v1, :cond_2
+
+    .line 63
+    .line 64
+    iget-object p1, p1, Ll9/h;->s:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+
+    .line 65
+    .line 66
+    const/4 v1, 0x4
+
+    .line 67
+    invoke-virtual {p1, v1, v0}, Ln9/s;->a(IZ)V
+
+    .line 68
+    .line 69
+    .line 70
+    :cond_2
+    return-void
+
+    .line 71
+    :pswitch_1
+    iget-boolean p1, p0, Lda/c;->b:Z
+
+    .line 72
+    .line 73
+    if-nez p1, :cond_3
+
+    .line 74
+    .line 75
+    iget-object p1, p0, Lda/c;->c:Ljava/lang/Object;
+
+    .line 76
+    .line 77
+    check-cast p1, Landroid/view/View;
+
+    .line 78
+    .line 79
+    const/4 v0, 0x4
+
+    .line 80
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    .line 81
+    .line 82
+    .line 83
+    :cond_3
+    return-void
+
+    .line 84
+    nop
+
+    .line 85
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public onAnimationStart(Landroid/animation/Animator;)V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lda/c;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :pswitch_0
+    iget-object v0, p0, Lda/c;->c:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    check-cast v0, Ll9/h;
+
+    .line 13
+    .line 14
+    iget-object v1, v0, Ll9/h;->s:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+
+    .line 15
+    .line 16
+    const/4 v2, 0x0
+
+    .line 17
+    invoke-virtual {v1, v2, v2}, Ln9/s;->a(IZ)V
+
+    .line 18
+    .line 19
+    .line 20
+    const/4 v1, 0x1
+
+    .line 21
+    iput v1, v0, Ll9/h;->r:I
+
+    .line 22
+    .line 23
+    iput-object p1, v0, Ll9/h;->l:Landroid/animation/Animator;
+
+    .line 24
+    .line 25
+    iput-boolean v2, p0, Lda/c;->b:Z
+
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :pswitch_1
+    iget-boolean p1, p0, Lda/c;->b:Z
+
+    .line 29
+    .line 30
+    if-eqz p1, :cond_0
+
+    .line 31
+    .line 32
+    iget-object p1, p0, Lda/c;->c:Ljava/lang/Object;
+
+    .line 33
+    .line 34
+    check-cast p1, Landroid/view/View;
+
+    .line 35
+    .line 36
+    const/4 v0, 0x0
+
+    .line 37
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    .line 38
+    .line 39
+    .line 40
+    :cond_0
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

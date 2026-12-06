@@ -1,259 +1,279 @@
-.class public final synthetic Loc/b;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.class public abstract Loc/b;
+.super Lt4/z;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final d:Landroid/content/Context;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final e:Ljava/util/ArrayList;
 
-.field public final synthetic c:Ljava/lang/Object;
+.field public f:I
+
+.field public final g:Lbd/g;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;ILjava/lang/Object;)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
 
     .line 1
-    iput p2, p0, Loc/b;->a:I
+    invoke-direct {p0}, Lt4/z;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Loc/b;->b:Ljava/lang/Object;
-
     .line 4
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 5
-    iput-object p3, p0, Loc/b;->c:Ljava/lang/Object;
-
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 7
     .line 8
     .line 9
+    iput-object v0, p0, Loc/b;->e:Ljava/util/ArrayList;
+
     .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Loc/b;->a:I
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Loc/b;->c:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    iget-object v2, p0, Loc/b;->b:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
-
-    .line 8
-    .line 9
-    .line 10
-    check-cast v2, Lcom/google/android/material/appbar/AppBarLayout;
-
     .line 11
+    const/4 v0, -0x1
+
     .line 12
-    check-cast v1, Lq9/g;
+    iput v0, p0, Loc/b;->f:I
 
     .line 13
     .line 14
-    sget v0, Lcom/google/android/material/appbar/AppBarLayout;->S:I
+    iput-object p1, p0, Loc/b;->d:Landroid/content/Context;
 
     .line 15
     .line 16
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    new-instance v0, Lbd/g;
+
+    .line 17
+    .line 18
+    const/16 v1, 0xc
+
+    .line 19
+    .line 20
+    invoke-direct {v0, p1, p2, p3, v1}, Lbd/g;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object v0, p0, Loc/b;->g:Lbd/g;
+
+    .line 24
+    .line 25
+    return-void
+.end method
+
+.method public static g(Landroid/view/ViewGroup;)Loc/a;
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-static {v0}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    sget v1, Lmc/k;->item_banner:I
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    invoke-virtual {v0, v1, p0, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
+
+    .line 16
+    invoke-static {p0}, Lrc/c;->a(Landroid/view/View;)Lrc/c;
 
     .line 17
     .line 18
     .line 19
-    move-result-object p1
+    move-result-object p0
 
     .line 20
-    check-cast p1, Ljava/lang/Float;
+    new-instance v0, Loc/a;
 
     .line 21
     .line 22
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    invoke-direct {v0, p0}, Loc/a;-><init>(Lrc/c;)V
 
     .line 23
     .line 24
     .line 25
-    move-result p1
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final a()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Loc/b;->e:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final b(I)J
+    .locals 2
+
+    .line 1
+    int-to-long v0, p1
+
+    .line 2
+    return-wide v0
+.end method
+
+.method public final c(I)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Loc/b;->f:I
+
+    .line 2
+    .line 3
+    if-ltz v0, :cond_0
+
+    .line 4
+    .line 5
+    if-ne p1, v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 p1, 0x2
+
+    .line 8
+    return p1
+
+    .line 9
+    :cond_0
+    const/4 p1, 0x1
+
+    .line 10
+    return p1
+.end method
+
+.method public final h(Ljava/util/List;)V
+    .locals 1
+
+    .line 1
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    if-eqz p1, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    .line 9
+    .line 10
+    .line 11
+    :cond_0
+    iget-object p1, p0, Loc/b;->e:Ljava/util/ArrayList;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Ljava/util/ArrayList;->clear()V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    const/4 v0, -0x1
+
+    .line 20
+    iput v0, p0, Loc/b;->f:I
+
+    .line 21
+    .line 22
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
 
     .line 26
-    invoke-virtual {v1, p1}, Lq9/g;->k(F)V
+    if-nez v0, :cond_1
 
     .line 27
     .line 28
+    iget-object v0, p0, Loc/b;->g:Lbd/g;
+
     .line 29
-    iget-object v0, v2, Lcom/google/android/material/appbar/AppBarLayout;->O:Landroid/graphics/drawable/Drawable;
-
     .line 30
-    .line 31
-    instance-of v1, v0, Lq9/g;
+    invoke-virtual {v0}, Lbd/g;->K()Z
 
+    .line 31
     .line 32
     .line 33
-    if-eqz v1, :cond_0
+    move-result v0
 
     .line 34
+    if-eqz v0, :cond_1
+
     .line 35
-    check-cast v0, Lq9/g;
-
     .line 36
-    .line 37
-    invoke-virtual {v0, p1}, Lq9/g;->k(F)V
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
+    .line 37
     .line 38
     .line 39
+    move-result v0
+
     .line 40
-    :cond_0
-    iget-object p1, v2, Lcom/google/android/material/appbar/AppBarLayout;->K:Ljava/util/ArrayList;
+    iput v0, p0, Loc/b;->f:I
 
     .line 41
     .line 42
-    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    const/4 v0, 0x0
 
     .line 43
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 44
     .line 45
-    move-result-object p1
-
     .line 46
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v0
-
-    .line 50
-    if-nez v0, :cond_1
-
-    .line 51
-    .line 52
-    return-void
-
-    .line 53
     :cond_1
-    invoke-static {p1}, Lef/b;->i(Ljava/util/Iterator;)Ljava/lang/ClassCastException;
-
-    .line 54
-    .line 55
-    .line 56
-    move-result-object p1
-
-    .line 57
-    throw p1
-
-    .line 58
-    :pswitch_0
-    check-cast v2, Lu5/e;
-
-    .line 59
-    .line 60
-    iget-object p1, v2, Lu5/e;->v:Ljava/lang/Object;
-
-    .line 61
-    .line 62
-    check-cast p1, Lh/m0;
-
-    .line 63
-    .line 64
-    iget-object p1, p1, Lh/m0;->e:Landroidx/appcompat/widget/ActionBarContainer;
-
-    .line 65
-    .line 66
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object p1
-
-    .line 70
-    check-cast p1, Landroid/view/View;
-
-    .line 71
-    .line 72
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    .line 73
-    .line 74
-    .line 75
     return-void
-
-    .line 76
-    :pswitch_1
-    check-cast v2, Landroid/widget/ImageView;
-
-    .line 77
-    .line 78
-    check-cast v1, Landroid/widget/TextView;
-
-    .line 79
-    .line 80
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object p1
-
-    .line 84
-    check-cast p1, Ljava/lang/Integer;
-
-    .line 85
-    .line 86
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    .line 87
-    .line 88
-    .line 89
-    move-result v0
-
-    .line 90
-    invoke-virtual {v2, v0}, Landroid/widget/ImageView;->setColorFilter(I)V
-
-    .line 91
-    .line 92
-    .line 93
-    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTextColor(I)V
-
-    .line 94
-    .line 95
-    .line 96
-    sget v0, Lgc/j;->tag_color:I
-
-    .line 97
-    .line 98
-    invoke-virtual {v2, v0, p1}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
-
-    .line 99
-    .line 100
-    .line 101
-    return-void
-
-    .line 102
-    nop
-
-    .line 103
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -1,12 +1,51 @@
-.class public interface abstract annotation Lk5/c;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ljava/lang/annotation/Annotation;
+.class public final Lk5/c;
+.super Landroid/graphics/drawable/Drawable$ConstantState;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# annotations
-.annotation runtime Ljava/lang/annotation/Retention;
-    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
-.end annotation
+# instance fields
+.field public a:Lk5/q;
+
+.field public b:Landroid/animation/AnimatorSet;
+
+.field public c:Ljava/util/ArrayList;
+
+.field public d:Lt/e;
+
+
+# virtual methods
+.method public final getChangingConfigurations()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public final newDrawable()Landroid/graphics/drawable/Drawable;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    const-string v1, "No constant state support for SDK < 24."
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
+    .locals 1
+
+    .line 2
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "No constant state support for SDK < 24."
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method

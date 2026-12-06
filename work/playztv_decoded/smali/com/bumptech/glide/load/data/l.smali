@@ -1,13 +1,13 @@
 .class public final Lcom/bumptech/glide/load/data/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lcom/bumptech/glide/load/data/e;
 
 
 # instance fields
-.field public final u:Li6/h;
+.field public final u:Ll6/h;
 
 .field public final v:I
 
@@ -26,7 +26,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Li6/h;I)V
+.method public constructor <init>(Ll6/h;I)V
     .locals 0
 
     .line 1
@@ -35,7 +35,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/bumptech/glide/load/data/l;->u:Li6/h;
+    iput-object p1, p0, Lcom/bumptech/glide/load/data/l;->u:Ll6/h;
 
     .line 5
     .line 6
@@ -46,7 +46,7 @@
     return-void
 .end method
 
-.method public static d(Ljava/net/HttpURLConnection;)I
+.method public static b(Ljava/net/HttpURLConnection;)I
     .locals 2
 
     .line 1
@@ -116,374 +116,7 @@
     return-object v0
 .end method
 
-.method public final b()V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lcom/bumptech/glide/load/data/l;->x:Ljava/io/InputStream;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    :try_start_0
-    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 6
-    .line 7
-    .line 8
-    :catch_0
-    :cond_0
-    iget-object v0, p0, Lcom/bumptech/glide/load/data/l;->w:Ljava/net/HttpURLConnection;
-
-    .line 9
-    .line 10
-    if-eqz v0, :cond_1
-
-    .line 11
-    .line 12
-    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->disconnect()V
-
-    .line 13
-    .line 14
-    .line 15
-    :cond_1
-    const/4 v0, 0x0
-
-    .line 16
-    iput-object v0, p0, Lcom/bumptech/glide/load/data/l;->w:Ljava/net/HttpURLConnection;
-
-    .line 17
-    .line 18
-    return-void
-.end method
-
-.method public final c()I
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x2
-
-    .line 2
-    return v0
-.end method
-
-.method public final cancel()V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    iput-boolean v0, p0, Lcom/bumptech/glide/load/data/l;->y:Z
-
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public final e(Lcom/bumptech/glide/g;Lcom/bumptech/glide/load/data/d;)V
-    .locals 8
-
-    .line 1
-    iget-object p1, p0, Lcom/bumptech/glide/load/data/l;->u:Li6/h;
-
-    .line 2
-    .line 3
-    const-string v0, "Finished http url fetcher fetch in "
-
-    .line 4
-    .line 5
-    const-string v1, "HttpUrlFetcher"
-
-    .line 6
-    .line 7
-    sget v2, Lx6/h;->b:I
-
-    .line 8
-    .line 9
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtimeNanos()J
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-wide v2
-
-    .line 13
-    const/4 v4, 0x2
-
-    .line 14
-    :try_start_0
-    iget-object v5, p1, Li6/h;->f:Ljava/net/URL;
-
-    .line 15
-    .line 16
-    if-nez v5, :cond_0
-
-    .line 17
-    .line 18
-    new-instance v5, Ljava/net/URL;
-
-    .line 19
-    .line 20
-    invoke-virtual {p1}, Li6/h;->d()Ljava/lang/String;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v6
-
-    .line 24
-    invoke-direct {v5, v6}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
-
-    .line 25
-    .line 26
-    .line 27
-    iput-object v5, p1, Li6/h;->f:Ljava/net/URL;
-
-    .line 28
-    .line 29
-    :cond_0
-    iget-object v5, p1, Li6/h;->f:Ljava/net/URL;
-
-    .line 30
-    .line 31
-    iget-object p1, p1, Li6/h;->b:Li6/i;
-
-    .line 32
-    .line 33
-    invoke-interface {p1}, Li6/i;->a()Ljava/util/Map;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object p1
-
-    .line 37
-    const/4 v6, 0x0
-
-    .line 38
-    const/4 v7, 0x0
-
-    .line 39
-    invoke-virtual {p0, v5, v6, v7, p1}, Lcom/bumptech/glide/load/data/l;->f(Ljava/net/URL;ILjava/net/URL;Ljava/util/Map;)Ljava/io/InputStream;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object p1
-
-    .line 43
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->q(Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-static {v1, v4}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 47
-    .line 48
-    .line 49
-    move-result p1
-
-    .line 50
-    if-eqz p1, :cond_2
-
-    .line 51
-    .line 52
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    .line 53
-    .line 54
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 55
-    .line 56
-    .line 57
-    invoke-static {v2, v3}, Lx6/h;->a(J)D
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-wide v2
-
-    .line 61
-    invoke-virtual {p1, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
-
-    .line 62
-    .line 63
-    .line 64
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object p1
-
-    .line 68
-    invoke-static {v1, p1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 69
-    .line 70
-    .line 71
-    return-void
-
-    .line 72
-    :catchall_0
-    move-exception p1
-
-    .line 73
-    goto :goto_0
-
-    .line 74
-    :catch_0
-    move-exception p1
-
-    .line 75
-    const/4 v5, 0x3
-
-    .line 76
-    :try_start_1
-    invoke-static {v1, v5}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 77
-    .line 78
-    .line 79
-    move-result v5
-
-    .line 80
-    if-eqz v5, :cond_1
-
-    .line 81
-    .line 82
-    const-string v5, "Failed to load data for url"
-
-    .line 83
-    .line 84
-    invoke-static {v1, v5, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    .line 85
-    .line 86
-    .line 87
-    :cond_1
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->m(Ljava/lang/Exception;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 88
-    .line 89
-    .line 90
-    invoke-static {v1, v4}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 91
-    .line 92
-    .line 93
-    move-result p1
-
-    .line 94
-    if-eqz p1, :cond_2
-
-    .line 95
-    .line 96
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    .line 97
-    .line 98
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 99
-    .line 100
-    .line 101
-    invoke-static {v2, v3}, Lx6/h;->a(J)D
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-wide v2
-
-    .line 105
-    invoke-virtual {p1, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
-
-    .line 106
-    .line 107
-    .line 108
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 109
-    .line 110
-    .line 111
-    move-result-object p1
-
-    .line 112
-    invoke-static {v1, p1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 113
-    .line 114
-    .line 115
-    :cond_2
-    return-void
-
-    .line 116
-    :goto_0
-    invoke-static {v1, v4}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 117
-    .line 118
-    .line 119
-    move-result p2
-
-    .line 120
-    if-eqz p2, :cond_3
-
-    .line 121
-    .line 122
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    .line 123
-    .line 124
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 125
-    .line 126
-    .line 127
-    invoke-static {v2, v3}, Lx6/h;->a(J)D
-
-    .line 128
-    .line 129
-    .line 130
-    move-result-wide v2
-
-    .line 131
-    invoke-virtual {p2, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
-
-    .line 132
-    .line 133
-    .line 134
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 135
-    .line 136
-    .line 137
-    move-result-object p2
-
-    .line 138
-    invoke-static {v1, p2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 139
-    .line 140
-    .line 141
-    :cond_3
-    throw p1
-.end method
-
-.method public final f(Ljava/net/URL;ILjava/net/URL;Ljava/util/Map;)Ljava/io/InputStream;
+.method public final c(Ljava/net/URL;ILjava/net/URL;Ljava/util/Map;)Ljava/io/InputStream;
     .locals 7
 
     .line 1
@@ -537,7 +170,7 @@
 
     .line 23
     :cond_0
-    new-instance p3, Lc6/c;
+    new-instance p3, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 24
     .line 25
@@ -545,7 +178,7 @@
 
     .line 26
     .line 27
-    invoke-direct {p3, v1, v2, v0}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p3, v1, v2, v0}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 28
     .line 29
@@ -726,7 +359,7 @@
 
     .line 111
     .line 112
-    invoke-static {v0}, Lcom/bumptech/glide/load/data/l;->d(Ljava/net/HttpURLConnection;)I
+    invoke-static {v0}, Lcom/bumptech/glide/load/data/l;->b(Ljava/net/HttpURLConnection;)I
 
     .line 113
     .line 114
@@ -800,11 +433,11 @@
     int-to-long v0, p2
 
     .line 147
-    new-instance p2, Lx6/d;
+    new-instance p2, Lb7/d;
 
     .line 148
     .line 149
-    invoke-direct {p2, p3, v0, v1}, Lx6/d;-><init>(Ljava/io/InputStream;J)V
+    invoke-direct {p2, p3, v0, v1}, Lb7/d;-><init>(Ljava/io/InputStream;J)V
 
     .line 150
     .line 151
@@ -895,7 +528,7 @@
 
     .line 191
     :goto_3
-    new-instance p3, Lc6/c;
+    new-instance p3, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 192
     .line 193
@@ -903,7 +536,7 @@
 
     .line 194
     .line 195
-    invoke-static {p1}, Lcom/bumptech/glide/load/data/l;->d(Ljava/net/HttpURLConnection;)I
+    invoke-static {p1}, Lcom/bumptech/glide/load/data/l;->b(Ljava/net/HttpURLConnection;)I
 
     .line 196
     .line 197
@@ -911,7 +544,7 @@
     move-result p1
 
     .line 199
-    invoke-direct {p3, p1, p2, p4}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p3, p1, p2, p4}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 200
     .line 201
@@ -964,7 +597,7 @@
     .line 222
     .line 223
     .line 224
-    invoke-virtual {p0}, Lcom/bumptech/glide/load/data/l;->b()V
+    invoke-virtual {p0}, Lcom/bumptech/glide/load/data/l;->d()V
 
     .line 225
     .line 226
@@ -972,7 +605,7 @@
     add-int/2addr p2, p3
 
     .line 228
-    invoke-virtual {p0, v2, p2, p1, p4}, Lcom/bumptech/glide/load/data/l;->f(Ljava/net/URL;ILjava/net/URL;Ljava/util/Map;)Ljava/io/InputStream;
+    invoke-virtual {p0, v2, p2, p1, p4}, Lcom/bumptech/glide/load/data/l;->c(Ljava/net/URL;ILjava/net/URL;Ljava/util/Map;)Ljava/io/InputStream;
 
     .line 229
     .line 230
@@ -987,7 +620,7 @@
     move-exception p1
 
     .line 234
-    new-instance p2, Lc6/c;
+    new-instance p2, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 235
     .line 236
@@ -995,7 +628,7 @@
 
     .line 237
     .line 238
-    invoke-static {p3, v1}, Ll4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v1}, Lo4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 239
     .line 240
@@ -1003,7 +636,7 @@
     move-result-object p3
 
     .line 242
-    invoke-direct {p2, v0, p1, p3}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p2, v0, p1, p3}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 243
     .line 244
@@ -1012,7 +645,7 @@
 
     .line 246
     :cond_7
-    new-instance p1, Lc6/c;
+    new-instance p1, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 247
     .line 248
@@ -1020,7 +653,7 @@
 
     .line 249
     .line 250
-    invoke-direct {p1, v0, v2, p2}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p1, v0, v2, p2}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 251
     .line 252
@@ -1033,7 +666,7 @@
 
     .line 255
     .line 256
-    new-instance p1, Lc6/c;
+    new-instance p1, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 257
     .line 258
@@ -1041,7 +674,7 @@
 
     .line 259
     .line 260
-    invoke-direct {p1, v0, v2, p2}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p1, v0, v2, p2}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 261
     .line 262
@@ -1051,7 +684,7 @@
     .line 264
     :cond_9
     :try_start_5
-    new-instance p1, Lc6/c;
+    new-instance p1, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 265
     .line 266
@@ -1067,7 +700,7 @@
     move-result-object p2
 
     .line 272
-    invoke-direct {p1, v0, v2, p2}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p1, v0, v2, p2}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 273
     .line 274
@@ -1081,7 +714,7 @@
     move-exception p1
 
     .line 277
-    new-instance p2, Lc6/c;
+    new-instance p2, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 278
     .line 279
@@ -1089,7 +722,7 @@
 
     .line 280
     .line 281
-    invoke-direct {p2, v0, p1, p3}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p2, v0, p1, p3}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 282
     .line 283
@@ -1101,7 +734,7 @@
     move-exception p1
 
     .line 286
-    new-instance p2, Lc6/c;
+    new-instance p2, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 287
     .line 288
@@ -1109,7 +742,7 @@
 
     .line 289
     .line 290
-    invoke-static {p3}, Lcom/bumptech/glide/load/data/l;->d(Ljava/net/HttpURLConnection;)I
+    invoke-static {p3}, Lcom/bumptech/glide/load/data/l;->b(Ljava/net/HttpURLConnection;)I
 
     .line 291
     .line 292
@@ -1121,7 +754,7 @@
 
     .line 295
     .line 296
-    invoke-direct {p2, p3, p1, p4}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p2, p3, p1, p4}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 297
     .line 298
@@ -1133,7 +766,7 @@
     move-exception p1
 
     .line 301
-    new-instance p2, Lc6/c;
+    new-instance p2, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 302
     .line 303
@@ -1141,7 +774,7 @@
 
     .line 304
     .line 305
-    invoke-direct {p2, v0, p1, p3}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p2, v0, p1, p3}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 306
     .line 307
@@ -1150,7 +783,7 @@
 
     .line 309
     :cond_a
-    new-instance p1, Lc6/c;
+    new-instance p1, Lcom/google/android/gms/internal/measurement/d5;
 
     .line 310
     .line 311
@@ -1158,10 +791,377 @@
 
     .line 312
     .line 313
-    invoke-direct {p1, v1, v2, p2}, Lc6/c;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
+    invoke-direct {p1, v1, v2, p2}, Lcom/google/android/gms/internal/measurement/d5;-><init>(ILjava/io/IOException;Ljava/lang/String;)V
 
     .line 314
     .line 315
     .line 316
+    throw p1
+.end method
+
+.method public final cancel()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iput-boolean v0, p0, Lcom/bumptech/glide/load/data/l;->y:Z
+
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final d()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/load/data/l;->x:Ljava/io/InputStream;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    :try_start_0
+    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 6
+    .line 7
+    .line 8
+    :catch_0
+    :cond_0
+    iget-object v0, p0, Lcom/bumptech/glide/load/data/l;->w:Ljava/net/HttpURLConnection;
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_1
+
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Ljava/net/HttpURLConnection;->disconnect()V
+
+    .line 13
+    .line 14
+    .line 15
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 16
+    iput-object v0, p0, Lcom/bumptech/glide/load/data/l;->w:Ljava/net/HttpURLConnection;
+
+    .line 17
+    .line 18
+    return-void
+.end method
+
+.method public final f()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    return v0
+.end method
+
+.method public final h(Lcom/bumptech/glide/f;Lcom/bumptech/glide/load/data/d;)V
+    .locals 8
+
+    .line 1
+    iget-object p1, p0, Lcom/bumptech/glide/load/data/l;->u:Ll6/h;
+
+    .line 2
+    .line 3
+    const-string v0, "Finished http url fetcher fetch in "
+
+    .line 4
+    .line 5
+    const-string v1, "HttpUrlFetcher"
+
+    .line 6
+    .line 7
+    sget v2, Lb7/i;->b:I
+
+    .line 8
+    .line 9
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtimeNanos()J
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-wide v2
+
+    .line 13
+    const/4 v4, 0x2
+
+    .line 14
+    :try_start_0
+    iget-object v5, p1, Ll6/h;->f:Ljava/net/URL;
+
+    .line 15
+    .line 16
+    if-nez v5, :cond_0
+
+    .line 17
+    .line 18
+    new-instance v5, Ljava/net/URL;
+
+    .line 19
+    .line 20
+    invoke-virtual {p1}, Ll6/h;->d()Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v6
+
+    .line 24
+    invoke-direct {v5, v6}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    iput-object v5, p1, Ll6/h;->f:Ljava/net/URL;
+
+    .line 28
+    .line 29
+    :cond_0
+    iget-object v5, p1, Ll6/h;->f:Ljava/net/URL;
+
+    .line 30
+    .line 31
+    iget-object p1, p1, Ll6/h;->b:Ll6/i;
+
+    .line 32
+    .line 33
+    invoke-interface {p1}, Ll6/i;->a()Ljava/util/Map;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p1
+
+    .line 37
+    const/4 v6, 0x0
+
+    .line 38
+    const/4 v7, 0x0
+
+    .line 39
+    invoke-virtual {p0, v5, v6, v7, p1}, Lcom/bumptech/glide/load/data/l;->c(Ljava/net/URL;ILjava/net/URL;Ljava/util/Map;)Ljava/io/InputStream;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p1
+
+    .line 43
+    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->g(Ljava/lang/Object;)V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-static {v1, v4}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p1
+
+    .line 50
+    if-eqz p1, :cond_2
+
+    .line 51
+    .line 52
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 53
+    .line 54
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-static {v2, v3}, Lb7/i;->a(J)D
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-wide v2
+
+    .line 61
+    invoke-virtual {p1, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object p1
+
+    .line 68
+    invoke-static {v1, p1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 69
+    .line 70
+    .line 71
+    return-void
+
+    .line 72
+    :catchall_0
+    move-exception p1
+
+    .line 73
+    goto :goto_0
+
+    .line 74
+    :catch_0
+    move-exception p1
+
+    .line 75
+    const/4 v5, 0x3
+
+    .line 76
+    :try_start_1
+    invoke-static {v1, v5}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 77
+    .line 78
+    .line 79
+    move-result v5
+
+    .line 80
+    if-eqz v5, :cond_1
+
+    .line 81
+    .line 82
+    const-string v5, "Failed to load data for url"
+
+    .line 83
+    .line 84
+    invoke-static {v1, v5, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 85
+    .line 86
+    .line 87
+    :cond_1
+    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->e(Ljava/lang/Exception;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 88
+    .line 89
+    .line 90
+    invoke-static {v1, v4}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 91
+    .line 92
+    .line 93
+    move-result p1
+
+    .line 94
+    if-eqz p1, :cond_2
+
+    .line 95
+    .line 96
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 97
+    .line 98
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 99
+    .line 100
+    .line 101
+    invoke-static {v2, v3}, Lb7/i;->a(J)D
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-wide v2
+
+    .line 105
+    invoke-virtual {p1, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    .line 106
+    .line 107
+    .line 108
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 109
+    .line 110
+    .line 111
+    move-result-object p1
+
+    .line 112
+    invoke-static {v1, p1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 113
+    .line 114
+    .line 115
+    :cond_2
+    return-void
+
+    .line 116
+    :goto_0
+    invoke-static {v1, v4}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 117
+    .line 118
+    .line 119
+    move-result p2
+
+    .line 120
+    if-eqz p2, :cond_3
+
+    .line 121
+    .line 122
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    .line 123
+    .line 124
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 125
+    .line 126
+    .line 127
+    invoke-static {v2, v3}, Lb7/i;->a(J)D
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-wide v2
+
+    .line 131
+    invoke-virtual {p2, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    .line 132
+    .line 133
+    .line 134
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 135
+    .line 136
+    .line 137
+    move-result-object p2
+
+    .line 138
+    invoke-static {v1, p2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 139
+    .line 140
+    .line 141
+    :cond_3
     throw p1
 .end method

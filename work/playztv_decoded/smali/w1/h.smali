@@ -1,29 +1,55 @@
-.class public final synthetic Lw1/h;
+.class public final Lw1/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final a:Lw1/h;
+# instance fields
+.field public final a:I
+
+.field public final b:Z
+
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:[I
+
+.field public final f:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(IZII[II)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lw1/h;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput p1, p0, Lw1/h;->a:I
+
     .line 5
     .line 6
-    sput-object v0, Lw1/h;->a:Lw1/h;
+    iput-boolean p2, p0, Lw1/h;->b:Z
 
     .line 7
     .line 8
+    iput p3, p0, Lw1/h;->c:I
+
+    .line 9
+    .line 10
+    iput p4, p0, Lw1/h;->d:I
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lw1/h;->e:[I
+
+    .line 13
+    .line 14
+    iput p6, p0, Lw1/h;->f:I
+
+    .line 15
+    .line 16
     return-void
 .end method

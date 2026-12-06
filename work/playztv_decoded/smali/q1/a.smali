@@ -1,19 +1,20 @@
 .class public final Lq1/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Landroid/media/AudioManager$OnAudioFocusChangeListener;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Landroid/os/Handler;
+.field public final a:Lq1/b;
 
-.field public final b:Landroid/media/AudioManager$OnAudioFocusChangeListener;
+.field public final b:Ljava/util/LinkedHashMap;
+
+.field public final c:Ljava/util/LinkedHashSet;
+
+.field public volatile d:Z
 
 
 # direct methods
-.method public constructor <init>(Landroid/media/AudioManager$OnAudioFocusChangeListener;Landroid/os/Handler;)V
+.method public constructor <init>()V
     .locals 1
 
     .line 1
@@ -22,67 +23,83 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lq1/a;->b:Landroid/media/AudioManager$OnAudioFocusChangeListener;
+    new-instance v0, Lq1/b;
 
     .line 5
     .line 6
-    invoke-virtual {p2}, Landroid/os/Handler;->getLooper()Landroid/os/Looper;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 7
     .line 8
     .line 9
-    move-result-object p1
+    iput-object v0, p0, Lq1/a;->a:Lq1/b;
 
     .line 10
-    sget p2, Ls1/b0;->a:I
-
     .line 11
+    new-instance v0, Ljava/util/LinkedHashMap;
+
     .line 12
-    new-instance p2, Landroid/os/Handler;
-
     .line 13
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+
     .line 14
-    const/4 v0, 0x0
-
     .line 15
-    invoke-direct {p2, p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;Landroid/os/Handler$Callback;)V
-
     .line 16
+    iput-object v0, p0, Lq1/a;->b:Ljava/util/LinkedHashMap;
+
     .line 17
     .line 18
-    iput-object p2, p0, Lq1/a;->a:Landroid/os/Handler;
+    new-instance v0, Ljava/util/LinkedHashSet;
 
     .line 19
     .line 20
+    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object v0, p0, Lq1/a;->c:Ljava/util/LinkedHashSet;
+
+    .line 24
+    .line 25
     return-void
 .end method
 
-
-# virtual methods
-.method public final onAudioFocusChange(I)V
-    .locals 2
+.method public static a(Ljava/lang/AutoCloseable;)V
+    .locals 1
 
     .line 1
-    new-instance v0, La2/p0;
+    if-eqz p0, :cond_0
 
     .line 2
     .line 3
-    const/4 v1, 0x5
+    :try_start_0
+    invoke-static {p0}, Li7/c;->q(Ljava/lang/AutoCloseable;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 4
-    invoke-direct {v0, p1, v1, p0}, La2/p0;-><init>(IILjava/lang/Object;)V
-
     .line 5
     .line 6
+    return-void
+
     .line 7
-    iget-object p1, p0, Lq1/a;->a:Landroid/os/Handler;
+    :catch_0
+    move-exception p0
 
     .line 8
-    .line 9
-    invoke-static {p1, v0}, Ls1/b0;->S(Landroid/os/Handler;Ljava/lang/Runnable;)V
+    new-instance v0, Ljava/lang/RuntimeException;
 
+    .line 9
     .line 10
+    invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
     .line 11
     .line 12
+    .line 13
+    throw v0
+
+    .line 14
+    :cond_0
     return-void
 .end method

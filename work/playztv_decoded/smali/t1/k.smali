@@ -1,49 +1,76 @@
-.class public final Lt1/k;
+.class public interface abstract Lt1/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final a:I
-
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:I
-
-.field public final e:I
+# static fields
+.field public static final a:Ljava/nio/ByteBuffer;
 
 
 # direct methods
-.method public constructor <init>(IIIII)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
     .line 2
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
     .line 3
     .line 4
-    iput p1, p0, Lt1/k;->a:I
-
     .line 5
+    move-result-object v0
+
     .line 6
-    iput p2, p0, Lt1/k;->b:I
+    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
 
     .line 7
     .line 8
-    iput p3, p0, Lt1/k;->c:I
-
     .line 9
+    move-result-object v1
+
     .line 10
-    iput p4, p0, Lt1/k;->d:I
+    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
 
     .line 11
     .line 12
-    iput p5, p0, Lt1/k;->e:I
-
     .line 13
+    move-result-object v0
+
     .line 14
+    sput-object v0, Lt1/k;->a:Ljava/nio/ByteBuffer;
+
+    .line 15
+    .line 16
     return-void
+.end method
+
+
+# virtual methods
+.method public abstract a()Z
+.end method
+
+.method public abstract b()Z
+.end method
+
+.method public abstract c()Ljava/nio/ByteBuffer;
+.end method
+
+.method public abstract d()V
+.end method
+
+.method public abstract e(Lt1/i;)V
+.end method
+
+.method public abstract f(Ljava/nio/ByteBuffer;)V
+.end method
+
+.method public abstract g(J)J
+.end method
+
+.method public abstract h(Lt1/h;)Lt1/h;
+.end method
+
+.method public abstract reset()V
 .end method

@@ -1,17 +1,19 @@
 .class public final Ly8/a;
-.super Lq4/h0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lg8/g;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Landroid/graphics/Paint;
+.field public f:I
 
-.field public final b:Ljava/util/List;
+.field public g:I
+
+.field public final synthetic h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public constructor <init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -19,484 +21,788 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Landroid/graphics/Paint;
+    iput-object p1, p0, Ly8/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
+    const/4 p1, -0x1
 
     .line 7
+    iput p1, p0, Ly8/a;->g:I
+
     .line 8
     .line 9
-    iput-object v0, p0, Ly8/a;->a:Landroid/graphics/Paint;
-
-    .line 10
-    .line 11
-    new-instance v1, Ljava/util/ArrayList;
-
-    .line 12
-    .line 13
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    invoke-static {v1}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v1
-
-    .line 20
-    iput-object v1, p0, Ly8/a;->b:Ljava/util/List;
-
-    .line 21
-    .line 22
-    const/high16 v1, 0x40a00000    # 5.0f
-
-    .line 23
-    .line 24
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setStrokeWidth(F)V
-
-    .line 25
-    .line 26
-    .line 27
-    const v1, -0xff01
-
-    .line 28
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 31
-    .line 32
-    .line 33
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;)V
-    .locals 10
+.method public final I(Landroid/view/View;I)Z
+    .locals 2
 
     .line 1
-    invoke-virtual {p2}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    iget v0, p0, Ly8/a;->g:I
 
     .line 2
     .line 3
+    const/4 v1, -0x1
+
     .line 4
-    move-result-object v0
+    if-eq v0, v1, :cond_0
 
     .line 5
-    sget v1, Lp8/e;->m3_carousel_debug_keyline_width:I
-
     .line 6
-    .line 7
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
+    if-ne v0, p2, :cond_1
 
+    .line 7
     .line 8
+    :cond_0
+    iget-object p2, p0, Ly8/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+
     .line 9
     .line 10
-    move-result v0
+    invoke-virtual {p2, p1}, Lcom/google/android/material/behavior/SwipeDismissBehavior;->s(Landroid/view/View;)Z
 
     .line 11
-    iget-object v6, p0, Ly8/a;->a:Landroid/graphics/Paint;
-
     .line 12
     .line 13
-    invoke-virtual {v6, v0}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+    move-result p1
+
+    .line 14
+    if-eqz p1, :cond_1
+
+    .line 15
+    .line 16
+    const/4 p1, 0x1
+
+    .line 17
+    return p1
+
+    .line 18
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 19
+    return p1
+.end method
+
+.method public final e(Landroid/view/View;I)I
+    .locals 3
+
+    .line 1
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutDirection()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/4 v1, 0x1
+
+    .line 8
+    if-ne v0, v1, :cond_0
+
+    .line 9
+    .line 10
+    move v0, v1
+
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 13
+    :goto_0
+    iget-object v2, p0, Ly8/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
     .line 14
     .line 15
+    iget v2, v2, Lcom/google/android/material/behavior/SwipeDismissBehavior;->d:I
+
     .line 16
-    iget-object v0, p0, Ly8/a;->b:Ljava/util/List;
-
     .line 17
-    .line 18
-    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    if-nez v2, :cond_2
 
+    .line 18
     .line 19
+    if-eqz v0, :cond_1
+
     .line 20
     .line 21
-    move-result-object v0
+    iget v0, p0, Ly8/a;->f:I
 
     .line 22
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
     .line 23
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
     .line 24
     .line 25
-    move-result v1
-
     .line 26
-    if-eqz v1, :cond_1
+    move-result p1
 
     .line 27
+    sub-int/2addr v0, p1
+
     .line 28
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    iget p1, p0, Ly8/a;->f:I
 
     .line 29
     .line 30
+    goto :goto_2
+
     .line 31
-    move-result-object v1
+    :cond_1
+    iget v0, p0, Ly8/a;->f:I
 
     .line 32
-    check-cast v1, Ly8/c;
-
     .line 33
-    .line 34
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
+    .line 34
     .line 35
     .line 36
+    move-result p1
+
     .line 37
-    sget-object v1, Lj0/b;->a:Ljava/lang/ThreadLocal;
+    :goto_1
+    add-int/2addr p1, v0
 
     .line 38
+    goto :goto_2
+
     .line 39
-    const/high16 v1, 0x3f800000    # 1.0f
+    :cond_2
+    if-ne v2, v1, :cond_4
 
     .line 40
     .line 41
-    const/4 v2, 0x0
+    if-eqz v0, :cond_3
 
     .line 42
-    sub-float/2addr v1, v2
-
     .line 43
-    const v3, -0xff01
+    iget v0, p0, Ly8/a;->f:I
 
     .line 44
     .line 45
-    .line 46
-    invoke-static {v3}, Landroid/graphics/Color;->alpha(I)I
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
+    .line 46
     .line 47
     .line 48
+    move-result p1
+
     .line 49
-    move-result v4
+    goto :goto_1
 
     .line 50
-    int-to-float v4, v4
+    :cond_3
+    iget v0, p0, Ly8/a;->f:I
 
     .line 51
-    mul-float/2addr v4, v1
-
     .line 52
-    const v5, -0xffff01
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
     .line 53
     .line 54
     .line 55
-    invoke-static {v5}, Landroid/graphics/Color;->alpha(I)I
+    move-result p1
 
     .line 56
-    .line 57
-    .line 58
-    move-result v7
+    sub-int/2addr v0, p1
 
+    .line 57
+    iget p1, p0, Ly8/a;->f:I
+
+    .line 58
     .line 59
-    int-to-float v7, v7
+    goto :goto_2
 
     .line 60
-    mul-float/2addr v7, v2
+    :cond_4
+    iget v0, p0, Ly8/a;->f:I
 
     .line 61
-    add-float/2addr v7, v4
-
     .line 62
-    invoke-static {v3}, Landroid/graphics/Color;->red(I)I
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
     .line 63
     .line 64
     .line 65
-    move-result v4
+    move-result v1
 
     .line 66
-    int-to-float v4, v4
+    sub-int/2addr v0, v1
 
     .line 67
-    mul-float/2addr v4, v1
+    iget v1, p0, Ly8/a;->f:I
 
     .line 68
-    invoke-static {v5}, Landroid/graphics/Color;->red(I)I
-
     .line 69
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
     .line 70
     .line 71
-    move-result v8
-
     .line 72
-    int-to-float v8, v8
+    move-result p1
 
     .line 73
-    mul-float/2addr v8, v2
+    add-int/2addr p1, v1
 
     .line 74
-    add-float/2addr v8, v4
+    :goto_2
+    invoke-static {v0, p2}, Ljava/lang/Math;->max(II)I
 
     .line 75
-    invoke-static {v3}, Landroid/graphics/Color;->green(I)I
-
     .line 76
     .line 77
+    move-result p2
+
     .line 78
-    move-result v4
+    invoke-static {p2, p1}, Ljava/lang/Math;->min(II)I
 
     .line 79
-    int-to-float v4, v4
-
     .line 80
-    mul-float/2addr v4, v1
+    .line 81
+    move-result p1
+
+    .line 82
+    return p1
+.end method
+
+.method public final f(Landroid/view/View;I)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    return p1
+.end method
+
+.method public final r(Landroid/view/View;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    return p1
+.end method
+
+.method public final w(Landroid/view/View;I)V
+    .locals 1
+
+    .line 1
+    iput p2, p0, Ly8/a;->g:I
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    iput p2, p0, Ly8/a;->f:I
+
+    .line 8
+    .line 9
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    if-eqz p1, :cond_0
+
+    .line 14
+    .line 15
+    iget-object p2, p0, Ly8/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+
+    .line 16
+    .line 17
+    const/4 v0, 0x1
+
+    .line 18
+    iput-boolean v0, p2, Lcom/google/android/material/behavior/SwipeDismissBehavior;->c:Z
+
+    .line 19
+    .line 20
+    invoke-interface {p1, v0}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+
+    .line 21
+    .line 22
+    .line 23
+    const/4 p1, 0x0
+
+    .line 24
+    iput-boolean p1, p2, Lcom/google/android/material/behavior/SwipeDismissBehavior;->c:Z
+
+    .line 25
+    .line 26
+    :cond_0
+    return-void
+.end method
+
+.method public final x(I)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final y(Landroid/view/View;II)V
+    .locals 4
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p3
+
+    .line 5
+    int-to-float p3, p3
+
+    .line 6
+    iget-object v0, p0, Ly8/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+
+    .line 7
+    .line 8
+    iget v1, v0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->e:F
+
+    .line 9
+    .line 10
+    mul-float/2addr p3, v1
+
+    .line 11
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    int-to-float v1, v1
+
+    .line 16
+    iget v0, v0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->f:F
+
+    .line 17
+    .line 18
+    mul-float/2addr v1, v0
+
+    .line 19
+    iget v0, p0, Ly8/a;->f:I
+
+    .line 20
+    .line 21
+    sub-int/2addr p2, v0
+
+    .line 22
+    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p2
+
+    .line 26
+    int-to-float p2, p2
+
+    .line 27
+    cmpg-float v0, p2, p3
+
+    .line 28
+    .line 29
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    .line 30
+    .line 31
+    if-gtz v0, :cond_0
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, v2}, Landroid/view/View;->setAlpha(F)V
+
+    .line 34
+    .line 35
+    .line 36
+    return-void
+
+    .line 37
+    :cond_0
+    cmpl-float v0, p2, v1
+
+    .line 38
+    .line 39
+    const/4 v3, 0x0
+
+    .line 40
+    if-ltz v0, :cond_1
+
+    .line 41
+    .line 42
+    invoke-virtual {p1, v3}, Landroid/view/View;->setAlpha(F)V
+
+    .line 43
+    .line 44
+    .line 45
+    return-void
+
+    .line 46
+    :cond_1
+    sub-float/2addr p2, p3
+
+    .line 47
+    sub-float/2addr v1, p3
+
+    .line 48
+    div-float/2addr p2, v1
+
+    .line 49
+    sub-float p2, v2, p2
+
+    .line 50
+    .line 51
+    invoke-static {v3, p2}, Ljava/lang/Math;->max(FF)F
+
+    .line 52
+    .line 53
+    .line 54
+    move-result p2
+
+    .line 55
+    invoke-static {p2, v2}, Ljava/lang/Math;->min(FF)F
+
+    .line 56
+    .line 57
+    .line 58
+    move-result p2
+
+    .line 59
+    invoke-virtual {p1, p2}, Landroid/view/View;->setAlpha(F)V
+
+    .line 60
+    .line 61
+    .line 62
+    return-void
+.end method
+
+.method public final z(Landroid/view/View;FF)V
+    .locals 8
+
+    .line 1
+    const/4 p3, -0x1
+
+    .line 2
+    iput p3, p0, Ly8/a;->g:I
+
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    .line 5
+    .line 6
+    .line 7
+    move-result p3
+
+    .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    cmpl-float v1, p2, v0
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    iget-object v3, p0, Ly8/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+
+    .line 13
+    .line 14
+    const/4 v4, 0x1
+
+    .line 15
+    if-eqz v1, :cond_5
+
+    .line 16
+    .line 17
+    sget-object v5, Lr0/p0;->a:Ljava/util/WeakHashMap;
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutDirection()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v5
+
+    .line 23
+    if-ne v5, v4, :cond_0
+
+    .line 24
+    .line 25
+    move v5, v4
+
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_0
+    move v5, v2
+
+    .line 28
+    :goto_0
+    iget v6, v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;->d:I
+
+    .line 29
+    .line 30
+    const/4 v7, 0x2
+
+    .line 31
+    if-ne v6, v7, :cond_1
+
+    .line 32
+    .line 33
+    goto :goto_1
+
+    .line 34
+    :cond_1
+    if-nez v6, :cond_3
+
+    .line 35
+    .line 36
+    if-eqz v5, :cond_2
+
+    .line 37
+    .line 38
+    cmpg-float v1, p2, v0
+
+    .line 39
+    .line 40
+    if-gez v1, :cond_8
+
+    .line 41
+    .line 42
+    goto :goto_1
+
+    .line 43
+    :cond_2
+    if-lez v1, :cond_8
+
+    .line 44
+    .line 45
+    goto :goto_1
+
+    .line 46
+    :cond_3
+    if-ne v6, v4, :cond_8
+
+    .line 47
+    .line 48
+    if-eqz v5, :cond_4
+
+    .line 49
+    .line 50
+    if-lez v1, :cond_8
+
+    .line 51
+    .line 52
+    goto :goto_1
+
+    .line 53
+    :cond_4
+    cmpg-float v1, p2, v0
+
+    .line 54
+    .line 55
+    if-gez v1, :cond_8
+
+    .line 56
+    .line 57
+    goto :goto_1
+
+    .line 58
+    :cond_5
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v1
+
+    .line 62
+    iget v5, p0, Ly8/a;->f:I
+
+    .line 63
+    .line 64
+    sub-int/2addr v1, v5
+
+    .line 65
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+
+    .line 66
+    .line 67
+    .line 68
+    move-result v5
+
+    .line 69
+    int-to-float v5, v5
+
+    .line 70
+    const/high16 v6, 0x3f000000    # 0.5f
+
+    .line 71
+    .line 72
+    mul-float/2addr v5, v6
+
+    .line 73
+    invoke-static {v5}, Ljava/lang/Math;->round(F)I
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v5
+
+    .line 77
+    invoke-static {v1}, Ljava/lang/Math;->abs(I)I
+
+    .line 78
+    .line 79
+    .line 80
+    move-result v1
 
     .line 81
-    invoke-static {v5}, Landroid/graphics/Color;->green(I)I
+    if-lt v1, v5, :cond_8
 
     .line 82
     .line 83
-    .line 84
-    move-result v9
+    :goto_1
+    cmpg-float p2, p2, v0
 
+    .line 84
     .line 85
-    int-to-float v9, v9
+    if-ltz p2, :cond_7
 
     .line 86
-    mul-float/2addr v9, v2
-
     .line 87
-    add-float/2addr v9, v4
+    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
 
     .line 88
-    invoke-static {v3}, Landroid/graphics/Color;->blue(I)I
-
     .line 89
     .line 90
+    move-result p2
+
     .line 91
-    move-result v3
+    iget v0, p0, Ly8/a;->f:I
 
     .line 92
-    int-to-float v3, v3
-
     .line 93
-    mul-float/2addr v3, v1
+    if-ge p2, v0, :cond_6
 
     .line 94
-    invoke-static {v5}, Landroid/graphics/Color;->blue(I)I
-
     .line 95
+    goto :goto_2
+
     .line 96
+    :cond_6
+    add-int/2addr v0, p3
+
     .line 97
-    move-result v1
+    goto :goto_3
 
     .line 98
-    int-to-float v1, v1
+    :cond_7
+    :goto_2
+    iget p2, p0, Ly8/a;->f:I
 
     .line 99
-    mul-float/2addr v1, v2
-
     .line 100
-    add-float/2addr v1, v3
+    sub-int v0, p2, p3
 
     .line 101
-    float-to-int v2, v7
-
     .line 102
-    float-to-int v3, v8
+    :goto_3
+    move v2, v4
 
     .line 103
-    float-to-int v4, v9
+    goto :goto_4
 
     .line 104
-    float-to-int v1, v1
+    :cond_8
+    iget v0, p0, Ly8/a;->f:I
 
     .line 105
-    invoke-static {v2, v3, v4, v1}, Landroid/graphics/Color;->argb(IIII)I
-
     .line 106
+    :goto_4
+    iget-object p2, v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:Lz0/e;
+
     .line 107
     .line 108
-    move-result v1
+    invoke-virtual {p1}, Landroid/view/View;->getTop()I
 
     .line 109
-    invoke-virtual {v6, v1}, Landroid/graphics/Paint;->setColor(I)V
-
     .line 110
     .line 111
+    move-result p3
+
     .line 112
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lq4/j0;
+    invoke-virtual {p2, v0, p3}, Lz0/e;->o(II)Z
 
     .line 113
     .line 114
     .line 115
-    move-result-object v1
+    move-result p2
 
     .line 116
-    check-cast v1, Lcom/google/android/material/carousel/CarouselLayoutManager;
+    if-eqz p2, :cond_9
 
     .line 117
     .line 118
-    invoke-virtual {v1}, Lcom/google/android/material/carousel/CarouselLayoutManager;->E0()Z
+    new-instance p2, Lu7/i;
 
     .line 119
     .line 120
+    invoke-direct {p2, v3, p1, v2}, Lu7/i;-><init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;Landroid/view/View;Z)V
+
     .line 121
-    move-result v1
-
     .line 122
-    if-eqz v1, :cond_0
-
     .line 123
-    .line 124
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lq4/j0;
+    sget-object p3, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
+    .line 124
     .line 125
+    invoke-virtual {p1, p2}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
+
     .line 126
     .line 127
-    move-result-object v1
-
     .line 128
-    check-cast v1, Lcom/google/android/material/carousel/CarouselLayoutManager;
-
-    .line 129
-    .line 130
-    iget-object v1, v1, Lcom/google/android/material/carousel/CarouselLayoutManager;->q:Lt1/e;
-
-    .line 131
-    .line 132
-    invoke-virtual {v1}, Lt1/e;->g()I
-
-    .line 133
-    .line 134
-    .line 135
-    move-result v1
-
-    .line 136
-    int-to-float v3, v1
-
-    .line 137
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lq4/j0;
-
-    .line 138
-    .line 139
-    .line 140
-    move-result-object v1
-
-    .line 141
-    check-cast v1, Lcom/google/android/material/carousel/CarouselLayoutManager;
-
-    .line 142
-    .line 143
-    iget-object v1, v1, Lcom/google/android/material/carousel/CarouselLayoutManager;->q:Lt1/e;
-
-    .line 144
-    .line 145
-    invoke-virtual {v1}, Lt1/e;->c()I
-
-    .line 146
-    .line 147
-    .line 148
-    move-result v1
-
-    .line 149
-    int-to-float v5, v1
-
-    .line 150
-    const/4 v2, 0x0
-
-    .line 151
-    const/4 v4, 0x0
-
-    .line 152
-    move-object v1, p1
-
-    .line 153
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    .line 154
-    .line 155
-    .line 156
-    goto :goto_1
-
-    .line 157
-    :cond_0
-    move-object v1, p1
-
-    .line 158
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lq4/j0;
-
-    .line 159
-    .line 160
-    .line 161
-    move-result-object p1
-
-    .line 162
-    check-cast p1, Lcom/google/android/material/carousel/CarouselLayoutManager;
-
-    .line 163
-    .line 164
-    iget-object p1, p1, Lcom/google/android/material/carousel/CarouselLayoutManager;->q:Lt1/e;
-
-    .line 165
-    .line 166
-    invoke-virtual {p1}, Lt1/e;->d()I
-
-    .line 167
-    .line 168
-    .line 169
-    move-result p1
-
-    .line 170
-    int-to-float v2, p1
-
-    .line 171
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lq4/j0;
-
-    .line 172
-    .line 173
-    .line 174
-    move-result-object p1
-
-    .line 175
-    check-cast p1, Lcom/google/android/material/carousel/CarouselLayoutManager;
-
-    .line 176
-    .line 177
-    iget-object p1, p1, Lcom/google/android/material/carousel/CarouselLayoutManager;->q:Lt1/e;
-
-    .line 178
-    .line 179
-    invoke-virtual {p1}, Lt1/e;->e()I
-
-    .line 180
-    .line 181
-    .line 182
-    move-result p1
-
-    .line 183
-    int-to-float v4, p1
-
-    .line 184
-    const/4 v5, 0x0
-
-    .line 185
-    const/4 v3, 0x0
-
-    .line 186
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    .line 187
-    .line 188
-    .line 189
-    :goto_1
-    move-object p1, v1
-
-    .line 190
-    goto/16 :goto_0
-
-    .line 191
-    .line 192
-    :cond_1
+    :cond_9
     return-void
 .end method

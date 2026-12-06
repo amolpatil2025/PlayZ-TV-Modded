@@ -1,10 +1,10 @@
 .class public Lcom/google/firebase/provider/FirebaseInitProvider;
 .super Landroid/content/ContentProvider;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final u:Lga/a;
+.field public static final u:Lma/a;
 
 .field public static final v:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -38,16 +38,16 @@
     move-result-wide v5
 
     .line 13
-    new-instance v0, Lga/a;
+    new-instance v0, Lma/a;
 
     .line 14
     .line 15
-    invoke-direct/range {v0 .. v6}, Lga/a;-><init>(JJJ)V
+    invoke-direct/range {v0 .. v6}, Lma/a;-><init>(JJJ)V
 
     .line 16
     .line 17
     .line 18
-    sput-object v0, Lcom/google/firebase/provider/FirebaseInitProvider;->u:Lga/a;
+    sput-object v0, Lcom/google/firebase/provider/FirebaseInitProvider;->u:Lma/a;
 
     .line 19
     .line 20
@@ -92,7 +92,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, Lt7/v;->i(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Ly7/w;->i(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -200,7 +200,7 @@
     move-result-object v1
 
     .line 12
-    invoke-static {v1}, Lga/g;->f(Landroid/content/Context;)Lga/g;
+    invoke-static {v1}, Lma/g;->f(Landroid/content/Context;)Lma/g;
 
     .line 13
     .line 14

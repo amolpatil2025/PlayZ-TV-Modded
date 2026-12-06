@@ -1,35 +1,27 @@
 .class public final Laa/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ljava/util/Iterator;
+.implements Landroid/view/View$OnAttachStateChangeListener;
 
 
 # instance fields
-.field public u:I
+.field public final synthetic u:I
 
-.field public v:I
-
-.field public w:I
-
-.field public final synthetic x:Laa/u;
-
-.field public final synthetic y:I
-
-.field public final synthetic z:Laa/u;
+.field public final synthetic v:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Laa/u;I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
     .locals 0
 
     .line 1
-    iput p2, p0, Laa/r;->y:I
+    iput p1, p0, Laa/r;->u:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Laa/r;->z:Laa/u;
+    iput-object p2, p0, Laa/r;->v:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -38,366 +30,383 @@
     .line 6
     .line 7
     .line 8
-    iput-object p1, p0, Laa/r;->x:Laa/u;
+    return-void
+.end method
 
-    .line 9
-    .line 10
-    iget p2, p1, Laa/u;->y:I
+.method private final a(Landroid/view/View;)V
+    .locals 0
 
-    .line 11
-    .line 12
-    iput p2, p0, Laa/r;->u:I
+    .line 1
+    return-void
+.end method
 
-    .line 13
-    .line 14
-    invoke-virtual {p1}, Laa/u;->isEmpty()Z
+.method private final b(Landroid/view/View;)V
+    .locals 0
 
-    .line 15
-    .line 16
-    .line 17
-    move-result p1
+    .line 1
+    return-void
+.end method
 
-    .line 18
-    const/4 p2, -0x1
+.method private final c(Landroid/view/View;)V
+    .locals 0
 
-    .line 19
-    if-eqz p1, :cond_0
+    .line 1
+    return-void
+.end method
 
-    .line 20
-    .line 21
-    move p1, p2
+.method private final d(Landroid/view/View;)V
+    .locals 0
 
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 24
-    :goto_0
-    iput p1, p0, Laa/r;->v:I
-
-    .line 25
-    .line 26
-    iput p2, p0, Laa/r;->w:I
-
-    .line 27
-    .line 28
+    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final hasNext()Z
-    .locals 1
+.method public final onViewAttachedToWindow(Landroid/view/View;)V
+    .locals 2
 
     .line 1
-    iget v0, p0, Laa/r;->v:I
+    iget p1, p0, Laa/r;->u:I
 
     .line 2
     .line 3
-    if-ltz v0, :cond_0
+    iget-object v0, p0, Laa/r;->v:Ljava/lang/Object;
 
     .line 4
     .line 5
-    const/4 v0, 0x1
-
-    .line 6
-    return v0
-
-    .line 7
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 8
-    return v0
-.end method
-
-.method public final next()Ljava/lang/Object;
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Laa/r;->x:Laa/u;
-
-    .line 2
-    .line 3
-    iget v1, v0, Laa/u;->y:I
-
-    .line 4
-    .line 5
-    iget v2, p0, Laa/r;->u:I
+    packed-switch p1, :pswitch_data_0
 
     .line 6
     .line 7
-    if-ne v1, v2, :cond_2
-
     .line 8
+    :pswitch_0
+    return-void
+
     .line 9
-    invoke-virtual {p0}, Laa/r;->hasNext()Z
+    :pswitch_1
+    check-cast v0, Landroid/view/View;
 
     .line 10
     .line 11
+    invoke-virtual {v0, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
     .line 12
-    move-result v1
-
     .line 13
-    if-eqz v1, :cond_1
-
     .line 14
+    sget-object p1, Lr0/p0;->a:Ljava/util/WeakHashMap;
+
     .line 15
-    iget v1, p0, Laa/r;->v:I
-
     .line 16
-    .line 17
-    iput v1, p0, Laa/r;->w:I
+    invoke-static {v0}, Lr0/e0;->c(Landroid/view/View;)V
 
+    .line 17
     .line 18
     .line 19
-    iget v2, p0, Laa/r;->y:I
+    return-void
 
     .line 20
-    .line 21
-    packed-switch v2, :pswitch_data_0
+    :pswitch_2
+    check-cast v0, Laa/t;
 
+    .line 21
     .line 22
+    iget-object p1, v0, Laa/t;->N:Landroid/view/accessibility/AccessibilityManager;
+
     .line 23
     .line 24
-    iget-object v2, p0, Laa/r;->z:Laa/u;
+    iget-object v1, v0, Laa/t;->O:Laa/m;
 
     .line 25
     .line 26
-    invoke-virtual {v2}, Laa/u;->j()[Ljava/lang/Object;
+    if-eqz v1, :cond_0
 
     .line 27
     .line 28
-    .line 29
-    move-result-object v2
+    if-eqz p1, :cond_0
 
+    .line 29
     .line 30
-    aget-object v1, v2, v1
+    sget-object v1, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 31
     .line 32
-    goto :goto_0
+    invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
 
     .line 33
-    :pswitch_0
-    new-instance v2, Laa/t;
-
     .line 34
     .line 35
-    iget-object v3, p0, Laa/r;->z:Laa/u;
+    move-result v1
 
     .line 36
-    .line 37
-    invoke-direct {v2, v3, v1}, Laa/t;-><init>(Laa/u;I)V
+    if-eqz v1, :cond_0
 
+    .line 37
     .line 38
+    iget-object v0, v0, Laa/t;->O:Laa/m;
+
     .line 39
     .line 40
-    move-object v1, v2
+    new-instance v1, Ls0/b;
 
     .line 41
-    goto :goto_0
-
     .line 42
-    :pswitch_1
-    iget-object v2, p0, Laa/r;->z:Laa/u;
+    invoke-direct {v1, v0}, Ls0/b;-><init>(Laa/m;)V
 
     .line 43
     .line 44
-    invoke-virtual {v2}, Laa/u;->i()[Ljava/lang/Object;
-
     .line 45
+    invoke-virtual {p1, v1}, Landroid/view/accessibility/AccessibilityManager;->addTouchExplorationStateChangeListener(Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;)Z
+
     .line 46
     .line 47
-    move-result-object v2
-
     .line 48
-    aget-object v1, v2, v1
+    :cond_0
+    return-void
 
     .line 49
-    .line 50
-    :goto_0
-    iget v2, p0, Laa/r;->v:I
-
-    .line 51
-    .line 52
-    add-int/lit8 v2, v2, 0x1
-
-    .line 53
-    .line 54
-    iget v0, v0, Laa/u;->z:I
-
-    .line 55
-    .line 56
-    if-ge v2, v0, :cond_0
-
-    .line 57
-    .line 58
-    goto :goto_1
-
-    .line 59
-    :cond_0
-    const/4 v2, -0x1
-
-    .line 60
-    :goto_1
-    iput v2, p0, Laa/r;->v:I
-
-    .line 61
-    .line 62
-    return-object v1
-
-    .line 63
-    :cond_1
-    new-instance v0, Ljava/util/NoSuchElementException;
-
-    .line 64
-    .line 65
-    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    .line 66
-    .line 67
-    .line 68
-    throw v0
-
-    .line 69
-    :cond_2
-    new-instance v0, Ljava/util/ConcurrentModificationException;
-
-    .line 70
-    .line 71
-    invoke-direct {v0}, Ljava/util/ConcurrentModificationException;-><init>()V
-
-    .line 72
-    .line 73
-    .line 74
-    throw v0
-
-    .line 75
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_2
         :pswitch_1
+        :pswitch_0
         :pswitch_0
     .end packed-switch
 .end method
 
-.method public final remove()V
-    .locals 4
+.method public final onViewDetachedFromWindow(Landroid/view/View;)V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Laa/r;->x:Laa/u;
+    iget v0, p0, Laa/r;->u:I
 
     .line 2
     .line 3
-    iget v1, v0, Laa/u;->y:I
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget v2, p0, Laa/r;->u:I
-
     .line 6
+    iget-object p1, p0, Laa/r;->v:Ljava/lang/Object;
+
     .line 7
-    if-ne v1, v2, :cond_1
-
     .line 8
+    check-cast p1, Lwd/g;
+
     .line 9
-    iget v1, p0, Laa/r;->w:I
-
     .line 10
-    .line 11
-    const/4 v2, 0x1
+    iget-object v0, p1, Lwd/g;->v:Lwd/a;
 
+    .line 11
     .line 12
-    if-ltz v1, :cond_0
+    invoke-interface {v0}, Lwd/a;->f()V
 
     .line 13
     .line 14
-    move v1, v2
-
     .line 15
-    goto :goto_0
+    invoke-interface {v0}, Lwd/a;->i()Z
 
     .line 16
-    :cond_0
-    const/4 v1, 0x0
-
     .line 17
-    :goto_0
-    const-string v3, "no calls to next() since the last call to remove()"
-
     .line 18
+    move-result v0
+
     .line 19
-    invoke-static {v3, v1}, Landroid/support/v4/media/session/b;->l(Ljava/lang/String;Z)V
+    if-nez v0, :cond_0
 
     .line 20
     .line 21
+    const/4 v0, 0x0
+
     .line 22
-    iget v1, p0, Laa/r;->u:I
+    iput-object v0, p1, Lwd/g;->y:Landroid/graphics/Bitmap;
 
     .line 23
     .line 24
-    add-int/lit8 v1, v1, 0x20
+    :cond_0
+    return-void
 
     .line 25
+    :pswitch_0
+    iget-object v0, p0, Laa/r;->v:Ljava/lang/Object;
+
     .line 26
-    iput v1, p0, Laa/r;->u:I
-
     .line 27
+    check-cast v0, Ln/d0;
+
     .line 28
-    iget v1, p0, Laa/r;->w:I
-
     .line 29
-    .line 30
-    invoke-virtual {v0}, Laa/u;->i()[Ljava/lang/Object;
+    iget-object v1, v0, Ln/d0;->I:Landroid/view/ViewTreeObserver;
 
+    .line 30
     .line 31
+    if-eqz v1, :cond_2
+
     .line 32
     .line 33
-    move-result-object v3
+    invoke-virtual {v1}, Landroid/view/ViewTreeObserver;->isAlive()Z
 
     .line 34
-    aget-object v1, v3, v1
-
     .line 35
     .line 36
-    invoke-virtual {v0, v1}, Laa/u;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result v1
 
     .line 37
+    if-nez v1, :cond_1
+
     .line 38
     .line 39
-    iget v0, p0, Laa/r;->v:I
+    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
     .line 40
     .line 41
-    sub-int/2addr v0, v2
-
     .line 42
-    iput v0, p0, Laa/r;->v:I
+    move-result-object v1
 
     .line 43
-    .line 44
-    const/4 v0, -0x1
+    iput-object v1, v0, Ln/d0;->I:Landroid/view/ViewTreeObserver;
 
+    .line 44
     .line 45
-    iput v0, p0, Laa/r;->w:I
+    :cond_1
+    iget-object v1, v0, Ln/d0;->I:Landroid/view/ViewTreeObserver;
 
     .line 46
     .line 47
-    return-void
+    iget-object v0, v0, Ln/d0;->C:Ln/d;
 
     .line 48
-    :cond_1
-    new-instance v0, Ljava/util/ConcurrentModificationException;
-
     .line 49
-    .line 50
-    invoke-direct {v0}, Ljava/util/ConcurrentModificationException;-><init>()V
+    invoke-virtual {v1, v0}, Landroid/view/ViewTreeObserver;->removeGlobalOnLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
+    .line 50
     .line 51
     .line 52
+    :cond_2
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
     .line 53
-    throw v0
+    .line 54
+    .line 55
+    return-void
+
+    .line 56
+    :pswitch_1
+    iget-object v0, p0, Laa/r;->v:Ljava/lang/Object;
+
+    .line 57
+    .line 58
+    check-cast v0, Ln/g;
+
+    .line 59
+    .line 60
+    iget-object v1, v0, Ln/g;->R:Landroid/view/ViewTreeObserver;
+
+    .line 61
+    .line 62
+    if-eqz v1, :cond_4
+
+    .line 63
+    .line 64
+    invoke-virtual {v1}, Landroid/view/ViewTreeObserver;->isAlive()Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v1
+
+    .line 68
+    if-nez v1, :cond_3
+
+    .line 69
+    .line 70
+    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 71
+    .line 72
+    .line 73
+    move-result-object v1
+
+    .line 74
+    iput-object v1, v0, Ln/g;->R:Landroid/view/ViewTreeObserver;
+
+    .line 75
+    .line 76
+    :cond_3
+    iget-object v1, v0, Ln/g;->R:Landroid/view/ViewTreeObserver;
+
+    .line 77
+    .line 78
+    iget-object v0, v0, Ln/g;->C:Ln/d;
+
+    .line 79
+    .line 80
+    invoke-virtual {v1, v0}, Landroid/view/ViewTreeObserver;->removeGlobalOnLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+
+    .line 81
+    .line 82
+    .line 83
+    :cond_4
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    .line 84
+    .line 85
+    .line 86
+    :pswitch_2
+    return-void
+
+    .line 87
+    :pswitch_3
+    iget-object p1, p0, Laa/r;->v:Ljava/lang/Object;
+
+    .line 88
+    .line 89
+    check-cast p1, Laa/t;
+
+    .line 90
+    .line 91
+    iget-object v0, p1, Laa/t;->O:Laa/m;
+
+    .line 92
+    .line 93
+    if-eqz v0, :cond_5
+
+    .line 94
+    .line 95
+    iget-object p1, p1, Laa/t;->N:Landroid/view/accessibility/AccessibilityManager;
+
+    .line 96
+    .line 97
+    if-eqz p1, :cond_5
+
+    .line 98
+    .line 99
+    new-instance v1, Ls0/b;
+
+    .line 100
+    .line 101
+    invoke-direct {v1, v0}, Ls0/b;-><init>(Laa/m;)V
+
+    .line 102
+    .line 103
+    .line 104
+    invoke-virtual {p1, v1}, Landroid/view/accessibility/AccessibilityManager;->removeTouchExplorationStateChangeListener(Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;)Z
+
+    .line 105
+    .line 106
+    .line 107
+    :cond_5
+    return-void
+
+    .line 108
+    nop
+
+    .line 109
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,179 +1,150 @@
-.class public abstract Lub/f;
+.class public final Lub/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lub/i;
 
 
-# static fields
-.field public static final a:Ljava/util/concurrent/atomic/AtomicInteger;
+# instance fields
+.field public final a:Lub/j;
+
+.field public final b:Lt8/h;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Lub/j;Lt8/h;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
-
     .line 4
+    iput-object p1, p0, Lub/f;->a:Lub/j;
+
     .line 5
     .line 6
-    move-result-wide v1
+    iput-object p2, p0, Lub/f;->b:Lt8/h;
 
     .line 7
-    long-to-int v1, v1
-
     .line 8
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
-
-    .line 9
-    .line 10
-    .line 11
-    sput-object v0, Lub/f;->a:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    .line 12
-    .line 13
     return-void
 .end method
 
-.method public static a(Landroid/content/res/Resources;I)Z
-    .locals 4
+
+# virtual methods
+.method public final a(Ljava/lang/Exception;)Z
+    .locals 1
 
     .line 1
-    const-string v0, "FirebaseMessaging"
+    iget-object v0, p0, Lub/f;->b:Lt8/h;
 
     .line 2
     .line 3
-    const-string v1, "Adaptive icons cannot be used in notifications. Ignoring icon id: "
+    invoke-virtual {v0, p1}, Lt8/h;->b(Ljava/lang/Exception;)Z
 
     .line 4
     .line 5
-    sget v2, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 6
+    const/4 p1, 0x1
+
     .line 7
-    const/16 v3, 0x1a
+    return p1
+.end method
 
+.method public final b(Lvb/a;)Z
+    .locals 7
+
+    .line 1
+    iget v0, p1, Lvb/a;->b:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x4
+
+    .line 4
+    if-ne v0, v1, :cond_1
+
+    .line 5
+    .line 6
+    iget-object v0, p0, Lub/f;->a:Lub/j;
+
+    .line 7
     .line 8
-    .line 9
-    if-eq v2, v3, :cond_0
+    invoke-virtual {v0, p1}, Lub/j;->a(Lvb/a;)Z
 
+    .line 9
     .line 10
     .line 11
-    goto :goto_0
+    move-result v0
 
     .line 12
-    :cond_0
-    const/4 v2, 0x0
+    if-nez v0, :cond_1
 
     .line 13
-    const/4 v3, 0x0
-
     .line 14
-    :try_start_0
-    invoke-virtual {p0, p1, v2}, Landroid/content/res/Resources;->getDrawable(ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
+    iget-object v6, p1, Lvb/a;->c:Ljava/lang/String;
 
     .line 15
     .line 16
-    .line 17
-    move-result-object p0
+    if-eqz v6, :cond_0
 
+    .line 17
     .line 18
-    invoke-static {p0}, Lub/e;->i(Landroid/graphics/drawable/Drawable;)Z
+    iget-wide v2, p1, Lvb/a;->e:J
 
     .line 19
     .line 20
-    .line 21
-    move-result p0
+    iget-wide v4, p1, Lvb/a;->f:J
 
+    .line 21
     .line 22
-    if-eqz p0, :cond_1
+    new-instance v1, Lub/a;
 
     .line 23
     .line 24
-    new-instance p0, Ljava/lang/StringBuilder;
+    invoke-direct/range {v1 .. v6}, Lub/a;-><init>(JJLjava/lang/String;)V
 
     .line 25
     .line 26
-    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 27
+    iget-object p1, p0, Lub/f;->b:Lt8/h;
+
     .line 28
     .line 29
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {p1, v1}, Lt8/h;->a(Ljava/lang/Object;)V
 
     .line 30
     .line 31
     .line 32
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const/4 p1, 0x1
 
     .line 33
-    .line 34
-    .line 35
-    move-result-object p0
+    return p1
 
+    .line 34
+    :cond_0
+    new-instance p1, Ljava/lang/NullPointerException;
+
+    .line 35
     .line 36
-    invoke-static {v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
-    :try_end_0
-    .catch Landroid/content/res/Resources$NotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    const-string v0, "Null token"
 
     .line 37
     .line 38
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
     .line 39
-    return v3
-
     .line 40
-    :cond_1
-    :goto_0
-    const/4 p0, 0x1
-
     .line 41
-    return p0
+    throw p1
 
     .line 42
-    :catch_0
-    new-instance p0, Ljava/lang/StringBuilder;
+    :cond_1
+    const/4 p1, 0x0
 
     .line 43
-    .line 44
-    const-string v1, "Couldn\'t find resource "
-
-    .line 45
-    .line 46
-    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 47
-    .line 48
-    .line 49
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 50
-    .line 51
-    .line 52
-    const-string p1, ", treating it as an invalid icon"
-
-    .line 53
-    .line 54
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 55
-    .line 56
-    .line 57
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object p0
-
-    .line 61
-    invoke-static {v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 62
-    .line 63
-    .line 64
-    return v3
+    return p1
 .end method

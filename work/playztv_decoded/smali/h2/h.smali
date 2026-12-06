@@ -1,37 +1,29 @@
-.class public final Lh2/h;
+.class public interface abstract Lh2/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final a:Landroid/net/Uri;
+# virtual methods
+.method public abstract a(Lh2/k;)V
+.end method
 
-.field public final b:J
+.method public abstract b()Z
+.end method
 
-.field public final c:I
+.method public abstract c()Ljava/util/UUID;
+.end method
 
+.method public abstract d(Lh2/k;)V
+.end method
 
-# direct methods
-.method public constructor <init>(Landroid/net/Uri;JI)V
-    .locals 0
+.method public abstract e(Ljava/lang/String;)Z
+.end method
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.method public abstract f()Lh2/g;
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lh2/h;->a:Landroid/net/Uri;
+.method public abstract g()Lb2/b;
+.end method
 
-    .line 5
-    .line 6
-    iput-wide p2, p0, Lh2/h;->b:J
-
-    .line 7
-    .line 8
-    iput p4, p0, Lh2/h;->c:I
-
-    .line 9
-    .line 10
-    return-void
+.method public abstract getState()I
 .end method

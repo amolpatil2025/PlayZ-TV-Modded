@@ -1,6 +1,6 @@
 .class public Lcom/playz/tv/services/FloatingPlayer;
 .super Landroid/app/Service;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -10,9 +10,9 @@
 # instance fields
 .field public A:Landroid/view/View;
 
-.field public B:Lb2/g;
+.field public B:Lac/t;
 
-.field public C:Lkc/g;
+.field public C:Lrc/g;
 
 .field public D:Z
 
@@ -26,7 +26,7 @@
 
 .field public y:Lcom/playz/tv/app/ProApplication;
 
-.field public z:Lvc/g;
+.field public z:Ldd/j;
 
 
 # direct methods
@@ -87,7 +87,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/playz/tv/services/FloatingPlayer;->z:Lvc/g;
+    iget-object v0, p0, Lcom/playz/tv/services/FloatingPlayer;->z:Ldd/j;
 
     .line 2
     .line 3
@@ -99,18 +99,18 @@
 
     .line 6
     .line 7
-    iget-object v2, p0, Lcom/playz/tv/services/FloatingPlayer;->B:Lb2/g;
+    iget-object v2, p0, Lcom/playz/tv/services/FloatingPlayer;->B:Lac/t;
 
     .line 8
     .line 9
-    iget-object v3, p0, Lcom/playz/tv/services/FloatingPlayer;->C:Lkc/g;
+    iget-object v3, p0, Lcom/playz/tv/services/FloatingPlayer;->C:Lrc/g;
 
     .line 10
     .line 11
     const/4 v4, 0x0
 
     .line 12
-    invoke-virtual {v0, v1, v2, v3, v4}, Lvc/g;->h(Lh/i;Lb2/g;Lkc/g;Z)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Ldd/j;->h(Lh/i;Lac/t;Lrc/g;Z)V
 
     .line 13
     .line 14
@@ -169,7 +169,7 @@
     move-result-object v1
 
     .line 41
-    check-cast v1, Lvc/g;
+    check-cast v1, Ldd/j;
 
     .line 42
     .line 43
@@ -177,7 +177,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {v1}, Lvc/g;->c()Z
+    invoke-virtual {v1}, Ldd/j;->c()Z
 
     .line 46
     .line 47
@@ -189,7 +189,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {v1}, Lvc/g;->e()V
+    invoke-virtual {v1}, Ldd/j;->e()V
 
     .line 52
     .line 53
@@ -245,7 +245,7 @@
 
     .line 13
     .line 14
-    new-instance v1, Llc/k;
+    new-instance v1, Laa/m;
 
     .line 15
     .line 16
@@ -253,12 +253,12 @@
 
     .line 17
     .line 18
-    invoke-direct {v1, v2, p0}, Llc/k;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, Laa/m;-><init>(ILjava/lang/Object;)V
 
     .line 19
     .line 20
     .line 21
-    iput-object v1, v0, Lcom/playz/tv/app/ProApplication;->x:Llc/k;
+    iput-object v1, v0, Lcom/playz/tv/app/ProApplication;->x:Laa/m;
 
     .line 22
     .line 23
@@ -274,7 +274,7 @@
 
     .line 28
     .line 29
-    invoke-static {}, Lub/e;->a()Landroid/app/NotificationChannel;
+    invoke-static {}, La6/a;->b()Landroid/app/NotificationChannel;
 
     .line 30
     .line 31
@@ -302,7 +302,7 @@
 
     .line 42
     .line 43
-    invoke-static {v1, v0}, Llb/h;->u(Landroid/app/NotificationManager;Landroid/app/NotificationChannel;)V
+    invoke-static {v1, v0}, Ltc/a;->h(Landroid/app/NotificationManager;Landroid/app/NotificationChannel;)V
 
     .line 44
     .line 45
@@ -385,7 +385,7 @@
     move-result-object v1
 
     .line 35
-    check-cast v1, Lvc/g;
+    check-cast v1, Ldd/j;
 
     .line 36
     .line 37
@@ -393,7 +393,7 @@
 
     .line 38
     .line 39
-    iget-object v3, v1, Lvc/g;->f:La2/o0;
+    iget-object v3, v1, Ldd/j;->f:Lc2/i0;
 
     .line 40
     .line 41
@@ -401,28 +401,28 @@
 
     .line 42
     .line 43
-    invoke-virtual {v3}, La2/o0;->F1()V
+    invoke-virtual {v3}, Lc2/i0;->I1()V
 
     .line 44
     .line 45
     .line 46
-    iput-object v2, v1, Lvc/g;->f:La2/o0;
+    iput-object v2, v1, Ldd/j;->f:Lc2/i0;
 
     .line 47
     .line 48
-    iput-object v2, v1, Lvc/g;->c:Lb2/g;
+    iput-object v2, v1, Ldd/j;->c:Lac/t;
 
     .line 49
     .line 50
-    iput-object v2, v1, Lvc/g;->d:Lkc/g;
+    iput-object v2, v1, Ldd/j;->d:Lrc/g;
 
     .line 51
     .line 52
-    iput-object v2, v1, Lvc/g;->e:Landroidx/media3/ui/PlayerView;
+    iput-object v2, v1, Ldd/j;->e:Landroidx/media3/ui/PlayerView;
 
     .line 53
     .line 54
-    iput-object v2, v1, Lvc/g;->g:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v2, v1, Ldd/j;->g:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 55
     .line 56
@@ -543,7 +543,7 @@
 
     .line 39
     .line 40
-    sget v7, Lgc/m;->ic_launcher:I
+    sget v7, Lmc/m;->ic_launcher:I
 
     .line 41
     .line 42
@@ -633,7 +633,7 @@
     move-result-object v8
 
     .line 85
-    invoke-static {v8}, Lwc/d;->i(Landroid/content/Context;)Landroid/content/SharedPreferences;
+    invoke-static {v8}, Led/f;->j(Landroid/content/Context;)Landroid/content/SharedPreferences;
 
     .line 86
     .line 87
@@ -665,7 +665,7 @@
 
     .line 100
     .line 101
-    sget v5, Lp8/l;->Theme_Material3_DayNight_NoActionBar:I
+    sget v5, Lu8/l;->Theme_Material3_DayNight_NoActionBar:I
 
     .line 102
     .line 103
@@ -682,7 +682,7 @@
     move-result-object v3
 
     .line 110
-    invoke-static {v3}, Lb2/g;->q(Landroid/view/LayoutInflater;)Lb2/g;
+    invoke-static {v3}, Lac/t;->q(Landroid/view/LayoutInflater;)Lac/t;
 
     .line 111
     .line 112
@@ -690,7 +690,7 @@
     move-result-object v3
 
     .line 114
-    iget-object v5, v3, Lb2/g;->d:Ljava/lang/Object;
+    iget-object v5, v3, Lac/t;->d:Ljava/lang/Object;
 
     .line 115
     .line 116
@@ -701,7 +701,7 @@
 
     .line 118
     .line 119
-    iget-object v5, v3, Lb2/g;->b:Ljava/lang/Object;
+    iget-object v5, v3, Lac/t;->b:Ljava/lang/Object;
 
     .line 120
     .line 121
@@ -862,7 +862,7 @@
 
     .line 194
     .line 195
-    sget v2, Lgc/j;->player_controls:I
+    sget v2, Lmc/j;->player_controls:I
 
     .line 196
     .line 197
@@ -874,7 +874,7 @@
     move-result-object v2
 
     .line 201
-    invoke-static {v2}, Lkc/g;->a(Landroid/view/View;)Lkc/g;
+    invoke-static {v2}, Lrc/g;->a(Landroid/view/View;)Lrc/g;
 
     .line 202
     .line 203
@@ -882,7 +882,7 @@
     move-result-object v2
 
     .line 205
-    new-instance v4, Lvc/g;
+    new-instance v4, Ldd/j;
 
     .line 206
     .line 207
@@ -894,12 +894,12 @@
 
     .line 210
     .line 211
-    invoke-direct {v4, v11, v3, v2, v0}, Lvc/g;-><init>(Lh/i;Lb2/g;Lkc/g;Landroid/content/Intent;)V
+    invoke-direct {v4, v11, v3, v2, v0}, Ldd/j;-><init>(Lh/i;Lac/t;Lrc/g;Landroid/content/Intent;)V
 
     .line 212
     .line 213
     .line 214
-    new-instance v0, Lvc/a;
+    new-instance v0, Ldd/a;
 
     .line 215
     .line 216
@@ -920,27 +920,27 @@
 
     .line 222
     .line 223
-    invoke-direct/range {v0 .. v5}, Lvc/a;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct/range {v0 .. v5}, Ldd/a;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 224
     .line 225
     .line 226
-    iput-object v0, v2, Lvc/g;->b:Lvc/a;
+    iput-object v0, v2, Ldd/j;->b:Ldd/a;
 
     .line 227
     .line 228
-    iget-object v0, v5, Lkc/g;->g:Landroid/widget/ImageButton;
+    iget-object v0, v5, Lrc/g;->g:Landroid/widget/ImageButton;
 
     .line 229
     .line 230
-    new-instance v5, Lhc/z;
+    new-instance v5, Ldd/b;
 
     .line 231
     .line 232
-    const/4 v11, 0x6
+    const/4 v11, 0x0
 
     .line 233
-    invoke-direct {v5, v1, v2, v3, v11}, Lhc/z;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v5, v1, v2, v3, v11}, Ldd/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 234
     .line 235
@@ -950,11 +950,11 @@
     .line 237
     .line 238
     .line 239
-    new-instance v0, Lvc/b;
+    new-instance v0, Ldd/c;
 
     .line 240
     .line 241
-    invoke-direct {v0, v1, v10, v3, v4}, Lvc/b;-><init>(Lcom/playz/tv/services/FloatingPlayer;Landroid/view/WindowManager$LayoutParams;Landroid/widget/RelativeLayout;Lb2/g;)V
+    invoke-direct {v0, v1, v10, v3, v4}, Ldd/c;-><init>(Lcom/playz/tv/services/FloatingPlayer;Landroid/view/WindowManager$LayoutParams;Landroid/widget/RelativeLayout;Lac/t;)V
 
     .line 242
     .line 243
@@ -1011,11 +1011,11 @@
     move-result-object v2
 
     .line 271
-    check-cast v2, Lvc/g;
+    check-cast v2, Ldd/j;
 
     .line 272
     .line 273
-    invoke-virtual {v2, v0}, Lvc/g;->a(Landroid/content/Intent;)V
+    invoke-virtual {v2, v0}, Ldd/j;->a(Landroid/content/Intent;)V
 
     .line 274
     .line 275

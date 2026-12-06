@@ -1,16 +1,16 @@
 .class public final Lj0/h;
-.super Lb8/h;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lqf/d;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final c:Ljava/lang/Class;
+.field public static final f:Ljava/lang/Class;
 
-.field public static final d:Ljava/lang/reflect/Constructor;
+.field public static final g:Ljava/lang/reflect/Constructor;
 
-.field public static final e:Ljava/lang/reflect/Method;
+.field public static final h:Ljava/lang/reflect/Method;
 
-.field public static final f:Ljava/lang/reflect/Method;
+.field public static final i:Ljava/lang/reflect/Method;
 
 
 # direct methods
@@ -214,26 +214,26 @@
 
     .line 87
     :goto_1
-    sput-object v0, Lj0/h;->d:Ljava/lang/reflect/Constructor;
+    sput-object v0, Lj0/h;->g:Ljava/lang/reflect/Constructor;
 
     .line 88
     .line 89
-    sput-object v1, Lj0/h;->c:Ljava/lang/Class;
+    sput-object v1, Lj0/h;->f:Ljava/lang/Class;
 
     .line 90
     .line 91
-    sput-object v3, Lj0/h;->e:Ljava/lang/reflect/Method;
+    sput-object v3, Lj0/h;->h:Ljava/lang/reflect/Method;
 
     .line 92
     .line 93
-    sput-object v2, Lj0/h;->f:Ljava/lang/reflect/Method;
+    sput-object v2, Lj0/h;->i:Ljava/lang/reflect/Method;
 
     .line 94
     .line 95
     return-void
 .end method
 
-.method public static Q(Ljava/lang/Object;Ljava/nio/ByteBuffer;IIZ)Z
+.method public static x(Ljava/lang/Object;Ljava/nio/ByteBuffer;IIZ)Z
     .locals 3
 
     .line 1
@@ -241,7 +241,7 @@
 
     .line 2
     :try_start_0
-    sget-object v1, Lj0/h;->e:Ljava/lang/reflect/Method;
+    sget-object v1, Lj0/h;->h:Ljava/lang/reflect/Method;
 
     .line 3
     .line 4
@@ -341,7 +341,7 @@
     return v0
 .end method
 
-.method public static R(Ljava/lang/Object;)Landroid/graphics/Typeface;
+.method public static y(Ljava/lang/Object;)Landroid/graphics/Typeface;
     .locals 4
 
     .line 1
@@ -349,7 +349,7 @@
 
     .line 2
     :try_start_0
-    sget-object v1, Lj0/h;->c:Ljava/lang/Class;
+    sget-object v1, Lj0/h;->f:Ljava/lang/Class;
 
     .line 3
     .line 4
@@ -372,7 +372,7 @@
     .line 11
     .line 12
     .line 13
-    sget-object p0, Lj0/h;->f:Ljava/lang/reflect/Method;
+    sget-object p0, Lj0/h;->i:Ljava/lang/reflect/Method;
 
     .line 14
     .line 15
@@ -408,7 +408,7 @@
 
 
 # virtual methods
-.method public final g(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
+.method public final e(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
     .locals 16
 
     .line 1
@@ -416,7 +416,7 @@
 
     .line 2
     :try_start_0
-    sget-object v0, Lj0/h;->d:Ljava/lang/reflect/Constructor;
+    sget-object v0, Lj0/h;->g:Ljava/lang/reflect/Constructor;
 
     .line 3
     .line 4
@@ -481,7 +481,7 @@
 
     .line 26
     .line 27
-    invoke-static/range {p1 .. p1}, Lcom/bumptech/glide/c;->r(Landroid/content/Context;)Ljava/io/File;
+    invoke-static/range {p1 .. p1}, Lw9/a;->q(Landroid/content/Context;)Ljava/io/File;
 
     .line 28
     .line 29
@@ -510,7 +510,7 @@
     .line 38
     .line 39
     :try_start_1
-    invoke-static {v7, v8, v0}, Lcom/bumptech/glide/c;->j(Ljava/io/File;Landroid/content/res/Resources;I)Z
+    invoke-static {v7, v8, v0}, Lw9/a;->e(Ljava/io/File;Landroid/content/res/Resources;I)Z
 
     .line 40
     .line 41
@@ -659,7 +659,7 @@
 
     .line 97
     .line 98
-    invoke-static {v2, v0, v7, v9, v6}, Lj0/h;->Q(Ljava/lang/Object;Ljava/nio/ByteBuffer;IIZ)Z
+    invoke-static {v2, v0, v7, v9, v6}, Lj0/h;->x(Ljava/lang/Object;Ljava/nio/ByteBuffer;IIZ)Z
 
     .line 99
     .line 100
@@ -696,7 +696,7 @@
 
     .line 113
     :cond_5
-    invoke-static {v2}, Lj0/h;->R(Ljava/lang/Object;)Landroid/graphics/Typeface;
+    invoke-static {v2}, Lj0/h;->y(Ljava/lang/Object;)Landroid/graphics/Typeface;
 
     .line 114
     .line 115
@@ -707,7 +707,7 @@
     return-object v0
 .end method
 
-.method public final h(Landroid/content/Context;[Lo0/j;I)Landroid/graphics/Typeface;
+.method public final f(Landroid/content/Context;[Lo0/i;I)Landroid/graphics/Typeface;
     .locals 9
 
     .line 1
@@ -715,7 +715,7 @@
 
     .line 2
     :try_start_0
-    sget-object v1, Lj0/h;->d:Ljava/lang/reflect/Constructor;
+    sget-object v1, Lj0/h;->g:Ljava/lang/reflect/Constructor;
 
     .line 3
     .line 4
@@ -747,14 +747,14 @@
 
     .line 13
     :cond_0
-    new-instance v2, Lt/i;
+    new-instance v2, Lt/j;
 
     .line 14
     .line 15
     const/4 v3, 0x0
 
     .line 16
-    invoke-direct {v2, v3}, Lt/i;-><init>(I)V
+    invoke-direct {v2, v3}, Lt/j;-><init>(I)V
 
     .line 17
     .line 18
@@ -771,11 +771,11 @@
 
     .line 23
     .line 24
-    iget-object v6, v5, Lo0/j;->a:Landroid/net/Uri;
+    iget-object v6, v5, Lo0/i;->a:Landroid/net/Uri;
 
     .line 25
     .line 26
-    invoke-virtual {v2, v6}, Lt/i;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v6}, Lt/j;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 27
     .line 28
@@ -791,7 +791,7 @@
 
     .line 33
     .line 34
-    invoke-static {p1, v6}, Lcom/bumptech/glide/c;->y(Landroid/content/Context;Landroid/net/Uri;)Ljava/nio/MappedByteBuffer;
+    invoke-static {p1, v6}, Lw9/a;->t(Landroid/content/Context;Landroid/net/Uri;)Ljava/nio/MappedByteBuffer;
 
     .line 35
     .line 36
@@ -799,7 +799,7 @@
     move-result-object v7
 
     .line 38
-    invoke-virtual {v2, v6, v7}, Lt/i;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v6, v7}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 39
     .line 40
@@ -813,19 +813,19 @@
 
     .line 44
     :cond_2
-    iget v6, v5, Lo0/j;->b:I
+    iget v6, v5, Lo0/i;->b:I
 
     .line 45
     .line 46
-    iget v8, v5, Lo0/j;->c:I
+    iget v8, v5, Lo0/i;->c:I
 
     .line 47
     .line 48
-    iget-boolean v5, v5, Lo0/j;->d:Z
+    iget-boolean v5, v5, Lo0/i;->d:Z
 
     .line 49
     .line 50
-    invoke-static {v1, v7, v6, v8, v5}, Lj0/h;->Q(Ljava/lang/Object;Ljava/nio/ByteBuffer;IIZ)Z
+    invoke-static {v1, v7, v6, v8, v5}, Lj0/h;->x(Ljava/lang/Object;Ljava/nio/ByteBuffer;IIZ)Z
 
     .line 51
     .line 52
@@ -849,7 +849,7 @@
 
     .line 60
     :cond_4
-    invoke-static {v1}, Lj0/h;->R(Ljava/lang/Object;)Landroid/graphics/Typeface;
+    invoke-static {v1}, Lj0/h;->y(Ljava/lang/Object;)Landroid/graphics/Typeface;
 
     .line 61
     .line 62

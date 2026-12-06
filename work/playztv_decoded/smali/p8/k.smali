@@ -1,334 +1,645 @@
-.class public abstract Lp8/k;
+.class public final Lp8/k;
 .super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static abc_action_bar_home_description:I = 0x7f130000
+# instance fields
+.field public a:J
 
-.field public static abc_action_bar_up_description:I = 0x7f130001
+.field public b:Ljava/lang/Object;
 
-.field public static abc_action_menu_overflow_description:I = 0x7f130002
+.field public c:Ljava/lang/Object;
 
-.field public static abc_action_mode_done:I = 0x7f130003
 
-.field public static abc_activity_chooser_view_see_all:I = 0x7f130004
+# direct methods
+.method public constructor <init>()V
+    .locals 2
 
-.field public static abc_activitychooserview_choose_application:I = 0x7f130005
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public static abc_capital_off:I = 0x7f130006
+    .line 2
+    .line 3
+    .line 4
+    const-wide/16 v0, 0x0
 
-.field public static abc_capital_on:I = 0x7f130007
+    .line 5
+    .line 6
+    iput-wide v0, p0, Lp8/k;->a:J
 
-.field public static abc_menu_alt_shortcut_label:I = 0x7f130008
+    .line 7
+    .line 8
+    sget-object v0, Ls1/k1;->a:Ls1/g1;
 
-.field public static abc_menu_ctrl_shortcut_label:I = 0x7f130009
+    .line 9
+    .line 10
+    iput-object v0, p0, Lp8/k;->b:Ljava/lang/Object;
 
-.field public static abc_menu_delete_shortcut_label:I = 0x7f13000a
+    .line 11
+    .line 12
+    const/4 v0, 0x0
 
-.field public static abc_menu_enter_shortcut_label:I = 0x7f13000b
+    .line 13
+    iput-object v0, p0, Lp8/k;->c:Ljava/lang/Object;
 
-.field public static abc_menu_function_shortcut_label:I = 0x7f13000c
+    .line 14
+    .line 15
+    return-void
+.end method
 
-.field public static abc_menu_meta_shortcut_label:I = 0x7f13000d
 
-.field public static abc_menu_shift_shortcut_label:I = 0x7f13000e
+# virtual methods
+.method public a()Lt1/i;
+    .locals 2
 
-.field public static abc_menu_space_shortcut_label:I = 0x7f13000f
+    .line 1
+    iget-object v0, p0, Lp8/k;->b:Ljava/lang/Object;
 
-.field public static abc_menu_sym_shortcut_label:I = 0x7f130010
+    .line 2
+    .line 3
+    check-cast v0, Ls1/k1;
 
-.field public static abc_prepend_shortcut_label:I = 0x7f130011
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Ls1/k1;->p()Z
 
-.field public static abc_search_hint:I = 0x7f130012
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
 
-.field public static abc_searchview_description_clear:I = 0x7f130013
+    .line 9
+    if-nez v0, :cond_1
 
-.field public static abc_searchview_description_query:I = 0x7f130014
+    .line 10
+    .line 11
+    iget-object v0, p0, Lp8/k;->c:Ljava/lang/Object;
 
-.field public static abc_searchview_description_search:I = 0x7f130015
+    .line 12
+    .line 13
+    if-eqz v0, :cond_1
 
-.field public static abc_searchview_description_submit:I = 0x7f130016
+    .line 14
+    .line 15
+    iget-object v1, p0, Lp8/k;->b:Ljava/lang/Object;
 
-.field public static abc_searchview_description_voice:I = 0x7f130017
+    .line 16
+    .line 17
+    check-cast v1, Ls1/k1;
 
-.field public static abc_shareactionprovider_share_with:I = 0x7f130018
+    .line 18
+    .line 19
+    invoke-virtual {v1, v0}, Ls1/k1;->b(Ljava/lang/Object;)I
 
-.field public static abc_shareactionprovider_share_with_application:I = 0x7f130019
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
 
-.field public static abc_toolbar_collapse_description:I = 0x7f13001a
+    .line 23
+    const/4 v1, -0x1
 
-.field public static appbar_scrolling_view_behavior:I = 0x7f130021
+    .line 24
+    if-eq v0, v1, :cond_0
+
+    .line 25
+    .line 26
+    const/4 v0, 0x1
+
+    .line 27
+    goto :goto_0
 
-.field public static bottom_sheet_behavior:I = 0x7f130023
+    .line 28
+    :cond_0
+    const/4 v0, 0x0
 
-.field public static bottomsheet_action_collapse:I = 0x7f130024
+    .line 29
+    :goto_0
+    invoke-static {v0}, Lma/b;->i(Z)V
 
-.field public static bottomsheet_action_expand:I = 0x7f130025
+    .line 30
+    .line 31
+    .line 32
+    :cond_1
+    new-instance v0, Lt1/i;
 
-.field public static bottomsheet_action_expand_halfway:I = 0x7f130026
+    .line 33
+    .line 34
+    invoke-direct {v0, p0}, Lt1/i;-><init>(Lp8/k;)V
 
-.field public static bottomsheet_drag_handle_clicked:I = 0x7f130027
+    .line 35
+    .line 36
+    .line 37
+    return-object v0
+.end method
 
-.field public static bottomsheet_drag_handle_content_description:I = 0x7f130028
+.method public b()Ljava/util/List;
+    .locals 21
 
-.field public static call_notification_answer_action:I = 0x7f130029
+    .line 1
+    move-object/from16 v1, p0
 
-.field public static call_notification_answer_video_action:I = 0x7f13002a
+    .line 2
+    .line 3
+    iget-object v0, v1, Lp8/k;->c:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    move-object v2, v0
 
-.field public static call_notification_decline_action:I = 0x7f13002b
+    .line 6
+    check-cast v2, Lp8/h;
+
+    .line 7
+    .line 8
+    new-instance v3, Ljava/util/ArrayList;
+
+    .line 9
+    .line 10
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-.field public static call_notification_hang_up_action:I = 0x7f13002c
+    .line 11
+    .line 12
+    .line 13
+    const-string v7, "app_id = ? and rowid > ?"
 
-.field public static call_notification_incoming_text:I = 0x7f13002d
+    .line 14
+    .line 15
+    iget-object v0, v1, Lp8/k;->b:Ljava/lang/Object;
 
-.field public static call_notification_ongoing_text:I = 0x7f13002e
+    .line 16
+    .line 17
+    move-object v13, v0
 
-.field public static call_notification_screening_text:I = 0x7f13002f
+    .line 18
+    check-cast v13, Ljava/lang/String;
 
-.field public static character_counter_content_description:I = 0x7f130030
+    .line 19
+    .line 20
+    iget-wide v4, v1, Lp8/k;->a:J
 
-.field public static character_counter_overflowed_content_description:I = 0x7f130031
+    .line 21
+    .line 22
+    invoke-static {v4, v5}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    filled-new-array {v13, v0}, [Ljava/lang/String;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v8
+
+    .line 30
+    const/4 v14, 0x0
+
+    .line 31
+    :try_start_0
+    invoke-virtual {v2}, Lp8/h;->A1()Landroid/database/sqlite/SQLiteDatabase;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v4
+
+    .line 35
+    const-string v5, "raw_events"
+
+    .line 36
+    .line 37
+    const-string v15, "rowid"
+
+    .line 38
+    .line 39
+    const-string v16, "name"
+
+    .line 40
+    .line 41
+    const-string v17, "timestamp"
+
+    .line 42
+    .line 43
+    const-string v18, "metadata_fingerprint"
+
+    .line 44
+    .line 45
+    const-string v19, "data"
+
+    .line 46
+    .line 47
+    const-string v20, "realtime"
+
+    .line 48
+    .line 49
+    filled-new-array/range {v15 .. v20}, [Ljava/lang/String;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v6
+
+    .line 53
+    const-string v11, "rowid"
+
+    .line 54
+    .line 55
+    const-string v12, "1000"
+
+    .line 56
+    .line 57
+    const/4 v9, 0x0
+
+    .line 58
+    const/4 v10, 0x0
 
-.field public static character_counter_pattern:I = 0x7f130032
+    .line 59
+    invoke-virtual/range {v4 .. v12}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
-.field public static clear_text_end_icon_content_description:I = 0x7f130034
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v14
 
-.field public static error_a11y_label:I = 0x7f130051
+    .line 63
+    invoke-interface {v14}, Landroid/database/Cursor;->moveToFirst()Z
 
-.field public static error_icon_content_description:I = 0x7f130052
+    .line 64
+    .line 65
+    .line 66
+    move-result v0
 
-.field public static exposed_dropdown_menu_content_description:I = 0x7f13009c
+    .line 67
+    if-nez v0, :cond_0
 
-.field public static fab_transformation_scrim_behavior:I = 0x7f13009d
+    .line 68
+    .line 69
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+    :try_end_0
+    .catch Landroid/database/sqlite/SQLiteException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-.field public static fab_transformation_sheet_behavior:I = 0x7f13009e
+    .line 70
+    .line 71
+    invoke-interface {v14}, Landroid/database/Cursor;->close()V
 
-.field public static hide_bottom_view_on_scroll_behavior:I = 0x7f1300b6
+    .line 72
+    .line 73
+    .line 74
+    return-object v0
 
-.field public static icon_content_description:I = 0x7f1300b9
-
-.field public static item_view_role_description:I = 0x7f1300ba
-
-.field public static m3_exceed_max_badge_text_suffix:I = 0x7f1300bd
-
-.field public static m3_ref_typeface_brand_medium:I = 0x7f1300be
-
-.field public static m3_ref_typeface_brand_regular:I = 0x7f1300bf
-
-.field public static m3_ref_typeface_plain_medium:I = 0x7f1300c0
-
-.field public static m3_ref_typeface_plain_regular:I = 0x7f1300c1
-
-.field public static m3_sys_motion_easing_emphasized:I = 0x7f1300c2
-
-.field public static m3_sys_motion_easing_emphasized_accelerate:I = 0x7f1300c3
-
-.field public static m3_sys_motion_easing_emphasized_decelerate:I = 0x7f1300c4
-
-.field public static m3_sys_motion_easing_emphasized_path_data:I = 0x7f1300c5
-
-.field public static m3_sys_motion_easing_legacy:I = 0x7f1300c6
-
-.field public static m3_sys_motion_easing_legacy_accelerate:I = 0x7f1300c7
-
-.field public static m3_sys_motion_easing_legacy_decelerate:I = 0x7f1300c8
-
-.field public static m3_sys_motion_easing_linear:I = 0x7f1300c9
-
-.field public static m3_sys_motion_easing_standard:I = 0x7f1300ca
-
-.field public static m3_sys_motion_easing_standard_accelerate:I = 0x7f1300cb
-
-.field public static m3_sys_motion_easing_standard_decelerate:I = 0x7f1300cc
-
-.field public static material_clock_display_divider:I = 0x7f1300cd
-
-.field public static material_clock_toggle_content_description:I = 0x7f1300ce
-
-.field public static material_hour_24h_suffix:I = 0x7f1300cf
-
-.field public static material_hour_selection:I = 0x7f1300d0
-
-.field public static material_hour_suffix:I = 0x7f1300d1
-
-.field public static material_minute_selection:I = 0x7f1300d2
-
-.field public static material_minute_suffix:I = 0x7f1300d3
-
-.field public static material_motion_easing_accelerated:I = 0x7f1300d4
-
-.field public static material_motion_easing_decelerated:I = 0x7f1300d5
-
-.field public static material_motion_easing_emphasized:I = 0x7f1300d6
-
-.field public static material_motion_easing_linear:I = 0x7f1300d7
-
-.field public static material_motion_easing_standard:I = 0x7f1300d8
-
-.field public static material_slider_range_end:I = 0x7f1300d9
-
-.field public static material_slider_range_start:I = 0x7f1300da
-
-.field public static material_slider_value:I = 0x7f1300db
-
-.field public static material_timepicker_am:I = 0x7f1300dc
-
-.field public static material_timepicker_clock_mode_description:I = 0x7f1300dd
-
-.field public static material_timepicker_hour:I = 0x7f1300de
-
-.field public static material_timepicker_minute:I = 0x7f1300df
-
-.field public static material_timepicker_pm:I = 0x7f1300e0
-
-.field public static material_timepicker_select_time:I = 0x7f1300e1
-
-.field public static material_timepicker_text_input_mode_description:I = 0x7f1300e2
-
-.field public static mtrl_badge_numberless_content_description:I = 0x7f1300e9
-
-.field public static mtrl_checkbox_button_icon_path_checked:I = 0x7f1300ea
-
-.field public static mtrl_checkbox_button_icon_path_group_name:I = 0x7f1300eb
-
-.field public static mtrl_checkbox_button_icon_path_indeterminate:I = 0x7f1300ec
-
-.field public static mtrl_checkbox_button_icon_path_name:I = 0x7f1300ed
-
-.field public static mtrl_checkbox_button_path_checked:I = 0x7f1300ee
-
-.field public static mtrl_checkbox_button_path_group_name:I = 0x7f1300ef
-
-.field public static mtrl_checkbox_button_path_name:I = 0x7f1300f0
-
-.field public static mtrl_checkbox_button_path_unchecked:I = 0x7f1300f1
-
-.field public static mtrl_checkbox_state_description_checked:I = 0x7f1300f2
-
-.field public static mtrl_checkbox_state_description_indeterminate:I = 0x7f1300f3
-
-.field public static mtrl_checkbox_state_description_unchecked:I = 0x7f1300f4
-
-.field public static mtrl_chip_close_icon_content_description:I = 0x7f1300f5
-
-.field public static mtrl_exceed_max_badge_number_content_description:I = 0x7f1300f6
-
-.field public static mtrl_exceed_max_badge_number_suffix:I = 0x7f1300f7
-
-.field public static mtrl_picker_a11y_next_month:I = 0x7f1300f8
-
-.field public static mtrl_picker_a11y_prev_month:I = 0x7f1300f9
-
-.field public static mtrl_picker_announce_current_range_selection:I = 0x7f1300fa
-
-.field public static mtrl_picker_announce_current_selection:I = 0x7f1300fb
-
-.field public static mtrl_picker_announce_current_selection_none:I = 0x7f1300fc
-
-.field public static mtrl_picker_cancel:I = 0x7f1300fd
-
-.field public static mtrl_picker_confirm:I = 0x7f1300fe
-
-.field public static mtrl_picker_date_header_selected:I = 0x7f1300ff
-
-.field public static mtrl_picker_date_header_title:I = 0x7f130100
-
-.field public static mtrl_picker_date_header_unselected:I = 0x7f130101
-
-.field public static mtrl_picker_day_of_week_column_header:I = 0x7f130102
-
-.field public static mtrl_picker_end_date_description:I = 0x7f130103
-
-.field public static mtrl_picker_invalid_format:I = 0x7f130104
-
-.field public static mtrl_picker_invalid_format_example:I = 0x7f130105
-
-.field public static mtrl_picker_invalid_format_use:I = 0x7f130106
-
-.field public static mtrl_picker_invalid_range:I = 0x7f130107
-
-.field public static mtrl_picker_navigate_to_current_year_description:I = 0x7f130108
-
-.field public static mtrl_picker_navigate_to_year_description:I = 0x7f130109
-
-.field public static mtrl_picker_out_of_range:I = 0x7f13010a
-
-.field public static mtrl_picker_range_header_only_end_selected:I = 0x7f13010b
-
-.field public static mtrl_picker_range_header_only_start_selected:I = 0x7f13010c
-
-.field public static mtrl_picker_range_header_selected:I = 0x7f13010d
-
-.field public static mtrl_picker_range_header_title:I = 0x7f13010e
-
-.field public static mtrl_picker_range_header_unselected:I = 0x7f13010f
-
-.field public static mtrl_picker_save:I = 0x7f130110
-
-.field public static mtrl_picker_start_date_description:I = 0x7f130111
-
-.field public static mtrl_picker_text_input_date_hint:I = 0x7f130112
-
-.field public static mtrl_picker_text_input_date_range_end_hint:I = 0x7f130113
-
-.field public static mtrl_picker_text_input_date_range_start_hint:I = 0x7f130114
-
-.field public static mtrl_picker_text_input_day_abbr:I = 0x7f130115
-
-.field public static mtrl_picker_text_input_month_abbr:I = 0x7f130116
-
-.field public static mtrl_picker_text_input_year_abbr:I = 0x7f130117
-
-.field public static mtrl_picker_today_description:I = 0x7f130118
-
-.field public static mtrl_picker_toggle_to_calendar_input_mode:I = 0x7f130119
-
-.field public static mtrl_picker_toggle_to_day_selection:I = 0x7f13011a
-
-.field public static mtrl_picker_toggle_to_text_input_mode:I = 0x7f13011b
-
-.field public static mtrl_picker_toggle_to_year_selection:I = 0x7f13011c
-
-.field public static mtrl_switch_thumb_group_name:I = 0x7f13011d
-
-.field public static mtrl_switch_thumb_path_checked:I = 0x7f13011e
-
-.field public static mtrl_switch_thumb_path_morphing:I = 0x7f13011f
-
-.field public static mtrl_switch_thumb_path_name:I = 0x7f130120
-
-.field public static mtrl_switch_thumb_path_pressed:I = 0x7f130121
-
-.field public static mtrl_switch_thumb_path_unchecked:I = 0x7f130122
-
-.field public static mtrl_switch_track_decoration_path:I = 0x7f130123
-
-.field public static mtrl_switch_track_path:I = 0x7f130124
-
-.field public static mtrl_timepicker_cancel:I = 0x7f130125
-
-.field public static mtrl_timepicker_confirm:I = 0x7f130126
-
-.field public static password_toggle_content_description:I = 0x7f13012b
-
-.field public static path_password_eye:I = 0x7f13012c
-
-.field public static path_password_eye_mask_strike_through:I = 0x7f13012d
-
-.field public static path_password_eye_mask_visible:I = 0x7f13012e
-
-.field public static path_password_strike_through:I = 0x7f13012f
-
-.field public static search_menu_title:I = 0x7f130133
-
-.field public static searchbar_scrolling_view_behavior:I = 0x7f130134
-
-.field public static searchview_clear_text_content_description:I = 0x7f130135
-
-.field public static searchview_navigation_content_description:I = 0x7f130136
-
-.field public static side_sheet_accessibility_pane_title:I = 0x7f130139
-
-.field public static side_sheet_behavior:I = 0x7f13013a
-
-.field public static status_bar_notification_info_overflow:I = 0x7f13013c
+    .line 75
+    :catchall_0
+    move-exception v0
+
+    .line 76
+    goto/16 :goto_4
+
+    .line 77
+    .line 78
+    :catch_0
+    move-exception v0
+
+    .line 79
+    goto/16 :goto_2
+
+    .line 80
+    .line 81
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 82
+    :try_start_1
+    invoke-interface {v14, v0}, Landroid/database/Cursor;->getLong(I)J
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-wide v5
+
+    .line 86
+    const/4 v4, 0x3
+
+    .line 87
+    invoke-interface {v14, v4}, Landroid/database/Cursor;->getLong(I)J
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-wide v7
+
+    .line 91
+    const/4 v4, 0x5
+
+    .line 92
+    invoke-interface {v14, v4}, Landroid/database/Cursor;->getLong(I)J
+
+    .line 93
+    .line 94
+    .line 95
+    move-result-wide v9
+
+    .line 96
+    const-wide/16 v11, 0x1
+
+    .line 97
+    .line 98
+    cmp-long v4, v9, v11
+
+    .line 99
+    .line 100
+    const/4 v9, 0x1
+
+    .line 101
+    if-nez v4, :cond_1
+
+    .line 102
+    .line 103
+    move v0, v9
+
+    .line 104
+    :cond_1
+    const/4 v4, 0x4
+
+    .line 105
+    invoke-interface {v14, v4}, Landroid/database/Cursor;->getBlob(I)[B
+
+    .line 106
+    .line 107
+    .line 108
+    move-result-object v4
+
+    .line 109
+    iget-wide v10, v1, Lp8/k;->a:J
+
+    .line 110
+    .line 111
+    cmp-long v10, v5, v10
+
+    .line 112
+    .line 113
+    if-lez v10, :cond_2
+
+    .line 114
+    .line 115
+    iput-wide v5, v1, Lp8/k;->a:J
+    :try_end_1
+    .catch Landroid/database/sqlite/SQLiteException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 116
+    .line 117
+    :cond_2
+    :try_start_2
+    invoke-static {}, Lcom/google/android/gms/internal/measurement/f3;->A()Lcom/google/android/gms/internal/measurement/e3;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object v10
+
+    .line 121
+    invoke-static {v10, v4}, Lp8/q0;->H1(Lcom/google/android/gms/internal/measurement/k5;[B)Lcom/google/android/gms/internal/measurement/k5;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object v4
+
+    .line 125
+    check-cast v4, Lcom/google/android/gms/internal/measurement/e3;
+    :try_end_2
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Landroid/database/sqlite/SQLiteException; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 126
+    .line 127
+    :try_start_3
+    invoke-interface {v14, v9}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-object v9
+
+    .line 131
+    if-eqz v9, :cond_3
+
+    .line 132
+    .line 133
+    goto :goto_0
+
+    .line 134
+    :cond_3
+    const-string v9, ""
+
+    .line 135
+    .line 136
+    :goto_0
+    invoke-virtual {v4}, Lcom/google/android/gms/internal/measurement/k5;->e()V
+
+    .line 137
+    .line 138
+    .line 139
+    iget-object v10, v4, Lcom/google/android/gms/internal/measurement/k5;->v:Lcom/google/android/gms/internal/measurement/l5;
+
+    .line 140
+    .line 141
+    check-cast v10, Lcom/google/android/gms/internal/measurement/f3;
+
+    .line 142
+    .line 143
+    invoke-static {v10, v9}, Lcom/google/android/gms/internal/measurement/f3;->v(Lcom/google/android/gms/internal/measurement/f3;Ljava/lang/String;)V
+
+    .line 144
+    .line 145
+    .line 146
+    const/4 v9, 0x2
+
+    .line 147
+    invoke-interface {v14, v9}, Landroid/database/Cursor;->getLong(I)J
+
+    .line 148
+    .line 149
+    .line 150
+    move-result-wide v9
+
+    .line 151
+    invoke-virtual {v4}, Lcom/google/android/gms/internal/measurement/k5;->e()V
+
+    .line 152
+    .line 153
+    .line 154
+    iget-object v11, v4, Lcom/google/android/gms/internal/measurement/k5;->v:Lcom/google/android/gms/internal/measurement/l5;
+
+    .line 155
+    .line 156
+    check-cast v11, Lcom/google/android/gms/internal/measurement/f3;
+
+    .line 157
+    .line 158
+    invoke-static {v9, v10, v11}, Lcom/google/android/gms/internal/measurement/f3;->x(JLcom/google/android/gms/internal/measurement/f3;)V
+
+    .line 159
+    .line 160
+    .line 161
+    move-object v9, v4
+
+    .line 162
+    new-instance v4, Lp8/i;
+
+    .line 163
+    .line 164
+    invoke-virtual {v9}, Lcom/google/android/gms/internal/measurement/k5;->c()Lcom/google/android/gms/internal/measurement/l5;
+
+    .line 165
+    .line 166
+    .line 167
+    move-result-object v9
+
+    .line 168
+    move-object v10, v9
+
+    .line 169
+    check-cast v10, Lcom/google/android/gms/internal/measurement/f3;
+
+    .line 170
+    .line 171
+    move v9, v0
+
+    .line 172
+    invoke-direct/range {v4 .. v10}, Lp8/i;-><init>(JJZLcom/google/android/gms/internal/measurement/f3;)V
+
+    .line 173
+    .line 174
+    .line 175
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 176
+    .line 177
+    .line 178
+    goto :goto_1
+
+    .line 179
+    :catch_1
+    move-exception v0
+
+    .line 180
+    invoke-virtual {v2}, Lf0/n;->h()Lp8/o0;
+
+    .line 181
+    .line 182
+    .line 183
+    move-result-object v4
+
+    .line 184
+    iget-object v4, v4, Lp8/o0;->A:Lmf/b;
+
+    .line 185
+    .line 186
+    const-string v5, "Data loss. Failed to merge raw event. appId"
+
+    .line 187
+    .line 188
+    invoke-static {v13}, Lp8/o0;->z1(Ljava/lang/String;)Lp8/p0;
+
+    .line 189
+    .line 190
+    .line 191
+    move-result-object v6
+
+    .line 192
+    invoke-virtual {v4, v6, v0, v5}, Lmf/b;->b(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 193
+    .line 194
+    .line 195
+    :goto_1
+    invoke-interface {v14}, Landroid/database/Cursor;->moveToNext()Z
+
+    .line 196
+    .line 197
+    .line 198
+    move-result v0
+    :try_end_3
+    .catch Landroid/database/sqlite/SQLiteException; {:try_start_3 .. :try_end_3} :catch_0
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    .line 199
+    if-nez v0, :cond_0
+
+    .line 200
+    .line 201
+    invoke-interface {v14}, Landroid/database/Cursor;->close()V
+
+    .line 202
+    .line 203
+    .line 204
+    goto :goto_3
+
+    .line 205
+    :goto_2
+    :try_start_4
+    invoke-virtual {v2}, Lf0/n;->h()Lp8/o0;
+
+    .line 206
+    .line 207
+    .line 208
+    move-result-object v2
+
+    .line 209
+    iget-object v2, v2, Lp8/o0;->A:Lmf/b;
+
+    .line 210
+    .line 211
+    const-string v4, "Data loss. Error querying raw events batch. appId"
+
+    .line 212
+    .line 213
+    invoke-static {v13}, Lp8/o0;->z1(Ljava/lang/String;)Lp8/p0;
+
+    .line 214
+    .line 215
+    .line 216
+    move-result-object v5
+
+    .line 217
+    invoke-virtual {v2, v5, v0, v4}, Lmf/b;->b(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/String;)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+
+    .line 218
+    .line 219
+    .line 220
+    if-eqz v14, :cond_4
+
+    .line 221
+    .line 222
+    invoke-interface {v14}, Landroid/database/Cursor;->close()V
+
+    .line 223
+    .line 224
+    .line 225
+    :cond_4
+    :goto_3
+    return-object v3
+
+    .line 226
+    :goto_4
+    if-eqz v14, :cond_5
+
+    .line 227
+    .line 228
+    invoke-interface {v14}, Landroid/database/Cursor;->close()V
+
+    .line 229
+    .line 230
+    .line 231
+    :cond_5
+    throw v0
+.end method

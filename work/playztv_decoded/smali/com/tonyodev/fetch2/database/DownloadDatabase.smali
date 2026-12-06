@@ -1,6 +1,6 @@
 .class public abstract Lcom/tonyodev/fetch2/database/DownloadDatabase;
-.super Lr4/x;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lu4/w;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
@@ -8,7 +8,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lr4/x;-><init>()V
+    invoke-direct {p0}, Lu4/w;-><init>()V
 
     .line 2
     .line 3
@@ -18,5 +18,5 @@
 
 
 # virtual methods
-.method public abstract r()Lcd/c;
+.method public abstract r()Lkd/c;
 .end method

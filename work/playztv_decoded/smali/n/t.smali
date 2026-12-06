@@ -1,297 +1,1071 @@
-.class public abstract Ln/t;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Ln/t;
+.super Lh/y;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ln/b0;
-.implements Ln/x;
-.implements Landroid/widget/AdapterView$OnItemClickListener;
+.implements Landroid/view/MenuItem;
 
 
 # instance fields
-.field public u:Landroid/graphics/Rect;
+.field public final c:Ll0/a;
+
+.field public d:Ljava/lang/reflect/Method;
 
 
 # direct methods
-.method public static m(Landroid/widget/ListAdapter;Landroid/content/Context;I)I
-    .locals 10
+.method public constructor <init>(Landroid/content/Context;Ll0/a;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    invoke-direct {p0, p1}, Lh/y;-><init>(Landroid/content/Context;)V
 
     .line 2
-    invoke-static {v0, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
     .line 3
     .line 4
-    .line 5
-    move-result v1
+    if-eqz p2, :cond_0
 
+    .line 5
     .line 6
-    invoke-static {v0, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    iput-object p2, p0, Ln/t;->c:Ll0/a;
 
     .line 7
     .line 8
+    return-void
+
     .line 9
-    move-result v2
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalArgumentException;
 
     .line 10
-    invoke-interface {p0}, Landroid/widget/Adapter;->getCount()I
-
     .line 11
+    const-string p2, "Wrapped Object can not be null."
+
     .line 12
     .line 13
-    move-result v3
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     .line 14
-    const/4 v4, 0x0
-
     .line 15
-    move v5, v0
-
     .line 16
-    move v6, v5
-
-    .line 17
-    move-object v7, v4
-
-    .line 18
-    move-object v8, v7
-
-    .line 19
-    :goto_0
-    if-ge v0, v3, :cond_4
-
-    .line 20
-    .line 21
-    invoke-interface {p0, v0}, Landroid/widget/Adapter;->getItemViewType(I)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v9
-
-    .line 25
-    if-eq v9, v6, :cond_0
-
-    .line 26
-    .line 27
-    move-object v8, v4
-
-    .line 28
-    move v6, v9
-
-    .line 29
-    :cond_0
-    if-nez v7, :cond_1
-
-    .line 30
-    .line 31
-    new-instance v7, Landroid/widget/FrameLayout;
-
-    .line 32
-    .line 33
-    invoke-direct {v7, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
-
-    .line 34
-    .line 35
-    .line 36
-    :cond_1
-    invoke-interface {p0, v0, v8, v7}, Landroid/widget/Adapter;->getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object v8
-
-    .line 40
-    invoke-virtual {v8, v1, v2}, Landroid/view/View;->measure(II)V
-
-    .line 41
-    .line 42
-    .line 43
-    invoke-virtual {v8}, Landroid/view/View;->getMeasuredWidth()I
-
-    .line 44
-    .line 45
-    .line 46
-    move-result v9
-
-    .line 47
-    if-lt v9, p2, :cond_2
-
-    .line 48
-    .line 49
-    return p2
-
-    .line 50
-    :cond_2
-    if-le v9, v5, :cond_3
-
-    .line 51
-    .line 52
-    move v5, v9
-
-    .line 53
-    :cond_3
-    add-int/lit8 v0, v0, 0x1
-
-    .line 54
-    .line 55
-    goto :goto_0
-
-    .line 56
-    :cond_4
-    return v5
+    throw p1
 .end method
 
 
 # virtual methods
-.method public final e(Ln/n;)Z
-    .locals 0
+.method public final collapseActionView()Z
+    .locals 1
 
     .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return p1
-.end method
-
-.method public final g(Landroid/content/Context;Ln/l;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public final k(Ln/n;)Z
-    .locals 0
-
-    .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return p1
-.end method
-
-.method public abstract l(Ln/l;)V
-.end method
-
-.method public abstract n(Landroid/view/View;)V
-.end method
-
-.method public abstract o(Z)V
-.end method
-
-.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p1}, Landroid/widget/AdapterView;->getAdapter()Landroid/widget/Adapter;
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
 
     .line 2
     .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->collapseActionView()Z
+
     .line 4
-    move-result-object p1
-
     .line 5
-    check-cast p1, Landroid/widget/ListAdapter;
-
     .line 6
+    move-result v0
+
     .line 7
-    instance-of p2, p1, Landroid/widget/HeaderViewListAdapter;
+    return v0
+.end method
+
+.method public final expandActionView()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->expandActionView()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final getActionProvider()Landroid/view/ActionProvider;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ll0/a;->a()Ln/p;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    if-eqz v0, :cond_0
 
     .line 8
     .line 9
-    if-eqz p2, :cond_0
+    iget-object v0, v0, Ln/p;->b:Landroid/view/ActionProvider;
 
     .line 10
     .line 11
-    move-object p2, p1
+    return-object v0
 
     .line 12
-    check-cast p2, Landroid/widget/HeaderViewListAdapter;
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 13
+    return-object v0
+.end method
+
+.method public final getActionView()Landroid/view/View;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getActionView()Landroid/view/View;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    instance-of v1, v0, Ln/q;
+
+    .line 8
+    .line 9
+    if-eqz v1, :cond_0
+
+    .line 10
+    .line 11
+    check-cast v0, Ln/q;
+
+    .line 12
+    .line 13
+    iget-object v0, v0, Ln/q;->u:Landroid/view/CollapsibleActionView;
+
+    .line 14
+    .line 15
+    check-cast v0, Landroid/view/View;
+
+    .line 16
+    .line 17
+    :cond_0
+    return-object v0
+.end method
+
+.method public final getAlphabeticModifiers()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ll0/a;->getAlphabeticModifiers()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final getAlphabeticShortcut()C
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getAlphabeticShortcut()C
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final getContentDescription()Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ll0/a;->getContentDescription()Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getGroupId()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getGroupId()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final getIcon()Landroid/graphics/drawable/Drawable;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getIcon()Landroid/graphics/drawable/Drawable;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getIconTintList()Landroid/content/res/ColorStateList;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ll0/a;->getIconTintList()Landroid/content/res/ColorStateList;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getIconTintMode()Landroid/graphics/PorterDuff$Mode;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ll0/a;->getIconTintMode()Landroid/graphics/PorterDuff$Mode;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getIntent()Landroid/content/Intent;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getIntent()Landroid/content/Intent;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getItemId()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getItemId()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final getMenuInfo()Landroid/view/ContextMenu$ContextMenuInfo;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getMenuInfo()Landroid/view/ContextMenu$ContextMenuInfo;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getNumericModifiers()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ll0/a;->getNumericModifiers()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final getNumericShortcut()C
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getNumericShortcut()C
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final getOrder()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getOrder()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final getSubMenu()Landroid/view/SubMenu;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getSubMenu()Landroid/view/SubMenu;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getTitle()Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getTitle()Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getTitleCondensed()Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->getTitleCondensed()Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final getTooltipText()Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ll0/a;->getTooltipText()Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final hasSubMenu()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->hasSubMenu()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final isActionViewExpanded()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->isActionViewExpanded()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final isCheckable()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->isCheckable()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final isChecked()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->isChecked()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final isEnabled()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->isEnabled()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final isVisible()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Landroid/view/MenuItem;->isVisible()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final setActionProvider(Landroid/view/ActionProvider;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    new-instance v0, Ln/p;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1}, Ln/p;-><init>(Ln/t;Landroid/view/ActionProvider;)V
+
+    .line 4
+    .line 5
+    .line 6
+    if-eqz p1, :cond_0
+
+    .line 7
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 10
+    :goto_0
+    iget-object p1, p0, Ln/t;->c:Ll0/a;
+
+    .line 11
+    .line 12
+    invoke-interface {p1, v0}, Ll0/a;->b(Ln/p;)Ll0/a;
 
     .line 13
     .line 14
-    invoke-virtual {p2}, Landroid/widget/HeaderViewListAdapter;->getWrappedAdapter()Landroid/widget/ListAdapter;
-
     .line 15
-    .line 16
-    .line 17
-    move-result-object p2
+    return-object p0
+.end method
 
-    .line 18
-    check-cast p2, Ln/i;
+.method public final setActionView(I)Landroid/view/MenuItem;
+    .locals 2
 
-    .line 19
-    .line 20
-    goto :goto_0
+    .line 4
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
 
-    .line 21
-    :cond_0
-    move-object p2, p1
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setActionView(I)Landroid/view/MenuItem;
 
-    .line 22
-    check-cast p2, Ln/i;
+    .line 5
+    invoke-interface {v0}, Landroid/view/MenuItem;->getActionView()Landroid/view/View;
 
-    .line 23
-    .line 24
-    :goto_0
-    iget-object p2, p2, Ln/i;->u:Ln/l;
-
-    .line 25
-    .line 26
-    invoke-interface {p1, p3}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    .line 29
     move-result-object p1
 
-    .line 30
-    check-cast p1, Landroid/view/MenuItem;
+    .line 6
+    instance-of v1, p1, Landroid/view/CollapsibleActionView;
 
-    .line 31
-    .line 32
-    instance-of p3, p0, Ln/f;
+    if-eqz v1, :cond_0
 
-    .line 33
-    .line 34
-    if-nez p3, :cond_1
+    .line 7
+    new-instance v1, Ln/q;
 
-    .line 35
-    .line 36
-    const/4 p3, 0x0
+    invoke-direct {v1, p1}, Ln/q;-><init>(Landroid/view/View;)V
 
-    .line 37
-    goto :goto_1
+    invoke-interface {v0, v1}, Landroid/view/MenuItem;->setActionView(Landroid/view/View;)Landroid/view/MenuItem;
 
-    .line 38
-    :cond_1
-    const/4 p3, 0x4
+    :cond_0
+    return-object p0
+.end method
 
-    .line 39
-    :goto_1
-    invoke-virtual {p2, p1, p0, p3}, Ln/l;->q(Landroid/view/MenuItem;Ln/x;I)Z
+.method public final setActionView(Landroid/view/View;)Landroid/view/MenuItem;
+    .locals 1
 
-    .line 40
-    .line 41
-    .line 42
+    .line 1
+    instance-of v0, p1, Landroid/view/CollapsibleActionView;
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    new-instance v0, Ln/q;
+
+    invoke-direct {v0, p1}, Ln/q;-><init>(Landroid/view/View;)V
+
+    move-object p1, v0
+
+    .line 3
+    :cond_0
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setActionView(Landroid/view/View;)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setAlphabeticShortcut(C)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setAlphabeticShortcut(C)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setAlphabeticShortcut(CI)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1, p2}, Ll0/a;->setAlphabeticShortcut(CI)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setCheckable(Z)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setCheckable(Z)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final setChecked(Z)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setChecked(Z)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final setContentDescription(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Ll0/a;->setContentDescription(Ljava/lang/CharSequence;)Ll0/a;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final setEnabled(Z)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setEnabled(Z)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final setIcon(I)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setIcon(I)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setIconTintList(Landroid/content/res/ColorStateList;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Ll0/a;->setIconTintList(Landroid/content/res/ColorStateList;)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final setIconTintMode(Landroid/graphics/PorterDuff$Mode;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Ll0/a;->setIconTintMode(Landroid/graphics/PorterDuff$Mode;)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final setIntent(Landroid/content/Intent;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setIntent(Landroid/content/Intent;)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final setNumericShortcut(C)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setNumericShortcut(C)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setNumericShortcut(CI)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1, p2}, Ll0/a;->setNumericShortcut(CI)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setOnActionExpandListener(Landroid/view/MenuItem$OnActionExpandListener;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    new-instance v0, Ln/r;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, p1}, Ln/r;-><init>(Ln/t;Landroid/view/MenuItem$OnActionExpandListener;)V
+
+    .line 6
+    .line 7
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 10
+    :goto_0
+    iget-object p1, p0, Ln/t;->c:Ll0/a;
+
+    .line 11
+    .line 12
+    invoke-interface {p1, v0}, Landroid/view/MenuItem;->setOnActionExpandListener(Landroid/view/MenuItem$OnActionExpandListener;)Landroid/view/MenuItem;
+
+    .line 13
+    .line 14
+    .line 15
+    return-object p0
+.end method
+
+.method public final setOnMenuItemClickListener(Landroid/view/MenuItem$OnMenuItemClickListener;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    new-instance v0, Ln/s;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0, p1}, Ln/s;-><init>(Ln/t;Landroid/view/MenuItem$OnMenuItemClickListener;)V
+
+    .line 6
+    .line 7
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 10
+    :goto_0
+    iget-object p1, p0, Ln/t;->c:Ll0/a;
+
+    .line 11
+    .line 12
+    invoke-interface {p1, v0}, Landroid/view/MenuItem;->setOnMenuItemClickListener(Landroid/view/MenuItem$OnMenuItemClickListener;)Landroid/view/MenuItem;
+
+    .line 13
+    .line 14
+    .line 15
+    return-object p0
+.end method
+
+.method public final setShortcut(CC)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1, p2}, Landroid/view/MenuItem;->setShortcut(CC)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setShortcut(CCII)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1, p2, p3, p4}, Ll0/a;->setShortcut(CCII)Landroid/view/MenuItem;
+
+    return-object p0
+.end method
+
+.method public final setShowAsAction(I)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setShowAsAction(I)V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
-.method public abstract p(I)V
+.method public final setShowAsActionFlags(I)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setShowAsActionFlags(I)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
 .end method
 
-.method public abstract q(I)V
+.method public final setTitle(I)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setTitle(I)Landroid/view/MenuItem;
+
+    return-object p0
 .end method
 
-.method public abstract r(Landroid/widget/PopupWindow$OnDismissListener;)V
+.method public final setTitle(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setTitle(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+
+    return-object p0
 .end method
 
-.method public abstract s(Z)V
+.method public final setTitleCondensed(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setTitleCondensed(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
 .end method
 
-.method public abstract t(I)V
+.method public final setTooltipText(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Ll0/a;->setTooltipText(Ljava/lang/CharSequence;)Ll0/a;
+
+    .line 4
+    .line 5
+    .line 6
+    return-object p0
+.end method
+
+.method public final setVisible(Z)Landroid/view/MenuItem;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/t;->c:Ll0/a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Landroid/view/MenuItem;->setVisible(Z)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
 .end method

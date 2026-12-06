@@ -1,217 +1,159 @@
 .class public final Ll9/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Landroid/animation/TypeEvaluator;
 
 
 # instance fields
-.field public a:Lh5/b;
+.field public final a:[F
 
-.field public final synthetic b:I
+.field public final b:[F
 
-.field public final synthetic c:Landroid/view/View;
+.field public final c:Landroid/graphics/Matrix;
+
+.field public final synthetic d:Ll9/h;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/view/View;I)V
-    .locals 0
+.method public constructor <init>(Ll9/h;)V
+    .locals 1
 
     .line 1
-    iput p2, p0, Ll9/c;->b:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll9/c;->c:Landroid/view/View;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ll9/c;->d:Ll9/h;
 
+    .line 5
     .line 6
+    const/16 p1, 0x9
+
     .line 7
     .line 8
+    new-array v0, p1, [F
+
+    .line 9
+    .line 10
+    iput-object v0, p0, Ll9/c;->a:[F
+
+    .line 11
+    .line 12
+    new-array p1, p1, [F
+
+    .line 13
+    .line 14
+    iput-object p1, p0, Ll9/c;->b:[F
+
+    .line 15
+    .line 16
+    new-instance p1, Landroid/graphics/Matrix;
+
+    .line 17
+    .line 18
+    invoke-direct {p1}, Landroid/graphics/Matrix;-><init>()V
+
+    .line 19
+    .line 20
+    .line 21
+    iput-object p1, p0, Ll9/c;->c:Landroid/graphics/Matrix;
+
+    .line 22
+    .line 23
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/graphics/drawable/Drawable;)V
-    .locals 1
+.method public final evaluate(FLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget v0, p0, Ll9/c;->b:I
+    check-cast p2, Landroid/graphics/Matrix;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    check-cast p3, Landroid/graphics/Matrix;
 
     .line 4
     .line 5
+    iget-object v0, p0, Ll9/c;->d:Ll9/h;
+
     .line 6
-    iget-object v0, p0, Ll9/c;->c:Landroid/view/View;
-
     .line 7
+    iput p1, v0, Ll9/h;->p:F
+
     .line 8
-    check-cast v0, Lz8/b;
-
     .line 9
+    iget-object v0, p0, Ll9/c;->a:[F
+
     .line 10
-    iget-object v0, v0, Lz8/b;->I:Landroid/content/res/ColorStateList;
-
     .line 11
-    .line 12
-    if-eqz v0, :cond_0
+    invoke-virtual {p2, v0}, Landroid/graphics/Matrix;->getValues([F)V
 
+    .line 12
     .line 13
     .line 14
-    invoke-virtual {p1, v0}, Landroid/graphics/drawable/Drawable;->setTintList(Landroid/content/res/ColorStateList;)V
+    iget-object p2, p0, Ll9/c;->b:[F
 
     .line 15
     .line 16
+    invoke-virtual {p3, p2}, Landroid/graphics/Matrix;->getValues([F)V
+
     .line 17
-    :cond_0
-    return-void
-
     .line 18
-    :pswitch_0
-    iget-object p1, p0, Ll9/c;->c:Landroid/view/View;
-
     .line 19
+    const/4 p3, 0x0
+
     .line 20
-    check-cast p1, Lcom/google/android/material/progressindicator/a;
+    :goto_0
+    const/16 v1, 0x9
 
     .line 21
     .line 22
-    iget-boolean v0, p1, Lcom/google/android/material/progressindicator/a;->z:Z
+    if-ge p3, v1, :cond_0
 
     .line 23
     .line 24
-    if-nez v0, :cond_1
+    aget v1, p2, p3
 
     .line 25
     .line 26
-    iget v0, p1, Lcom/google/android/material/progressindicator/a;->A:I
+    aget v2, v0, p3
 
     .line 27
     .line 28
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+    invoke-static {v1, v2, p1, v2}, Ly/d;->e(FFFF)F
 
     .line 29
     .line 30
     .line 31
-    :cond_1
-    return-void
+    move-result v1
 
     .line 32
-    :pswitch_1
-    iget-object p1, p0, Ll9/c;->c:Landroid/view/View;
+    aput v1, p2, p3
 
     .line 33
     .line 34
-    check-cast p1, Lcom/google/android/material/progressindicator/a;
+    add-int/lit8 p3, p3, 0x1
 
     .line 35
     .line 36
-    const/4 v0, 0x0
+    goto :goto_0
 
     .line 37
-    invoke-virtual {p1, v0}, Lcom/google/android/material/progressindicator/a;->setIndeterminate(Z)V
+    :cond_0
+    iget-object p1, p0, Ll9/c;->c:Landroid/graphics/Matrix;
 
     .line 38
     .line 39
-    .line 40
-    iget v0, p1, Lcom/google/android/material/progressindicator/a;->v:I
+    invoke-virtual {p1, p2}, Landroid/graphics/Matrix;->setValues([F)V
 
+    .line 40
     .line 41
     .line 42
-    invoke-virtual {p1, v0}, Lcom/google/android/material/progressindicator/a;->a(I)V
-
-    .line 43
-    .line 44
-    .line 45
-    return-void
-
-    .line 46
-    nop
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public b(Landroid/graphics/drawable/Drawable;)V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Ll9/c;->b:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :pswitch_0
-    iget-object v0, p0, Ll9/c;->c:Landroid/view/View;
-
-    .line 8
-    .line 9
-    check-cast v0, Lz8/b;
-
-    .line 10
-    .line 11
-    iget-object v1, v0, Lz8/b;->I:Landroid/content/res/ColorStateList;
-
-    .line 12
-    .line 13
-    if-eqz v1, :cond_0
-
-    .line 14
-    .line 15
-    iget-object v0, v0, Lz8/b;->M:[I
-
-    .line 16
-    .line 17
-    invoke-virtual {v1}, Landroid/content/res/ColorStateList;->getDefaultColor()I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v2
-
-    .line 21
-    invoke-virtual {v1, v0, v2}, Landroid/content/res/ColorStateList;->getColorForState([II)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v0
-
-    .line 25
-    invoke-virtual {p1, v0}, Landroid/graphics/drawable/Drawable;->setTint(I)V
-
-    .line 26
-    .line 27
-    .line 28
-    :cond_0
-    return-void
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final c(Landroid/graphics/drawable/Drawable;)V
-    .locals 0
-
-    .line 1
-    return-void
+    return-object p1
 .end method

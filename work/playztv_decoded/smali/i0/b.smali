@@ -1,6 +1,6 @@
 .class public abstract Li0/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -266,13 +266,6 @@
 
     .line 126
     .line 127
-    .line 128
-    .line 129
-    .line 130
-    .line 131
-    .line 132
-    .line 133
-    .line 134
     :array_4
     .array-data 4
         0x3ec669e1
@@ -316,7 +309,7 @@
     .end array-data
 .end method
 
-.method public static b(Landroid/content/res/TypedArray;Lorg/xmlpull/v1/XmlPullParser;Landroid/content/res/Resources$Theme;Ljava/lang/String;I)Laa/l0;
+.method public static b(Landroid/content/res/TypedArray;Lorg/xmlpull/v1/XmlPullParser;Landroid/content/res/Resources$Theme;Ljava/lang/String;I)Ld2/j;
     .locals 3
 
     .line 1
@@ -380,11 +373,11 @@
 
     .line 30
     .line 31
-    new-instance p1, Laa/l0;
+    new-instance p1, Ld2/j;
 
     .line 32
     .line 33
-    invoke-direct {p1, p3, p3, p0}, Laa/l0;-><init>(Landroid/graphics/Shader;Landroid/content/res/ColorStateList;I)V
+    invoke-direct {p1, p3, p3, p0}, Ld2/j;-><init>(Landroid/graphics/Shader;Landroid/content/res/ColorStateList;I)V
 
     .line 34
     .line 35
@@ -410,7 +403,7 @@
 
     .line 45
     :try_start_0
-    invoke-static {p1, p0, p2}, Laa/l0;->f(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Laa/l0;
+    invoke-static {p1, p0, p2}, Ld2/j;->g(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Ld2/j;
 
     .line 46
     .line 47
@@ -452,11 +445,11 @@
 
     .line 62
     :cond_1
-    new-instance p0, Laa/l0;
+    new-instance p0, Ld2/j;
 
     .line 63
     .line 64
-    invoke-direct {p0, p3, p3, v0}, Laa/l0;-><init>(Landroid/graphics/Shader;Landroid/content/res/ColorStateList;I)V
+    invoke-direct {p0, p3, p3, v0}, Ld2/j;-><init>(Landroid/graphics/Shader;Landroid/content/res/ColorStateList;I)V
 
     .line 65
     .line 66
@@ -1120,11 +1113,11 @@
 
     .line 120
     .line 121
-    new-instance v1, Lo0/e;
+    new-instance v1, Lo0/d;
 
     .line 122
     .line 123
-    invoke-direct {v1, v6, v7, v9, v0}, Lo0/e;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+    invoke-direct {v1, v6, v7, v9, v0}, Lo0/d;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
 
     .line 124
     .line 125
@@ -1137,16 +1130,16 @@
 
     .line 128
     .line 129
-    new-instance v14, Lo0/e;
+    new-instance v14, Lo0/d;
 
     .line 130
     .line 131
-    invoke-direct {v14, v6, v7, v8, v0}, Lo0/e;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+    invoke-direct {v14, v6, v7, v8, v0}, Lo0/d;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
 
     .line 132
     .line 133
     .line 134
-    invoke-direct/range {v13 .. v18}, Li0/g;-><init>(Lo0/e;Lo0/e;IILjava/lang/String;)V
+    invoke-direct/range {v13 .. v18}, Li0/g;-><init>(Lo0/d;Lo0/d;IILjava/lang/String;)V
 
     .line 135
     .line 136
@@ -2149,14 +2142,14 @@
     .line 8
     .line 9
     .line 10
-    new-instance v1, La2/p0;
+    new-instance v1, Lc2/j0;
 
     .line 11
     .line 12
-    const/4 v2, 0x3
+    const/4 v2, 0x2
 
     .line 13
-    invoke-direct {v1, p1, v2, p0}, La2/p0;-><init>(IILjava/lang/Object;)V
+    invoke-direct {v1, p1, v2, p0}, Lc2/j0;-><init>(IILjava/lang/Object;)V
 
     .line 14
     .line 15

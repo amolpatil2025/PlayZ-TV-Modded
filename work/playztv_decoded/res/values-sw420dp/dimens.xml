@@ -18,6 +18,7 @@
     <dimen name="_16ssp">22.399994sp</dimen>
     <dimen name="_170sdp">238.0dip</dimen>
     <dimen name="_17ssp">23.799988sp</dimen>
+    <dimen name="_18sdp">25.199982dip</dimen>
     <dimen name="_1sdp">1.3999939dip</dimen>
     <dimen name="_20sdp">28.0dip</dimen>
     <dimen name="_22sdp">30.799988dip</dimen>
@@ -28,10 +29,10 @@
     <dimen name="_35sdp">49.0dip</dimen>
     <dimen name="_3sdp">4.1999817dip</dimen>
     <dimen name="_40sdp">56.0dip</dimen>
+    <dimen name="_42sdp">58.799988dip</dimen>
     <dimen name="_44sdp">61.599976dip</dimen>
     <dimen name="_45sdp">63.0dip</dimen>
     <dimen name="_46sdp">64.399994dip</dimen>
-    <dimen name="_47sdp">65.79999dip</dimen>
     <dimen name="_4sdp">5.5999756dip</dimen>
     <dimen name="_50sdp">70.0dip</dimen>
     <dimen name="_5sdp">7.0dip</dimen>

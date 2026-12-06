@@ -1,96 +1,23 @@
-.class public final Lg4/i;
+.class public interface abstract Lg4/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lg4/j;
-
-
-# instance fields
-.field public d:Landroid/os/IBinder;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # virtual methods
-.method public final asBinder()Landroid/os/IBinder;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lg4/i;->d:Landroid/os/IBinder;
-
-    .line 2
-    .line 3
-    return-object v0
+.method public abstract b()V
 .end method
 
-.method public final c(ILandroid/os/Bundle;)V
-    .locals 3
+.method public abstract c(Lv1/y;)V
+.end method
 
-    .line 1
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
+.method public abstract d(IJ)V
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
+.method public abstract e()V
+.end method
 
-    .line 5
-    :try_start_0
-    const-string v1, "androidx.media3.session.IMediaController"
+.method public abstract f()V
+.end method
 
-    .line 6
-    .line 7
-    invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-virtual {v0, p1}, Landroid/os/Parcel;->writeInt(I)V
-
-    .line 11
-    .line 12
-    .line 13
-    invoke-static {v0, p2}, Lga/b;->c(Landroid/os/Parcel;Landroid/os/Parcelable;)V
-
-    .line 14
-    .line 15
-    .line 16
-    iget-object p1, p0, Lg4/i;->d:Landroid/os/IBinder;
-
-    .line 17
-    .line 18
-    const/4 p2, 0x0
-
-    .line 19
-    const/4 v1, 0x1
-
-    .line 20
-    const/16 v2, 0xbb9
-
-    .line 21
-    .line 22
-    invoke-interface {p1, v2, v0, p2, v1}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-
-    .line 29
-    :catchall_0
-    move-exception p1
-
-    .line 30
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    .line 31
-    .line 32
-    .line 33
-    throw p1
+.method public abstract g(Lz2/p;Lg4/h0;)V
 .end method

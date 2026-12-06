@@ -1,10 +1,10 @@
 .class public final Lcom/playz/tv/room/db/AppDatabase_Impl;
 .super Lcom/playz/tv/room/db/AppDatabase;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public volatile l:Ltc/c;
+.field public volatile l:Lbd/g;
 
 
 # direct methods
@@ -22,8 +22,8 @@
 
 
 # virtual methods
-.method public final c()Lr4/i;
-    .locals 4
+.method public final c()Lu4/j;
+    .locals 5
 
     .line 1
     new-instance v0, Ljava/util/HashMap;
@@ -47,7 +47,7 @@
     .line 10
     .line 11
     .line 12
-    new-instance v1, Lr4/i;
+    new-instance v1, Lu4/j;
 
     .line 13
     .line 14
@@ -55,31 +55,35 @@
 
     .line 15
     .line 16
-    filled-new-array {v3}, [Ljava/lang/String;
+    const-string v4, "fav_data"
 
     .line 17
     .line 18
+    filled-new-array {v3, v4}, [Ljava/lang/String;
+
     .line 19
+    .line 20
+    .line 21
     move-result-object v3
 
-    .line 20
-    invoke-direct {v1, p0, v0, v2, v3}, Lr4/i;-><init>(Lr4/x;Ljava/util/HashMap;Ljava/util/HashMap;[Ljava/lang/String;)V
-
-    .line 21
     .line 22
+    invoke-direct {v1, p0, v0, v2, v3}, Lu4/j;-><init>(Lu4/w;Ljava/util/HashMap;Ljava/util/HashMap;[Ljava/lang/String;)V
+
     .line 23
+    .line 24
+    .line 25
     return-object v1
 .end method
 
-.method public final d()Landroidx/emoji2/text/h;
+.method public final d()Lf1/g;
     .locals 1
 
     .line 1
-    new-instance v0, Luc/a;
+    new-instance v0, Lcd/a;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Luc/a;-><init>(Lcom/playz/tv/room/db/AppDatabase_Impl;)V
+    invoke-direct {v0, p0}, Lcd/a;-><init>(Lcom/playz/tv/room/db/AppDatabase_Impl;)V
 
     .line 4
     .line 5
@@ -132,7 +136,7 @@
     .line 4
     .line 5
     .line 6
-    const-class v1, Ltc/c;
+    const-class v1, Lbd/g;
 
     .line 7
     .line 8
@@ -148,11 +152,11 @@
     return-object v0
 .end method
 
-.method public final r()Ltc/c;
+.method public final r()Lbd/g;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Ltc/c;
+    iget-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Lbd/g;
 
     .line 2
     .line 3
@@ -160,7 +164,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Ltc/c;
+    iget-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Lbd/g;
 
     .line 6
     .line 7
@@ -172,7 +176,7 @@
 
     .line 9
     :try_start_0
-    iget-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Ltc/c;
+    iget-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Lbd/g;
 
     .line 10
     .line 11
@@ -180,16 +184,16 @@
 
     .line 12
     .line 13
-    new-instance v0, Ltc/c;
+    new-instance v0, Lbd/g;
 
     .line 14
     .line 15
-    invoke-direct {v0, p0}, Ltc/c;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, Lbd/g;-><init>(Lcom/playz/tv/room/db/AppDatabase;)V
 
     .line 16
     .line 17
     .line 18
-    iput-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Ltc/c;
+    iput-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Lbd/g;
 
     .line 19
     .line 20
@@ -205,7 +209,7 @@
     .line 23
     :cond_1
     :goto_0
-    iget-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Ltc/c;
+    iget-object v0, p0, Lcom/playz/tv/room/db/AppDatabase_Impl;->l:Lbd/g;
 
     .line 24
     .line 25

@@ -1,110 +1,106 @@
 .class public final Ln9/b;
-.super Li0/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ly0/b;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Ln9/b;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic h:Lz7/a;
-
-.field public final synthetic i:Ln9/d;
+.field public w:Z
 
 
 # direct methods
-.method public constructor <init>(Ln9/d;Lz7/a;)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, La9/g;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x5
+
+    .line 4
+    invoke-direct {v0, v1}, La9/g;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Ln9/b;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2}, Ly0/b;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ln9/b;->i:Ln9/d;
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
     .line 5
     .line 6
-    iput-object p2, p0, Ln9/b;->h:Lz7/a;
-
     .line 7
+    move-result p1
+
     .line 8
+    const/4 p2, 0x1
+
+    .line 9
+    if-ne p1, p2, :cond_0
+
+    .line 10
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    const/4 p2, 0x0
+
+    .line 13
+    :goto_0
+    iput-boolean p2, p0, Ln9/b;->w:Z
+
+    .line 14
+    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(I)V
-    .locals 2
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Ln9/b;->i:Ln9/d;
+    invoke-super {p0, p1, p2}, Ly0/b;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
-    const/4 v1, 0x1
-
     .line 4
-    iput-boolean v1, v0, Ln9/d;->m:Z
+    iget-boolean p2, p0, Ln9/b;->w:Z
 
     .line 5
     .line 6
-    iget-object v0, p0, Ln9/b;->h:Lz7/a;
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 7
     .line 8
-    invoke-virtual {v0, p1}, Lz7/a;->k(I)V
-
     .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final i(Landroid/graphics/Typeface;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Ln9/b;->i:Ln9/d;
-
-    .line 2
-    .line 3
-    iget v1, v0, Ln9/d;->c:I
-
-    .line 4
-    .line 5
-    invoke-static {p1, v1}, Landroid/graphics/Typeface;->create(Landroid/graphics/Typeface;I)Landroid/graphics/Typeface;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    iput-object p1, v0, Ln9/d;->n:Landroid/graphics/Typeface;
-
-    .line 10
-    .line 11
-    const/4 p1, 0x1
-
-    .line 12
-    iput-boolean p1, v0, Ln9/d;->m:Z
-
-    .line 13
-    .line 14
-    iget-object p1, v0, Ln9/d;->n:Landroid/graphics/Typeface;
-
-    .line 15
-    .line 16
-    const/4 v0, 0x0
-
-    .line 17
-    iget-object v1, p0, Ln9/b;->h:Lz7/a;
-
-    .line 18
-    .line 19
-    invoke-virtual {v1, p1, v0}, Lz7/a;->l(Landroid/graphics/Typeface;Z)V
-
-    .line 20
-    .line 21
-    .line 22
     return-void
 .end method

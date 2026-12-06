@@ -1,13 +1,15 @@
-.class public abstract Ld8/a;
-.super Landroid/os/Binder;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Ld8/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/os/IInterface;
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
-.field public final synthetic d:I
+.field public final a:Ljava/lang/String;
+
+.field public final b:Ljava/util/concurrent/ThreadFactory;
 
 
 # direct methods
@@ -15,129 +17,68 @@
     .locals 1
 
     .line 1
-    const/4 v0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput v0, p0, Ld8/a;->d:I
-
     .line 3
     .line 4
-    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
+    invoke-static {}, Ljava/util/concurrent/Executors;->defaultThreadFactory()Ljava/util/concurrent/ThreadFactory;
 
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0, p0, p1}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
+    move-result-object v0
 
     .line 8
+    iput-object v0, p0, Ld8/a;->b:Ljava/util/concurrent/ThreadFactory;
+
     .line 9
     .line 10
+    iput-object p1, p0, Ld8/a;->a:Ljava/lang/String;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public F(ILandroid/os/Parcel;Landroid/os/Parcel;)Z
-    .locals 0
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 2
 
     .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return p1
-.end method
-
-.method public asBinder()Landroid/os/IBinder;
-    .locals 0
-
-    .line 1
-    return-object p0
-.end method
-
-.method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 1
-
-    .line 1
-    iget v0, p0, Ld8/a;->d:I
+    new-instance v0, Ld8/b;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    const/4 v1, 0x0
 
     .line 4
+    invoke-direct {v0, p1, v1}, Ld8/b;-><init>(Ljava/lang/Runnable;I)V
+
     .line 5
     .line 6
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
     .line 7
+    iget-object p1, p0, Ld8/a;->b:Ljava/util/concurrent/ThreadFactory;
+
     .line 8
     .line 9
-    move-result p1
+    invoke-interface {p1, v0}, Ljava/util/concurrent/ThreadFactory;->newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
 
     .line 10
-    return p1
-
     .line 11
-    :pswitch_0
-    const v0, 0xffffff
-
     .line 12
+    move-result-object p1
+
     .line 13
+    iget-object v0, p0, Ld8/a;->a:Ljava/lang/String;
+
     .line 14
-    if-le p1, v0, :cond_0
-
     .line 15
-    .line 16
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    invoke-virtual {p1, v0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
 
+    .line 16
     .line 17
     .line 18
-    .line 19
-    move-result p4
-
-    .line 20
-    if-eqz p4, :cond_1
-
-    .line 21
-    .line 22
-    const/4 p1, 0x1
-
-    .line 23
-    goto :goto_0
-
-    .line 24
-    :cond_0
-    invoke-virtual {p0}, Landroid/os/Binder;->getInterfaceDescriptor()Ljava/lang/String;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object p4
-
-    .line 28
-    invoke-virtual {p2, p4}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
-
-    .line 29
-    .line 30
-    .line 31
-    :cond_1
-    invoke-virtual {p0, p1, p2, p3}, Ld8/a;->F(ILandroid/os/Parcel;Landroid/os/Parcel;)Z
-
-    .line 32
-    .line 33
-    .line 34
-    move-result p1
-
-    .line 35
-    :goto_0
-    return p1
-
-    .line 36
-    nop
-
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    return-object p1
 .end method

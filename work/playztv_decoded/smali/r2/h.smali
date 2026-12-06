@@ -1,20 +1,26 @@
 .class public final Lr2/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Ljava/lang/Comparable;
+.implements Lq2/e1;
 
 
 # instance fields
-.field public final u:Z
+.field public final u:Lr2/j;
 
-.field public final v:Z
+.field public final v:Lq2/d1;
+
+.field public final w:I
+
+.field public x:Z
+
+.field public final synthetic y:Lr2/j;
 
 
 # direct methods
-.method public constructor <init>(Lp1/q;I)V
-    .locals 2
+.method public constructor <init>(Lr2/j;Lr2/j;Lq2/d1;I)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -22,103 +28,356 @@
     .line 2
     .line 3
     .line 4
-    iget p1, p1, Lp1/q;->e:I
+    iput-object p1, p0, Lr2/h;->y:Lr2/j;
 
     .line 5
     .line 6
-    const/4 v0, 0x1
+    iput-object p2, p0, Lr2/h;->u:Lr2/j;
 
     .line 7
-    and-int/2addr p1, v0
-
     .line 8
-    const/4 v1, 0x0
+    iput-object p3, p0, Lr2/h;->v:Lq2/d1;
 
     .line 9
-    if-eqz p1, :cond_0
-
     .line 10
+    iput p4, p0, Lr2/h;->w:I
+
     .line 11
-    goto :goto_0
-
     .line 12
-    :cond_0
-    move v0, v1
-
-    .line 13
-    :goto_0
-    iput-boolean v0, p0, Lr2/h;->u:Z
-
-    .line 14
-    .line 15
-    invoke-static {p2, v1}, Ll4/a;->h(IZ)Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p1
-
-    .line 19
-    iput-boolean p1, p0, Lr2/h;->v:Z
-
-    .line 20
-    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final compareTo(Ljava/lang/Object;)I
-    .locals 3
+.method public final a()V
+    .locals 8
 
     .line 1
-    check-cast p1, Lr2/h;
+    iget-boolean v0, p0, Lr2/h;->x:Z
 
     .line 2
     .line 3
-    iget-boolean v0, p0, Lr2/h;->v:Z
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    iget-boolean v1, p1, Lr2/h;->v:Z
+    iget-object v0, p0, Lr2/h;->y:Lr2/j;
 
     .line 6
     .line 7
-    sget-object v2, Laa/y;->a:Laa/w;
+    iget-object v1, v0, Lr2/j;->A:Ld2/j;
 
     .line 8
     .line 9
-    invoke-virtual {v2, v0, v1}, Laa/w;->c(ZZ)Laa/y;
+    iget-object v2, v0, Lr2/j;->v:[I
 
     .line 10
     .line 11
-    .line 12
-    move-result-object v0
+    iget v3, p0, Lr2/h;->w:I
 
+    .line 12
     .line 13
-    iget-boolean v1, p0, Lr2/h;->u:Z
+    aget v2, v2, v3
 
     .line 14
     .line 15
-    iget-boolean p1, p1, Lr2/h;->u:Z
+    iget-object v4, v0, Lr2/j;->w:[Ls1/t;
 
     .line 16
     .line 17
-    invoke-virtual {v0, v1, p1}, Laa/y;->c(ZZ)Laa/y;
+    aget-object v3, v4, v3
 
     .line 18
     .line 19
+    const/4 v5, 0x0
+
     .line 20
-    move-result-object p1
+    iget-wide v6, v0, Lr2/j;->N:J
 
     .line 21
-    invoke-virtual {p1}, Laa/y;->e()I
+    .line 22
+    const/4 v4, 0x0
+
+    .line 23
+    invoke-virtual/range {v1 .. v7}, Ld2/j;->k(ILs1/t;ILjava/lang/Object;J)V
+
+    .line 24
+    .line 25
+    .line 26
+    const/4 v0, 0x1
+
+    .line 27
+    iput-boolean v0, p0, Lr2/h;->x:Z
+
+    .line 28
+    .line 29
+    :cond_0
+    return-void
+.end method
+
+.method public final b()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final synthetic f()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public final m()Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lr2/h;->y:Lr2/j;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lr2/j;->A()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    if-nez v1, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lr2/h;->v:Lq2/d1;
+
+    .line 10
+    .line 11
+    iget-boolean v0, v0, Lr2/j;->V:Z
+
+    .line 12
+    .line 13
+    invoke-virtual {v1, v0}, Lq2/d1;->A(Z)Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    const/4 v0, 0x1
+
+    .line 20
+    return v0
+
+    .line 21
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 22
+    return v0
+.end method
+
+.method public final n(J)I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lr2/h;->y:Lr2/j;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lr2/j;->A()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    const/4 p1, 0x0
+
+    .line 10
+    return p1
+
+    .line 11
+    :cond_0
+    iget-boolean v1, v0, Lr2/j;->V:Z
+
+    .line 12
+    .line 13
+    iget-object v2, p0, Lr2/h;->v:Lq2/d1;
+
+    .line 14
+    .line 15
+    invoke-virtual {v2, v1, p1, p2}, Lq2/d1;->x(ZJ)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    iget-object p2, v0, Lr2/j;->P:Lr2/a;
+
+    .line 20
+    .line 21
+    if-eqz p2, :cond_1
 
     .line 22
     .line 23
+    iget v0, p0, Lr2/h;->w:I
+
     .line 24
+    .line 25
+    add-int/lit8 v0, v0, 0x1
+
+    .line 26
+    .line 27
+    invoke-virtual {p2, v0}, Lr2/a;->d(I)I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result p2
+
+    .line 31
+    invoke-virtual {v2}, Lq2/d1;->v()I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v0
+
+    .line 35
+    sub-int/2addr p2, v0
+
+    .line 36
+    invoke-static {p1, p2}, Ljava/lang/Math;->min(II)I
+
+    .line 37
+    .line 38
+    .line 39
     move-result p1
 
+    .line 40
+    :cond_1
+    invoke-virtual {v2, p1}, Lq2/d1;->L(I)V
+
+    .line 41
+    .line 42
+    .line 43
+    if-lez p1, :cond_2
+
+    .line 44
+    .line 45
+    invoke-virtual {p0}, Lr2/h;->a()V
+
+    .line 46
+    .line 47
+    .line 48
+    :cond_2
+    return p1
+.end method
+
+.method public final q(Lk4/v;Landroidx/media3/decoder/DecoderInputBuffer;I)I
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lr2/h;->y:Lr2/j;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lr2/j;->A()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v1
+
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    iget-object v1, v0, Lr2/j;->P:Lr2/a;
+
+    .line 11
+    .line 12
+    iget-object v2, p0, Lr2/h;->v:Lq2/d1;
+
+    .line 13
+    .line 14
+    if-eqz v1, :cond_1
+
+    .line 15
+    .line 16
+    iget v3, p0, Lr2/h;->w:I
+
+    .line 17
+    .line 18
+    add-int/lit8 v3, v3, 0x1
+
+    .line 19
+    .line 20
+    invoke-virtual {v1, v3}, Lr2/a;->d(I)I
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v1
+
+    .line 24
+    invoke-virtual {v2}, Lq2/d1;->v()I
+
     .line 25
+    .line 26
+    .line 27
+    move-result v3
+
+    .line 28
+    if-gt v1, v3, :cond_1
+
+    .line 29
+    .line 30
+    :goto_0
+    const/4 p1, -0x3
+
+    .line 31
+    return p1
+
+    .line 32
+    :cond_1
+    invoke-virtual {p0}, Lr2/h;->a()V
+
+    .line 33
+    .line 34
+    .line 35
+    iget-boolean v0, v0, Lr2/j;->V:Z
+
+    .line 36
+    .line 37
+    invoke-virtual {v2, p1, p2, p3, v0}, Lq2/d1;->F(Lk4/v;Landroidx/media3/decoder/DecoderInputBuffer;IZ)I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p1
+
+    .line 41
     return p1
 .end method

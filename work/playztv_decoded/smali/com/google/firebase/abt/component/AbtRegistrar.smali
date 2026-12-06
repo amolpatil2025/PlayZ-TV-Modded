@@ -1,6 +1,6 @@
 .class public Lcom/google/firebase/abt/component/AbtRegistrar;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lcom/google/firebase/components/ComponentRegistrar;
@@ -28,11 +28,11 @@
     return-void
 .end method
 
-.method public static synthetic a(Lcd/c;)Lia/a;
+.method public static synthetic a(Lkd/c;)Loa/a;
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lcom/google/firebase/abt/component/AbtRegistrar;->lambda$getComponents$0(Lna/c;)Lia/a;
+    invoke-static {p0}, Lcom/google/firebase/abt/component/AbtRegistrar;->lambda$getComponents$0(Lta/b;)Loa/a;
 
     .line 2
     .line 3
@@ -43,11 +43,11 @@
     return-object p0
 .end method
 
-.method private static synthetic lambda$getComponents$0(Lna/c;)Lia/a;
+.method private static synthetic lambda$getComponents$0(Lta/b;)Loa/a;
     .locals 3
 
     .line 1
-    new-instance v0, Lia/a;
+    new-instance v0, Loa/a;
 
     .line 2
     .line 3
@@ -55,7 +55,7 @@
 
     .line 4
     .line 5
-    invoke-interface {p0, v1}, Lna/c;->b(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-interface {p0, v1}, Lta/b;->a(Ljava/lang/Class;)Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -67,11 +67,11 @@
 
     .line 10
     .line 11
-    const-class v2, Lka/b;
+    const-class v2, Lqa/b;
 
     .line 12
     .line 13
-    invoke-interface {p0, v2}, Lna/c;->e(Ljava/lang/Class;)Lnb/b;
+    invoke-interface {p0, v2}, Lta/b;->d(Ljava/lang/Class;)Ltb/b;
 
     .line 14
     .line 15
@@ -79,7 +79,7 @@
     move-result-object p0
 
     .line 17
-    invoke-direct {v0, v1, p0}, Lia/a;-><init>(Landroid/content/Context;Lnb/b;)V
+    invoke-direct {v0, v1, p0}, Loa/a;-><init>(Landroid/content/Context;Ltb/b;)V
 
     .line 18
     .line 19
@@ -95,17 +95,17 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lna/b;",
+            "Lta/a;",
             ">;"
         }
     .end annotation
 
     .line 1
-    const-class v0, Lia/a;
+    const-class v0, Loa/a;
 
     .line 2
     .line 3
-    invoke-static {v0}, Lna/b;->a(Ljava/lang/Class;)Lna/a;
+    invoke-static {v0}, Lta/a;->a(Ljava/lang/Class;)Ls1/j0;
 
     .line 4
     .line 5
@@ -117,7 +117,7 @@
 
     .line 8
     .line 9
-    iput-object v1, v0, Lna/a;->a:Ljava/lang/String;
+    iput-object v1, v0, Ls1/j0;->a:Ljava/lang/String;
 
     .line 10
     .line 11
@@ -125,7 +125,7 @@
 
     .line 12
     .line 13
-    invoke-static {v2}, Lna/j;->a(Ljava/lang/Class;)Lna/j;
+    invoke-static {v2}, Lta/h;->a(Ljava/lang/Class;)Lta/h;
 
     .line 14
     .line 15
@@ -133,12 +133,12 @@
     move-result-object v2
 
     .line 17
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 18
     .line 19
     .line 20
-    new-instance v2, Lna/j;
+    new-instance v2, Lta/h;
 
     .line 21
     .line 22
@@ -148,37 +148,37 @@
     const/4 v4, 0x1
 
     .line 24
-    const-class v5, Lka/b;
+    const-class v5, Lqa/b;
 
     .line 25
     .line 26
-    invoke-direct {v2, v3, v4, v5}, Lna/j;-><init>(IILjava/lang/Class;)V
+    invoke-direct {v2, v3, v4, v5}, Lta/h;-><init>(IILjava/lang/Class;)V
 
     .line 27
     .line 28
     .line 29
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 30
     .line 31
     .line 32
-    new-instance v2, Lhc/s;
+    new-instance v2, Lo2/b;
 
     .line 33
     .line 34
-    const/4 v5, 0x3
+    const/4 v5, 0x2
 
     .line 35
-    invoke-direct {v2, v5}, Lhc/s;-><init>(I)V
+    invoke-direct {v2, v5}, Lo2/b;-><init>(I)V
 
     .line 36
     .line 37
     .line 38
-    iput-object v2, v0, Lna/a;->g:Ljava/lang/Object;
+    iput-object v2, v0, Ls1/j0;->f:Ljava/lang/Object;
 
     .line 39
     .line 40
-    invoke-virtual {v0}, Lna/a;->b()Lna/b;
+    invoke-virtual {v0}, Ls1/j0;->b()Lta/a;
 
     .line 41
     .line 42
@@ -190,7 +190,7 @@
 
     .line 45
     .line 46
-    invoke-static {v1, v2}, Landroid/support/v4/media/session/b;->p(Ljava/lang/String;Ljava/lang/String;)Lna/b;
+    invoke-static {v1, v2}, Lma/b;->v(Ljava/lang/String;Ljava/lang/String;)Lta/a;
 
     .line 47
     .line 48
@@ -198,28 +198,25 @@
     move-result-object v1
 
     .line 50
-    const/4 v2, 0x2
+    new-array v2, v5, [Lta/a;
 
     .line 51
-    new-array v2, v2, [Lna/b;
-
     .line 52
-    .line 53
     aput-object v0, v2, v3
 
+    .line 53
     .line 54
-    .line 55
     aput-object v1, v2, v4
 
+    .line 55
     .line 56
-    .line 57
     invoke-static {v2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
+    .line 57
     .line 58
     .line 59
-    .line 60
     move-result-object v0
 
-    .line 61
+    .line 60
     return-object v0
 .end method

@@ -1,6 +1,6 @@
 .class public final Lcom/google/firebase/ktx/FirebaseCommonLegacyRegistrar;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lcom/google/firebase/components/ComponentRegistrar;
@@ -32,7 +32,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lna/b;",
+            "Lta/a;",
             ">;"
         }
     .end annotation
@@ -46,7 +46,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, Landroid/support/v4/media/session/b;->p(Ljava/lang/String;Ljava/lang/String;)Lna/b;
+    invoke-static {v0, v1}, Lma/b;->v(Ljava/lang/String;Ljava/lang/String;)Lta/a;
 
     .line 6
     .line 7
@@ -54,7 +54,7 @@
     move-result-object v0
 
     .line 9
-    invoke-static {v0}, La/a;->u(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, Lcb/t1;->C(Ljava/lang/Object;)Ljava/util/List;
 
     .line 10
     .line 11

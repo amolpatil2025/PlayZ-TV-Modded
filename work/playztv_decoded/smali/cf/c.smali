@@ -1,107 +1,87 @@
-.class public abstract Lcf/c;
+.class public final Lcf/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lxe/s;
 
 
-# static fields
-.field public static final a:Lb8/j;
+# instance fields
+.field public final u:Lee/h;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 17
+.method public constructor <init>(Lee/h;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lb8/j;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x1
-
     .line 4
-    invoke-direct {v0, v1}, Lb8/j;-><init>(I)V
+    iput-object p1, p0, Lcf/c;->u:Lee/h;
 
     .line 5
     .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c()Lee/h;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcf/c;->u:Lee/h;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "CoroutineScope(coroutineContext="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
     .line 7
-    sput-object v0, Lcf/c;->a:Lb8/j;
-
     .line 8
+    iget-object v1, p0, Lcf/c;->u:Lee/h;
+
     .line 9
-    const-string v15, "EEE, dd-MM-yyyy HH:mm:ss z"
-
     .line 10
-    .line 11
-    const-string v16, "EEE MMM d yyyy HH:mm:ss z"
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 11
     .line 12
     .line 13
-    const-string v2, "EEE, dd MMM yyyy HH:mm:ss zzz"
+    const/16 v1, 0x29
 
     .line 14
     .line 15
-    const-string v3, "EEEE, dd-MMM-yy HH:mm:ss zzz"
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
-    const-string v4, "EEE MMM d HH:mm:ss yyyy"
-
     .line 18
-    .line 19
-    const-string v5, "EEE, dd-MMM-yyyy HH:mm:ss z"
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 19
     .line 20
     .line 21
-    const-string v6, "EEE, dd-MMM-yyyy HH-mm-ss z"
-
-    .line 22
-    .line 23
-    const-string v7, "EEE, dd MMM yy HH:mm:ss z"
-
-    .line 24
-    .line 25
-    const-string v8, "EEE dd-MMM-yyyy HH:mm:ss z"
-
-    .line 26
-    .line 27
-    const-string v9, "EEE dd MMM yyyy HH:mm:ss z"
-
-    .line 28
-    .line 29
-    const-string v10, "EEE dd-MMM-yyyy HH-mm-ss z"
-
-    .line 30
-    .line 31
-    const-string v11, "EEE dd-MMM-yy HH:mm:ss z"
-
-    .line 32
-    .line 33
-    const-string v12, "EEE dd MMM yy HH:mm:ss z"
-
-    .line 34
-    .line 35
-    const-string v13, "EEE,dd-MMM-yy HH:mm:ss z"
-
-    .line 36
-    .line 37
-    const-string v14, "EEE,dd-MMM-yyyy HH:mm:ss z"
-
-    .line 38
-    .line 39
-    filled-new-array/range {v2 .. v16}, [Ljava/lang/String;
-
-    .line 40
-    .line 41
-    .line 42
     move-result-object v0
 
-    .line 43
-    array-length v0, v0
-
-    .line 44
-    new-array v0, v0, [Ljava/text/DateFormat;
-
-    .line 45
-    .line 46
-    return-void
+    .line 22
+    return-object v0
 .end method

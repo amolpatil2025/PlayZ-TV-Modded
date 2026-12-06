@@ -1,562 +1,619 @@
 .class public final Lg4/y;
-.super Landroid/os/Handler;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public a:Z
+.field public final synthetic a:I
 
-.field public b:Z
+.field public final b:Lv1/j0;
 
-.field public final synthetic c:Lg4/b0;
+.field public final c:Lv1/y;
+
+.field public d:Z
+
+.field public e:Z
+
+.field public f:Z
+
+.field public g:J
+
+.field public h:J
+
+.field public i:J
 
 
 # direct methods
-.method public constructor <init>(Lg4/b0;Landroid/os/Looper;)V
-    .locals 0
+.method public constructor <init>(I)V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lg4/y;->c:Lg4/b0;
+    iput p1, p0, Lg4/y;->a:I
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    packed-switch p1, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    const/4 p1, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    iput-boolean p1, p0, Lg4/y;->a:Z
-
     .line 8
     .line 9
-    iput-boolean p1, p0, Lg4/y;->b:Z
+    new-instance p1, Lv1/j0;
 
     .line 10
     .line 11
+    const-wide/16 v0, 0x0
+
+    .line 12
+    .line 13
+    invoke-direct {p1, v0, v1}, Lv1/j0;-><init>(J)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object p1, p0, Lg4/y;->b:Lv1/j0;
+
+    .line 17
+    .line 18
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    iput-wide v0, p0, Lg4/y;->g:J
+
+    .line 24
+    .line 25
+    iput-wide v0, p0, Lg4/y;->h:J
+
+    .line 26
+    .line 27
+    iput-wide v0, p0, Lg4/y;->i:J
+
+    .line 28
+    .line 29
+    new-instance p1, Lv1/y;
+
+    .line 30
+    .line 31
+    invoke-direct {p1}, Lv1/y;-><init>()V
+
+    .line 32
+    .line 33
+    .line 34
+    iput-object p1, p0, Lg4/y;->c:Lv1/y;
+
+    .line 35
+    .line 36
     return-void
+
+    .line 37
+    :pswitch_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 38
+    .line 39
+    .line 40
+    new-instance p1, Lv1/j0;
+
+    .line 41
+    .line 42
+    const-wide/16 v0, 0x0
+
+    .line 43
+    .line 44
+    invoke-direct {p1, v0, v1}, Lv1/j0;-><init>(J)V
+
+    .line 45
+    .line 46
+    .line 47
+    iput-object p1, p0, Lg4/y;->b:Lv1/j0;
+
+    .line 48
+    .line 49
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
+    .line 50
+    .line 51
+    .line 52
+    .line 53
+    .line 54
+    iput-wide v0, p0, Lg4/y;->g:J
+
+    .line 55
+    .line 56
+    iput-wide v0, p0, Lg4/y;->h:J
+
+    .line 57
+    .line 58
+    iput-wide v0, p0, Lg4/y;->i:J
+
+    .line 59
+    .line 60
+    new-instance p1, Lv1/y;
+
+    .line 61
+    .line 62
+    invoke-direct {p1}, Lv1/y;-><init>()V
+
+    .line 63
+    .line 64
+    .line 65
+    iput-object p1, p0, Lg4/y;->c:Lv1/y;
+
+    .line 66
+    .line 67
+    return-void
+
+    .line 68
+    nop
+
+    .line 69
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public static b(I[B)I
+    .locals 2
+
+    .line 1
+    aget-byte v0, p1, p0
+
+    .line 2
+    .line 3
+    and-int/lit16 v0, v0, 0xff
+
+    .line 4
+    .line 5
+    shl-int/lit8 v0, v0, 0x18
+
+    .line 6
+    .line 7
+    add-int/lit8 v1, p0, 0x1
+
+    .line 8
+    .line 9
+    aget-byte v1, p1, v1
+
+    .line 10
+    .line 11
+    and-int/lit16 v1, v1, 0xff
+
+    .line 12
+    .line 13
+    shl-int/lit8 v1, v1, 0x10
+
+    .line 14
+    .line 15
+    or-int/2addr v0, v1
+
+    .line 16
+    add-int/lit8 v1, p0, 0x2
+
+    .line 17
+    .line 18
+    aget-byte v1, p1, v1
+
+    .line 19
+    .line 20
+    and-int/lit16 v1, v1, 0xff
+
+    .line 21
+    .line 22
+    shl-int/lit8 v1, v1, 0x8
+
+    .line 23
+    .line 24
+    or-int/2addr v0, v1
+
+    .line 25
+    add-int/lit8 p0, p0, 0x3
+
+    .line 26
+    .line 27
+    aget-byte p0, p1, p0
+
+    .line 28
+    .line 29
+    and-int/lit16 p0, p0, 0xff
+
+    .line 30
+    .line 31
+    or-int/2addr p0, v0
+
+    .line 32
+    return p0
+.end method
+
+.method public static c(Lv1/y;)J
+    .locals 17
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    iget v1, v0, Lv1/y;->b:I
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lv1/y;->a()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v2
+
+    .line 9
+    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
+
+    .line 10
+    .line 11
+    .line 12
+    .line 13
+    .line 14
+    const/16 v5, 0x9
+
+    .line 15
+    .line 16
+    if-ge v2, v5, :cond_0
+
+    .line 17
+    .line 18
+    return-wide v3
+
+    .line 19
+    :cond_0
+    new-array v2, v5, [B
+
+    .line 20
+    .line 21
+    const/4 v6, 0x0
+
+    .line 22
+    invoke-virtual {v0, v2, v6, v5}, Lv1/y;->k([BII)V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Lv1/y;->N(I)V
+
+    .line 26
+    .line 27
+    .line 28
+    aget-byte v0, v2, v6
+
+    .line 29
+    .line 30
+    and-int/lit16 v1, v0, 0xc4
+
+    .line 31
+    .line 32
+    const/16 v5, 0x44
+
+    .line 33
+    .line 34
+    if-eq v1, v5, :cond_1
+
+    .line 35
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :cond_1
+    const/4 v1, 0x2
+
+    .line 38
+    aget-byte v1, v2, v1
+
+    .line 39
+    .line 40
+    and-int/lit8 v5, v1, 0x4
+
+    .line 41
+    .line 42
+    const/4 v6, 0x4
+
+    .line 43
+    if-eq v5, v6, :cond_2
+
+    .line 44
+    .line 45
+    goto :goto_0
+
+    .line 46
+    :cond_2
+    aget-byte v5, v2, v6
+
+    .line 47
+    .line 48
+    and-int/lit8 v7, v5, 0x4
+
+    .line 49
+    .line 50
+    if-eq v7, v6, :cond_3
+
+    .line 51
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :cond_3
+    const/4 v6, 0x5
+
+    .line 54
+    aget-byte v7, v2, v6
+
+    .line 55
+    .line 56
+    const/4 v8, 0x1
+
+    .line 57
+    and-int/2addr v7, v8
+
+    .line 58
+    if-eq v7, v8, :cond_4
+
+    .line 59
+    .line 60
+    goto :goto_0
+
+    .line 61
+    :cond_4
+    const/16 v7, 0x8
+
+    .line 62
+    .line 63
+    aget-byte v7, v2, v7
+
+    .line 64
+    .line 65
+    const/4 v9, 0x3
+
+    .line 66
+    and-int/2addr v7, v9
+
+    .line 67
+    if-ne v7, v9, :cond_5
+
+    .line 68
+    .line 69
+    int-to-long v3, v0
+
+    .line 70
+    const-wide/16 v10, 0x38
+
+    .line 71
+    .line 72
+    and-long/2addr v10, v3
+
+    .line 73
+    shr-long/2addr v10, v9
+
+    .line 74
+    const/16 v0, 0x1e
+
+    .line 75
+    .line 76
+    shl-long/2addr v10, v0
+
+    .line 77
+    const-wide/16 v12, 0x3
+
+    .line 78
+    .line 79
+    and-long/2addr v3, v12
+
+    .line 80
+    const/16 v0, 0x1c
+
+    .line 81
+    .line 82
+    shl-long/2addr v3, v0
+
+    .line 83
+    or-long/2addr v3, v10
+
+    .line 84
+    aget-byte v0, v2, v8
+
+    .line 85
+    .line 86
+    int-to-long v7, v0
+
+    .line 87
+    const-wide/16 v10, 0xff
+
+    .line 88
+    .line 89
+    and-long/2addr v7, v10
+
+    .line 90
+    const/16 v0, 0x14
+
+    .line 91
+    .line 92
+    shl-long/2addr v7, v0
+
+    .line 93
+    or-long/2addr v3, v7
+
+    .line 94
+    int-to-long v0, v1
+
+    .line 95
+    const-wide/16 v7, 0xf8
+
+    .line 96
+    .line 97
+    and-long v14, v0, v7
+
+    .line 98
+    .line 99
+    shr-long/2addr v14, v9
+
+    .line 100
+    const/16 v16, 0xf
+
+    .line 101
+    .line 102
+    shl-long v14, v14, v16
+
+    .line 103
+    .line 104
+    or-long/2addr v3, v14
+
+    .line 105
+    and-long/2addr v0, v12
+
+    .line 106
+    const/16 v12, 0xd
+
+    .line 107
+    .line 108
+    shl-long/2addr v0, v12
+
+    .line 109
+    or-long/2addr v0, v3
+
+    .line 110
+    aget-byte v2, v2, v9
+
+    .line 111
+    .line 112
+    int-to-long v2, v2
+
+    .line 113
+    and-long/2addr v2, v10
+
+    .line 114
+    shl-long/2addr v2, v6
+
+    .line 115
+    or-long/2addr v0, v2
+
+    .line 116
+    int-to-long v2, v5
+
+    .line 117
+    and-long/2addr v2, v7
+
+    .line 118
+    shr-long/2addr v2, v9
+
+    .line 119
+    or-long/2addr v0, v2
+
+    .line 120
+    return-wide v0
+
+    .line 121
+    :cond_5
+    :goto_0
+    return-wide v3
 .end method
 
 
 # virtual methods
-.method public final a(ZZ)V
+.method public final a(Lz2/o;)V
     .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lg4/y;->a:Z
+    iget v0, p0, Lg4/y;->a:I
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    const/4 v2, 0x1
-
     .line 5
-    if-eqz v0, :cond_0
-
     .line 6
+    sget-object v0, Lv1/m0;->c:[B
+
     .line 7
-    if-eqz p1, :cond_0
-
     .line 8
-    .line 9
-    move p1, v2
+    iget-object v1, p0, Lg4/y;->c:Lv1/y;
 
+    .line 9
     .line 10
-    goto :goto_0
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 11
-    :cond_0
-    move p1, v1
-
     .line 12
-    :goto_0
-    iput-boolean p1, p0, Lg4/y;->a:Z
-
     .line 13
+    array-length v2, v0
+
     .line 14
-    iget-boolean p1, p0, Lg4/y;->b:Z
+    invoke-virtual {v1, v2, v0}, Lv1/y;->L(I[B)V
 
     .line 15
     .line 16
-    if-eqz p1, :cond_1
-
     .line 17
+    const/4 v0, 0x1
+
     .line 18
-    if-eqz p2, :cond_1
+    iput-boolean v0, p0, Lg4/y;->d:Z
 
     .line 19
     .line 20
-    move v1, v2
+    invoke-interface {p1}, Lz2/o;->l()V
 
     .line 21
-    :cond_1
-    iput-boolean v1, p0, Lg4/y;->b:Z
-
     .line 22
     .line 23
-    invoke-virtual {p0, v2}, Landroid/os/Handler;->hasMessages(I)Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p1
-
-    .line 27
-    if-nez p1, :cond_2
-
-    .line 28
-    .line 29
-    invoke-virtual {p0, v2}, Landroid/os/Handler;->sendEmptyMessage(I)Z
-
-    .line 30
-    .line 31
-    .line 32
-    :cond_2
     return-void
-.end method
 
-.method public final handleMessage(Landroid/os/Message;)V
-    .locals 16
-
-    .line 1
-    move-object/from16 v1, p0
-
-    .line 2
-    .line 3
-    move-object/from16 v0, p1
-
-    .line 4
-    .line 5
-    iget-object v2, v1, Lg4/y;->c:Lg4/b0;
-
-    .line 6
-    .line 7
-    iget-object v3, v2, Lg4/b0;->g:Lg4/h1;
-
-    .line 8
-    .line 9
-    iget v4, v0, Landroid/os/Message;->what:I
-
-    .line 10
-    .line 11
-    const/4 v5, 0x1
-
-    .line 12
-    if-ne v4, v5, :cond_5
-
-    .line 13
-    .line 14
-    iget-object v0, v2, Lg4/b0;->s:Lg4/j1;
-
-    .line 15
-    .line 16
-    iget-object v4, v2, Lg4/b0;->t:Lg4/l1;
-
-    .line 17
-    .line 18
-    invoke-virtual {v4}, Lg4/l1;->x()Lp1/f1;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v4
-
-    .line 22
-    iget-object v6, v2, Lg4/b0;->t:Lg4/l1;
-
-    .line 23
     .line 24
-    invoke-virtual {v6}, Lg4/l1;->b()Lg4/r1;
+    :pswitch_0
+    sget-object v0, Lv1/m0;->c:[B
 
     .line 25
     .line 26
-    .line 27
-    move-result-object v6
+    iget-object v1, p0, Lg4/y;->c:Lv1/y;
 
+    .line 27
     .line 28
-    iget-object v7, v2, Lg4/b0;->s:Lg4/j1;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 29
     .line 30
-    iget v7, v7, Lg4/j1;->k:I
-
     .line 31
+    array-length v2, v0
+
     .line 32
-    invoke-virtual {v0, v4, v6, v7}, Lg4/j1;->c(Lp1/f1;Lg4/r1;I)Lg4/j1;
+    invoke-virtual {v1, v2, v0}, Lv1/y;->L(I[B)V
 
     .line 33
     .line 34
     .line 35
-    move-result-object v0
+    const/4 v0, 0x1
 
     .line 36
-    iput-object v0, v2, Lg4/b0;->s:Lg4/j1;
+    iput-boolean v0, p0, Lg4/y;->d:Z
 
     .line 37
     .line 38
-    iget-boolean v10, v1, Lg4/y;->a:Z
+    invoke-interface {p1}, Lz2/o;->l()V
 
     .line 39
     .line 40
-    iget-boolean v11, v1, Lg4/y;->b:Z
-
     .line 41
-    .line 42
-    invoke-virtual {v3, v0}, Lg4/h1;->e(Lg4/j1;)Lg4/j1;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v4
-
-    .line 46
-    iget-object v12, v3, Lg4/h1;->e:Lub/o;
-
-    .line 47
-    .line 48
-    invoke-virtual {v12}, Lub/o;->t()Laa/j0;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v13
-
-    .line 52
-    const/4 v15, 0x0
-
-    .line 53
-    :goto_0
-    invoke-interface {v13}, Ljava/util/List;->size()I
-
-    .line 54
-    .line 55
-    .line 56
-    move-result v0
-
-    .line 57
-    if-ge v15, v0, :cond_4
-
-    .line 58
-    .line 59
-    invoke-interface {v13, v15}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object v0
-
-    .line 63
-    move-object v6, v0
-
-    .line 64
-    check-cast v6, Lg4/s;
-
-    .line 65
-    .line 66
-    :try_start_0
-    invoke-virtual {v12, v6}, Lub/o;->B(Lg4/s;)Lg4/n1;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v0
-
-    .line 70
-    if-eqz v0, :cond_0
-
-    .line 71
-    .line 72
-    invoke-virtual {v0}, Lg4/n1;->c()I
-
-    .line 73
-    .line 74
-    .line 75
-    move-result v0
-
-    .line 76
-    move v7, v0
-
-    .line 77
-    goto :goto_1
-
-    .line 78
-    :catch_0
-    move-exception v0
-
-    .line 79
-    move-object v14, v6
-
-    .line 80
-    goto :goto_3
-
-    .line 81
-    :catch_1
-    move-object v14, v6
-
-    .line 82
-    goto :goto_4
-
-    .line 83
-    :cond_0
-    invoke-virtual {v2, v6}, Lg4/b0;->h(Lg4/s;)Z
-
-    .line 84
-    .line 85
-    .line 86
-    move-result v0
-
-    .line 87
-    if-nez v0, :cond_1
-
-    .line 88
-    .line 89
-    goto :goto_6
-
-    .line 90
-    :cond_1
-    const/4 v7, 0x0
-
-    .line 91
-    :goto_1
-    invoke-virtual {v12, v6}, Lub/o;->A(Lg4/s;)Lg4/j1;
-
-    .line 92
-    .line 93
-    .line 94
-    move-result-object v0
-
-    .line 95
-    if-eqz v0, :cond_2
-
-    .line 96
-    .line 97
-    goto :goto_5
-
-    .line 98
-    :cond_2
-    invoke-virtual {v12, v6}, Lub/o;->z(Lg4/s;)Lp1/p0;
-
-    .line 99
-    .line 100
-    .line 101
-    invoke-virtual {v12, v6}, Lub/o;->s(Lg4/s;)Lp1/s0;
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-object v8
-
-    .line 105
-    iget-object v9, v2, Lg4/b0;->t:Lg4/l1;
-
-    .line 106
-    .line 107
-    invoke-virtual {v9}, Lg4/l1;->w()Lp1/s0;
-
-    .line 108
-    .line 109
-    .line 110
-    move-result-object v9
-
-    .line 111
-    invoke-static {v8, v9}, Lq1/c;->C(Lp1/s0;Lp1/s0;)Lp1/s0;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object v9
-    :try_end_0
-    .catch Landroid/os/DeadObjectException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 115
-    move-object v8, v6
-
-    .line 116
-    :try_start_1
-    iget-object v6, v8, Lg4/s;->d:Lg4/r;
-
-    .line 117
-    .line 118
-    invoke-static {v6}, Ls1/d;->h(Ljava/lang/Object;)V
-    :try_end_1
-    .catch Landroid/os/DeadObjectException; {:try_start_1 .. :try_end_1} :catch_4
-    .catch Landroid/os/RemoteException; {:try_start_1 .. :try_end_1} :catch_3
-
-    .line 119
-    .line 120
-    .line 121
-    if-nez v0, :cond_3
-
-    .line 122
-    .line 123
-    move-object v14, v8
-
-    .line 124
-    move-object v8, v4
-
-    .line 125
-    goto :goto_2
-
-    .line 126
-    :cond_3
-    move-object v14, v8
-
-    .line 127
-    move-object v8, v0
-
-    .line 128
-    :goto_2
-    :try_start_2
-    invoke-interface/range {v6 .. v11}, Lg4/r;->l(ILg4/j1;Lp1/s0;ZZ)V
-    :try_end_2
-    .catch Landroid/os/DeadObjectException; {:try_start_2 .. :try_end_2} :catch_5
-    .catch Landroid/os/RemoteException; {:try_start_2 .. :try_end_2} :catch_2
-
-    .line 129
-    .line 130
-    .line 131
-    goto :goto_5
-
-    .line 132
-    :catch_2
-    move-exception v0
-
-    .line 133
-    goto :goto_3
-
-    .line 134
-    :catch_3
-    move-exception v0
-
-    .line 135
-    move-object v14, v8
-
-    .line 136
-    goto :goto_3
-
-    .line 137
-    :catch_4
-    move-object v14, v8
-
-    .line 138
-    goto :goto_4
-
-    .line 139
-    :goto_3
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    .line 140
-    .line 141
-    const-string v7, "Exception in "
-
-    .line 142
-    .line 143
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 144
-    .line 145
-    .line 146
-    invoke-virtual {v6, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 147
-    .line 148
-    .line 149
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 150
-    .line 151
-    .line 152
-    move-result-object v6
-
-    .line 153
-    const-string v7, "MediaSessionImpl"
-
-    .line 154
-    .line 155
-    invoke-static {v7, v6, v0}, Ls1/b;->q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 156
-    .line 157
-    .line 158
-    goto :goto_5
-
-    .line 159
-    :catch_5
-    :goto_4
-    iget-object v0, v3, Lg4/h1;->e:Lub/o;
-
-    .line 160
-    .line 161
-    invoke-virtual {v0, v14}, Lub/o;->O(Lg4/s;)V
-
-    .line 162
-    .line 163
-    .line 164
-    :goto_5
-    add-int/lit8 v15, v15, 0x1
-
-    .line 165
-    .line 166
-    goto :goto_0
-
-    .line 167
-    :cond_4
-    :goto_6
-    iput-boolean v5, v1, Lg4/y;->a:Z
-
-    .line 168
-    .line 169
-    iput-boolean v5, v1, Lg4/y;->b:Z
-
-    .line 170
-    .line 171
     return-void
 
-    .line 172
-    :cond_5
-    new-instance v2, Ljava/lang/IllegalStateException;
+    .line 42
+    nop
 
-    .line 173
-    .line 174
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    .line 175
-    .line 176
-    const-string v4, "Invalid message what="
-
-    .line 177
-    .line 178
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 179
-    .line 180
-    .line 181
-    iget v0, v0, Landroid/os/Message;->what:I
-
-    .line 182
-    .line 183
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 184
-    .line 185
-    .line 186
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 187
-    .line 188
-    .line 189
-    move-result-object v0
-
-    .line 190
-    invoke-direct {v2, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 191
-    .line 192
-    .line 193
-    throw v2
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

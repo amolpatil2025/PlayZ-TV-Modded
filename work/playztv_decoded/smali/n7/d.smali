@@ -1,170 +1,151 @@
-.class public final Ln7/d;
-.super Ljava/lang/Thread;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final enum Ln7/d;
+.super Ljava/lang/Enum;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final u:Ljava/lang/ref/WeakReference;
+# static fields
+.field public static final enum u:Ln7/d;
 
-.field public final v:J
+.field public static final enum v:Ln7/d;
 
-.field public final w:Ljava/util/concurrent/CountDownLatch;
+.field public static final enum w:Ln7/d;
 
-.field public x:Z
+.field public static final synthetic x:[Ln7/d;
 
 
 # direct methods
-.method public constructor <init>(Ln7/b;J)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 7
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Thread;-><init>()V
+    new-instance v0, Ln7/d;
 
     .line 2
     .line 3
-    .line 4
-    new-instance v0, Ljava/lang/ref/WeakReference;
+    const-string v1, "NETWORK_UNMETERED"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, Ln7/d;->u:Ljava/lang/ref/WeakReference;
+    sput-object v0, Ln7/d;->u:Ln7/d;
 
     .line 10
     .line 11
-    iput-wide p2, p0, Ln7/d;->v:J
+    new-instance v1, Ln7/d;
 
     .line 12
     .line 13
-    new-instance p1, Ljava/util/concurrent/CountDownLatch;
+    const-string v3, "DEVICE_IDLE"
 
     .line 14
     .line 15
-    const/4 p2, 0x1
+    const/4 v4, 0x1
 
     .line 16
-    invoke-direct {p1, p2}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
+    invoke-direct {v1, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    iput-object p1, p0, Ln7/d;->w:Ljava/util/concurrent/CountDownLatch;
+    sput-object v1, Ln7/d;->v:Ln7/d;
 
     .line 20
     .line 21
-    const/4 p1, 0x0
+    new-instance v3, Ln7/d;
 
     .line 22
-    iput-boolean p1, p0, Ln7/d;->x:Z
-
     .line 23
+    const-string v5, "DEVICE_CHARGING"
+
     .line 24
-    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
-
     .line 25
+    const/4 v6, 0x2
+
     .line 26
+    invoke-direct {v3, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 27
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, Ln7/d;->u:Ljava/lang/ref/WeakReference;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    :try_start_0
-    iget-object v2, p0, Ln7/d;->w:Ljava/util/concurrent/CountDownLatch;
-
-    .line 5
-    .line 6
-    iget-wide v3, p0, Ln7/d;->v:J
-
-    .line 7
-    .line 8
-    sget-object v5, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
-
-    .line 9
-    .line 10
-    invoke-virtual {v2, v3, v4, v5}, Ljava/util/concurrent/CountDownLatch;->await(JLjava/util/concurrent/TimeUnit;)Z
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v2
-
-    .line 14
-    if-nez v2, :cond_0
-
-    .line 15
-    .line 16
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v2
-
-    .line 20
-    check-cast v2, Ln7/b;
-
-    .line 21
-    .line 22
-    if-eqz v2, :cond_0
-
-    .line 23
-    .line 24
-    invoke-virtual {v2}, Ln7/b;->b()V
-
-    .line 25
-    .line 26
-    .line 27
-    iput-boolean v1, p0, Ln7/d;->x:Z
-    :try_end_0
-    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 28
     .line 29
-    return-void
+    sput-object v3, Ln7/d;->w:Ln7/d;
 
     .line 30
-    :catch_0
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
     .line 31
-    .line 32
-    .line 33
-    move-result-object v0
+    const/4 v5, 0x3
 
+    .line 32
+    new-array v5, v5, [Ln7/d;
+
+    .line 33
     .line 34
-    check-cast v0, Ln7/b;
+    aput-object v0, v5, v2
 
     .line 35
     .line 36
-    if-eqz v0, :cond_0
+    aput-object v1, v5, v4
 
     .line 37
     .line 38
-    invoke-virtual {v0}, Ln7/b;->b()V
+    aput-object v3, v5, v6
 
     .line 39
     .line 40
-    .line 41
-    iput-boolean v1, p0, Ln7/d;->x:Z
+    sput-object v5, Ln7/d;->x:[Ln7/d;
 
+    .line 41
     .line 42
-    .line 43
-    :cond_0
     return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Ln7/d;
+    .locals 1
+
+    .line 1
+    const-class v0, Ln7/d;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Ln7/d;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Ln7/d;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ln7/d;->x:[Ln7/d;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, [Ln7/d;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Ln7/d;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,468 +1,831 @@
 .class public final Lcd/a;
-.super Lr4/e0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lf1/g;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic d:I
+.field public final synthetic d:Lcom/playz/tv/room/db/AppDatabase_Impl;
 
 
 # direct methods
-.method public constructor <init>(Lcd/c;Lr4/x;)V
-    .locals 0
-
-    const/4 p1, 0x0
-
-    iput p1, p0, Lcd/a;->d:I
-
-    .line 2
-    const-string p1, "database"
-
-    invoke-static {p2, p1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 3
-    invoke-direct {p0, p2}, Lr4/e0;-><init>(Lr4/x;)V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lr4/x;)V
-    .locals 1
+.method public constructor <init>(Lcom/playz/tv/room/db/AppDatabase_Impl;)V
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    iput-object p1, p0, Lcd/a;->d:Lcom/playz/tv/room/db/AppDatabase_Impl;
 
-    iput v0, p0, Lcd/a;->d:I
+    .line 2
+    .line 3
+    const/4 p1, 0x7
 
-    invoke-direct {p0, p1}, Lr4/e0;-><init>(Lr4/x;)V
+    .line 4
+    const-string v0, "55fc1c00cb9f300191f698d4f31498b3"
 
+    .line 5
+    .line 6
+    const-string v1, "6510b7f371a208a0b082543f75fd120f"
+
+    .line 7
+    .line 8
+    invoke-direct {p0, p1, v0, v1}, Lf1/g;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()Ljava/lang/String;
+.method public final a(Lb5/a;)V
     .locals 1
 
     .line 1
-    iget v0, p0, Lcd/a;->d:I
+    const-string v0, "CREATE TABLE IF NOT EXISTS `fav_channels` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `name` TEXT, `image` TEXT, `link` TEXT, `playlist` TEXT)"
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-static {p1, v0}, Lt1/f;->h(Lb5/a;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    const-string v0, "DELETE FROM requests"
+    const-string v0, "CREATE TABLE IF NOT EXISTS `fav_data` (`id` INTEGER NOT NULL, `events` TEXT, `eventCats` TEXT, `categories` TEXT, `sports` TEXT, `highlights` TEXT, PRIMARY KEY(`id`))"
 
     .line 7
     .line 8
-    return-object v0
+    invoke-static {p1, v0}, Lt1/f;->h(Lb5/a;Ljava/lang/String;)V
 
     .line 9
-    :pswitch_0
-    const-string v0, "INSERT OR ABORT INTO `requests` (`_id`,`_namespace`,`_url`,`_file`,`_group`,`_priority`,`_headers`,`_written_bytes`,`_total_bytes`,`_status`,`_error`,`_network_type`,`_created`,`_tag`,`_enqueue_action`,`_identifier`,`_download_on_enqueue`,`_extras`,`_auto_retry_max_attempts`,`_auto_retry_attempts`) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)"
-
     .line 10
     .line 11
-    return-object v0
-
-    .line 12
-    nop
-
-    .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public e(La5/l;Ljava/lang/Object;)V
-    .locals 4
-
-    .line 1
-    check-cast p2, Lcd/e;
-
-    .line 2
-    .line 3
-    iget v0, p2, Lcd/e;->u:I
-
-    .line 4
-    .line 5
-    int-to-long v0, v0
-
-    .line 6
-    const/4 v2, 0x1
-
-    .line 7
-    invoke-interface {p1, v2, v0, v1}, Lz4/c;->M(IJ)V
-
-    .line 8
-    .line 9
-    .line 10
-    const/4 v0, 0x2
-
-    .line 11
-    iget-object v1, p2, Lcd/e;->v:Ljava/lang/String;
+    const-string v0, "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)"
 
     .line 12
     .line 13
-    invoke-interface {p1, v1, v0}, Lz4/c;->T(Ljava/lang/String;I)V
+    invoke-static {p1, v0}, Lt1/f;->h(Lb5/a;Ljava/lang/String;)V
 
     .line 14
     .line 15
     .line 16
-    const/4 v0, 0x3
+    const-string v0, "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, \'55fc1c00cb9f300191f698d4f31498b3\')"
 
     .line 17
-    iget-object v1, p2, Lcd/e;->w:Ljava/lang/String;
-
     .line 18
+    invoke-static {p1, v0}, Lt1/f;->h(Lb5/a;Ljava/lang/String;)V
+
     .line 19
-    invoke-interface {p1, v1, v0}, Lz4/c;->T(Ljava/lang/String;I)V
+    .line 20
+    .line 21
+    return-void
+.end method
+
+.method public final c(Lb5/a;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "DROP TABLE IF EXISTS `fav_channels`"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lt1/f;->h(Lb5/a;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v0, "DROP TABLE IF EXISTS `fav_data`"
+
+    .line 7
+    .line 8
+    invoke-static {p1, v0}, Lt1/f;->h(Lb5/a;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final r(Lb5/a;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final s(Lb5/a;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcd/a;->d:Lcom/playz/tv/room/db/AppDatabase_Impl;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lu4/w;->o(Lb5/a;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final t(Lb5/a;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final u(Lb5/a;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Lma/b;->A(Lb5/a;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public final v(Lb5/a;)Ls7/a;
+    .locals 18
+
+    .line 1
+    move-object/from16 v0, p1
+
+    .line 2
+    .line 3
+    new-instance v1, Ljava/util/HashMap;
+
+    .line 4
+    .line 5
+    const/4 v2, 0x5
+
+    .line 6
+    invoke-direct {v1, v2}, Ljava/util/HashMap;-><init>(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    new-instance v3, Lz4/h;
+
+    .line 10
+    .line 11
+    const/4 v8, 0x0
+
+    .line 12
+    const/4 v5, 0x1
+
+    .line 13
+    const/4 v4, 0x1
+
+    .line 14
+    const-string v6, "id"
+
+    .line 15
+    .line 16
+    const-string v7, "INTEGER"
+
+    .line 17
+    .line 18
+    const/4 v9, 0x1
+
+    .line 19
+    invoke-direct/range {v3 .. v9}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 20
     .line 21
     .line 22
-    const/4 v0, 0x4
+    const-string v2, "id"
 
     .line 23
-    iget-object v1, p2, Lcd/e;->x:Ljava/lang/String;
-
     .line 24
-    .line 25
-    invoke-interface {p1, v1, v0}, Lz4/c;->T(Ljava/lang/String;I)V
+    invoke-virtual {v1, v2, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 25
     .line 26
     .line 27
-    .line 28
-    iget v0, p2, Lcd/e;->y:I
+    new-instance v4, Lz4/h;
 
+    .line 28
     .line 29
+    const/4 v9, 0x0
+
     .line 30
-    int-to-long v0, v0
+    const/4 v6, 0x1
 
     .line 31
-    const/4 v2, 0x5
+    const/4 v5, 0x0
 
     .line 32
-    invoke-interface {p1, v2, v0, v1}, Lz4/c;->M(IJ)V
+    const-string v7, "name"
 
     .line 33
     .line 34
-    .line 35
-    iget-object v0, p2, Lcd/e;->z:Lbd/h;
+    const-string v8, "TEXT"
 
+    .line 35
     .line 36
+    const/4 v10, 0x0
+
     .line 37
-    const-string v1, "priority"
+    invoke-direct/range {v4 .. v10}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 38
     .line 39
-    invoke-static {v0, v1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 40
+    const-string v3, "name"
+
     .line 41
     .line 42
-    iget v0, v0, Lbd/h;->u:I
+    invoke-virtual {v1, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 43
     .line 44
-    const/4 v1, 0x6
-
     .line 45
-    int-to-long v2, v0
+    new-instance v5, Lz4/h;
 
     .line 46
-    invoke-interface {p1, v1, v2, v3}, Lz4/c;->M(IJ)V
-
     .line 47
+    const/4 v10, 0x0
+
     .line 48
+    const/4 v7, 0x1
+
     .line 49
-    iget-object v0, p2, Lcd/e;->A:Ljava/util/Map;
+    const/4 v6, 0x0
 
     .line 50
-    .line 51
-    invoke-static {v0}, Lt7/j;->y(Ljava/util/Map;)Ljava/lang/String;
+    const-string v8, "image"
 
+    .line 51
     .line 52
+    const-string v9, "TEXT"
+
     .line 53
     .line 54
-    move-result-object v0
+    const/4 v11, 0x0
 
     .line 55
-    const/4 v1, 0x7
+    invoke-direct/range {v5 .. v11}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 56
-    invoke-interface {p1, v0, v1}, Lz4/c;->T(Ljava/lang/String;I)V
-
     .line 57
     .line 58
+    const-string v3, "image"
+
     .line 59
-    const/16 v0, 0x8
-
     .line 60
-    .line 61
-    iget-wide v1, p2, Lcd/e;->B:J
+    invoke-virtual {v1, v3, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 61
     .line 62
     .line 63
-    invoke-interface {p1, v0, v1, v2}, Lz4/c;->M(IJ)V
+    new-instance v6, Lz4/h;
 
     .line 64
     .line 65
+    const/4 v11, 0x0
+
     .line 66
-    const/16 v0, 0x9
+    const/4 v8, 0x1
 
     .line 67
+    const/4 v7, 0x0
+
     .line 68
-    iget-wide v1, p2, Lcd/e;->C:J
+    const-string v9, "link"
 
     .line 69
     .line 70
-    invoke-interface {p1, v0, v1, v2}, Lz4/c;->M(IJ)V
+    const-string v10, "TEXT"
 
     .line 71
     .line 72
+    const/4 v12, 0x0
+
     .line 73
-    iget-object v0, p2, Lcd/e;->D:Lbd/l;
+    invoke-direct/range {v6 .. v12}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
     .line 74
     .line 75
-    const-string v1, "status"
-
     .line 76
-    .line 77
-    invoke-static {v0, v1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v3, "link"
 
+    .line 77
     .line 78
+    invoke-virtual {v1, v3, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 79
     .line 80
-    iget v0, v0, Lbd/l;->u:I
-
     .line 81
-    .line 82
-    const/16 v1, 0xa
+    new-instance v7, Lz4/h;
 
+    .line 82
     .line 83
+    const/4 v12, 0x0
+
     .line 84
-    int-to-long v2, v0
+    const/4 v9, 0x1
 
     .line 85
-    invoke-interface {p1, v1, v2, v3}, Lz4/c;->M(IJ)V
+    const/4 v8, 0x0
 
     .line 86
+    const-string v10, "playlist"
+
     .line 87
     .line 88
-    iget-object v0, p2, Lcd/e;->E:Lbd/b;
+    const-string v11, "TEXT"
 
     .line 89
     .line 90
-    const-string v1, "error"
+    const/4 v13, 0x0
 
     .line 91
-    .line 92
-    invoke-static {v0, v1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct/range {v7 .. v13}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
+    .line 92
     .line 93
     .line 94
+    const-string v3, "playlist"
+
     .line 95
-    iget v0, v0, Lbd/b;->u:I
-
     .line 96
-    .line 97
-    const/16 v1, 0xb
+    invoke-virtual {v1, v3, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 97
     .line 98
     .line 99
-    int-to-long v2, v0
+    new-instance v3, Ljava/util/HashSet;
 
     .line 100
-    invoke-interface {p1, v1, v2, v3}, Lz4/c;->M(IJ)V
-
     .line 101
-    .line 102
-    .line 103
-    iget-object v0, p2, Lcd/e;->F:Lbd/g;
+    const/4 v4, 0x0
 
+    .line 102
+    invoke-direct {v3, v4}, Ljava/util/HashSet;-><init>(I)V
+
+    .line 103
     .line 104
     .line 105
-    const-string v1, "networkType"
+    new-instance v5, Ljava/util/HashSet;
 
     .line 106
     .line 107
-    invoke-static {v0, v1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {v5, v4}, Ljava/util/HashSet;-><init>(I)V
 
     .line 108
     .line 109
     .line 110
-    iget v0, v0, Lbd/g;->u:I
+    new-instance v6, Lz4/k;
 
     .line 111
     .line 112
-    const/16 v1, 0xc
+    const-string v7, "fav_channels"
 
     .line 113
     .line 114
-    int-to-long v2, v0
+    invoke-direct {v6, v7, v1, v3, v5}, Lz4/k;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/AbstractSet;Ljava/util/AbstractSet;)V
 
     .line 115
-    invoke-interface {p1, v1, v2, v3}, Lz4/c;->M(IJ)V
-
     .line 116
     .line 117
-    .line 118
-    const/16 v0, 0xd
+    invoke-static {v0, v7}, La/a;->u(Lb5/a;Ljava/lang/String;)Lz4/k;
 
+    .line 118
     .line 119
     .line 120
-    iget-wide v1, p2, Lcd/e;->G:J
+    move-result-object v1
 
     .line 121
-    .line 122
-    invoke-interface {p1, v0, v1, v2}, Lz4/c;->M(IJ)V
+    invoke-virtual {v6, v1}, Lz4/k;->equals(Ljava/lang/Object;)Z
 
+    .line 122
     .line 123
     .line 124
+    move-result v3
+
     .line 125
-    iget-object v0, p2, Lcd/e;->H:Ljava/lang/String;
+    const-string v5, "\n Found:\n"
 
     .line 126
     .line 127
-    const/16 v1, 0xe
+    if-nez v3, :cond_0
 
     .line 128
     .line 129
-    if-nez v0, :cond_0
+    new-instance v0, Ls7/a;
 
     .line 130
     .line 131
-    invoke-interface {p1, v1}, Lz4/c;->b(I)V
+    new-instance v2, Ljava/lang/StringBuilder;
 
     .line 132
     .line 133
-    .line 134
-    goto :goto_0
+    const-string v3, "fav_channels(com.playz.tv.room.FavChannelEntity).\n Expected:\n"
 
+    .line 134
     .line 135
-    :cond_0
-    invoke-interface {p1, v0, v1}, Lz4/c;->T(Ljava/lang/String;I)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 136
     .line 137
     .line 138
-    :goto_0
-    iget-object v0, p2, Lcd/e;->I:Lbd/a;
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 139
     .line 140
-    const-string v1, "enqueueAction"
-
     .line 141
-    .line 142
-    invoke-static {v0, v1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 142
     .line 143
     .line 144
-    .line 145
-    iget v0, v0, Lbd/a;->u:I
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 145
     .line 146
     .line 147
-    const/16 v1, 0xf
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 148
     .line 149
-    int-to-long v2, v0
-
     .line 150
-    invoke-interface {p1, v1, v2, v3}, Lz4/c;->M(IJ)V
+    move-result-object v1
 
     .line 151
-    .line 152
-    .line 153
-    const/16 v0, 0x10
+    const/4 v2, 0x1
 
+    .line 152
+    invoke-direct {v0, v4, v1, v2}, Ls7/a;-><init>(ZLjava/lang/String;I)V
+
+    .line 153
     .line 154
     .line 155
-    iget-wide v1, p2, Lcd/e;->J:J
+    return-object v0
 
     .line 156
+    :cond_0
+    new-instance v1, Ljava/util/HashMap;
+
     .line 157
-    invoke-interface {p1, v0, v1, v2}, Lz4/c;->M(IJ)V
-
     .line 158
-    .line 159
-    .line 160
-    iget-boolean v0, p2, Lcd/e;->K:Z
+    const/4 v3, 0x6
 
+    .line 159
+    invoke-direct {v1, v3}, Ljava/util/HashMap;-><init>(I)V
+
+    .line 160
     .line 161
     .line 162
-    const/16 v1, 0x11
+    new-instance v6, Lz4/h;
 
     .line 163
     .line 164
-    int-to-long v2, v0
+    const/4 v11, 0x0
 
     .line 165
-    invoke-interface {p1, v1, v2, v3}, Lz4/c;->M(IJ)V
+    const/4 v8, 0x1
 
     .line 166
+    const/4 v7, 0x1
+
     .line 167
+    const-string v9, "id"
+
     .line 168
-    iget-object v0, p2, Lcd/e;->L:Lld/g;
-
     .line 169
+    const-string v10, "INTEGER"
+
     .line 170
-    invoke-static {v0}, Lt7/j;->u(Lld/g;)Ljava/lang/String;
-
     .line 171
+    const/4 v12, 0x1
+
     .line 172
+    invoke-direct/range {v6 .. v12}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+
     .line 173
-    move-result-object v0
-
     .line 174
-    const/16 v1, 0x12
-
     .line 175
-    .line 176
-    invoke-interface {p1, v0, v1}, Lz4/c;->T(Ljava/lang/String;I)V
+    invoke-virtual {v1, v2, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 176
     .line 177
     .line 178
-    .line 179
-    iget v0, p2, Lcd/e;->M:I
+    new-instance v7, Lz4/h;
 
+    .line 179
     .line 180
+    const/4 v12, 0x0
+
     .line 181
-    int-to-long v0, v0
+    const/4 v9, 0x1
 
     .line 182
-    const/16 v2, 0x13
+    const/4 v8, 0x0
 
     .line 183
-    .line 184
-    invoke-interface {p1, v2, v0, v1}, Lz4/c;->M(IJ)V
+    const-string v10, "events"
 
+    .line 184
     .line 185
+    const-string v11, "TEXT"
+
     .line 186
     .line 187
-    iget p2, p2, Lcd/e;->N:I
+    const/4 v13, 0x0
 
     .line 188
+    invoke-direct/range {v7 .. v13}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+
     .line 189
-    int-to-long v0, p2
-
     .line 190
-    const/16 p2, 0x14
-
     .line 191
-    .line 192
-    invoke-interface {p1, p2, v0, v1}, Lz4/c;->M(IJ)V
+    const-string v2, "events"
 
+    .line 192
     .line 193
+    invoke-virtual {v1, v2, v7}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 194
     .line 195
-    return-void
+    .line 196
+    new-instance v8, Lz4/h;
+
+    .line 197
+    .line 198
+    const/4 v13, 0x0
+
+    .line 199
+    const/4 v10, 0x1
+
+    .line 200
+    const/4 v9, 0x0
+
+    .line 201
+    const-string v11, "eventCats"
+
+    .line 202
+    .line 203
+    const-string v12, "TEXT"
+
+    .line 204
+    .line 205
+    const/4 v14, 0x0
+
+    .line 206
+    invoke-direct/range {v8 .. v14}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+
+    .line 207
+    .line 208
+    .line 209
+    const-string v2, "eventCats"
+
+    .line 210
+    .line 211
+    invoke-virtual {v1, v2, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 212
+    .line 213
+    .line 214
+    new-instance v9, Lz4/h;
+
+    .line 215
+    .line 216
+    const/4 v14, 0x0
+
+    .line 217
+    const/4 v11, 0x1
+
+    .line 218
+    const/4 v10, 0x0
+
+    .line 219
+    const-string v12, "categories"
+
+    .line 220
+    .line 221
+    const-string v13, "TEXT"
+
+    .line 222
+    .line 223
+    const/4 v15, 0x0
+
+    .line 224
+    invoke-direct/range {v9 .. v15}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+
+    .line 225
+    .line 226
+    .line 227
+    const-string v2, "categories"
+
+    .line 228
+    .line 229
+    invoke-virtual {v1, v2, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 230
+    .line 231
+    .line 232
+    new-instance v10, Lz4/h;
+
+    .line 233
+    .line 234
+    const/4 v15, 0x0
+
+    .line 235
+    const/4 v12, 0x1
+
+    .line 236
+    const/4 v11, 0x0
+
+    .line 237
+    const-string v13, "sports"
+
+    .line 238
+    .line 239
+    const-string v14, "TEXT"
+
+    .line 240
+    .line 241
+    const/16 v16, 0x0
+
+    .line 242
+    .line 243
+    invoke-direct/range {v10 .. v16}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+
+    .line 244
+    .line 245
+    .line 246
+    const-string v2, "sports"
+
+    .line 247
+    .line 248
+    invoke-virtual {v1, v2, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 249
+    .line 250
+    .line 251
+    new-instance v11, Lz4/h;
+
+    .line 252
+    .line 253
+    const/16 v16, 0x0
+
+    .line 254
+    .line 255
+    const/4 v13, 0x1
+
+    .line 256
+    const/4 v12, 0x0
+
+    .line 257
+    const-string v14, "highlights"
+
+    .line 258
+    .line 259
+    const-string v15, "TEXT"
+
+    .line 260
+    .line 261
+    const/16 v17, 0x0
+
+    .line 262
+    .line 263
+    invoke-direct/range {v11 .. v17}, Lz4/h;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+
+    .line 264
+    .line 265
+    .line 266
+    const-string v2, "highlights"
+
+    .line 267
+    .line 268
+    invoke-virtual {v1, v2, v11}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 269
+    .line 270
+    .line 271
+    new-instance v2, Ljava/util/HashSet;
+
+    .line 272
+    .line 273
+    invoke-direct {v2, v4}, Ljava/util/HashSet;-><init>(I)V
+
+    .line 274
+    .line 275
+    .line 276
+    new-instance v3, Ljava/util/HashSet;
+
+    .line 277
+    .line 278
+    invoke-direct {v3, v4}, Ljava/util/HashSet;-><init>(I)V
+
+    .line 279
+    .line 280
+    .line 281
+    new-instance v6, Lz4/k;
+
+    .line 282
+    .line 283
+    const-string v7, "fav_data"
+
+    .line 284
+    .line 285
+    invoke-direct {v6, v7, v1, v2, v3}, Lz4/k;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/AbstractSet;Ljava/util/AbstractSet;)V
+
+    .line 286
+    .line 287
+    .line 288
+    invoke-static {v0, v7}, La/a;->u(Lb5/a;Ljava/lang/String;)Lz4/k;
+
+    .line 289
+    .line 290
+    .line 291
+    move-result-object v0
+
+    .line 292
+    invoke-virtual {v6, v0}, Lz4/k;->equals(Ljava/lang/Object;)Z
+
+    .line 293
+    .line 294
+    .line 295
+    move-result v1
+
+    .line 296
+    if-nez v1, :cond_1
+
+    .line 297
+    .line 298
+    new-instance v1, Ls7/a;
+
+    .line 299
+    .line 300
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 301
+    .line 302
+    const-string v3, "fav_data(com.playz.tv.room.CacheEntity).\n Expected:\n"
+
+    .line 303
+    .line 304
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 305
+    .line 306
+    .line 307
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 308
+    .line 309
+    .line 310
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 311
+    .line 312
+    .line 313
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 314
+    .line 315
+    .line 316
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 317
+    .line 318
+    .line 319
+    move-result-object v0
+
+    .line 320
+    const/4 v2, 0x1
+
+    .line 321
+    invoke-direct {v1, v4, v0, v2}, Ls7/a;-><init>(ZLjava/lang/String;I)V
+
+    .line 322
+    .line 323
+    .line 324
+    return-object v1
+
+    .line 325
+    :cond_1
+    new-instance v0, Ls7/a;
+
+    .line 326
+    .line 327
+    const/4 v1, 0x0
+
+    .line 328
+    const/4 v2, 0x1
+
+    .line 329
+    const/4 v3, 0x1
+
+    .line 330
+    invoke-direct {v0, v3, v1, v2}, Ls7/a;-><init>(ZLjava/lang/String;I)V
+
+    .line 331
+    .line 332
+    .line 333
+    return-object v0
 .end method

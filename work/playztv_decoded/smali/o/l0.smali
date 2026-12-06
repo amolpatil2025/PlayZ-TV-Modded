@@ -1,44 +1,56 @@
-.class public interface abstract Lo/l0;
+.class public abstract Lo/l0;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# virtual methods
-.method public abstract a()Z
-.end method
+# direct methods
+.method public static a(Landroid/widget/TextView;)Landroid/view/textclassifier/TextClassifier;
+    .locals 1
 
-.method public abstract b()I
-.end method
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-.method public abstract c()Landroid/graphics/drawable/Drawable;
-.end method
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
 
-.method public abstract dismiss()V
-.end method
+    .line 5
+    const-class v0, Landroid/view/textclassifier/TextClassificationManager;
 
-.method public abstract g(Ljava/lang/CharSequence;)V
-.end method
+    .line 6
+    .line 7
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
 
-.method public abstract h(Landroid/graphics/drawable/Drawable;)V
-.end method
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p0
 
-.method public abstract i(I)V
-.end method
+    .line 11
+    check-cast p0, Landroid/view/textclassifier/TextClassificationManager;
 
-.method public abstract j(I)V
-.end method
+    .line 12
+    .line 13
+    if-eqz p0, :cond_0
 
-.method public abstract k(I)V
-.end method
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Landroid/view/textclassifier/TextClassificationManager;->getTextClassifier()Landroid/view/textclassifier/TextClassifier;
 
-.method public abstract l(II)V
-.end method
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p0
 
-.method public abstract m()I
-.end method
+    .line 19
+    return-object p0
 
-.method public abstract n()Ljava/lang/CharSequence;
-.end method
+    .line 20
+    :cond_0
+    sget-object p0, Landroid/view/textclassifier/TextClassifier;->NO_OP:Landroid/view/textclassifier/TextClassifier;
 
-.method public abstract o(Landroid/widget/ListAdapter;)V
+    .line 21
+    .line 22
+    return-object p0
 .end method

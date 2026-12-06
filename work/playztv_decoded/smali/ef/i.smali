@@ -1,50 +1,34 @@
 .class public abstract Lef/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final a:Lef/h;
+# instance fields
+.field public u:J
+
+.field public v:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(ZJ)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lef/h;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-wide p2, p0, Lef/i;->u:J
+
     .line 5
     .line 6
-    sput-object v0, Lef/i;->a:Lef/h;
+    iput-boolean p1, p0, Lef/i;->v:Z
 
     .line 7
     .line 8
     return-void
-.end method
-
-
-# virtual methods
-.method public a(Lef/p;Lef/b0;)V
-    .locals 0
-
-    .line 1
-    const-string p1, "settings"
-
-    .line 2
-    .line 3
-    invoke-static {p2, p1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public abstract b(Lef/x;)V
 .end method

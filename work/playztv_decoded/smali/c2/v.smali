@@ -1,366 +1,151 @@
-.class public abstract synthetic Lc2/v;
+.class public final synthetic Lc2/v;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lv1/p;
+.implements Lj4/e0;
+.implements Lv1/j;
+
+
+# instance fields
+.field public final synthetic u:I
+
+.field public final synthetic v:I
+
+.field public final synthetic w:I
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/content/res/Configuration;)I
+.method public synthetic constructor <init>(III)V
     .locals 0
 
     .line 1
-    iget p0, p0, Landroid/content/res/Configuration;->fontWeightAdjustment:I
+    iput p3, p0, Lc2/v;->u:I
 
     .line 2
     .line 3
-    return p0
-.end method
+    iput p1, p0, Lc2/v;->v:I
 
-.method public static bridge synthetic b(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)I
-    .locals 0
-
-    .line 1
-    invoke-static {p0, p1}, Landroid/media/AudioManager;->getPlaybackOffloadSupport(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)I
-
-    .line 2
-    .line 3
     .line 4
-    move-result p0
-
     .line 5
-    return p0
+    iput p2, p0, Lc2/v;->w:I
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
 .end method
 
-.method public static bridge synthetic c(Landroid/util/SparseArray;)I
-    .locals 0
+
+# virtual methods
+.method public a(Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Landroid/util/SparseArray;->contentHashCode()I
+    iget v0, p0, Lc2/v;->w:I
 
     .line 2
     .line 3
+    check-cast p1, Ls1/z0;
+
     .line 4
-    move-result p0
-
     .line 5
-    return p0
+    iget v1, p0, Lc2/v;->v:I
+
+    .line 6
+    .line 7
+    invoke-interface {p1, v1, v0}, Ls1/z0;->L(II)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
 .end method
 
-.method public static bridge synthetic d(Landroid/view/ContentInfo;)I
-    .locals 0
+.method public accept(Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/ContentInfo;->getFlags()I
+    iget v0, p0, Lc2/v;->u:I
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic e(Landroid/view/RoundedCorner;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/RoundedCorner;->getRadius()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic f(Landroid/view/ContentInfo;)Landroid/content/ClipData;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/ContentInfo;->getClip()Landroid/content/ClipData;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic g(Landroid/media/MediaDrm;[B)Landroid/media/MediaDrm$PlaybackComponent;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDrm;->getPlaybackComponent([B)Landroid/media/MediaDrm$PlaybackComponent;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic h(Ljava/lang/Object;)Landroid/media/MediaDrm$PlaybackComponent;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/media/MediaDrm$PlaybackComponent;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic i(Landroid/os/StrictMode$VmPolicy$Builder;)Landroid/os/StrictMode$VmPolicy$Builder;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/os/StrictMode$VmPolicy$Builder;->permitUnsafeIntentLaunch()Landroid/os/StrictMode$VmPolicy$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static synthetic j(Landroid/content/ClipData;I)Landroid/view/ContentInfo$Builder;
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/view/ContentInfo$Builder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0, p1}, Landroid/view/ContentInfo$Builder;-><init>(Landroid/content/ClipData;I)V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    return-object v0
+    iget v0, p0, Lc2/v;->w:I
+
+    .line 7
+    .line 8
+    check-cast p1, Lj4/c2;
+
+    .line 9
+    .line 10
+    iget v1, p0, Lc2/v;->v:I
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, v1, v0}, Lj4/c2;->q0(II)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+
+    .line 16
+    :pswitch_0
+    iget v0, p0, Lc2/v;->w:I
+
+    .line 17
+    .line 18
+    check-cast p1, Lj4/c2;
+
+    .line 19
+    .line 20
+    iget v1, p0, Lc2/v;->v:I
+
+    .line 21
+    .line 22
+    invoke-virtual {p1, v1, v0}, Lj4/c2;->k0(II)V
+
+    .line 23
+    .line 24
+    .line 25
+    return-void
+
+    .line 26
+    nop
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x2
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public static bridge synthetic k(Landroid/view/ContentInfo$Builder;)Landroid/view/ContentInfo;
-    .locals 0
+.method public g(Lj4/u;I)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/ContentInfo$Builder;->build()Landroid/view/ContentInfo;
+    iget v0, p0, Lc2/v;->v:I
 
     .line 2
     .line 3
+    iget v1, p0, Lc2/v;->w:I
+
     .line 4
-    move-result-object p0
-
     .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic l(Ljava/lang/Object;)Landroid/view/ContentInfo;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/view/ContentInfo;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic m(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    invoke-virtual {p0, v0}, Landroid/view/WindowInsets;->getRoundedCorner(I)Landroid/view/RoundedCorner;
-
-    .line 3
-    .line 4
-    .line 5
-    move-result-object p0
+    invoke-interface {p1, p2, v0, v1}, Lj4/u;->i(III)V
 
     .line 6
-    return-object p0
-.end method
-
-.method public static bridge synthetic n(Landroid/media/metrics/LogSessionId;)Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/media/metrics/LogSessionId;->getStringId()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic o(Landroid/media/AudioTrack;Landroid/media/metrics/LogSessionId;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/AudioTrack;->setLogSessionId(Landroid/media/metrics/LogSessionId;)V
-
-    .line 2
-    .line 3
-    .line 4
+    .line 7
+    .line 8
     return-void
-.end method
-
-.method public static bridge synthetic p(Landroid/media/MediaDrm$PlaybackComponent;Landroid/media/metrics/LogSessionId;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/MediaDrm$PlaybackComponent;->setLogSessionId(Landroid/media/metrics/LogSessionId;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic q(Landroid/media/session/MediaSession;Landroid/content/ComponentName;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/session/MediaSession;->setMediaButtonBroadcastReceiver(Landroid/content/ComponentName;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic r(Landroid/telephony/TelephonyManager;Ljava/util/concurrent/Executor;Ls1/q;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/telephony/TelephonyManager;->registerTelephonyCallback(Ljava/util/concurrent/Executor;Landroid/telephony/TelephonyCallback;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic s(Landroid/telephony/TelephonyManager;Ls1/q;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/telephony/TelephonyManager;->unregisterTelephonyCallback(Landroid/telephony/TelephonyCallback;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic t(Landroid/view/ContentInfo$Builder;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/ContentInfo$Builder;->setFlags(I)Landroid/view/ContentInfo$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic u(Landroid/view/ContentInfo$Builder;Landroid/net/Uri;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/ContentInfo$Builder;->setLinkUri(Landroid/net/Uri;)Landroid/view/ContentInfo$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic v(Landroid/view/ContentInfo$Builder;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/ContentInfo$Builder;->setExtras(Landroid/os/Bundle;)Landroid/view/ContentInfo$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic w(Landroid/media/MediaDrm;Ljava/lang/String;I)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/media/MediaDrm;->requiresSecureDecoder(Ljava/lang/String;I)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic x(Landroid/util/SparseArray;Landroid/util/SparseArray;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/util/SparseArray;->contentEquals(Landroid/util/SparseArray;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic y(Landroid/view/ContentInfo;)I
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/ContentInfo;->getSource()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic z(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    invoke-virtual {p0, v0}, Landroid/view/WindowInsets;->getRoundedCorner(I)Landroid/view/RoundedCorner;
-
-    .line 3
-    .line 4
-    .line 5
-    move-result-object p0
-
-    .line 6
-    return-object p0
 .end method

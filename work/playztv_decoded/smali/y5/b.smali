@@ -1,84 +1,60 @@
-.class public final Ly5/b;
+.class public abstract Ly5/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public a:F
+# static fields
+.field public static final a:Lo7/h;
 
-.field public b:F
+.field public static final b:Lo7/h;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    .line 4
-    invoke-direct {p0, v0, v0}, Ly5/b;-><init>(FF)V
-
-    return-void
-.end method
-
-.method public constructor <init>(FF)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    iput p1, p0, Ly5/b;->a:F
-
-    .line 3
-    iput p2, p0, Ly5/b;->b:F
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, "a"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    filled-new-array {v0}, [Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    iget v1, p0, Ly5/b;->a:F
+    move-result-object v0
 
     .line 7
-    .line 8
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-static {v0}, Lo7/h;->s([Ljava/lang/String;)Lo7/h;
 
+    .line 8
     .line 9
     .line 10
+    move-result-object v0
+
     .line 11
-    const-string v1, "x"
+    sput-object v0, Ly5/b;->a:Lo7/h;
 
     .line 12
     .line 13
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v0, "sw"
 
     .line 14
     .line 15
+    const-string v1, "t"
+
     .line 16
-    iget v1, p0, Ly5/b;->b:F
-
     .line 17
-    .line 18
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    const-string v2, "fc"
 
+    .line 18
     .line 19
+    const-string v3, "sc"
+
     .line 20
     .line 21
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    filled-new-array {v2, v3, v0, v1}, [Ljava/lang/String;
 
     .line 22
     .line 23
@@ -86,5 +62,17 @@
     move-result-object v0
 
     .line 25
-    return-object v0
+    invoke-static {v0}, Lo7/h;->s([Ljava/lang/String;)Lo7/h;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    sput-object v0, Ly5/b;->b:Lo7/h;
+
+    .line 30
+    .line 31
+    return-void
 .end method

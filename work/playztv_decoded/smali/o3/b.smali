@@ -1,27 +1,18 @@
 .class public final Lo3/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ls1/p0;
 
 
 # instance fields
-.field public final a:[B
-
-.field public final b:Ljava/util/ArrayDeque;
-
-.field public final c:Lo3/f;
-
-.field public d:Lo3/c;
-
-.field public e:I
-
-.field public f:I
-
-.field public g:J
+.field public final a:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(Ljava/util/ArrayList;)V
+    .locals 7
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -29,102 +20,283 @@
     .line 2
     .line 3
     .line 4
-    const/16 v0, 0x8
+    iput-object p1, p0, Lo3/b;->a:Ljava/util/ArrayList;
 
     .line 5
     .line 6
-    new-array v0, v0, [B
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
 
     .line 7
     .line 8
-    iput-object v0, p0, Lo3/b;->a:[B
-
     .line 9
+    move-result v0
+
     .line 10
-    new-instance v0, Ljava/util/ArrayDeque;
+    const/4 v1, 0x1
 
     .line 11
+    const/4 v2, 0x0
+
     .line 12
-    invoke-direct {v0}, Ljava/util/ArrayDeque;-><init>()V
+    if-eqz v0, :cond_0
 
     .line 13
     .line 14
+    goto :goto_1
+
     .line 15
-    iput-object v0, p0, Lo3/b;->b:Ljava/util/ArrayDeque;
+    :cond_0
+    invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 16
     .line 17
-    new-instance v0, Lo3/f;
-
     .line 18
+    move-result-object v0
+
     .line 19
-    invoke-direct {v0}, Lo3/f;-><init>()V
+    check-cast v0, Lo3/a;
 
     .line 20
     .line 21
-    .line 22
-    iput-object v0, p0, Lo3/b;->c:Lo3/f;
+    iget-wide v3, v0, Lo3/a;->b:J
 
+    .line 22
     .line 23
+    move v0, v1
+
     .line 24
+    :goto_0
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v5
+
+    .line 28
+    if-ge v0, v5, :cond_2
+
+    .line 29
+    .line 30
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v5
+
+    .line 34
+    check-cast v5, Lo3/a;
+
+    .line 35
+    .line 36
+    iget-wide v5, v5, Lo3/a;->a:J
+
+    .line 37
+    .line 38
+    cmp-long v3, v5, v3
+
+    .line 39
+    .line 40
+    if-gez v3, :cond_1
+
+    .line 41
+    .line 42
+    move v2, v1
+
+    .line 43
+    goto :goto_1
+
+    .line 44
+    :cond_1
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object v3
+
+    .line 48
+    check-cast v3, Lo3/a;
+
+    .line 49
+    .line 50
+    iget-wide v3, v3, Lo3/a;->b:J
+
+    .line 51
+    .line 52
+    add-int/lit8 v0, v0, 0x1
+
+    .line 53
+    .line 54
+    goto :goto_0
+
+    .line 55
+    :cond_2
+    :goto_1
+    xor-int/lit8 p1, v2, 0x1
+
+    .line 56
+    .line 57
+    invoke-static {p1}, Lma/b;->i(Z)V
+
+    .line 58
+    .line 59
+    .line 60
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lw2/o;I)J
-    .locals 6
+.method public final synthetic a()Ls1/t;
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lo3/b;->a:[B
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method
+
+.method public final synthetic b(Ls1/n0;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final synthetic c()[B
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    if-ne p0, p1, :cond_0
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const/4 p1, 0x1
 
     .line 4
-    invoke-interface {p1, v0, v1, p2}, Lw2/o;->readFully([BII)V
+    return p1
 
     .line 5
+    :cond_0
+    if-eqz p1, :cond_2
+
     .line 6
     .line 7
-    const-wide/16 v2, 0x0
+    const-class v0, Lo3/b;
 
     .line 8
     .line 9
-    :goto_0
-    if-ge v1, p2, :cond_0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 10
     .line 11
-    const/16 p1, 0x8
-
     .line 12
+    move-result-object v1
+
     .line 13
-    shl-long/2addr v2, p1
+    if-eq v0, v1, :cond_1
 
     .line 14
-    aget-byte p1, v0, v1
-
     .line 15
+    goto :goto_0
+
     .line 16
-    and-int/lit16 p1, p1, 0xff
+    :cond_1
+    check-cast p1, Lo3/b;
 
     .line 17
     .line 18
-    int-to-long v4, p1
+    iget-object v0, p0, Lo3/b;->a:Ljava/util/ArrayList;
 
     .line 19
-    or-long/2addr v2, v4
-
     .line 20
-    add-int/lit8 v1, v1, 0x1
+    iget-object p1, p1, Lo3/b;->a:Ljava/util/ArrayList;
 
     .line 21
     .line 22
-    goto :goto_0
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->equals(Ljava/lang/Object;)Z
 
     .line 23
-    :cond_0
-    return-wide v2
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    return p1
+
+    .line 27
+    :cond_2
+    :goto_0
+    const/4 p1, 0x0
+
+    .line 28
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lo3/b;->a:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/ArrayList;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "SlowMotion: segments="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Lo3/b;->a:Ljava/util/ArrayList;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    return-object v0
 .end method

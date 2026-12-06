@@ -1,39 +1,30 @@
-.class public final Lt1/l;
+.class public abstract Lt1/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lt1/k;
 
 
 # instance fields
-.field public final a:I
+.field public b:Lt1/h;
 
-.field public final b:Lt1/i;
+.field public c:Lt1/h;
 
-.field public final c:I
+.field public d:Lt1/h;
 
-.field public final d:I
+.field public e:Lt1/h;
 
-.field public final e:I
+.field public f:Ljava/nio/ByteBuffer;
 
-.field public final f:I
+.field public g:Ljava/nio/ByteBuffer;
 
-.field public final g:I
-
-.field public final h:I
-
-.field public final i:F
-
-.field public final j:I
-
-.field public final k:I
-
-.field public final l:I
-
-.field public final m:I
+.field public h:Z
 
 
 # direct methods
-.method public constructor <init>(ILt1/i;IIIIIIFIIII)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -41,57 +32,388 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lt1/l;->a:I
+    sget-object v0, Lt1/k;->a:Ljava/nio/ByteBuffer;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lt1/l;->b:Lt1/i;
+    iput-object v0, p0, Lt1/l;->f:Ljava/nio/ByteBuffer;
 
     .line 7
     .line 8
-    iput p3, p0, Lt1/l;->c:I
+    iput-object v0, p0, Lt1/l;->g:Ljava/nio/ByteBuffer;
 
     .line 9
     .line 10
-    iput p4, p0, Lt1/l;->d:I
+    sget-object v0, Lt1/h;->e:Lt1/h;
 
     .line 11
     .line 12
-    iput p5, p0, Lt1/l;->e:I
+    iput-object v0, p0, Lt1/l;->d:Lt1/h;
 
     .line 13
     .line 14
-    iput p6, p0, Lt1/l;->f:I
+    iput-object v0, p0, Lt1/l;->e:Lt1/h;
 
     .line 15
     .line 16
-    iput p9, p0, Lt1/l;->i:F
+    iput-object v0, p0, Lt1/l;->b:Lt1/h;
 
     .line 17
     .line 18
-    iput p10, p0, Lt1/l;->j:I
+    iput-object v0, p0, Lt1/l;->c:Lt1/h;
 
     .line 19
     .line 20
-    iput p11, p0, Lt1/l;->k:I
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lt1/l;->e:Lt1/h;
+
+    .line 2
+    .line 3
+    sget-object v1, Lt1/h;->e:Lt1/h;
+
+    .line 4
+    .line 5
+    if-eq v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    const/4 v0, 0x1
+
+    .line 8
+    return v0
+
+    .line 9
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 10
+    return v0
+.end method
+
+.method public b()Z
+    .locals 2
+
+    .line 1
+    iget-boolean v0, p0, Lt1/l;->h:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lt1/l;->g:Ljava/nio/ByteBuffer;
+
+    .line 6
+    .line 7
+    sget-object v1, Lt1/k;->a:Ljava/nio/ByteBuffer;
+
+    .line 8
+    .line 9
+    if-ne v0, v1, :cond_0
+
+    .line 10
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    return v0
+
+    .line 13
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 14
+    return v0
+.end method
+
+.method public c()Ljava/nio/ByteBuffer;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lt1/l;->g:Ljava/nio/ByteBuffer;
+
+    .line 2
+    .line 3
+    sget-object v1, Lt1/k;->a:Ljava/nio/ByteBuffer;
+
+    .line 4
+    .line 5
+    iput-object v1, p0, Lt1/l;->g:Ljava/nio/ByteBuffer;
+
+    .line 6
+    .line 7
+    return-object v0
+.end method
+
+.method public final d()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iput-boolean v0, p0, Lt1/l;->h:Z
+
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lt1/l;->k()V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final e(Lt1/i;)V
+    .locals 0
+
+    .line 1
+    sget-object p1, Lt1/k;->a:Ljava/nio/ByteBuffer;
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lt1/l;->g:Ljava/nio/ByteBuffer;
+
+    .line 4
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    iput-boolean p1, p0, Lt1/l;->h:Z
+
+    .line 7
+    .line 8
+    iget-object p1, p0, Lt1/l;->d:Lt1/h;
+
+    .line 9
+    .line 10
+    iput-object p1, p0, Lt1/l;->b:Lt1/h;
+
+    .line 11
+    .line 12
+    iget-object p1, p0, Lt1/l;->e:Lt1/h;
+
+    .line 13
+    .line 14
+    iput-object p1, p0, Lt1/l;->c:Lt1/h;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lt1/l;->j()V
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+.end method
+
+.method public g(J)J
+    .locals 0
+
+    .line 1
+    return-wide p1
+.end method
+
+.method public final h(Lt1/h;)Lt1/h;
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lt1/l;->d:Lt1/h;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lt1/l;->i(Lt1/h;)Lt1/h;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    iput-object p1, p0, Lt1/l;->e:Lt1/h;
+
+    .line 8
+    .line 9
+    invoke-virtual {p0}, Lt1/l;->a()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    if-eqz p1, :cond_0
+
+    .line 14
+    .line 15
+    iget-object p1, p0, Lt1/l;->e:Lt1/h;
+
+    .line 16
+    .line 17
+    return-object p1
+
+    .line 18
+    :cond_0
+    sget-object p1, Lt1/h;->e:Lt1/h;
+
+    .line 19
+    .line 20
+    return-object p1
+.end method
+
+.method public abstract i(Lt1/h;)Lt1/h;
+.end method
+
+.method public j()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public k()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public l()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final m(I)Ljava/nio/ByteBuffer;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lt1/l;->f:Ljava/nio/ByteBuffer;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    if-ge v0, p1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-static {p1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    invoke-virtual {p1, v0}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
 
     .line 21
-    .line 22
-    iput p12, p0, Lt1/l;->l:I
+    iput-object p1, p0, Lt1/l;->f:Ljava/nio/ByteBuffer;
 
+    .line 22
     .line 23
+    goto :goto_0
+
     .line 24
-    iput p13, p0, Lt1/l;->m:I
+    :cond_0
+    iget-object p1, p0, Lt1/l;->f:Ljava/nio/ByteBuffer;
 
     .line 25
     .line 26
-    iput p7, p0, Lt1/l;->g:I
+    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
     .line 27
     .line 28
-    iput p8, p0, Lt1/l;->h:I
-
     .line 29
+    :goto_0
+    iget-object p1, p0, Lt1/l;->f:Ljava/nio/ByteBuffer;
+
     .line 30
+    .line 31
+    iput-object p1, p0, Lt1/l;->g:Ljava/nio/ByteBuffer;
+
+    .line 32
+    .line 33
+    return-object p1
+.end method
+
+.method public final reset()V
+    .locals 2
+
+    .line 1
+    sget-object v0, Lt1/k;->a:Ljava/nio/ByteBuffer;
+
+    .line 2
+    .line 3
+    iput-object v0, p0, Lt1/l;->g:Ljava/nio/ByteBuffer;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    iput-boolean v1, p0, Lt1/l;->h:Z
+
+    .line 7
+    .line 8
+    iput-object v0, p0, Lt1/l;->f:Ljava/nio/ByteBuffer;
+
+    .line 9
+    .line 10
+    sget-object v0, Lt1/h;->e:Lt1/h;
+
+    .line 11
+    .line 12
+    iput-object v0, p0, Lt1/l;->d:Lt1/h;
+
+    .line 13
+    .line 14
+    iput-object v0, p0, Lt1/l;->e:Lt1/h;
+
+    .line 15
+    .line 16
+    iput-object v0, p0, Lt1/l;->b:Lt1/h;
+
+    .line 17
+    .line 18
+    iput-object v0, p0, Lt1/l;->c:Lt1/h;
+
+    .line 19
+    .line 20
+    invoke-virtual {p0}, Lt1/l;->l()V
+
+    .line 21
+    .line 22
+    .line 23
     return-void
 .end method

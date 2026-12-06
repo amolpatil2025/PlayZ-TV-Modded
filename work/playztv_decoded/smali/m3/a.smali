@@ -1,336 +1,445 @@
 .class public final Lm3/a;
-.super Lm3/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lcom/bumptech/glide/c;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# static fields
+.field public static final c:Ljava/util/regex/Pattern;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:Ljava/nio/charset/CharsetDecoder;
 
-.field public final b:J
-
-.field public final c:J
+.field public final b:Ljava/nio/charset/CharsetDecoder;
 
 
 # direct methods
-.method public constructor <init>(IJJ)V
-    .locals 0
-
-    iput p1, p0, Lm3/a;->a:I
-
-    packed-switch p1, :pswitch_data_0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    iput-wide p4, p0, Lm3/a;->b:J
-
-    .line 3
-    iput-wide p2, p0, Lm3/a;->c:J
-
-    return-void
-
-    .line 4
-    :pswitch_0
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    iput-wide p2, p0, Lm3/a;->b:J
-
-    .line 6
-    iput-wide p4, p0, Lm3/a;->c:J
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public constructor <init>(JJLjava/util/List;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, Lm3/a;->a:I
-
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    iput-wide p1, p0, Lm3/a;->b:J
-
-    .line 9
-    iput-wide p3, p0, Lm3/a;->c:J
-
-    .line 10
-    invoke-static {p5}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
-
-    return-void
-.end method
-
-.method public static d(JLs1/u;)J
-    .locals 6
-
-    .line 1
-    invoke-virtual {p2}, Ls1/u;->x()I
+    const-string v0, "(.+?)=\'(.*?)\';"
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    const/16 v1, 0x20
 
+    .line 4
     .line 5
-    int-to-long v0, v0
+    invoke-static {v0, v1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;I)Ljava/util/regex/Pattern;
 
     .line 6
-    const-wide/16 v2, 0x80
-
     .line 7
     .line 8
-    and-long/2addr v2, v0
+    move-result-object v0
 
     .line 9
-    const-wide/16 v4, 0x0
+    sput-object v0, Lm3/a;->c:Ljava/util/regex/Pattern;
 
     .line 10
     .line 11
-    cmp-long v2, v2, v4
+    return-void
+.end method
 
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    .line 5
+    .line 6
+    invoke-virtual {v0}, Ljava/nio/charset/Charset;->newDecoder()Ljava/nio/charset/CharsetDecoder;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    iput-object v0, p0, Lm3/a;->a:Ljava/nio/charset/CharsetDecoder;
+
+    .line 11
     .line 12
+    sget-object v0, Ljava/nio/charset/StandardCharsets;->ISO_8859_1:Ljava/nio/charset/Charset;
+
     .line 13
-    if-eqz v2, :cond_0
-
     .line 14
-    .line 15
-    const-wide/16 v2, 0x1
+    invoke-virtual {v0}, Ljava/nio/charset/Charset;->newDecoder()Ljava/nio/charset/CharsetDecoder;
 
+    .line 15
     .line 16
     .line 17
-    and-long/2addr v0, v2
+    move-result-object v0
 
     .line 18
-    const/16 v2, 0x20
+    iput-object v0, p0, Lm3/a;->b:Ljava/nio/charset/CharsetDecoder;
 
     .line 19
     .line 20
-    shl-long/2addr v0, v2
-
-    .line 21
-    invoke-virtual {p2}, Ls1/u;->z()J
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-wide v2
-
-    .line 25
-    or-long/2addr v0, v2
-
-    .line 26
-    add-long/2addr v0, p0
-
-    .line 27
-    const-wide p0, 0x1ffffffffL
-
-    .line 28
-    .line 29
-    .line 30
-    .line 31
-    .line 32
-    and-long/2addr p0, v0
-
-    .line 33
-    return-wide p0
-
-    .line 34
-    :cond_0
-    const-wide p0, -0x7fffffffffffffffL    # -4.9E-324
-
-    .line 35
-    .line 36
-    .line 37
-    .line 38
-    .line 39
-    return-wide p0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 4
+.method public final n(Li3/c;Ljava/nio/ByteBuffer;)Ls1/q0;
+    .locals 7
 
     .line 1
-    iget v0, p0, Lm3/a;->a:I
+    iget-object p1, p0, Lm3/a;->b:Ljava/nio/charset/CharsetDecoder;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    iget-object v0, p0, Lm3/a;->a:Ljava/nio/charset/CharsetDecoder;
 
     .line 4
     .line 5
+    const/4 v1, 0x0
+
     .line 6
-    new-instance v0, Ljava/lang/StringBuilder;
+    :try_start_0
+    invoke-virtual {v0, p2}, Ljava/nio/charset/CharsetDecoder;->decode(Ljava/nio/ByteBuffer;)Ljava/nio/CharBuffer;
 
     .line 7
     .line 8
-    const-string v1, "SCTE-35 TimeSignalCommand { ptsTime="
-
     .line 9
+    move-result-object v2
+
     .line 10
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v2}, Ljava/nio/CharBuffer;->toString()Ljava/lang/String;
 
     .line 11
     .line 12
     .line 13
-    iget-wide v1, p0, Lm3/a;->b:J
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/nio/charset/CharacterCodingException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 14
-    .line 15
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, Ljava/nio/charset/CharsetDecoder;->reset()Ljava/nio/charset/CharsetDecoder;
 
+    .line 15
     .line 16
     .line 17
-    .line 18
-    const-string v1, ", playbackPositionUs= "
+    invoke-virtual {p2}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    goto :goto_0
 
     .line 21
-    .line 22
-    .line 23
-    iget-wide v1, p0, Lm3/a;->c:J
+    :catchall_0
+    move-exception p1
 
+    .line 22
+    invoke-virtual {v0}, Ljava/nio/charset/CharsetDecoder;->reset()Ljava/nio/charset/CharsetDecoder;
+
+    .line 23
     .line 24
     .line 25
-    const-string v3, " }"
+    invoke-virtual {p2}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
     .line 26
     .line 27
-    invoke-static {v0, v1, v2, v3}, Ll4/a;->m(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
-
     .line 28
+    throw p1
+
     .line 29
+    :catch_0
+    invoke-virtual {v0}, Ljava/nio/charset/CharsetDecoder;->reset()Ljava/nio/charset/CharsetDecoder;
+
     .line 30
-    move-result-object v0
-
     .line 31
-    return-object v0
-
     .line 32
-    :pswitch_0
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {p2}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
     .line 33
     .line 34
-    const-string v1, "SCTE-35 SpliceInsertCommand { programSplicePts="
-
     .line 35
-    .line 36
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    :try_start_1
+    invoke-virtual {p1, p2}, Ljava/nio/charset/CharsetDecoder;->decode(Ljava/nio/ByteBuffer;)Ljava/nio/CharBuffer;
 
+    .line 36
     .line 37
     .line 38
+    move-result-object v0
+
     .line 39
-    iget-wide v1, p0, Lm3/a;->b:J
+    invoke-virtual {v0}, Ljava/nio/CharBuffer;->toString()Ljava/lang/String;
 
     .line 40
     .line 41
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
     .line 42
-    .line 43
-    .line 44
-    const-string v1, ", programSplicePlaybackPositionUs= "
+    move-result-object v0
+    :try_end_1
+    .catch Ljava/nio/charset/CharacterCodingException; {:try_start_1 .. :try_end_1} :catch_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
+    .line 43
+    invoke-virtual {p1}, Ljava/nio/charset/CharsetDecoder;->reset()Ljava/nio/charset/CharsetDecoder;
+
+    .line 44
     .line 45
     .line 46
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p2}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
     .line 47
     .line 48
     .line 49
-    iget-wide v1, p0, Lm3/a;->c:J
+    move-object p1, v0
 
     .line 50
+    goto :goto_0
+
     .line 51
-    const-string v3, " }"
+    :catchall_1
+    move-exception v0
 
     .line 52
-    .line 53
-    invoke-static {v0, v1, v2, v3}, Ll4/a;->m(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/nio/charset/CharsetDecoder;->reset()Ljava/nio/charset/CharsetDecoder;
 
+    .line 53
     .line 54
     .line 55
+    invoke-virtual {p2}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+
     .line 56
-    move-result-object v0
-
     .line 57
-    return-object v0
-
     .line 58
-    :pswitch_1
-    new-instance v0, Ljava/lang/StringBuilder;
+    throw v0
 
     .line 59
-    .line 60
-    const-string v1, "SCTE-35 PrivateCommand { ptsAdjustment="
+    :catch_1
+    invoke-virtual {p1}, Ljava/nio/charset/CharsetDecoder;->reset()Ljava/nio/charset/CharsetDecoder;
 
+    .line 60
     .line 61
     .line 62
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p2}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
     .line 63
     .line 64
     .line 65
-    iget-wide v1, p0, Lm3/a;->b:J
+    move-object p1, v1
 
     .line 66
-    .line 67
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    :goto_0
+    invoke-virtual {p2}, Ljava/nio/Buffer;->limit()I
 
+    .line 67
     .line 68
     .line 69
+    move-result v0
+
     .line 70
-    const-string v1, ", identifier= "
+    new-array v0, v0, [B
 
     .line 71
     .line 72
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p2, v0}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
 
     .line 73
     .line 74
     .line 75
-    iget-wide v1, p0, Lm3/a;->c:J
+    const/4 p2, 0x0
 
     .line 76
+    const/4 v2, 0x1
+
     .line 77
-    const-string v3, " }"
+    if-nez p1, :cond_0
 
     .line 78
     .line 79
-    invoke-static {v0, v1, v2, v3}, Ll4/a;->m(Ljava/lang/StringBuilder;JLjava/lang/String;)Ljava/lang/String;
+    new-instance p1, Ls1/q0;
 
     .line 80
     .line 81
-    .line 82
-    move-result-object v0
+    new-instance v3, Lm3/c;
 
+    .line 82
     .line 83
-    return-object v0
+    invoke-direct {v3, v1, v1, v0}, Lm3/c;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
 
     .line 84
-    nop
-
     .line 85
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 86
+    new-array v0, v2, [Ls1/p0;
+
+    .line 87
+    .line 88
+    aput-object v3, v0, p2
+
+    .line 89
+    .line 90
+    invoke-direct {p1, v0}, Ls1/q0;-><init>([Ls1/p0;)V
+
+    .line 91
+    .line 92
+    .line 93
+    return-object p1
+
+    .line 94
+    :cond_0
+    sget-object v3, Lm3/a;->c:Ljava/util/regex/Pattern;
+
+    .line 95
+    .line 96
+    invoke-virtual {v3, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object p1
+
+    .line 100
+    move v4, p2
+
+    .line 101
+    move-object v3, v1
+
+    .line 102
+    :goto_1
+    invoke-virtual {p1, v4}, Ljava/util/regex/Matcher;->find(I)Z
+
+    .line 103
+    .line 104
+    .line 105
+    move-result v4
+
+    .line 106
+    if-eqz v4, :cond_4
+
+    .line 107
+    .line 108
+    invoke-virtual {p1, v2}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 109
+    .line 110
+    .line 111
+    move-result-object v4
+
+    .line 112
+    const/4 v5, 0x2
+
+    .line 113
+    invoke-virtual {p1, v5}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object v5
+
+    .line 117
+    if-eqz v4, :cond_3
+
+    .line 118
+    .line 119
+    invoke-static {v4}, Le8/a;->G(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 120
+    .line 121
+    .line 122
+    move-result-object v4
+
+    .line 123
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 124
+    .line 125
+    .line 126
+    const-string v6, "streamurl"
+
+    .line 127
+    .line 128
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 129
+    .line 130
+    .line 131
+    move-result v6
+
+    .line 132
+    if-nez v6, :cond_2
+
+    .line 133
+    .line 134
+    const-string v6, "streamtitle"
+
+    .line 135
+    .line 136
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    .line 137
+    .line 138
+    .line 139
+    move-result v4
+
+    .line 140
+    if-nez v4, :cond_1
+
+    .line 141
+    .line 142
+    goto :goto_2
+
+    .line 143
+    :cond_1
+    move-object v1, v5
+
+    .line 144
+    goto :goto_2
+
+    .line 145
+    :cond_2
+    move-object v3, v5
+
+    .line 146
+    :cond_3
+    :goto_2
+    invoke-virtual {p1}, Ljava/util/regex/Matcher;->end()I
+
+    .line 147
+    .line 148
+    .line 149
+    move-result v4
+
+    .line 150
+    goto :goto_1
+
+    .line 151
+    :cond_4
+    new-instance p1, Ls1/q0;
+
+    .line 152
+    .line 153
+    new-instance v4, Lm3/c;
+
+    .line 154
+    .line 155
+    invoke-direct {v4, v1, v3, v0}, Lm3/c;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
+
+    .line 156
+    .line 157
+    .line 158
+    new-array v0, v2, [Ls1/p0;
+
+    .line 159
+    .line 160
+    aput-object v4, v0, p2
+
+    .line 161
+    .line 162
+    invoke-direct {p1, v0}, Ls1/q0;-><init>([Ls1/p0;)V
+
+    .line 163
+    .line 164
+    .line 165
+    return-object p1
 .end method

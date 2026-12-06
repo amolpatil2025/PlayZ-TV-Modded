@@ -120,7 +120,7 @@
     .line 2
     .line 3
     .line 4
-    const v1, 0x7f04028f
+    const v1, 0x7f040290
 
     .line 5
     .line 6
@@ -152,12 +152,12 @@
 
     .line 21
     .line 22
-    const v0, 0x7f04028e
+    const v0, 0x7f04028f
 
     .line 23
     .line 24
     .line 25
-    const v1, 0x7f04044a
+    const v1, 0x7f04044b
 
     .line 26
     .line 27
@@ -264,12 +264,12 @@
     :array_0
     .array-data 4
         0x10100b3
-        0x7f04029a
         0x7f04029b
         0x7f04029c
-        0x7f0402cd
-        0x7f0402d7
+        0x7f04029d
+        0x7f0402ce
         0x7f0402d8
+        0x7f0402d9
     .end array-data
 
     .line 80
@@ -292,7 +292,6 @@
     .line 97
     :array_1
     .array-data 4
-        0x7f040222
         0x7f040223
         0x7f040224
         0x7f040225
@@ -300,6 +299,7 @@
         0x7f040227
         0x7f040228
         0x7f040229
+        0x7f04022a
     .end array-data
 
     .line 98
@@ -329,11 +329,11 @@
         0x101053f
         0x101056f
         0x1010570
-        0x7f040220
-        0x7f04022a
+        0x7f040221
         0x7f04022b
         0x7f04022c
-        0x7f040518
+        0x7f04022d
+        0x7f040519
     .end array-data
 
     .line 118
@@ -346,13 +346,6 @@
     .line 125
     .line 126
     .line 127
-    .line 128
-    .line 129
-    .line 130
-    .line 131
-    .line 132
-    .line 133
-    .line 134
     :array_3
     .array-data 4
         0x101019d

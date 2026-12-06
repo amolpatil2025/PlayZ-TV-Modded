@@ -1,52 +1,37 @@
 .class public final Lw6/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lc6/f;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final b:Lw6/c;
+# instance fields
+.field public final a:Ljava/lang/Class;
+
+.field public final b:Ljava/lang/Class;
+
+.field public final c:Lf6/j;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lw6/c;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lw6/c;->b:Lw6/c;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final b(Ljava/security/MessageDigest;)V
+.method public constructor <init>(Ljava/lang/Class;Ljava/lang/Class;Lf6/j;)V
     .locals 0
 
     .line 1
-    return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    const-string v0, "EmptySignature"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    return-object v0
+    .line 4
+    iput-object p1, p0, Lw6/c;->a:Ljava/lang/Class;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lw6/c;->b:Ljava/lang/Class;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lw6/c;->c:Lf6/j;
+
+    .line 9
+    .line 10
+    return-void
 .end method

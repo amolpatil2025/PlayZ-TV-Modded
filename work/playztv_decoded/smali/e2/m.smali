@@ -1,143 +1,110 @@
-.class public abstract Le2/m;
+.class public final Le2/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final u:Lp1/q;
+.field public final a:Ls1/t;
 
-.field public final v:Laa/j0;
+.field public b:Ls1/d;
 
-.field public final w:J
+.field public c:Landroid/media/AudioDeviceInfo;
 
-.field public final x:Ljava/util/List;
+.field public d:Z
 
-.field public final y:Le2/j;
+.field public e:I
+
+.field public f:I
+
+.field public g:Z
+
+.field public h:I
 
 
 # direct methods
-.method public constructor <init>(Lp1/q;Ljava/util/List;Le2/s;Ljava/util/List;)V
-    .locals 7
+.method public constructor <init>(Le2/m;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
+    iget-object v0, p1, Le2/m;->a:Ls1/t;
+
     .line 3
+    iput-object v0, p0, Le2/m;->a:Ls1/t;
+
     .line 4
-    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
+    iget-object v0, p1, Le2/m;->b:Ls1/d;
 
     .line 5
+    iput-object v0, p0, Le2/m;->b:Ls1/d;
+
     .line 6
+    iget-object v0, p1, Le2/m;->c:Landroid/media/AudioDeviceInfo;
+
     .line 7
-    move-result v0
+    iput-object v0, p0, Le2/m;->c:Landroid/media/AudioDeviceInfo;
 
     .line 8
-    xor-int/lit8 v0, v0, 0x1
+    iget-boolean v0, p1, Le2/m;->d:Z
 
     .line 9
+    iput-boolean v0, p0, Le2/m;->d:Z
+
     .line 10
-    invoke-static {v0}, Ls1/d;->b(Z)V
+    iget v0, p1, Le2/m;->e:I
 
     .line 11
+    iput v0, p0, Le2/m;->e:I
+
     .line 12
+    iget v0, p1, Le2/m;->f:I
+
     .line 13
-    iput-object p1, p0, Le2/m;->u:Lp1/q;
+    iput v0, p0, Le2/m;->f:I
 
     .line 14
+    iget-boolean v0, p1, Le2/m;->g:Z
+
     .line 15
-    invoke-static {p2}, Laa/j0;->r(Ljava/util/Collection;)Laa/j0;
+    iput-boolean v0, p0, Le2/m;->g:Z
 
     .line 16
+    iget p1, p1, Le2/m;->h:I
+
     .line 17
-    .line 18
-    move-result-object p1
+    iput p1, p0, Le2/m;->h:I
 
-    .line 19
-    iput-object p1, p0, Le2/m;->v:Laa/j0;
-
-    .line 20
-    .line 21
-    if-nez p4, :cond_0
-
-    .line 22
-    .line 23
-    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
-
-    .line 24
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_0
-    invoke-static {p4}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object p1
-
-    .line 30
-    :goto_0
-    iput-object p1, p0, Le2/m;->x:Ljava/util/List;
-
-    .line 31
-    .line 32
-    invoke-virtual {p3, p0}, Le2/s;->a(Le2/m;)Le2/j;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object p1
-
-    .line 36
-    iput-object p1, p0, Le2/m;->y:Le2/j;
-
-    .line 37
-    .line 38
-    iget-wide v0, p3, Le2/s;->c:J
-
-    .line 39
-    .line 40
-    iget-wide v4, p3, Le2/s;->b:J
-
-    .line 41
-    .line 42
-    sget p1, Ls1/b0;->a:I
-
-    .line 43
-    .line 44
-    sget-object v6, Ljava/math/RoundingMode;->DOWN:Ljava/math/RoundingMode;
-
-    .line 45
-    .line 46
-    const-wide/32 v2, 0xf4240
-
-    .line 47
-    .line 48
-    .line 49
-    invoke-static/range {v0 .. v6}, Ls1/b0;->W(JJJLjava/math/RoundingMode;)J
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-wide p1
-
-    .line 53
-    iput-wide p1, p0, Le2/m;->w:J
-
-    .line 54
-    .line 55
     return-void
 .end method
 
+.method public constructor <init>(Ls1/t;)V
+    .locals 0
 
-# virtual methods
-.method public abstract a()Ljava/lang/String;
-.end method
+    .line 18
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.method public abstract b()Ld2/h;
-.end method
+    .line 19
+    iput-object p1, p0, Le2/m;->a:Ls1/t;
 
-.method public abstract c()Le2/j;
+    .line 20
+    sget-object p1, Ls1/d;->i:Ls1/d;
+
+    iput-object p1, p0, Le2/m;->b:Ls1/d;
+
+    const/4 p1, 0x0
+
+    .line 21
+    iput p1, p0, Le2/m;->e:I
+
+    const/4 p1, -0x1
+
+    .line 22
+    iput p1, p0, Le2/m;->f:I
+
+    .line 23
+    iput p1, p0, Le2/m;->h:I
+
+    return-void
 .end method

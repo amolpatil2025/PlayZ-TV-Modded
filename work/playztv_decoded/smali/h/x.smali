@@ -1,36 +1,18 @@
 .class public final Lh/x;
-.super Landroidx/fragment/app/g;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lh/y;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
 .field public final synthetic c:I
 
-.field public final synthetic d:Lh/a0;
+.field public final synthetic d:Lh/b0;
 
 .field public final e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lh/a0;La7/b;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, Lh/x;->c:I
-
-    .line 1
-    iput-object p1, p0, Lh/x;->d:Lh/a0;
-
-    invoke-direct {p0, p1}, Landroidx/fragment/app/g;-><init>(Lh/a0;)V
-
-    .line 2
-    iput-object p2, p0, Lh/x;->e:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lh/a0;Landroid/content/Context;)V
+.method public constructor <init>(Lh/b0;Landroid/content/Context;)V
     .locals 1
 
     const/4 v0, 0x0
@@ -38,9 +20,9 @@
     iput v0, p0, Lh/x;->c:I
 
     .line 3
-    iput-object p1, p0, Lh/x;->d:Lh/a0;
+    iput-object p1, p0, Lh/x;->d:Lh/b0;
 
-    invoke-direct {p0, p1}, Landroidx/fragment/app/g;-><init>(Lh/a0;)V
+    invoke-direct {p0, p1}, Lh/y;-><init>(Lh/b0;)V
 
     .line 4
     invoke-virtual {p2}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
@@ -57,6 +39,24 @@
     check-cast p1, Landroid/os/PowerManager;
 
     iput-object p1, p0, Lh/x;->e:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lh/b0;Lbd/g;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Lh/x;->c:I
+
+    .line 1
+    iput-object p1, p0, Lh/x;->d:Lh/b0;
+
+    invoke-direct {p0, p1}, Lh/y;-><init>(Lh/b0;)V
+
+    .line 2
+    iput-object p2, p0, Lh/x;->e:Ljava/lang/Object;
 
     return-void
 .end method
@@ -167,19 +167,19 @@
 
     .line 9
     .line 10
-    check-cast v0, La7/b;
+    check-cast v0, Lbd/g;
 
     .line 11
     .line 12
-    iget-object v2, v0, La7/b;->x:Ljava/lang/Object;
+    iget-object v2, v0, Lbd/g;->x:Ljava/lang/Object;
 
     .line 13
     .line 14
-    check-cast v2, Lh/j0;
+    check-cast v2, Lh/k0;
 
     .line 15
     .line 16
-    iget-object v3, v0, La7/b;->w:Ljava/lang/Object;
+    iget-object v3, v0, Lbd/g;->w:Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -187,7 +187,7 @@
 
     .line 19
     .line 20
-    iget-wide v4, v2, Lh/j0;->b:J
+    iget-wide v4, v2, Lh/k0;->b:J
 
     .line 21
     .line 22
@@ -210,7 +210,7 @@
 
     .line 30
     .line 31
-    iget-boolean v0, v2, Lh/j0;->a:Z
+    iget-boolean v0, v2, Lh/k0;->a:Z
 
     .line 32
     .line 33
@@ -219,7 +219,7 @@
     .line 34
     .line 35
     :cond_0
-    iget-object v0, v0, La7/b;->v:Ljava/lang/Object;
+    iget-object v0, v0, Lbd/g;->v:Ljava/lang/Object;
 
     .line 36
     .line 37
@@ -433,7 +433,7 @@
     move-result-wide v15
 
     .line 127
-    sget-object v3, Lh/i0;->d:Lh/i0;
+    sget-object v3, Lh/j0;->d:Lh/j0;
 
     .line 128
     .line 129
@@ -441,7 +441,7 @@
 
     .line 130
     .line 131
-    new-instance v3, Lh/i0;
+    new-instance v3, Lh/j0;
 
     .line 132
     .line 133
@@ -450,12 +450,12 @@
     .line 134
     .line 135
     .line 136
-    sput-object v3, Lh/i0;->d:Lh/i0;
+    sput-object v3, Lh/j0;->d:Lh/j0;
 
     .line 137
     .line 138
     :cond_6
-    sget-object v17, Lh/i0;->d:Lh/i0;
+    sget-object v17, Lh/j0;->d:Lh/j0;
 
     .line 139
     .line 140
@@ -484,7 +484,7 @@
     move-result-wide v20
 
     .line 153
-    invoke-virtual/range {v17 .. v23}, Lh/i0;->a(DDJ)V
+    invoke-virtual/range {v17 .. v23}, Lh/j0;->a(DDJ)V
 
     .line 154
     .line 155
@@ -509,12 +509,12 @@
 
     .line 165
     .line 166
-    invoke-virtual/range {v10 .. v16}, Lh/i0;->a(DDJ)V
+    invoke-virtual/range {v10 .. v16}, Lh/j0;->a(DDJ)V
 
     .line 167
     .line 168
     .line 169
-    iget v6, v10, Lh/i0;->c:I
+    iget v6, v10, Lh/j0;->c:I
 
     .line 170
     .line 171
@@ -526,11 +526,11 @@
 
     .line 174
     :cond_7
-    iget-wide v6, v10, Lh/i0;->b:J
+    iget-wide v6, v10, Lh/j0;->b:J
 
     .line 175
     .line 176
-    iget-wide v11, v10, Lh/i0;->a:J
+    iget-wide v11, v10, Lh/j0;->a:J
 
     .line 177
     .line 178
@@ -558,12 +558,12 @@
 
     .line 189
     .line 190
-    invoke-virtual/range {v17 .. v23}, Lh/i0;->a(DDJ)V
+    invoke-virtual/range {v17 .. v23}, Lh/j0;->a(DDJ)V
 
     .line 191
     .line 192
     .line 193
-    iget-wide v3, v10, Lh/i0;->b:J
+    iget-wide v3, v10, Lh/j0;->b:J
 
     .line 194
     .line 195
@@ -642,11 +642,11 @@
     .line 226
     .line 227
     :goto_7
-    iput-boolean v0, v2, Lh/j0;->a:Z
+    iput-boolean v0, v2, Lh/k0;->a:Z
 
     .line 228
     .line 229
-    iput-wide v6, v2, Lh/j0;->b:J
+    iput-wide v6, v2, Lh/k0;->b:J
 
     .line 230
     .line 231
@@ -769,14 +769,14 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lh/x;->d:Lh/a0;
+    iget-object v0, p0, Lh/x;->d:Lh/b0;
 
     .line 7
     .line 8
     const/4 v1, 0x1
 
     .line 9
-    invoke-virtual {v0, v1, v1}, Lh/a0;->m(ZZ)Z
+    invoke-virtual {v0, v1, v1}, Lh/b0;->m(ZZ)Z
 
     .line 10
     .line 11
@@ -785,14 +785,14 @@
 
     .line 13
     :pswitch_0
-    iget-object v0, p0, Lh/x;->d:Lh/a0;
+    iget-object v0, p0, Lh/x;->d:Lh/b0;
 
     .line 14
     .line 15
     const/4 v1, 0x1
 
     .line 16
-    invoke-virtual {v0, v1, v1}, Lh/a0;->m(ZZ)Z
+    invoke-virtual {v0, v1, v1}, Lh/b0;->m(ZZ)Z
 
     .line 17
     .line 18

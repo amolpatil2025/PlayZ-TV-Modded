@@ -1,32 +1,32 @@
 .class public Lj0/g;
-.super Lb8/h;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lqf/d;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static c:Ljava/lang/Class; = null
+.field public static f:Ljava/lang/Class; = null
 
-.field public static d:Ljava/lang/reflect/Constructor; = null
+.field public static g:Ljava/lang/reflect/Constructor; = null
 
-.field public static e:Ljava/lang/reflect/Method; = null
+.field public static h:Ljava/lang/reflect/Method; = null
 
-.field public static f:Ljava/lang/reflect/Method; = null
+.field public static i:Ljava/lang/reflect/Method; = null
 
-.field public static g:Z = false
+.field public static j:Z = false
 
 
 # direct methods
-.method public static Q(Ljava/lang/Object;Ljava/lang/String;IZ)Z
+.method public static x(Ljava/lang/Object;Ljava/lang/String;IZ)Z
     .locals 3
 
     .line 1
-    invoke-static {}, Lj0/g;->R()V
+    invoke-static {}, Lj0/g;->y()V
 
     .line 2
     .line 3
     .line 4
     :try_start_0
-    sget-object v0, Lj0/g;->e:Ljava/lang/reflect/Method;
+    sget-object v0, Lj0/g;->h:Ljava/lang/reflect/Method;
 
     .line 5
     .line 6
@@ -132,11 +132,11 @@
     throw p1
 .end method
 
-.method public static R()V
+.method public static y()V
     .locals 9
 
     .line 1
-    sget-boolean v0, Lj0/g;->g:Z
+    sget-boolean v0, Lj0/g;->j:Z
 
     .line 2
     .line 3
@@ -151,7 +151,7 @@
     const/4 v0, 0x1
 
     .line 7
-    sput-boolean v0, Lj0/g;->g:Z
+    sput-boolean v0, Lj0/g;->j:Z
 
     .line 8
     .line 9
@@ -327,19 +327,19 @@
 
     .line 85
     :goto_1
-    sput-object v1, Lj0/g;->d:Ljava/lang/reflect/Constructor;
+    sput-object v1, Lj0/g;->g:Ljava/lang/reflect/Constructor;
 
     .line 86
     .line 87
-    sput-object v2, Lj0/g;->c:Ljava/lang/Class;
+    sput-object v2, Lj0/g;->f:Ljava/lang/Class;
 
     .line 88
     .line 89
-    sput-object v4, Lj0/g;->e:Ljava/lang/reflect/Method;
+    sput-object v4, Lj0/g;->h:Ljava/lang/reflect/Method;
 
     .line 90
     .line 91
-    sput-object v0, Lj0/g;->f:Ljava/lang/reflect/Method;
+    sput-object v0, Lj0/g;->i:Ljava/lang/reflect/Method;
 
     .line 92
     .line 93
@@ -348,17 +348,17 @@
 
 
 # virtual methods
-.method public g(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
+.method public e(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
     .locals 8
 
     .line 1
-    invoke-static {}, Lj0/g;->R()V
+    invoke-static {}, Lj0/g;->y()V
 
     .line 2
     .line 3
     .line 4
     :try_start_0
-    sget-object p4, Lj0/g;->d:Ljava/lang/reflect/Constructor;
+    sget-object p4, Lj0/g;->g:Ljava/lang/reflect/Constructor;
 
     .line 5
     .line 6
@@ -399,7 +399,7 @@
 
     .line 19
     .line 20
-    invoke-static {p1}, Lcom/bumptech/glide/c;->r(Landroid/content/Context;)Ljava/io/File;
+    invoke-static {p1}, Lw9/a;->q(Landroid/content/Context;)Ljava/io/File;
 
     .line 21
     .line 22
@@ -420,7 +420,7 @@
 
     .line 28
     .line 29
-    invoke-static {v5, p3, v6}, Lcom/bumptech/glide/c;->j(Ljava/io/File;Landroid/content/res/Resources;I)Z
+    invoke-static {v5, p3, v6}, Lw9/a;->e(Ljava/io/File;Landroid/content/res/Resources;I)Z
 
     .line 30
     .line 31
@@ -461,7 +461,7 @@
 
     .line 46
     .line 47
-    invoke-static {p4, v6, v7, v4}, Lj0/g;->Q(Ljava/lang/Object;Ljava/lang/String;IZ)Z
+    invoke-static {p4, v6, v7, v4}, Lj0/g;->x(Ljava/lang/Object;Ljava/lang/String;IZ)Z
 
     .line 48
     .line 49
@@ -519,13 +519,13 @@
 
     .line 72
     :cond_3
-    invoke-static {}, Lj0/g;->R()V
+    invoke-static {}, Lj0/g;->y()V
 
     .line 73
     .line 74
     .line 75
     :try_start_3
-    sget-object p1, Lj0/g;->c:Ljava/lang/Class;
+    sget-object p1, Lj0/g;->f:Ljava/lang/Class;
 
     .line 76
     .line 77
@@ -545,7 +545,7 @@
     .line 83
     .line 84
     .line 85
-    sget-object p3, Lj0/g;->f:Ljava/lang/reflect/Method;
+    sget-object p3, Lj0/g;->i:Ljava/lang/reflect/Method;
 
     .line 86
     .line 87
@@ -630,7 +630,7 @@
     throw p2
 .end method
 
-.method public h(Landroid/content/Context;[Lo0/j;I)Landroid/graphics/Typeface;
+.method public f(Landroid/content/Context;[Lo0/i;I)Landroid/graphics/Typeface;
     .locals 3
 
     .line 1
@@ -652,7 +652,7 @@
     .line 7
     .line 8
     :cond_0
-    invoke-virtual {p0, p2, p3}, Lb8/h;->s([Lo0/j;I)Lo0/j;
+    invoke-virtual {p0, p2, p3}, Lqf/d;->m([Lo0/i;I)Lo0/i;
 
     .line 9
     .line 10
@@ -669,7 +669,7 @@
 
     .line 16
     :try_start_0
-    iget-object p2, p2, Lo0/j;->a:Landroid/net/Uri;
+    iget-object p2, p2, Lo0/i;->a:Landroid/net/Uri;
 
     .line 17
     .line 18
@@ -867,7 +867,7 @@
     .line 100
     .line 101
     :try_start_6
-    invoke-virtual {p0, p1, p3}, Lb8/h;->j(Landroid/content/Context;Ljava/io/InputStream;)Landroid/graphics/Typeface;
+    invoke-virtual {p0, p1, p3}, Lqf/d;->h(Landroid/content/Context;Ljava/io/InputStream;)Landroid/graphics/Typeface;
 
     .line 102
     .line 103

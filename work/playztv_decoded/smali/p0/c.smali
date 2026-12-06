@@ -1,14 +1,14 @@
 .class public abstract synthetic Lp0/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/text/PrecomputedText$Params;)I
+.method public static bridge synthetic a(Landroid/graphics/Typeface;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getBreakStrategy()I
+    invoke-virtual {p0}, Landroid/graphics/Typeface;->getWeight()I
 
     .line 2
     .line 3
@@ -19,7 +19,22 @@
     return p0
 .end method
 
-.method public static bridge synthetic b(Landroid/view/DisplayCutout;)I
+.method public static bridge synthetic b(Landroid/graphics/drawable/AnimatedImageDrawable;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/graphics/drawable/AnimatedImageDrawable;->getIntrinsicWidth()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic c(Landroid/view/DisplayCutout;)I
     .locals 0
 
     .line 1
@@ -34,7 +49,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic c(Landroid/content/pm/PackageInfo;)J
+.method public static bridge synthetic d(Landroid/content/pm/PackageInfo;)J
     .locals 2
 
     .line 1
@@ -49,11 +64,11 @@
     return-wide v0
 .end method
 
-.method public static bridge synthetic d(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
+.method public static bridge synthetic e(Landroid/graphics/Typeface;IZ)Landroid/graphics/Typeface;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/text/PrecomputedText$Params$Builder;->setBreakStrategy(I)Landroid/text/PrecomputedText$Params$Builder;
+    invoke-static {p0, p1, p2}, Landroid/graphics/Typeface;->create(Landroid/graphics/Typeface;IZ)Landroid/graphics/Typeface;
 
     .line 2
     .line 3
@@ -64,11 +79,22 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic e(Landroid/text/PrecomputedText$Params$Builder;Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
+.method public static bridge synthetic f(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/AnimatedImageDrawable;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/text/PrecomputedText$Params$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
+    check-cast p0, Landroid/graphics/drawable/AnimatedImageDrawable;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic g(Landroid/graphics/ImageDecoder$Source;Ln6/b;)Landroid/graphics/drawable/Drawable;
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Landroid/graphics/ImageDecoder;->decodeDrawable(Landroid/graphics/ImageDecoder$Source;Landroid/graphics/ImageDecoder$OnHeaderDecodedListener;)Landroid/graphics/drawable/Drawable;
 
     .line 2
     .line 3
@@ -79,42 +105,11 @@
     return-object p0
 .end method
 
-.method public static synthetic f(Landroid/text/TextPaint;)Landroid/text/PrecomputedText$Params$Builder;
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/text/PrecomputedText$Params$Builder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0}, Landroid/text/PrecomputedText$Params$Builder;-><init>(Landroid/text/TextPaint;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-object v0
-.end method
-
-.method public static bridge synthetic g(Landroid/text/PrecomputedText$Params;)Landroid/text/TextDirectionHeuristic;
+.method public static bridge synthetic h(Landroid/media/Image;)Landroid/hardware/HardwareBuffer;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getTextDirection()Landroid/text/TextDirectionHeuristic;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic h(Landroid/text/PrecomputedText$Params;)Landroid/text/TextPaint;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getTextPaint()Landroid/text/TextPaint;
+    invoke-virtual {p0}, Landroid/media/Image;->getHardwareBuffer()Landroid/hardware/HardwareBuffer;
 
     .line 2
     .line 3
@@ -181,19 +176,16 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic m()Ljava/lang/String;
-    .locals 1
+.method public static bridge synthetic m(Landroid/graphics/drawable/AnimatedImageDrawable;)V
+    .locals 0
 
     .line 1
-    invoke-static {}, Landroid/app/Application;->getProcessName()Ljava/lang/String;
+    invoke-virtual {p0}, Landroid/graphics/drawable/AnimatedImageDrawable;->stop()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
-
-    .line 5
-    return-object v0
+    return-void
 .end method
 
 .method public static bridge synthetic n(Landroid/text/PrecomputedText$Params$Builder;)V
@@ -232,11 +224,22 @@
     return-void
 .end method
 
-.method public static bridge synthetic q(Landroid/text/PrecomputedText$Params;)I
+.method public static bridge synthetic q(Landroid/graphics/drawable/Drawable;)Z
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getHyphenationFrequency()I
+    instance-of p0, p0, Landroid/graphics/drawable/AnimatedImageDrawable;
+
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static bridge synthetic r(Landroid/graphics/drawable/AnimatedImageDrawable;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/graphics/drawable/AnimatedImageDrawable;->getIntrinsicHeight()I
 
     .line 2
     .line 3
@@ -245,21 +248,6 @@
 
     .line 5
     return p0
-.end method
-
-.method public static bridge synthetic r(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/text/PrecomputedText$Params$Builder;->setHyphenationFrequency(I)Landroid/text/PrecomputedText$Params$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
 .end method
 
 .method public static bridge synthetic s()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
@@ -273,7 +261,19 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic t(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
+.method public static bridge synthetic t(Landroid/graphics/drawable/AnimatedImageDrawable;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/graphics/drawable/AnimatedImageDrawable;->clearAnimationCallbacks()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic u(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
     .locals 0
 
     .line 1

@@ -1,97 +1,20 @@
-.class public final Li6/a;
+.class public interface abstract Li6/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Li6/s;
-
-
-# instance fields
-.field public final synthetic a:I
-
-.field public final b:Landroid/content/res/AssetManager;
-
-
-# direct methods
-.method public synthetic constructor <init>(Landroid/content/res/AssetManager;I)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Li6/a;->a:I
-
-    .line 2
-    .line 3
-    iput-object p1, p0, Li6/a;->b:Landroid/content/res/AssetManager;
-
-    .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # virtual methods
-.method public final a(Li6/x;)Li6/r;
-    .locals 2
+.method public abstract c(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+.end method
 
-    .line 1
-    iget p1, p0, Li6/a;->a:I
+.method public abstract g(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+.end method
 
-    .line 2
-    .line 3
-    packed-switch p1, :pswitch_data_0
+.method public abstract h(Landroid/graphics/Bitmap;)V
+.end method
 
-    .line 4
-    .line 5
-    .line 6
-    new-instance p1, Li6/b;
+.method public abstract j(I)V
+.end method
 
-    .line 7
-    .line 8
-    iget-object v0, p0, Li6/a;->b:Landroid/content/res/AssetManager;
-
-    .line 9
-    .line 10
-    const/4 v1, 0x0
-
-    .line 11
-    invoke-direct {p1, v0, v1, p0}, Li6/b;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-object p1
-
-    .line 15
-    :pswitch_0
-    new-instance p1, Li6/b;
-
-    .line 16
-    .line 17
-    iget-object v0, p0, Li6/a;->b:Landroid/content/res/AssetManager;
-
-    .line 18
-    .line 19
-    const/4 v1, 0x0
-
-    .line 20
-    invoke-direct {p1, v0, v1, p0}, Li6/b;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-object p1
-
-    .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+.method public abstract n()V
 .end method

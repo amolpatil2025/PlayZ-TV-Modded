@@ -1,14 +1,14 @@
 .class public final Ls1/y;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final b:Ljava/util/ArrayList;
+.field public static final b:Ljava/lang/String;
 
 
 # instance fields
-.field public final a:Landroid/os/Handler;
+.field public final a:Landroid/net/Uri;
 
 
 # direct methods
@@ -16,27 +16,33 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ljava/util/ArrayList;
+    sget v0, Lv1/m0;->a:I
 
     .line 2
     .line 3
-    const/16 v1, 0x32
+    const/16 v0, 0x24
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+    const/4 v1, 0x0
 
     .line 6
+    invoke-static {v1, v0}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
+
     .line 7
     .line 8
-    sput-object v0, Ls1/y;->b:Ljava/util/ArrayList;
-
     .line 9
+    move-result-object v0
+
     .line 10
+    sput-object v0, Ls1/y;->b:Ljava/lang/String;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
-.method public constructor <init>(Landroid/os/Handler;)V
+.method public constructor <init>(Ln9/c;)V
     .locals 0
 
     .line 1
@@ -45,200 +51,103 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ls1/y;->a:Landroid/os/Handler;
+    iget-object p1, p1, Ln9/c;->u:Ljava/lang/Object;
 
     .line 5
     .line 6
-    return-void
-.end method
+    check-cast p1, Landroid/net/Uri;
 
-.method public static b()Ls1/x;
-    .locals 2
-
-    .line 1
-    sget-object v0, Ls1/y;->b:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
-
-    .line 5
-    .line 6
     .line 7
-    move-result v1
-
     .line 8
-    if-eqz v1, :cond_0
+    iput-object p1, p0, Ls1/y;->a:Landroid/net/Uri;
 
     .line 9
     .line 10
-    new-instance v1, Ls1/x;
-
-    .line 11
-    .line 12
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    .line 13
-    .line 14
-    .line 15
-    goto :goto_0
-
-    .line 16
-    :catchall_0
-    move-exception v1
-
-    .line 17
-    goto :goto_1
-
-    .line 18
-    :cond_0
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result v1
-
-    .line 22
-    add-int/lit8 v1, v1, -0x1
-
-    .line 23
-    .line 24
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v1
-
-    .line 28
-    check-cast v1, Ls1/x;
-
-    .line 29
-    .line 30
-    :goto_0
-    monitor-exit v0
-
-    .line 31
-    return-object v1
-
-    .line 32
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 33
-    throw v1
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a(ILjava/lang/Object;)Ls1/x;
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    invoke-static {}, Ls1/y;->b()Ls1/x;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-object v1, p0, Ls1/y;->a:Landroid/os/Handler;
-
-    .line 6
-    .line 7
-    invoke-virtual {v1, p1, p2}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p1
-
-    .line 11
-    iput-object p1, v0, Ls1/x;->a:Landroid/os/Message;
-
-    .line 12
-    .line 13
-    return-object v0
-.end method
-
-.method public final c(Ljava/lang/Runnable;)Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Ls1/y;->a:Landroid/os/Handler;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    return p1
-.end method
-
-.method public final d(I)V
-    .locals 1
-
-    .line 1
-    if-eqz p1, :cond_0
-
-    .line 2
-    .line 3
     const/4 v0, 0x1
 
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
     .line 4
-    goto :goto_0
+    return v0
 
     .line 5
     :cond_0
-    const/4 v0, 0x0
+    instance-of v1, p1, Ls1/y;
 
     .line 6
-    :goto_0
-    invoke-static {v0}, Ls1/d;->b(Z)V
-
     .line 7
-    .line 8
-    .line 9
-    iget-object v0, p0, Ls1/y;->a:Landroid/os/Handler;
+    const/4 v2, 0x0
 
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
     .line 10
+    return v2
+
     .line 11
-    invoke-virtual {v0, p1}, Landroid/os/Handler;->removeMessages(I)V
+    :cond_1
+    check-cast p1, Ls1/y;
 
     .line 12
     .line 13
+    iget-object v1, p0, Ls1/y;->a:Landroid/net/Uri;
+
     .line 14
-    return-void
+    .line 15
+    iget-object p1, p1, Ls1/y;->a:Landroid/net/Uri;
+
+    .line 16
+    .line 17
+    invoke-virtual {v1, p1}, Landroid/net/Uri;->equals(Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    if-eqz p1, :cond_2
+
+    .line 22
+    .line 23
+    return v0
+
+    .line 24
+    :cond_2
+    return v2
 .end method
 
-.method public final e(I)Z
+.method public final hashCode()I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ls1/y;->a:Landroid/os/Handler;
+    iget-object v0, p0, Ls1/y;->a:Landroid/net/Uri;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Landroid/os/Handler;->sendEmptyMessage(I)Z
+    invoke-virtual {v0}, Landroid/net/Uri;->hashCode()I
 
     .line 4
     .line 5
     .line 6
-    move-result p1
+    move-result v0
 
     .line 7
-    return p1
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 8
+    .line 9
+    return v0
 .end method

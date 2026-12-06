@@ -1,6 +1,6 @@
 .class public final synthetic Lh/u;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Landroid/window/OnBackInvokedCallback;
@@ -69,11 +69,11 @@
 
     .line 15
     .line 16
-    check-cast v0, Lj4/i;
+    check-cast v0, Lm4/h;
 
     .line 17
     .line 18
-    invoke-virtual {v0}, Lj4/d;->a()V
+    invoke-virtual {v0}, Lm4/d;->a()V
 
     .line 19
     .line 20
@@ -86,11 +86,11 @@
 
     .line 23
     .line 24
-    check-cast v0, Lh/a0;
+    check-cast v0, Lh/b0;
 
     .line 25
     .line 26
-    invoke-virtual {v0}, Lh/a0;->F()Z
+    invoke-virtual {v0}, Lh/b0;->F()Z
 
     .line 27
     .line 28

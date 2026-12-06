@@ -1,447 +1,240 @@
 .class public final Ld0/g;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ly0/b;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
-# interfaces
-.implements Landroid/os/Parcelable$ClassLoaderCreator;
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Ld0/g;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public final synthetic a:I
+.field public w:Landroid/util/SparseArray;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p1, p0, Ld0/g;->a:I
+    new-instance v0, La9/g;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x3
 
     .line 4
+    invoke-direct {v0, v1}, La9/g;-><init>(I)V
+
     .line 5
     .line 6
+    .line 7
+    sput-object v0, Ld0/g;->CREATOR:Landroid/os/Parcelable$Creator;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+    .locals 5
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Ly0/b;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    .line 5
+    .line 6
+    .line 7
+    move-result v0
+
+    .line 8
+    new-array v1, v0, [I
+
+    .line 9
+    .line 10
+    invoke-virtual {p1, v1}, Landroid/os/Parcel;->readIntArray([I)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readParcelableArray(Ljava/lang/ClassLoader;)[Landroid/os/Parcelable;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    new-instance p2, Landroid/util/SparseArray;
+
+    .line 18
+    .line 19
+    invoke-direct {p2, v0}, Landroid/util/SparseArray;-><init>(I)V
+
+    .line 20
+    .line 21
+    .line 22
+    iput-object p2, p0, Ld0/g;->w:Landroid/util/SparseArray;
+
+    .line 23
+    .line 24
+    const/4 p2, 0x0
+
+    .line 25
+    :goto_0
+    if-ge p2, v0, :cond_0
+
+    .line 26
+    .line 27
+    iget-object v2, p0, Ld0/g;->w:Landroid/util/SparseArray;
+
+    .line 28
+    .line 29
+    aget v3, v1, p2
+
+    .line 30
+    .line 31
+    aget-object v4, p1, p2
+
+    .line 32
+    .line 33
+    invoke-virtual {v2, v3, v4}, Landroid/util/SparseArray;->append(ILjava/lang/Object;)V
+
+    .line 34
+    .line 35
+    .line 36
+    add-int/lit8 p2, p2, 0x1
+
+    .line 37
+    .line 38
+    goto :goto_0
+
+    .line 39
+    :cond_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
-    .locals 2
-
-    iget v0, p0, Ld0/g;->a:I
-
-    packed-switch v0, :pswitch_data_0
-
-    const/4 v0, 0x0
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 5
 
     .line 1
-    invoke-virtual {p1, v0}, Landroid/os/Parcel;->readParcelable(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
-
-    move-result-object p1
-
-    if-nez p1, :cond_0
-
-    .line 2
-    sget-object p1, Ly0/b;->v:Ly0/a;
-
-    return-object p1
-
-    .line 3
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    const-string v0, "superState must be null"
-
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-
-    .line 4
-    :pswitch_0
-    new-instance v0, Lw8/b;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lw8/b;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 5
-    :pswitch_1
-    new-instance v0, Lv9/y;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lv9/y;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 6
-    :pswitch_2
-    new-instance v0, Lv8/a;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lv8/a;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 7
-    :pswitch_3
-    new-instance v0, Lt9/a;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lt9/a;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 8
-    :pswitch_4
-    new-instance v0, Lr9/c;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lr9/c;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 9
-    :pswitch_5
-    new-instance v0, Lq4/s0;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lq4/s0;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 10
-    :pswitch_6
-    new-instance v0, Lo/h3;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lo/h3;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 11
-    :pswitch_7
-    new-instance v0, Lo/u2;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lo/u2;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 12
-    :pswitch_8
-    new-instance v0, Lk5/h;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Lk5/h;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 13
-    :pswitch_9
-    new-instance v0, Li9/b;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Li9/b;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 14
-    :pswitch_a
-    new-instance v0, Ld0/h;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, Ld0/h;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final createFromParcel(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Ljava/lang/Object;
-    .locals 1
-
-    iget v0, p0, Ld0/g;->a:I
-
-    packed-switch v0, :pswitch_data_0
-
-    .line 15
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readParcelable(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
-
-    move-result-object p1
-
-    if-nez p1, :cond_0
-
-    .line 16
-    sget-object p1, Ly0/b;->v:Ly0/a;
-
-    return-object p1
-
-    .line 17
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    const-string p2, "superState must be null"
-
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-
-    .line 18
-    :pswitch_0
-    new-instance v0, Lw8/b;
-
-    invoke-direct {v0, p1, p2}, Lw8/b;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 19
-    :pswitch_1
-    new-instance v0, Lv9/y;
-
-    invoke-direct {v0, p1, p2}, Lv9/y;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 20
-    :pswitch_2
-    new-instance v0, Lv8/a;
-
-    invoke-direct {v0, p1, p2}, Lv8/a;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 21
-    :pswitch_3
-    new-instance v0, Lt9/a;
-
-    invoke-direct {v0, p1, p2}, Lt9/a;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 22
-    :pswitch_4
-    new-instance v0, Lr9/c;
-
-    invoke-direct {v0, p1, p2}, Lr9/c;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 23
-    :pswitch_5
-    new-instance v0, Lq4/s0;
-
-    invoke-direct {v0, p1, p2}, Lq4/s0;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 24
-    :pswitch_6
-    new-instance v0, Lo/h3;
-
-    invoke-direct {v0, p1, p2}, Lo/h3;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 25
-    :pswitch_7
-    new-instance v0, Lo/u2;
-
-    invoke-direct {v0, p1, p2}, Lo/u2;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 26
-    :pswitch_8
-    new-instance v0, Lk5/h;
-
-    invoke-direct {v0, p1, p2}, Lk5/h;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 27
-    :pswitch_9
-    new-instance v0, Li9/b;
-
-    invoke-direct {v0, p1, p2}, Li9/b;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    .line 28
-    :pswitch_a
-    new-instance v0, Ld0/h;
-
-    invoke-direct {v0, p1, p2}, Ld0/h;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-
-    return-object v0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final newArray(I)[Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Ld0/g;->a:I
+    invoke-super {p0, p1, p2}, Ly0/b;->writeToParcel(Landroid/os/Parcel;I)V
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
-
     .line 4
+    iget-object v0, p0, Ld0/g;->w:Landroid/util/SparseArray;
+
     .line 5
     .line 6
-    new-array p1, p1, [Ly0/b;
+    const/4 v1, 0x0
 
     .line 7
-    .line 8
-    return-object p1
+    if-eqz v0, :cond_0
 
+    .line 8
     .line 9
-    :pswitch_0
-    new-array p1, p1, [Lw8/b;
+    invoke-virtual {v0}, Landroid/util/SparseArray;->size()I
 
     .line 10
     .line 11
-    return-object p1
-
     .line 12
-    :pswitch_1
-    new-array p1, p1, [Lv9/y;
+    move-result v0
 
     .line 13
+    goto :goto_0
+
     .line 14
-    return-object p1
+    :cond_0
+    move v0, v1
 
     .line 15
-    :pswitch_2
-    new-array p1, p1, [Lv8/a;
+    :goto_0
+    invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
     .line 16
     .line 17
-    return-object p1
-
     .line 18
-    :pswitch_3
-    new-array p1, p1, [Lt9/a;
+    new-array v2, v0, [I
 
     .line 19
     .line 20
-    return-object p1
+    new-array v3, v0, [Landroid/os/Parcelable;
 
     .line 21
-    :pswitch_4
-    new-array p1, p1, [Lr9/c;
-
     .line 22
-    .line 23
-    return-object p1
+    :goto_1
+    if-ge v1, v0, :cond_1
 
+    .line 23
     .line 24
-    :pswitch_5
-    new-array p1, p1, [Lq4/s0;
+    iget-object v4, p0, Ld0/g;->w:Landroid/util/SparseArray;
 
     .line 25
     .line 26
-    return-object p1
+    invoke-virtual {v4, v1}, Landroid/util/SparseArray;->keyAt(I)I
 
     .line 27
-    :pswitch_6
-    new-array p1, p1, [Lo/h3;
-
     .line 28
     .line 29
-    return-object p1
+    move-result v4
 
     .line 30
-    :pswitch_7
-    new-array p1, p1, [Lo/u2;
+    aput v4, v2, v1
 
     .line 31
     .line 32
-    return-object p1
+    iget-object v4, p0, Ld0/g;->w:Landroid/util/SparseArray;
 
     .line 33
-    :pswitch_8
-    new-array p1, p1, [Lk5/h;
-
     .line 34
+    invoke-virtual {v4, v1}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+
     .line 35
-    return-object p1
-
     .line 36
-    :pswitch_9
-    new-array p1, p1, [Li9/b;
-
     .line 37
+    move-result-object v4
+
     .line 38
-    return-object p1
+    check-cast v4, Landroid/os/Parcelable;
 
     .line 39
-    :pswitch_a
-    new-array p1, p1, [Ld0/h;
-
     .line 40
-    .line 41
-    return-object p1
+    aput-object v4, v3, v1
 
+    .line 41
     .line 42
-    nop
+    add-int/lit8 v1, v1, 0x1
 
     .line 43
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 44
+    goto :goto_1
+
+    .line 45
+    :cond_1
+    invoke-virtual {p1, v2}, Landroid/os/Parcel;->writeIntArray([I)V
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {p1, v3, p2}, Landroid/os/Parcel;->writeParcelableArray([Landroid/os/Parcelable;I)V
+
+    .line 49
+    .line 50
+    .line 51
+    return-void
 .end method

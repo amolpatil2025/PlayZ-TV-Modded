@@ -1,14 +1,34 @@
 .class public final Lbc/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Ljava/util/HashSet;
+.field public final a:J
+
+.field public final b:Ljava/lang/String;
+
+.field public final c:Ljava/lang/String;
+
+.field public final d:Lbc/b;
+
+.field public final e:Ljava/lang/String;
+
+.field public final f:Ljava/lang/String;
+
+.field public final g:I
+
+.field public final h:I
+
+.field public final i:Ljava/lang/String;
+
+.field public final j:Ljava/lang/String;
+
+.field public final k:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/HashSet;)V
+.method public constructor <init>(JLjava/lang/String;Ljava/lang/String;Lbc/b;Ljava/lang/String;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
@@ -17,137 +37,49 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lbc/d;->a:Ljava/util/HashSet;
+    iput-wide p1, p0, Lbc/d;->a:J
 
     .line 5
     .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    if-ne p1, p0, :cond_0
-
-    .line 2
-    .line 3
-    const/4 p1, 0x1
-
-    .line 4
-    return p1
-
-    .line 5
-    :cond_0
-    instance-of v0, p1, Lbc/d;
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_1
-
-    .line 8
-    .line 9
-    check-cast p1, Lbc/d;
-
-    .line 10
-    .line 11
-    iget-object v0, p0, Lbc/d;->a:Ljava/util/HashSet;
-
-    .line 12
-    .line 13
-    iget-object p1, p1, Lbc/d;->a:Ljava/util/HashSet;
-
-    .line 14
-    .line 15
-    invoke-interface {v0, p1}, Ljava/util/Set;->equals(Ljava/lang/Object;)Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p1
-
-    .line 19
-    return p1
-
-    .line 20
-    :cond_1
-    const/4 p1, 0x0
-
-    .line 21
-    return p1
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lbc/d;->a:Ljava/util/HashSet;
-
-    .line 2
-    .line 3
-    invoke-interface {v0}, Ljava/util/Set;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
+    iput-object p3, p0, Lbc/d;->b:Ljava/lang/String;
 
     .line 7
-    const v1, 0xf4243
-
     .line 8
-    .line 9
-    .line 10
-    xor-int/2addr v0, v1
-
-    .line 11
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "RolloutsState{rolloutAssignments="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Lbc/d;->a:Ljava/util/HashSet;
+    iput-object p4, p0, Lbc/d;->c:Ljava/lang/String;
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iput-object p5, p0, Lbc/d;->d:Lbc/b;
 
     .line 11
     .line 12
+    iput-object p6, p0, Lbc/d;->e:Ljava/lang/String;
+
     .line 13
-    const-string v1, "}"
-
     .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object p7, p0, Lbc/d;->f:Ljava/lang/String;
 
+    .line 15
     .line 16
+    iput p8, p0, Lbc/d;->g:I
+
     .line 17
     .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iput p9, p0, Lbc/d;->h:I
 
     .line 19
     .line 20
-    .line 21
-    move-result-object v0
+    iput-object p10, p0, Lbc/d;->i:Ljava/lang/String;
 
+    .line 21
     .line 22
-    return-object v0
+    iput-object p11, p0, Lbc/d;->j:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    iput-object p12, p0, Lbc/d;->k:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    return-void
 .end method

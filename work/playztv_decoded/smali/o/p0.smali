@@ -1,125 +1,59 @@
-.class public final Lo/p0;
+.class public abstract Lo/p0;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final synthetic u:I
-
-.field public final synthetic v:I
-
-.field public final synthetic w:Landroid/view/View;
-
-.field public final synthetic x:Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/TextView;Landroid/graphics/Typeface;I)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    iput v0, p0, Lo/p0;->u:I
+.method public static a(Landroid/widget/TextView;)I
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lo/p0;->w:Landroid/view/View;
-
-    iput-object p2, p0, Lo/p0;->x:Ljava/lang/Object;
-
-    iput p3, p0, Lo/p0;->v:I
-
-    return-void
-.end method
-
-.method public constructor <init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;Landroid/view/View;I)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, Lo/p0;->u:I
-
-    .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lo/p0;->x:Ljava/lang/Object;
-
-    iput-object p2, p0, Lo/p0;->w:Landroid/view/View;
-
-    iput p3, p0, Lo/p0;->v:I
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final run()V
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lo/p0;->u:I
+    invoke-virtual {p0}, Landroid/widget/TextView;->getAutoSizeStepGranularity()I
 
     .line 2
     .line 3
-    iget v1, p0, Lo/p0;->v:I
-
     .line 4
+    move-result p0
+
     .line 5
-    iget-object v2, p0, Lo/p0;->w:Landroid/view/View;
+    return p0
+.end method
 
-    .line 6
-    .line 7
-    iget-object v3, p0, Lo/p0;->x:Ljava/lang/Object;
+.method public static b(Landroid/widget/TextView;IIII)V
+    .locals 0
 
-    .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
+    .line 1
+    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/widget/TextView;->setAutoSizeTextTypeUniformWithConfiguration(IIII)V
 
-    .line 10
-    .line 11
-    .line 12
-    check-cast v3, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 13
-    .line 14
-    sget v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->e0:I
-
-    .line 15
-    .line 16
-    const/4 v0, 0x0
-
-    .line 17
-    invoke-virtual {v3, v2, v1, v0}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->F(Landroid/view/View;IZ)V
-
-    .line 18
-    .line 19
-    .line 20
+    .line 2
+    .line 3
+    .line 4
     return-void
+.end method
 
-    .line 21
-    :pswitch_0
-    check-cast v2, Landroid/widget/TextView;
+.method public static c(Landroid/widget/TextView;[II)V
+    .locals 0
 
-    .line 22
-    .line 23
-    check-cast v3, Landroid/graphics/Typeface;
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/widget/TextView;->setAutoSizeTextTypeUniformWithPresetSizes([II)V
 
-    .line 24
-    .line 25
-    invoke-virtual {v2, v3, v1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;I)V
-
-    .line 26
-    .line 27
-    .line 28
+    .line 2
+    .line 3
+    .line 4
     return-void
+.end method
 
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+.method public static d(Landroid/widget/TextView;Ljava/lang/String;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setFontVariationSettings(Ljava/lang/String;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
 .end method

@@ -1,6 +1,6 @@
 .class public final Lh/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Ljava/util/concurrent/Executor;
@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lh/o;)V
+.method public constructor <init>(Lb7/f;)V
     .locals 1
 
     const/4 v0, 0x0
@@ -58,7 +58,7 @@
 
     const-string v0, "executor"
 
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -98,15 +98,15 @@
 
     .line 5
     .line 6
-    new-instance v2, La2/g0;
+    new-instance v2, Lac/m;
 
     .line 7
     .line 8
-    const/16 v3, 0x15
+    const/16 v3, 0xf
 
     .line 9
     .line 10
-    invoke-direct {v2, p0, v3, p1}, La2/g0;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v2, p0, p1, v3}, Lac/m;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 11
     .line 12
@@ -196,11 +196,11 @@
 
     .line 17
     .line 18
-    check-cast v2, Lh/o;
+    check-cast v2, Lb7/f;
 
     .line 19
     .line 20
-    invoke-virtual {v2, v1}, Lh/o;->execute(Ljava/lang/Runnable;)V
+    invoke-virtual {v2, v1}, Lb7/f;->execute(Ljava/lang/Runnable;)V
 
     .line 21
     .line 22
@@ -337,7 +337,7 @@
 .end method
 
 .method public final execute(Ljava/lang/Runnable;)V
-    .locals 3
+    .locals 4
 
     .line 1
     iget v0, p0, Lh/n;->u:I
@@ -353,7 +353,7 @@
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -370,70 +370,70 @@
 
     .line 15
     .line 16
-    new-instance v2, Lnc/b0;
+    new-instance v2, Lq2/q0;
 
     .line 17
     .line 18
-    invoke-direct {v2, p1, p0}, Lnc/b0;-><init>(Ljava/lang/Runnable;Lh/n;)V
+    const/4 v3, 0x4
 
     .line 19
+    invoke-direct {v2, p1, p0, v3}, Lq2/q0;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+
     .line 20
     .line 21
+    .line 22
     invoke-virtual {v1, v2}, Ljava/util/ArrayDeque;->offer(Ljava/lang/Object;)Z
 
-    .line 22
     .line 23
     .line 24
+    .line 25
     iget-object p1, p0, Lh/n;->w:Ljava/lang/Runnable;
 
-    .line 25
     .line 26
+    .line 27
     if-nez p1, :cond_0
 
-    .line 27
     .line 28
+    .line 29
     invoke-virtual {p0}, Lh/n;->b()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 29
     .line 30
     .line 31
+    .line 32
     goto :goto_0
 
-    .line 32
+    .line 33
     :catchall_0
     move-exception p1
 
-    .line 33
+    .line 34
     goto :goto_1
 
-    .line 34
+    .line 35
     :cond_0
     :goto_0
     monitor-exit v0
 
-    .line 35
+    .line 36
     return-void
 
-    .line 36
+    .line 37
     :goto_1
     monitor-exit v0
 
-    .line 37
+    .line 38
     throw p1
 
-    .line 38
+    .line 39
     :pswitch_0
     invoke-direct {p0, p1}, Lh/n;->a(Ljava/lang/Runnable;)V
 
-    .line 39
     .line 40
     .line 41
-    return-void
-
     .line 42
-    nop
+    return-void
 
     .line 43
     :pswitch_data_0

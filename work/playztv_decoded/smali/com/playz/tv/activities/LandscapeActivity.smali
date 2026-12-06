@@ -1,22 +1,22 @@
 .class public Lcom/playz/tv/activities/LandscapeActivity;
 .super Lh/i;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final synthetic a0:I
+.field public static final synthetic Z:I
 
 
 # instance fields
-.field public V:Lcom/playz/tv/app/ProApplication;
+.field public U:Lcom/playz/tv/app/ProApplication;
 
-.field public W:Lvc/g;
+.field public V:Ldd/j;
 
-.field public X:Lkc/g;
+.field public W:Lrc/g;
 
-.field public Y:Landroidx/media3/ui/PlayerView;
+.field public X:Landroidx/media3/ui/PlayerView;
 
-.field public Z:Lb2/g;
+.field public Y:Lac/t;
 
 
 # direct methods
@@ -38,7 +38,7 @@
     .locals 3
 
     .line 1
-    invoke-static {p0}, Lc/l;->a(Lh/i;)V
+    invoke-static {p0}, Lc/o;->a(Lh/i;)V
 
     .line 2
     .line 3
@@ -56,7 +56,7 @@
     move-result-object p1
 
     .line 11
-    invoke-static {p1}, Lb2/g;->q(Landroid/view/LayoutInflater;)Lb2/g;
+    invoke-static {p1}, Lac/t;->q(Landroid/view/LayoutInflater;)Lac/t;
 
     .line 12
     .line 13
@@ -64,11 +64,11 @@
     move-result-object p1
 
     .line 15
-    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Z:Lb2/g;
+    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Y:Lac/t;
 
     .line 16
     .line 17
-    iget-object p1, p1, Lb2/g;->b:Ljava/lang/Object;
+    iget-object p1, p1, Lac/t;->b:Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -93,7 +93,7 @@
 
     .line 29
     .line 30
-    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Lcom/playz/tv/app/ProApplication;
+    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->U:Lcom/playz/tv/app/ProApplication;
 
     .line 31
     .line 32
@@ -101,7 +101,7 @@
 
     .line 33
     .line 34
-    invoke-static {p0}, Lwc/d;->o(Landroid/app/Activity;)V
+    invoke-static {p0}, Led/f;->p(Landroid/app/Activity;)V
 
     .line 35
     .line 36
@@ -110,19 +110,19 @@
 
     .line 38
     .line 39
-    iget-object p1, p1, Lcom/playz/tv/services/FloatingPlayer;->z:Lvc/g;
+    iget-object p1, p1, Lcom/playz/tv/services/FloatingPlayer;->z:Ldd/j;
 
     .line 40
     .line 41
-    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lvc/g;
+    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Ldd/j;
 
     .line 42
     .line 43
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Z:Lb2/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Y:Lac/t;
 
     .line 44
     .line 45
-    iget-object p1, p1, Lb2/g;->d:Ljava/lang/Object;
+    iget-object p1, p1, Lac/t;->d:Ljava/lang/Object;
 
     .line 46
     .line 47
@@ -130,11 +130,11 @@
 
     .line 48
     .line 49
-    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Y:Landroidx/media3/ui/PlayerView;
+    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Landroidx/media3/ui/PlayerView;
 
     .line 50
     .line 51
-    sget v0, Lgc/j;->player_controls:I
+    sget v0, Lmc/j;->player_controls:I
 
     .line 52
     .line 53
@@ -146,7 +146,7 @@
     move-result-object p1
 
     .line 57
-    invoke-static {p1}, Lkc/g;->a(Landroid/view/View;)Lkc/g;
+    invoke-static {p1}, Lrc/g;->a(Landroid/view/View;)Lrc/g;
 
     .line 58
     .line 59
@@ -154,31 +154,31 @@
     move-result-object p1
 
     .line 61
-    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iput-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 62
     .line 63
-    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lvc/g;
+    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Ldd/j;
 
     .line 64
     .line 65
-    iget-object v1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Z:Lb2/g;
+    iget-object v1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Y:Lac/t;
 
     .line 66
     .line 67
     const/4 v2, 0x1
 
     .line 68
-    invoke-virtual {v0, p0, v1, p1, v2}, Lvc/g;->h(Lh/i;Lb2/g;Lkc/g;Z)V
+    invoke-virtual {v0, p0, v1, p1, v2}, Ldd/j;->h(Lh/i;Lac/t;Lrc/g;Z)V
 
     .line 69
     .line 70
     .line 71
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 72
     .line 73
-    iget-object p1, p1, Lkc/g;->r:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object p1, p1, Lrc/g;->r:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 74
     .line 75
@@ -190,15 +190,15 @@
     .line 77
     .line 78
     .line 79
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 80
     .line 81
-    iget-object p1, p1, Lkc/g;->j:Landroid/widget/ImageButton;
+    iget-object p1, p1, Lrc/g;->j:Landroid/widget/ImageButton;
 
     .line 82
     .line 83
-    sget v1, Li4/e0;->exo_ic_fullscreen_exit:I
+    sget v1, Ll4/e0;->exo_ic_fullscreen_exit:I
 
     .line 84
     .line 85
@@ -207,15 +207,15 @@
     .line 86
     .line 87
     .line 88
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 89
     .line 90
-    iget-object p1, p1, Lkc/g;->g:Landroid/widget/ImageButton;
+    iget-object p1, p1, Lrc/g;->g:Landroid/widget/ImageButton;
 
     .line 91
     .line 92
-    sget v1, Lgc/i;->ic_back:I
+    sget v1, Lmc/i;->ic_back:I
 
     .line 93
     .line 94
@@ -224,22 +224,22 @@
     .line 95
     .line 96
     .line 97
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 98
     .line 99
-    iget-object p1, p1, Lkc/g;->g:Landroid/widget/ImageButton;
+    iget-object p1, p1, Lrc/g;->g:Landroid/widget/ImageButton;
 
     .line 100
     .line 101
-    new-instance v1, Lhc/f;
+    new-instance v1, Lnc/f;
 
     .line 102
     .line 103
     const/4 v2, 0x0
 
     .line 104
-    invoke-direct {v1, p0, v2}, Lhc/f;-><init>(Lcom/playz/tv/activities/LandscapeActivity;I)V
+    invoke-direct {v1, p0, v2}, Lnc/f;-><init>(Lcom/playz/tv/activities/LandscapeActivity;I)V
 
     .line 105
     .line 106
@@ -249,11 +249,11 @@
     .line 108
     .line 109
     .line 110
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lvc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Ldd/j;
 
     .line 111
     .line 112
-    invoke-virtual {p1}, Lvc/g;->c()Z
+    invoke-virtual {p1}, Ldd/j;->c()Z
 
     .line 113
     .line 114
@@ -269,20 +269,20 @@
 
     .line 119
     .line 120
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lvc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Ldd/j;
 
     .line 121
     .line 122
-    invoke-virtual {p1}, Lvc/g;->e()V
+    invoke-virtual {p1}, Ldd/j;->e()V
 
     .line 123
     .line 124
     .line 125
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Z:Lb2/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Y:Lac/t;
 
     .line 126
     .line 127
-    iget-object p1, p1, Lb2/g;->e:Ljava/lang/Object;
+    iget-object p1, p1, Lac/t;->e:Ljava/lang/Object;
 
     .line 128
     .line 129
@@ -296,11 +296,11 @@
     .line 133
     .line 134
     :cond_0
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lvc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Ldd/j;
 
     .line 135
     .line 136
-    iget-object p1, p1, Lvc/g;->g:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p1, Ldd/j;->g:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 137
     .line 138
@@ -330,11 +330,11 @@
     .line 150
     .line 151
     :cond_1
-    iget-object v2, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object v2, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 152
     .line 153
-    iget-object v2, v2, Lkc/g;->t:Landroid/widget/LinearLayout;
+    iget-object v2, v2, Lrc/g;->t:Landroid/widget/LinearLayout;
 
     .line 154
     .line 155
@@ -343,11 +343,11 @@
     .line 156
     .line 157
     .line 158
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 159
     .line 160
-    iget-object p1, p1, Lkc/g;->t:Landroid/widget/LinearLayout;
+    iget-object p1, p1, Lrc/g;->t:Landroid/widget/LinearLayout;
 
     .line 161
     .line 162
@@ -357,11 +357,11 @@
     .line 164
     .line 165
     :cond_2
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 166
     .line 167
-    iget-object p1, p1, Lkc/g;->j:Landroid/widget/ImageButton;
+    iget-object p1, p1, Lrc/g;->j:Landroid/widget/ImageButton;
 
     .line 168
     .line 169
@@ -370,11 +370,11 @@
     .line 170
     .line 171
     .line 172
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 173
     .line 174
-    iget-object p1, p1, Lkc/g;->q:Landroid/widget/ImageButton;
+    iget-object p1, p1, Lrc/g;->q:Landroid/widget/ImageButton;
 
     .line 175
     .line 176
@@ -383,11 +383,11 @@
     .line 177
     .line 178
     .line 179
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 180
     .line 181
-    iget-object p1, p1, Lkc/g;->u:Landroid/widget/FrameLayout;
+    iget-object p1, p1, Lrc/g;->u:Landroid/widget/FrameLayout;
 
     .line 182
     .line 183
@@ -396,11 +396,11 @@
     .line 184
     .line 185
     .line 186
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 187
     .line 188
-    iget-object p1, p1, Lkc/g;->r:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object p1, p1, Lrc/g;->r:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 189
     .line 190
@@ -409,22 +409,22 @@
     .line 191
     .line 192
     .line 193
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 194
     .line 195
-    iget-object p1, p1, Lkc/g;->w:Landroid/widget/ImageButton;
+    iget-object p1, p1, Lrc/g;->w:Landroid/widget/ImageButton;
 
     .line 196
     .line 197
-    new-instance v0, Lhc/f;
+    new-instance v0, Lnc/f;
 
     .line 198
     .line 199
     const/4 v1, 0x2
 
     .line 200
-    invoke-direct {v0, p0, v1}, Lhc/f;-><init>(Lcom/playz/tv/activities/LandscapeActivity;I)V
+    invoke-direct {v0, p0, v1}, Lnc/f;-><init>(Lcom/playz/tv/activities/LandscapeActivity;I)V
 
     .line 201
     .line 202
@@ -434,22 +434,22 @@
     .line 204
     .line 205
     .line 206
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->X:Lkc/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lrc/g;
 
     .line 207
     .line 208
-    iget-object p1, p1, Lkc/g;->f:Landroid/widget/ImageButton;
+    iget-object p1, p1, Lrc/g;->f:Landroid/widget/ImageButton;
 
     .line 209
     .line 210
-    new-instance v0, Lhc/f;
+    new-instance v0, Lnc/f;
 
     .line 211
     .line 212
     const/4 v1, 0x3
 
     .line 213
-    invoke-direct {v0, p0, v1}, Lhc/f;-><init>(Lcom/playz/tv/activities/LandscapeActivity;I)V
+    invoke-direct {v0, p0, v1}, Lnc/f;-><init>(Lcom/playz/tv/activities/LandscapeActivity;I)V
 
     .line 214
     .line 215
@@ -459,11 +459,11 @@
     .line 217
     .line 218
     .line 219
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Z:Lb2/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Y:Lac/t;
 
     .line 220
     .line 221
-    iget-object p1, p1, Lb2/g;->c:Ljava/lang/Object;
+    iget-object p1, p1, Lac/t;->c:Ljava/lang/Object;
 
     .line 222
     .line 223
@@ -471,14 +471,14 @@
 
     .line 224
     .line 225
-    new-instance v0, Lhc/g;
+    new-instance v0, Lnc/g;
 
     .line 226
     .line 227
     const/4 v1, 0x0
 
     .line 228
-    invoke-direct {v0, v1}, Lhc/g;-><init>(I)V
+    invoke-direct {v0, v1}, Lnc/g;-><init>(I)V
 
     .line 229
     .line 230
@@ -488,11 +488,11 @@
     .line 232
     .line 233
     .line 234
-    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Z:Lb2/g;
+    iget-object p1, p0, Lcom/playz/tv/activities/LandscapeActivity;->Y:Lac/t;
 
     .line 235
     .line 236
-    iget-object p1, p1, Lb2/g;->f:Ljava/lang/Object;
+    iget-object p1, p1, Lac/t;->f:Ljava/lang/Object;
 
     .line 237
     .line 238
@@ -500,14 +500,14 @@
 
     .line 239
     .line 240
-    new-instance v0, Lhc/f;
+    new-instance v0, Lnc/f;
 
     .line 241
     .line 242
     const/4 v1, 0x1
 
     .line 243
-    invoke-direct {v0, p0, v1}, Lhc/f;-><init>(Lcom/playz/tv/activities/LandscapeActivity;I)V
+    invoke-direct {v0, p0, v1}, Lnc/f;-><init>(Lcom/playz/tv/activities/LandscapeActivity;I)V
 
     .line 244
     .line 245
@@ -524,15 +524,15 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Lcom/playz/tv/app/ProApplication;
+    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->U:Lcom/playz/tv/app/ProApplication;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lcom/playz/tv/app/ProApplication;->x:Llc/k;
+    iget-object v0, v0, Lcom/playz/tv/app/ProApplication;->x:Laa/m;
 
     .line 4
     .line 5
-    iget-object v0, v0, Llc/k;->v:Ljava/lang/Object;
+    iget-object v0, v0, Laa/m;->v:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -549,7 +549,7 @@
     .line 12
     .line 13
     .line 14
-    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Lcom/playz/tv/app/ProApplication;
+    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->U:Lcom/playz/tv/app/ProApplication;
 
     .line 15
     .line 16
@@ -572,11 +572,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lvc/g;
+    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Ldd/j;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lvc/g;->d()V
+    invoke-virtual {v0}, Ldd/j;->d()V
 
     .line 4
     .line 5
@@ -593,11 +593,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lvc/g;
+    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Ldd/j;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lvc/g;->c()Z
+    invoke-virtual {v0}, Ldd/j;->c()Z
 
     .line 4
     .line 5
@@ -609,11 +609,11 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->W:Lvc/g;
+    iget-object v0, p0, Lcom/playz/tv/activities/LandscapeActivity;->V:Ldd/j;
 
     .line 10
     .line 11
-    invoke-virtual {v0}, Lvc/g;->e()V
+    invoke-virtual {v0}, Ldd/j;->e()V
 
     .line 12
     .line 13

@@ -1,97 +1,127 @@
-.class public final Lcom/google/android/gms/internal/measurement/o6;
+.class public abstract Lcom/google/android/gms/internal/measurement/o6;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ljava/security/PrivilegedExceptionAction;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# virtual methods
-.method public final synthetic run()Ljava/lang/Object;
-    .locals 7
+# instance fields
+.field public final a:Lsun/misc/Unsafe;
+
+
+# direct methods
+.method public constructor <init>(Lsun/misc/Unsafe;)V
+    .locals 0
 
     .line 1
-    const-class v0, Lsun/misc/Unsafe;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/Class;->getDeclaredFields()[Ljava/lang/reflect/Field;
+    .line 4
+    iput-object p1, p0, Lcom/google/android/gms/internal/measurement/o6;->a:Lsun/misc/Unsafe;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract a(JLjava/lang/Object;)D
+.end method
+
+.method public final b(IJLjava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/measurement/o6;->a:Lsun/misc/Unsafe;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p4, p2, p3, p1}, Lsun/misc/Unsafe;->putInt(Ljava/lang/Object;JI)V
 
     .line 4
     .line 5
     .line 6
-    move-result-object v1
+    return-void
+.end method
+
+.method public abstract c(Ljava/lang/Object;JB)V
+.end method
+
+.method public abstract d(Ljava/lang/Object;JD)V
+.end method
+
+.method public abstract e(Ljava/lang/Object;JF)V
+.end method
+
+.method public final f(Ljava/lang/Object;JJ)V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/measurement/o6;->a:Lsun/misc/Unsafe;
+
+    .line 2
+    .line 3
+    move-object v1, p1
+
+    .line 4
+    move-wide v2, p2
+
+    .line 5
+    move-wide v4, p4
+
+    .line 6
+    invoke-virtual/range {v0 .. v5}, Lsun/misc/Unsafe;->putLong(Ljava/lang/Object;JJ)V
 
     .line 7
-    array-length v2, v1
-
     .line 8
-    const/4 v3, 0x0
-
     .line 9
-    :goto_0
-    const/4 v4, 0x0
+    return-void
+.end method
 
-    .line 10
-    if-ge v3, v2, :cond_1
+.method public abstract g(Ljava/lang/Object;JZ)V
+.end method
 
-    .line 11
-    .line 12
-    aget-object v5, v1, v3
+.method public abstract h(JLjava/lang/Object;)F
+.end method
 
-    .line 13
-    .line 14
-    const/4 v6, 0x1
+.method public abstract i(JLjava/lang/Object;)Z
+.end method
 
-    .line 15
-    invoke-virtual {v5, v6}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+.method public final j(JLjava/lang/Object;)I
+    .locals 1
 
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v5, v4}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/measurement/o6;->a:Lsun/misc/Unsafe;
 
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v4
+    .line 2
+    .line 3
+    invoke-virtual {v0, p3, p1, p2}, Lsun/misc/Unsafe;->getInt(Ljava/lang/Object;J)I
 
-    .line 22
-    invoke-virtual {v0, v4}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
 
-    .line 23
-    .line 24
-    .line 25
-    move-result v5
+    .line 7
+    return p1
+.end method
 
-    .line 26
-    if-eqz v5, :cond_0
+.method public final k(JLjava/lang/Object;)J
+    .locals 1
 
-    .line 27
-    .line 28
-    invoke-virtual {v0, v4}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/measurement/o6;->a:Lsun/misc/Unsafe;
 
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v0
+    .line 2
+    .line 3
+    invoke-virtual {v0, p3, p1, p2}, Lsun/misc/Unsafe;->getLong(Ljava/lang/Object;J)J
 
-    .line 32
-    check-cast v0, Lsun/misc/Unsafe;
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide p1
 
-    .line 33
-    .line 34
-    return-object v0
-
-    .line 35
-    :cond_0
-    add-int/lit8 v3, v3, 0x1
-
-    .line 36
-    .line 37
-    goto :goto_0
-
-    .line 38
-    :cond_1
-    return-object v4
+    .line 7
+    return-wide p1
 .end method

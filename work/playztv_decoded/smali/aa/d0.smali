@@ -1,404 +1,449 @@
-.class public abstract Laa/d0;
+.class public abstract synthetic Laa/d0;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# instance fields
-.field public a:[Ljava/lang/Object;
-
-.field public b:I
-
-.field public c:Z
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public constructor <init>(I)V
+.method public static bridge synthetic A(Landroid/view/Window;)V
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    const-string v0, "initialCapacity"
-
-    .line 5
-    .line 6
-    invoke-static {v0, p1}, Laa/q;->c(Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    new-array p1, p1, [Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    iput-object p1, p0, Laa/d0;->a:[Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    const/4 p1, 0x0
-
-    .line 14
-    iput p1, p0, Laa/d0;->b:I
-
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public static f(II)I
-    .locals 1
-
-    .line 1
-    if-ltz p1, :cond_3
-
-    .line 2
-    .line 3
-    if-gt p1, p0, :cond_0
-
-    .line 4
-    .line 5
-    return p0
-
-    .line 6
-    :cond_0
-    shr-int/lit8 v0, p0, 0x1
-
-    .line 7
-    .line 8
-    add-int/2addr p0, v0
-
-    .line 9
-    add-int/lit8 p0, p0, 0x1
-
-    .line 10
-    .line 11
-    if-ge p0, p1, :cond_1
-
-    .line 12
-    .line 13
-    add-int/lit8 p1, p1, -0x1
-
-    .line 14
-    .line 15
-    invoke-static {p1}, Ljava/lang/Integer;->highestOneBit(I)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p0
-
-    .line 19
-    shl-int/lit8 p0, p0, 0x1
-
-    .line 20
-    .line 21
-    :cond_1
-    if-gez p0, :cond_2
-
-    .line 22
-    .line 23
-    const p0, 0x7fffffff
-
-    .line 24
-    .line 25
-    .line 26
-    :cond_2
-    return p0
-
-    .line 27
-    :cond_3
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    .line 28
-    .line 29
-    const-string p1, "cannot store more than MAX_VALUE elements"
-
-    .line 30
-    .line 31
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 32
-    .line 33
-    .line 34
-    throw p0
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/Object;)V
-    .locals 3
-
-    .line 1
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    .line 4
     const/4 v0, 0x1
 
-    .line 5
-    invoke-virtual {p0, v0}, Laa/d0;->e(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, Laa/d0;->a:[Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    iget v1, p0, Laa/d0;->b:I
-
-    .line 11
-    .line 12
-    add-int/lit8 v2, v1, 0x1
-
-    .line 13
-    .line 14
-    iput v2, p0, Laa/d0;->b:I
-
-    .line 15
-    .line 16
-    aput-object p1, v0, v1
-
-    .line 17
-    .line 18
-    return-void
-.end method
-
-.method public final varargs b([Ljava/lang/Object;)V
-    .locals 4
-
-    .line 1
-    array-length v0, p1
-
     .line 2
-    invoke-static {v0, p1}, Laa/q;->b(I[Ljava/lang/Object;)V
+    invoke-virtual {p0, v0}, Landroid/view/Window;->setNavigationBarContrastEnforced(Z)V
 
     .line 3
     .line 4
     .line 5
-    invoke-virtual {p0, v0}, Laa/d0;->e(I)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Laa/d0;->a:[Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    iget v2, p0, Laa/d0;->b:I
-
-    .line 11
-    .line 12
-    const/4 v3, 0x0
-
-    .line 13
-    invoke-static {p1, v3, v1, v2, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 14
-    .line 15
-    .line 16
-    iget p1, p0, Laa/d0;->b:I
-
-    .line 17
-    .line 18
-    add-int/2addr p1, v0
-
-    .line 19
-    iput p1, p0, Laa/d0;->b:I
-
-    .line 20
-    .line 21
     return-void
 .end method
 
-.method public abstract c(Ljava/lang/Object;)Laa/d0;
-.end method
-
-.method public final d(Ljava/lang/Iterable;)V
-    .locals 2
+.method public static bridge synthetic B(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+    .locals 7
 
     .line 1
-    instance-of v0, p1, Ljava/util/Collection;
+    const/4 v6, 0x0
+
+    .line 2
+    move-object v0, p0
+
+    .line 3
+    move-object v1, p1
+
+    .line 4
+    move-object v2, p2
+
+    .line 5
+    move-object v3, p3
+
+    .line 6
+    move-object v4, p4
+
+    .line 7
+    move v5, p5
+
+    .line 8
+    invoke-virtual/range {v0 .. v6}, Landroid/view/ViewGroup;->saveAttributeDataForStyleable(Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public static bridge synthetic C(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)Z
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Landroid/media/AudioManager;->isOffloadedPlaybackSupported(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)Z
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
-
     .line 4
+    move-result p0
+
     .line 5
-    move-object v0, p1
-
-    .line 6
-    check-cast v0, Ljava/util/Collection;
-
-    .line 7
-    .line 8
-    invoke-interface {v0}, Ljava/util/Collection;->size()I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result v1
-
-    .line 12
-    invoke-virtual {p0, v1}, Laa/d0;->e(I)V
-
-    .line 13
-    .line 14
-    .line 15
-    instance-of v1, v0, Laa/e0;
-
-    .line 16
-    .line 17
-    if-eqz v1, :cond_0
-
-    .line 18
-    .line 19
-    check-cast v0, Laa/e0;
-
-    .line 20
-    .line 21
-    iget-object p1, p0, Laa/d0;->a:[Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    iget v1, p0, Laa/d0;->b:I
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1, p1}, Laa/e0;->d(I[Ljava/lang/Object;)I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result p1
-
-    .line 29
-    iput p1, p0, Laa/d0;->b:I
-
-    .line 30
-    .line 31
-    return-void
-
-    .line 32
-    :cond_0
-    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object p1
-
-    .line 36
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 37
-    .line 38
-    .line 39
-    move-result v0
-
-    .line 40
-    if-eqz v0, :cond_1
-
-    .line 41
-    .line 42
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v0
-
-    .line 46
-    invoke-virtual {p0, v0}, Laa/d0;->c(Ljava/lang/Object;)Laa/d0;
-
-    .line 47
-    .line 48
-    .line 49
-    goto :goto_0
-
-    .line 50
-    :cond_1
-    return-void
+    return p0
 .end method
 
-.method public final e(I)V
-    .locals 3
+.method public static bridge synthetic D(Landroid/view/View;Landroid/graphics/Matrix;)V
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Laa/d0;->a:[Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroid/view/View;->transformMatrixToLocal(Landroid/graphics/Matrix;)V
 
     .line 2
     .line 3
-    array-length v1, v0
-
     .line 4
-    iget v2, p0, Laa/d0;->b:I
+    return-void
+.end method
+
+.method public static bridge synthetic a(Landroid/view/View;)F
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/View;->getTransitionAlpha()F
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
     .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic b(Landroid/media/MediaFormat;Ljava/lang/String;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/media/MediaFormat;->getValueTypeForKey(Ljava/lang/String;)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic c(Landroid/graphics/drawable/ColorStateListDrawable;)Landroid/content/res/ColorStateList;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/graphics/drawable/ColorStateListDrawable;->getColorStateList()Landroid/content/res/ColorStateList;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic d(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/ColorStateListDrawable;
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/graphics/drawable/ColorStateListDrawable;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic e(Landroid/widget/EditText;)Landroid/graphics/drawable/Drawable;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/widget/EditText;->getTextCursorDrawable()Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic f(Landroid/content/Context;Ljava/lang/String;Landroid/os/Bundle;)Landroid/media/session/MediaSession;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/media/session/MediaSession;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0, p1, p2}, Landroid/media/session/MediaSession;-><init>(Landroid/content/Context;Ljava/lang/String;Landroid/os/Bundle;)V
+
+    .line 4
+    .line 5
     .line 6
-    add-int/2addr v2, p1
+    return-object v0
+.end method
+
+.method public static bridge synthetic g(Landroid/app/NotificationManager;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/NotificationManager;->getNotificationDelegate()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic h(Landroid/app/Activity;Landroidx/lifecycle/i0$a;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/app/Activity;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic i(Landroid/app/NotificationManager;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "com.google.android.gms"
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Landroid/app/NotificationManager;->setNotificationDelegate(Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static bridge synthetic j(Landroid/media/AudioTrack$Builder;Z)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/media/AudioTrack$Builder;->setOffloadedPlayback(Z)Landroid/media/AudioTrack$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic k(Landroid/media/AudioTrack;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/media/AudioTrack;->setOffloadEndOfStream()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic l(Landroid/media/AudioTrack;II)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/media/AudioTrack;->setOffloadDelayPadding(II)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic m(Landroid/media/AudioTrack;Lc2/h0;Le2/g0;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/media/AudioTrack;->registerStreamEventCallback(Ljava/util/concurrent/Executor;Landroid/media/AudioTrack$StreamEventCallback;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic n(Landroid/media/AudioTrack;Le2/g0;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/media/AudioTrack;->unregisterStreamEventCallback(Landroid/media/AudioTrack$StreamEventCallback;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic o(Landroid/view/View;F)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTransitionAlpha(F)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic p(Landroid/view/View;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTransitionVisibility(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic q(Landroid/view/View;IIII)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/view/View;->setLeftTopRightBottom(IIII)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic r(Landroid/view/View;Landroid/graphics/Matrix;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAnimationMatrix(Landroid/graphics/Matrix;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic s(Landroid/view/Window;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/view/Window;->setStatusBarContrastEnforced(Z)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static bridge synthetic t(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+    .locals 7
+
+    .line 1
+    const/4 v5, 0x0
+
+    .line 2
+    move-object v0, p0
+
+    .line 3
+    move-object v1, p1
+
+    .line 4
+    move-object v2, p2
+
+    .line 5
+    move-object v3, p3
+
+    .line 6
+    move-object v4, p4
 
     .line 7
-    invoke-static {v1, v2}, Laa/d0;->f(II)I
+    move v6, p5
 
     .line 8
+    invoke-virtual/range {v0 .. v6}, Landroid/view/ViewGroup;->saveAttributeDataForStyleable(Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
+
     .line 9
     .line 10
-    move-result p1
-
     .line 11
-    array-length v0, v0
-
-    .line 12
-    if-gt p1, v0, :cond_1
-
-    .line 13
-    .line 14
-    iget-boolean v0, p0, Laa/d0;->c:Z
-
-    .line 15
-    .line 16
-    if-eqz v0, :cond_0
-
-    .line 17
-    .line 18
-    goto :goto_0
-
-    .line 19
-    :cond_0
     return-void
+.end method
 
-    .line 20
-    :cond_1
-    :goto_0
-    iget-object v0, p0, Laa/d0;->a:[Ljava/lang/Object;
+.method public static bridge synthetic u(Landroid/content/Context;Landroid/content/Intent;ILjava/util/concurrent/Executor;Landroid/content/ServiceConnection;)Z
+    .locals 0
 
-    .line 21
-    .line 22
-    invoke-static {v0, p1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+    .line 1
+    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/content/Context;->bindService(Landroid/content/Intent;ILjava/util/concurrent/Executor;Landroid/content/ServiceConnection;)Z
 
-    .line 23
-    .line 24
-    .line 25
-    move-result-object p1
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
 
-    .line 26
-    iput-object p1, p0, Laa/d0;->a:[Ljava/lang/Object;
+    .line 5
+    return p0
+.end method
 
-    .line 27
-    .line 28
-    const/4 p1, 0x0
+.method public static bridge synthetic v(Landroid/graphics/drawable/Drawable;)Z
+    .locals 0
 
-    .line 29
-    iput-boolean p1, p0, Laa/d0;->c:Z
+    .line 1
+    instance-of p0, p0, Landroid/graphics/drawable/ColorStateListDrawable;
 
-    .line 30
-    .line 31
+    .line 2
+    .line 3
+    return p0
+.end method
+
+.method public static bridge synthetic w(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)Z
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Landroid/media/AudioTrack;->isDirectPlaybackSupported(Landroid/media/AudioFormat;Landroid/media/AudioAttributes;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic x(Landroid/media/AudioTrack;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/media/AudioTrack;->isOffloadedPlayback()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic y(Landroid/app/NotificationManager;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/app/NotificationManager;->setNotificationDelegate(Ljava/lang/String;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static bridge synthetic z(Landroid/view/View;Landroid/graphics/Matrix;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/View;->transformMatrixToGlobal(Landroid/graphics/Matrix;)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method

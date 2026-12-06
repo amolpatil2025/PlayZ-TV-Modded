@@ -1,44 +1,129 @@
 .class public final Lo/f3;
-.super Landroid/view/ViewGroup$MarginLayoutParams;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ly0/b;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+
+# static fields
+.field public static final CREATOR:Landroid/os/Parcelable$Creator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/os/Parcelable$Creator<",
+            "Lo/f3;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # instance fields
-.field public a:I
+.field public w:I
 
-.field public b:I
+.field public x:Z
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/ViewGroup$LayoutParams;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, La9/g;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x7
 
     .line 4
-    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
-
-    const/4 p1, 0x0
+    invoke-direct {v0, v1}, La9/g;-><init>(I)V
 
     .line 5
-    iput p1, p0, Lo/f3;->a:I
+    .line 6
+    .line 7
+    sput-object v0, Lo/f3;->CREATOR:Landroid/os/Parcelable$Creator;
 
+    .line 8
+    .line 9
     return-void
 .end method
 
-.method public constructor <init>(Lo/f3;)V
-    .locals 1
+.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;)V
-
-    const/4 v0, 0x0
+    invoke-direct {p0, p1, p2}, Ly0/b;-><init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
 
     .line 2
-    iput v0, p0, Lo/f3;->a:I
-
     .line 3
-    iget p1, p1, Lo/f3;->a:I
+    .line 4
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
-    iput p1, p0, Lo/f3;->a:I
+    .line 5
+    .line 6
+    .line 7
+    move-result p2
 
+    .line 8
+    iput p2, p0, Lo/f3;->w:I
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    if-eqz p1, :cond_0
+
+    .line 15
+    .line 16
+    const/4 p1, 0x1
+
+    .line 17
+    goto :goto_0
+
+    .line 18
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 19
+    :goto_0
+    iput-boolean p1, p0, Lo/f3;->x:Z
+
+    .line 20
+    .line 21
+    return-void
+.end method
+
+
+# virtual methods
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2}, Ly0/b;->writeToParcel(Landroid/os/Parcel;I)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget p2, p0, Lo/f3;->w:I
+
+    .line 5
+    .line 6
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-boolean p2, p0, Lo/f3;->x:Z
+
+    .line 10
+    .line 11
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
+
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method

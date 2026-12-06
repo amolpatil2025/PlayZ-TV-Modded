@@ -1,308 +1,286 @@
 .class public final Ll6/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lc6/k;
+.implements Lcom/bumptech/glide/load/data/e;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final u:Landroid/content/res/Resources$Theme;
 
-.field public final b:Ll6/p;
+.field public final v:Landroid/content/res/Resources;
+
+.field public final w:Ll6/e;
+
+.field public final x:I
+
+.field public y:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ll6/p;I)V
+.method public constructor <init>(Landroid/content/res/Resources$Theme;Landroid/content/res/Resources;Ll6/e;I)V
     .locals 0
 
     .line 1
-    iput p2, p0, Ll6/f;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll6/f;->b:Ll6/p;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ll6/f;->u:Landroid/content/res/Resources$Theme;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Ll6/f;->v:Landroid/content/res/Resources;
+
     .line 7
     .line 8
+    iput-object p3, p0, Ll6/f;->w:Ll6/e;
+
+    .line 9
+    .line 10
+    iput p4, p0, Ll6/f;->x:I
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Lc6/i;)Z
-    .locals 2
+.method public final a()Ljava/lang/Class;
+    .locals 1
 
     .line 1
-    iget p2, p0, Ll6/f;->a:I
+    iget-object v0, p0, Ll6/f;->w:Ll6/e;
 
     .line 2
     .line 3
-    packed-switch p2, :pswitch_data_0
+    iget v0, v0, Ll6/e;->a:I
 
     .line 4
     .line 5
-    .line 6
-    check-cast p1, Landroid/os/ParcelFileDescriptor;
+    packed-switch v0, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    sget-object p2, Landroid/os/Build;->MANUFACTURER:Ljava/lang/String;
+    const-class v0, Ljava/io/InputStream;
 
     .line 9
     .line 10
-    const-string v0, "HUAWEI"
-
-    .line 11
-    .line 12
-    invoke-virtual {v0, p2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    if-nez v0, :cond_0
-
-    .line 17
-    .line 18
-    const-string v0, "HONOR"
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
-
-    .line 21
-    .line 22
-    .line 23
-    move-result p2
-
-    .line 24
-    if-eqz p2, :cond_1
-
-    .line 25
-    .line 26
-    :cond_0
-    invoke-virtual {p1}, Landroid/os/ParcelFileDescriptor;->getStatSize()J
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-wide p1
-
-    .line 30
-    const-wide/32 v0, 0x20000000
-
-    .line 31
-    .line 32
-    .line 33
-    cmp-long p1, p1, v0
-
-    .line 34
-    .line 35
-    if-gtz p1, :cond_2
-
-    .line 36
-    .line 37
-    :cond_1
-    const-string p1, "robolectric"
-
-    .line 38
-    .line 39
-    sget-object p2, Landroid/os/Build;->FINGERPRINT:Ljava/lang/String;
-
-    .line 40
-    .line 41
-    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 42
-    .line 43
-    .line 44
-    move-result p1
-
-    .line 45
-    if-nez p1, :cond_2
-
-    .line 46
-    .line 47
-    const/4 p1, 0x1
-
-    .line 48
     goto :goto_0
 
-    .line 49
-    :cond_2
-    const/4 p1, 0x0
-
-    .line 50
-    :goto_0
-    return p1
-
-    .line 51
+    .line 11
     :pswitch_0
-    check-cast p1, Ljava/nio/ByteBuffer;
+    const-class v0, Landroid/graphics/drawable/Drawable;
 
-    .line 52
-    .line 53
-    iget-object p1, p0, Ll6/f;->b:Ll6/p;
+    .line 12
+    .line 13
+    goto :goto_0
 
-    .line 54
-    .line 55
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 14
+    :pswitch_1
+    const-class v0, Landroid/content/res/AssetFileDescriptor;
 
-    .line 56
-    .line 57
-    .line 58
-    const/4 p1, 0x1
+    .line 15
+    .line 16
+    :goto_0
+    return-object v0
 
-    .line 59
-    return p1
-
-    .line 60
-    nop
-
-    .line 61
+    .line 17
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method
 
-.method public final b(Ljava/lang/Object;IILc6/i;)Le6/a0;
-    .locals 11
+.method public final cancel()V
+    .locals 0
 
     .line 1
-    iget v0, p0, Ll6/f;->a:I
+    return-void
+.end method
+
+.method public final d()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Ll6/f;->y:Ljava/lang/Object;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
+    :try_start_0
+    iget-object v1, p0, Ll6/f;->w:Ll6/e;
+
     .line 6
-    check-cast p1, Landroid/os/ParcelFileDescriptor;
-
     .line 7
+    iget v1, v1, Ll6/e;->a:I
+
     .line 8
-    new-instance v1, Lkc/c;
-
     .line 9
-    .line 10
-    iget-object v0, p0, Ll6/f;->b:Ll6/p;
+    packed-switch v1, :pswitch_data_0
 
+    .line 10
     .line 11
     .line 12
-    iget-object v2, v0, Ll6/p;->d:Ljava/util/ArrayList;
+    check-cast v0, Ljava/io/InputStream;
 
     .line 13
     .line 14
-    iget-object v3, v0, Ll6/p;->c:Lf6/f;
+    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
 
     .line 15
     .line 16
-    invoke-direct {v1, p1, v2, v3}, Lkc/c;-><init>(Landroid/os/ParcelFileDescriptor;Ljava/util/ArrayList;Lf6/f;)V
-
     .line 17
+    goto :goto_0
+
     .line 18
+    :pswitch_0
+    check-cast v0, Landroid/graphics/drawable/Drawable;
+
     .line 19
-    sget-object v5, Ll6/p;->k:Lk8/y;
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :pswitch_1
+    check-cast v0, Landroid/content/res/AssetFileDescriptor;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0}, Landroid/content/res/AssetFileDescriptor;->close()V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 24
+    .line 25
+    .line 26
+    :catch_0
+    :cond_0
+    :goto_0
+    return-void
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final f()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    return v0
+.end method
+
+.method public final h(Lcom/bumptech/glide/f;Lcom/bumptech/glide/load/data/d;)V
+    .locals 4
+
+    .line 1
+    :try_start_0
+    iget-object p1, p0, Ll6/f;->w:Ll6/e;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Ll6/f;->u:Landroid/content/res/Resources$Theme;
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Ll6/f;->v:Landroid/content/res/Resources;
+
+    .line 6
+    .line 7
+    iget v2, p0, Ll6/f;->x:I
+
+    .line 8
+    .line 9
+    iget v3, p1, Ll6/e;->a:I
+
+    .line 10
+    .line 11
+    packed-switch v3, :pswitch_data_0
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->openRawResource(I)Ljava/io/InputStream;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    goto :goto_0
+
+    .line 19
+    :pswitch_0
+    iget-object p1, p1, Ll6/e;->b:Landroid/content/Context;
 
     .line 20
     .line 21
-    move v2, p2
+    invoke-static {p1, p1, v2, v0}, Lma/b;->D(Landroid/content/Context;Landroid/content/Context;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
     .line 22
-    move v3, p3
-
     .line 23
-    move-object v4, p4
-
     .line 24
-    invoke-virtual/range {v0 .. v5}, Ll6/p;->a(Lkc/c;IILc6/i;Ll6/o;)Ll6/d;
-
-    .line 25
-    .line 26
-    .line 27
     move-result-object p1
 
-    .line 28
-    return-object p1
+    .line 25
+    goto :goto_0
 
+    .line 26
+    :pswitch_1
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->openRawResourceFd(I)Landroid/content/res/AssetFileDescriptor;
+
+    .line 27
+    .line 28
     .line 29
-    :pswitch_0
-    move v2, p2
+    move-result-object p1
 
     .line 30
-    move v3, p3
+    :goto_0
+    iput-object p1, p0, Ll6/f;->y:Ljava/lang/Object;
 
     .line 31
-    move-object v4, p4
-
     .line 32
-    move-object v6, p1
+    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->g(Ljava/lang/Object;)V
+    :try_end_0
+    .catch Landroid/content/res/Resources$NotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 33
-    check-cast v6, Ljava/nio/ByteBuffer;
-
     .line 34
     .line 35
-    new-instance v1, Lkc/c;
+    return-void
 
     .line 36
+    :catch_0
+    move-exception p1
+
     .line 37
-    iget-object v0, p0, Ll6/f;->b:Ll6/p;
+    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->e(Ljava/lang/Exception;)V
 
     .line 38
     .line 39
-    iget-object v7, v0, Ll6/p;->d:Ljava/util/ArrayList;
-
     .line 40
+    return-void
+
     .line 41
-    iget-object v9, v0, Ll6/p;->c:Lf6/f;
-
-    .line 42
-    .line 43
-    const/4 v10, 0x2
-
-    .line 44
-    const/4 v8, 0x0
-
-    .line 45
-    move-object v5, v1
-
-    .line 46
-    invoke-direct/range {v5 .. v10}, Lkc/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZLjava/lang/Object;I)V
-
-    .line 47
-    .line 48
-    .line 49
-    sget-object v5, Ll6/p;->k:Lk8/y;
-
-    .line 50
-    .line 51
-    invoke-virtual/range {v0 .. v5}, Ll6/p;->a(Lkc/c;IILc6/i;Ll6/o;)Ll6/d;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object p1
-
-    .line 55
-    return-object p1
-
-    .line 56
-    nop
-
-    .line 57
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

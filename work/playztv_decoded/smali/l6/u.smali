@@ -1,92 +1,95 @@
 .class public final Ll6/u;
-.super Ll6/e;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final b:[B
+# instance fields
+.field public final a:Ll6/x;
+
+.field public final b:Lh6/x;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Lbd/g;)V
     .locals 2
 
     .line 1
-    const-string v0, "com.bumptech.glide.load.resource.bitmap.FitCenter"
+    new-instance v0, Ll6/x;
 
     .line 2
     .line 3
-    sget-object v1, Lc6/f;->a:Ljava/nio/charset/Charset;
+    invoke-direct {v0, p1}, Ll6/x;-><init>(Lbd/g;)V
 
     .line 4
     .line 5
-    invoke-virtual {v0, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
-
     .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 7
     .line 8
-    move-result-object v0
-
     .line 9
-    sput-object v0, Ll6/u;->b:[B
+    new-instance p1, Lh6/x;
 
     .line 10
     .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    invoke-direct {p1, v1}, Lh6/x;-><init>(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object p1, p0, Ll6/u;->b:Lh6/x;
+
+    .line 16
+    .line 17
+    iput-object v0, p0, Ll6/u;->a:Ll6/x;
+
+    .line 18
+    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/security/MessageDigest;)V
+.method public final declared-synchronized a(Ljava/lang/Class;)Ljava/util/ArrayList;
     .locals 1
 
     .line 1
-    sget-object v0, Ll6/u;->b:[B
+    monitor-enter p0
 
     .line 2
-    .line 3
-    invoke-virtual {p1, v0}, Ljava/security/MessageDigest;->update([B)V
+    :try_start_0
+    iget-object v0, p0, Ll6/u;->a:Ll6/x;
 
+    .line 3
     .line 4
+    invoke-virtual {v0, p1}, Ll6/x;->d(Ljava/lang/Class;)Ljava/util/ArrayList;
+
     .line 5
     .line 6
-    return-void
-.end method
-
-.method public final c(Lf6/a;Landroid/graphics/Bitmap;II)Landroid/graphics/Bitmap;
-    .locals 0
-
-    .line 1
-    invoke-static {p1, p2, p3, p4}, Ll6/y;->b(Lf6/a;Landroid/graphics/Bitmap;II)Landroid/graphics/Bitmap;
-
-    .line 2
-    .line 3
-    .line 4
+    .line 7
     move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 5
+    .line 8
+    monitor-exit p0
+
+    .line 9
     return-object p1
-.end method
 
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 0
+    .line 10
+    :catchall_0
+    move-exception p1
 
-    .line 1
-    instance-of p1, p1, Ll6/u;
+    .line 11
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 2
-    .line 3
-    return p1
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    const v0, 0x5db7ce1d
-
-    .line 2
-    .line 3
-    .line 4
-    return v0
+    .line 12
+    throw p1
 .end method

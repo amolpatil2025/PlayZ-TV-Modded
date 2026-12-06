@@ -51,7 +51,7 @@
     <string name="common_google_play_services_updating_text">%1$s ilovasining ishlashi uchun zarur Google Play xizmatlari hozirda yangilanmoqda.</string>
     <string name="common_google_play_services_wear_update_text">Google Play xizmatlarining yangi versiyasi zarur. U o‘zini qisqa vaqt ichida yangilaydi.</string>
     <string name="common_open_on_phone">Telefonda ochish</string>
-    <string name="default_notification_channel_name">Bu qaysi musiqa</string>
+    <string name="default_notification_channel_name">Hozir ijroda</string>
     <string name="error_a11y_label">Xato: yaroqsiz</string>
     <string name="error_icon_content_description">Xato</string>
     <string name="error_message_authentication_expired">Bu ilovadan foydalanish uchun hisobingizga kiring</string>

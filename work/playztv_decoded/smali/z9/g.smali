@@ -1,14 +1,15 @@
-.class public abstract Lz9/g;
+.class public final Lz9/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ljava/io/Serializable;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# virtual methods
-.method public abstract a()Ljava/lang/Object;
-.end method
+# instance fields
+.field public a:Ljava/lang/CharSequence;
 
-.method public abstract b()Z
-.end method
+.field public b:I
+
+.field public c:Landroid/view/View;
+
+.field public d:Lcom/google/android/material/tabs/TabLayout;
+
+.field public e:Lz9/j;

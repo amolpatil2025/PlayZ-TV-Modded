@@ -1,36 +1,79 @@
-.class public abstract Lve/d;
+.class public final Lve/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ljava/io/Serializable;
 
 
-# static fields
-.field public static final a:Landroidx/emoji2/text/s;
+# instance fields
+.field public final u:Ljava/util/regex/Pattern;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    new-instance v0, Landroidx/emoji2/text/s;
+    const-string v0, "([0-9a-fA-F]*:[0-9a-fA-F:.]*)|([\\d.]+)"
 
     .line 2
     .line 3
-    const-string v1, "NO_OWNER"
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
     .line 4
     .line 5
-    const/4 v2, 0x2
-
     .line 6
-    invoke-direct {v0, v1, v2}, Landroidx/emoji2/text/s;-><init>(Ljava/lang/String;I)V
+    move-result-object v0
 
     .line 7
+    const-string v1, "compile(...)"
+
     .line 8
     .line 9
-    sput-object v0, Lve/d;->a:Landroidx/emoji2/text/s;
+    invoke-static {v0, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
+    .line 12
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object v0, p0, Lve/d;->u:Ljava/util/regex/Pattern;
+
+    .line 16
+    .line 17
     return-void
+.end method
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lve/d;->u:Ljava/util/regex/Pattern;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/regex/Pattern;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const-string v1, "toString(...)"
+
+    .line 8
+    .line 9
+    invoke-static {v0, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-object v0
 .end method

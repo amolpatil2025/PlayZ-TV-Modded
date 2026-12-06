@@ -1,84 +1,145 @@
 .class public final Lb7/c;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lgb/d;
+.super Lt/e;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final a:Lb7/c;
-
-.field public static final b:Lgb/c;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lb7/c;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lb7/c;->a:Lb7/c;
-
-    .line 7
-    .line 8
-    const-string v0, "logRequest"
-
-    .line 9
-    .line 10
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
-
-    .line 14
-    sput-object v0, Lb7/c;->b:Lgb/c;
-
-    .line 15
-    .line 16
-    return-void
-.end method
+# instance fields
+.field public A:I
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
+.method public final clear()V
     .locals 1
 
     .line 1
-    check-cast p1, Lb7/x;
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lb7/c;->A:I
+
+    .line 3
+    .line 4
+    invoke-super {p0}, Lt/j;->clear()V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final g(Lt/e;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lb7/c;->A:I
+
+    .line 3
+    .line 4
+    invoke-super {p0, p1}, Lt/j;->g(Lt/e;)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final h(I)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lb7/c;->A:I
+
+    .line 3
+    .line 4
+    invoke-super {p0, p1}, Lt/j;->h(I)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    return-object p1
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lb7/c;->A:I
 
     .line 2
     .line 3
-    check-cast p2, Lgb/e;
+    if-nez v0, :cond_0
 
     .line 4
     .line 5
-    check-cast p1, Lb7/m;
+    invoke-super {p0}, Lt/j;->hashCode()I
 
     .line 6
     .line 7
-    iget-object p1, p1, Lb7/m;->a:Ljava/util/ArrayList;
-
     .line 8
+    move-result v0
+
     .line 9
-    sget-object v0, Lb7/c;->b:Lgb/c;
+    iput v0, p0, Lb7/c;->A:I
 
     .line 10
     .line 11
-    invoke-interface {p2, v0, p1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    :cond_0
+    iget v0, p0, Lb7/c;->A:I
 
     .line 12
     .line 13
-    .line 14
-    return-void
+    return v0
+.end method
+
+.method public final i(ILjava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lb7/c;->A:I
+
+    .line 3
+    .line 4
+    invoke-super {p0, p1, p2}, Lt/j;->i(ILjava/lang/Object;)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    return-object p1
+.end method
+
+.method public final put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lb7/c;->A:I
+
+    .line 3
+    .line 4
+    invoke-super {p0, p1, p2}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    return-object p1
 .end method

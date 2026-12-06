@@ -1,10 +1,10 @@
-.class public final Ll6/i;
-.super Ll6/e;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public interface abstract Ll6/i;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final b:[B
+.field public static final a:Ll6/l;
 
 
 # direct methods
@@ -12,164 +12,31 @@
     .locals 2
 
     .line 1
-    const-string v0, "com.bumptech.glide.load.resource.bitmap.CenterInside"
+    new-instance v0, Ll6/j;
 
     .line 2
     .line 3
-    sget-object v1, Lc6/f;->a:Ljava/nio/charset/Charset;
+    sget-object v0, Ll6/j;->a:Ljava/util/Map;
 
     .line 4
     .line 5
-    invoke-virtual {v0, v1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
+    new-instance v1, Ll6/l;
 
     .line 6
     .line 7
+    invoke-direct {v1, v0}, Ll6/l;-><init>(Ljava/util/Map;)V
+
     .line 8
-    move-result-object v0
-
     .line 9
-    sput-object v0, Ll6/i;->b:[B
-
     .line 10
+    sput-object v1, Ll6/i;->a:Ll6/l;
+
     .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/security/MessageDigest;)V
-    .locals 1
-
-    .line 1
-    sget-object v0, Ll6/i;->b:[B
-
-    .line 2
-    .line 3
-    invoke-virtual {p1, v0}, Ljava/security/MessageDigest;->update([B)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final c(Lf6/a;Landroid/graphics/Bitmap;II)Landroid/graphics/Bitmap;
-    .locals 3
-
-    .line 1
-    sget-object v0, Ll6/y;->a:Landroid/graphics/Paint;
-
-    .line 2
-    .line 3
-    invoke-virtual {p2}, Landroid/graphics/Bitmap;->getWidth()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/4 v1, 0x2
-
-    .line 8
-    const-string v2, "TransformationUtils"
-
-    .line 9
-    .line 10
-    if-gt v0, p3, :cond_1
-
-    .line 11
-    .line 12
-    invoke-virtual {p2}, Landroid/graphics/Bitmap;->getHeight()I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v0
-
-    .line 16
-    if-gt v0, p4, :cond_1
-
-    .line 17
-    .line 18
-    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 19
-    .line 20
-    .line 21
-    move-result p1
-
-    .line 22
-    if-eqz p1, :cond_0
-
-    .line 23
-    .line 24
-    const-string p1, "requested target size larger or equal to input, returning input"
-
-    .line 25
-    .line 26
-    invoke-static {v2, p1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 27
-    .line 28
-    .line 29
-    :cond_0
-    return-object p2
-
-    .line 30
-    :cond_1
-    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    .line 31
-    .line 32
-    .line 33
-    move-result v0
-
-    .line 34
-    if-eqz v0, :cond_2
-
-    .line 35
-    .line 36
-    const-string v0, "requested target size too big for input, fit centering instead"
-
-    .line 37
-    .line 38
-    invoke-static {v2, v0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 39
-    .line 40
-    .line 41
-    :cond_2
-    invoke-static {p1, p2, p3, p4}, Ll6/y;->b(Lf6/a;Landroid/graphics/Bitmap;II)Landroid/graphics/Bitmap;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p1
-
-    .line 45
-    return-object p1
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 0
-
-    .line 1
-    instance-of p1, p1, Ll6/i;
-
-    .line 2
-    .line 3
-    return p1
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    const v0, -0x27f31906
-
-    .line 2
-    .line 3
-    .line 4
-    return v0
+.method public abstract a()Ljava/util/Map;
 .end method

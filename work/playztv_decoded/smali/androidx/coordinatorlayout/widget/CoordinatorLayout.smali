@@ -1,6 +1,6 @@
 .class public Landroidx/coordinatorlayout/widget/CoordinatorLayout;
 .super Landroid/view/ViewGroup;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lr0/m;
@@ -14,7 +14,7 @@
 
 .field public static final P:Ljava/lang/ThreadLocal;
 
-.field public static final Q:Ld0/i;
+.field public static final Q:Ld0/h;
 
 .field public static final R:Lq0/e;
 
@@ -34,7 +34,7 @@
 
 .field public G:Z
 
-.field public H:Lr0/p1;
+.field public H:Lr0/t1;
 
 .field public I:Z
 
@@ -42,13 +42,13 @@
 
 .field public K:Landroid/view/ViewGroup$OnHierarchyChangeListener;
 
-.field public L:Lu5/d;
+.field public L:Lx5/d;
 
-.field public final M:Lb2/m;
+.field public final M:Lc4/e;
 
 .field public final u:Ljava/util/ArrayList;
 
-.field public final v:Lub/o;
+.field public final v:Lac/b0;
 
 .field public final w:Ljava/util/ArrayList;
 
@@ -100,19 +100,19 @@
 
     .line 16
     .line 17
-    new-instance v0, Ld0/i;
+    new-instance v0, Ld0/h;
 
     .line 18
     .line 19
     const/4 v1, 0x0
 
     .line 20
-    invoke-direct {v0, v1}, Ld0/i;-><init>(I)V
+    invoke-direct {v0, v1}, Ld0/h;-><init>(I)V
 
     .line 21
     .line 22
     .line 23
-    sput-object v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->Q:Ld0/i;
+    sput-object v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->Q:Ld0/h;
 
     .line 24
     .line 25
@@ -205,357 +205,356 @@
 
     .line 12
     .line 13
-    new-instance v0, Lub/o;
+    new-instance v0, Lac/b0;
 
     .line 14
     .line 15
-    const/16 v1, 0xa
+    const/4 v1, 0x4
 
     .line 16
-    .line 17
-    invoke-direct {v0, v1}, Lub/o;-><init>(I)V
+    invoke-direct {v0, v1}, Lac/b0;-><init>(I)V
 
+    .line 17
     .line 18
     .line 19
-    .line 20
-    iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lub/o;
+    iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lac/b0;
 
+    .line 20
     .line 21
-    .line 22
     new-instance v0, Ljava/util/ArrayList;
 
+    .line 22
     .line 23
-    .line 24
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 24
     .line 25
     .line 26
-    .line 27
     iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->w:Ljava/util/ArrayList;
 
+    .line 27
     .line 28
-    .line 29
     new-instance v0, Ljava/util/ArrayList;
 
+    .line 29
     .line 30
-    .line 31
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 31
     .line 32
     .line 33
-    .line 34
     iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->x:Ljava/util/ArrayList;
 
+    .line 34
     .line 35
-    .line 36
     const/4 v0, 0x2
 
-    .line 37
+    .line 36
     new-array v1, v0, [I
 
+    .line 37
     .line 38
-    .line 39
     iput-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->y:[I
 
+    .line 39
     .line 40
-    .line 41
     new-array v0, v0, [I
 
+    .line 41
     .line 42
-    .line 43
     iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->z:[I
 
+    .line 43
     .line 44
-    .line 45
-    new-instance v0, Lb2/m;
+    new-instance v0, Lc4/e;
 
+    .line 45
     .line 46
-    .line 47
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 47
     .line 48
     .line 49
-    .line 50
-    iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->M:Lb2/m;
+    iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->M:Lc4/e;
 
+    .line 50
     .line 51
-    .line 52
     const/4 v6, 0x0
 
-    .line 53
+    .line 52
     if-nez v5, :cond_0
 
+    .line 53
     .line 54
-    .line 55
     sget-object v0, Lc0/c;->CoordinatorLayout:[I
 
+    .line 55
     .line 56
-    .line 57
     sget v1, Lc0/b;->Widget_Support_CoordinatorLayout:I
 
+    .line 57
     .line 58
-    .line 59
     invoke-virtual {p1, p2, v0, v6, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
+    .line 59
     .line 60
     .line 61
-    .line 62
     move-result-object v0
 
-    .line 63
+    .line 62
     :goto_0
     move-object v4, v0
 
-    .line 64
+    .line 63
     goto :goto_1
 
-    .line 65
+    .line 64
     :cond_0
     sget-object v0, Lc0/c;->CoordinatorLayout:[I
 
+    .line 65
     .line 66
-    .line 67
     invoke-virtual {p1, p2, v0, v5, v6}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
+    .line 67
     .line 68
     .line 69
-    .line 70
     move-result-object v0
 
-    .line 71
+    .line 70
     goto :goto_0
 
-    .line 72
+    .line 71
     :goto_1
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
+    .line 72
     .line 73
-    .line 74
     const/16 v1, 0x1d
 
+    .line 74
     .line 75
-    .line 76
     if-lt v0, v1, :cond_2
 
+    .line 76
     .line 77
-    .line 78
     if-nez v5, :cond_1
 
+    .line 78
     .line 79
-    .line 80
     sget-object v9, Lc0/c;->CoordinatorLayout:[I
 
+    .line 80
     .line 81
-    .line 82
     sget v12, Lc0/b;->Widget_Support_CoordinatorLayout:I
 
+    .line 82
     .line 83
-    .line 84
     move-object v7, p0
 
-    .line 85
+    .line 84
     move-object v8, p1
 
-    .line 86
+    .line 85
     move-object v10, p2
 
-    .line 87
+    .line 86
     move-object v11, v4
 
-    .line 88
-    invoke-static/range {v7 .. v12}, Landroidx/lifecycle/g0;->r(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+    .line 87
+    invoke-static/range {v7 .. v12}, Laa/d0;->t(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
 
+    .line 88
     .line 89
     .line 90
-    .line 91
     move-object v0, p0
 
-    .line 92
+    .line 91
     move-object v1, v8
 
-    .line 93
+    .line 92
     goto :goto_2
 
-    .line 94
+    .line 93
     :cond_1
     move-object v1, p1
 
-    .line 95
+    .line 94
     move-object v3, p2
 
-    .line 96
+    .line 95
     sget-object v2, Lc0/c;->CoordinatorLayout:[I
 
+    .line 96
     .line 97
-    .line 98
     move-object v0, p0
 
-    .line 99
-    invoke-static/range {v0 .. v5}, Landroidx/lifecycle/g0;->B(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+    .line 98
+    invoke-static/range {v0 .. v5}, Laa/d0;->B(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
 
+    .line 99
     .line 100
     .line 101
-    .line 102
     goto :goto_2
 
-    .line 103
+    .line 102
     :cond_2
     move-object v0, p0
 
-    .line 104
+    .line 103
     move-object v1, p1
 
-    .line 105
+    .line 104
     :goto_2
     sget p1, Lc0/c;->CoordinatorLayout_keylines:I
 
+    .line 105
     .line 106
-    .line 107
     invoke-virtual {v4, p1, v6}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
+    .line 107
     .line 108
     .line 109
-    .line 110
     move-result p1
 
-    .line 111
+    .line 110
     if-eqz p1, :cond_3
 
+    .line 111
     .line 112
-    .line 113
     invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
+    .line 113
     .line 114
     .line 115
-    .line 116
     move-result-object p2
 
-    .line 117
+    .line 116
     invoke-virtual {p2, p1}, Landroid/content/res/Resources;->getIntArray(I)[I
 
+    .line 117
     .line 118
     .line 119
-    .line 120
     move-result-object p1
 
-    .line 121
+    .line 120
     iput-object p1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->C:[I
 
+    .line 121
     .line 122
-    .line 123
     invoke-virtual {p2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
+    .line 123
     .line 124
     .line 125
-    .line 126
     move-result-object p2
 
-    .line 127
+    .line 126
     iget p2, p2, Landroid/util/DisplayMetrics;->density:F
 
+    .line 127
     .line 128
-    .line 129
     array-length p1, p1
 
-    .line 130
+    .line 129
     :goto_3
     if-ge v6, p1, :cond_3
 
+    .line 130
     .line 131
-    .line 132
     iget-object v1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->C:[I
 
+    .line 132
     .line 133
-    .line 134
     aget v2, v1, v6
 
+    .line 134
     .line 135
-    .line 136
     int-to-float v2, v2
 
-    .line 137
+    .line 136
     mul-float/2addr v2, p2
 
-    .line 138
+    .line 137
     float-to-int v2, v2
 
-    .line 139
+    .line 138
     aput v2, v1, v6
 
+    .line 139
     .line 140
-    .line 141
     add-int/lit8 v6, v6, 0x1
 
+    .line 141
     .line 142
-    .line 143
     goto :goto_3
 
-    .line 144
+    .line 143
     :cond_3
     sget p1, Lc0/c;->CoordinatorLayout_statusBarBackground:I
 
+    .line 144
     .line 145
-    .line 146
     invoke-virtual {v4, p1}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
+    .line 146
     .line 147
     .line 148
-    .line 149
     move-result-object p1
 
-    .line 150
+    .line 149
     iput-object p1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->J:Landroid/graphics/drawable/Drawable;
 
+    .line 150
     .line 151
-    .line 152
     invoke-virtual {v4}, Landroid/content/res/TypedArray;->recycle()V
 
+    .line 152
     .line 153
     .line 154
-    .line 155
     invoke-virtual {p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->y()V
 
+    .line 155
     .line 156
     .line 157
-    .line 158
     new-instance p1, Ld0/d;
 
+    .line 158
     .line 159
-    .line 160
     invoke-direct {p1, p0}, Ld0/d;-><init>(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)V
 
+    .line 160
     .line 161
     .line 162
-    .line 163
     invoke-super {p0, p1}, Landroid/view/ViewGroup;->setOnHierarchyChangeListener(Landroid/view/ViewGroup$OnHierarchyChangeListener;)V
 
+    .line 163
     .line 164
     .line 165
-    .line 166
-    sget-object p1, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
+    .line 166
     .line 167
-    .line 168
     invoke-virtual {p0}, Landroid/view/View;->getImportantForAccessibility()I
 
+    .line 168
     .line 169
     .line 170
-    .line 171
     move-result p1
 
-    .line 172
+    .line 171
     if-nez p1, :cond_4
 
+    .line 172
     .line 173
-    .line 174
     const/4 p1, 0x1
 
-    .line 175
+    .line 174
     invoke-virtual {p0, p1}, Landroid/view/View;->setImportantForAccessibility(I)V
 
+    .line 175
     .line 176
     .line 177
-    .line 178
     :cond_4
     return-void
 .end method
@@ -568,7 +567,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lq0/e;->j()Ljava/lang/Object;
+    invoke-virtual {v0}, Lq0/e;->m()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1175,7 +1174,7 @@
 
     .line 12
     .line 13
-    sget-object v2, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v2, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 14
     .line 15
@@ -1220,7 +1219,7 @@
 
     .line 12
     .line 13
-    sget-object v2, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v2, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 14
     .line 15
@@ -1246,7 +1245,7 @@
     const/4 p1, 0x1
 
     .line 2
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->M:Lb2/m;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->M:Lc4/e;
 
     .line 3
     .line 4
@@ -1254,7 +1253,7 @@
 
     .line 5
     .line 6
-    iput p3, v0, Lb2/m;->b:I
+    iput p3, v0, Lc4/e;->b:I
 
     .line 7
     .line 8
@@ -1262,7 +1261,7 @@
 
     .line 9
     :cond_0
-    iput p3, v0, Lb2/m;->a:I
+    iput p3, v0, Lc4/e;->a:I
 
     .line 10
     .line 11
@@ -1327,7 +1326,7 @@
     .locals 7
 
     .line 1
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->M:Lb2/m;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->M:Lc4/e;
 
     .line 2
     .line 3
@@ -1341,7 +1340,7 @@
 
     .line 6
     .line 7
-    iput v1, v0, Lb2/m;->b:I
+    iput v1, v0, Lc4/e;->b:I
 
     .line 8
     .line 9
@@ -1349,7 +1348,7 @@
 
     .line 10
     :cond_0
-    iput v1, v0, Lb2/m;->a:I
+    iput v1, v0, Lc4/e;->a:I
 
     .line 11
     .line 12
@@ -2451,11 +2450,11 @@
     return-object v0
 .end method
 
-.method public final getLastWindowInsets()Lr0/p1;
+.method public final getLastWindowInsets()Lr0/t1;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 2
     .line 3
@@ -2466,15 +2465,15 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->M:Lb2/m;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->M:Lc4/e;
 
     .line 2
     .line 3
-    iget v1, v0, Lb2/m;->a:I
+    iget v1, v0, Lc4/e;->a:I
 
     .line 4
     .line 5
-    iget v0, v0, Lb2/m;->b:I
+    iget v0, v0, Lc4/e;->b:I
 
     .line 6
     .line 7
@@ -2729,19 +2728,19 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lub/o;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lac/b0;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lub/o;->v:Ljava/lang/Object;
+    iget-object v0, v0, Lac/b0;->v:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast v0, Lt/i;
+    check-cast v0, Lt/j;
 
     .line 6
     .line 7
-    invoke-virtual {v0, p1}, Lt/i;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lt/j;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -2937,19 +2936,19 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lub/o;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lac/b0;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lub/o;->v:Ljava/lang/Object;
+    iget-object v0, v0, Lac/b0;->v:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast v0, Lt/i;
+    check-cast v0, Lt/j;
 
     .line 6
     .line 7
-    iget v1, v0, Lt/i;->w:I
+    iget v1, v0, Lt/j;->w:I
 
     .line 8
     .line 9
@@ -2964,7 +2963,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {v0, v3}, Lt/i;->j(I)Ljava/lang/Object;
+    invoke-virtual {v0, v3}, Lt/j;->j(I)Ljava/lang/Object;
 
     .line 14
     .line 15
@@ -3006,7 +3005,7 @@
     .line 33
     .line 34
     :cond_0
-    invoke-virtual {v0, v3}, Lt/i;->f(I)Ljava/lang/Object;
+    invoke-virtual {v0, v3}, Lt/j;->f(I)Ljava/lang/Object;
 
     .line 35
     .line 36
@@ -3054,7 +3053,7 @@
     .locals 4
 
     .line 1
-    sget-object v0, Ld0/j;->a:Ljava/lang/ThreadLocal;
+    sget-object v0, Ld0/i;->a:Ljava/lang/ThreadLocal;
 
     .line 2
     .line 3
@@ -3082,7 +3081,7 @@
     .line 13
     .line 14
     .line 15
-    sget-object v0, Ld0/j;->a:Ljava/lang/ThreadLocal;
+    sget-object v0, Ld0/i;->a:Ljava/lang/ThreadLocal;
 
     .line 16
     .line 17
@@ -3126,12 +3125,12 @@
     .line 36
     .line 37
     :goto_0
-    invoke-static {p0, p2, v1}, Ld0/j;->a(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/graphics/Matrix;)V
+    invoke-static {p0, p2, v1}, Ld0/i;->a(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/graphics/Matrix;)V
 
     .line 38
     .line 39
     .line 40
-    sget-object p2, Ld0/j;->b:Ljava/lang/ThreadLocal;
+    sget-object p2, Ld0/i;->b:Ljava/lang/ThreadLocal;
 
     .line 41
     .line 42
@@ -3433,7 +3432,7 @@
     .line 31
     .line 32
     :cond_1
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 33
     .line 34
@@ -3441,7 +3440,7 @@
 
     .line 35
     .line 36
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 37
     .line 38
@@ -3457,7 +3456,7 @@
 
     .line 43
     .line 44
-    invoke-static {p0}, Lr0/c0;->c(Landroid/view/View;)V
+    invoke-static {p0}, Lr0/e0;->c(Landroid/view/View;)V
 
     .line 45
     .line 46
@@ -3570,7 +3569,7 @@
 
     .line 11
     .line 12
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 13
     .line 14
@@ -3581,7 +3580,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {v0}, Lr0/p1;->d()I
+    invoke-virtual {v0}, Lr0/t1;->d()I
 
     .line 18
     .line 19
@@ -3699,7 +3698,7 @@
     .locals 2
 
     .line 1
-    sget-object p1, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -3857,19 +3856,19 @@
     move-result-object v4
 
     .line 19
-    iget-object v5, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lub/o;
+    iget-object v5, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lac/b0;
 
     .line 20
     .line 21
-    iget-object v5, v5, Lub/o;->v:Ljava/lang/Object;
+    iget-object v5, v5, Lac/b0;->v:Ljava/lang/Object;
 
     .line 22
     .line 23
-    check-cast v5, Lt/i;
+    check-cast v5, Lt/j;
 
     .line 24
     .line 25
-    iget v7, v5, Lt/i;->w:I
+    iget v7, v5, Lt/j;->w:I
 
     .line 26
     .line 27
@@ -3881,7 +3880,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {v5, v8}, Lt/i;->j(I)Ljava/lang/Object;
+    invoke-virtual {v5, v8}, Lt/j;->j(I)Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -4076,7 +4075,7 @@
     move-result v2
 
     .line 121
-    sget-object v4, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v4, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 122
     .line 123
@@ -4159,7 +4158,7 @@
     move-result v2
 
     .line 160
-    iget-object v4, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v4, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 161
     .line 162
@@ -4488,11 +4487,11 @@
 
     .line 308
     .line 309
-    iget-object v2, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v2, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 310
     .line 311
-    invoke-virtual {v2}, Lr0/p1;->b()I
+    invoke-virtual {v2}, Lr0/t1;->b()I
 
     .line 312
     .line 313
@@ -4504,11 +4503,11 @@
 
     .line 316
     .line 317
-    iget-object v1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 318
     .line 319
-    invoke-virtual {v1}, Lr0/p1;->c()I
+    invoke-virtual {v1}, Lr0/t1;->c()I
 
     .line 320
     .line 321
@@ -4519,11 +4518,11 @@
     add-int/2addr v1, v2
 
     .line 324
-    iget-object v2, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v2, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 325
     .line 326
-    invoke-virtual {v2}, Lr0/p1;->d()I
+    invoke-virtual {v2}, Lr0/t1;->d()I
 
     .line 327
     .line 328
@@ -4535,11 +4534,11 @@
 
     .line 331
     .line 332
-    iget-object v1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 333
     .line 334
-    invoke-virtual {v1}, Lr0/p1;->a()I
+    invoke-virtual {v1}, Lr0/t1;->a()I
 
     .line 335
     .line 336
@@ -5196,7 +5195,7 @@
     .locals 6
 
     .line 1
-    instance-of v0, p1, Ld0/h;
+    instance-of v0, p1, Ld0/g;
 
     .line 2
     .line 3
@@ -5213,7 +5212,7 @@
 
     .line 9
     :cond_0
-    check-cast p1, Ld0/h;
+    check-cast p1, Ld0/g;
 
     .line 10
     .line 11
@@ -5226,7 +5225,7 @@
     .line 14
     .line 15
     .line 16
-    iget-object p1, p1, Ld0/h;->w:Landroid/util/SparseArray;
+    iget-object p1, p1, Ld0/g;->w:Landroid/util/SparseArray;
 
     .line 17
     .line 18
@@ -5322,7 +5321,7 @@
     .locals 8
 
     .line 1
-    new-instance v0, Ld0/h;
+    new-instance v0, Ld0/g;
 
     .line 2
     .line 3
@@ -5433,7 +5432,7 @@
 
     .line 55
     :cond_1
-    iput-object v1, v0, Ld0/h;->w:Landroid/util/SparseArray;
+    iput-object v1, v0, Ld0/g;->w:Landroid/util/SparseArray;
 
     .line 56
     .line 57
@@ -5715,7 +5714,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-virtual {v0, v1}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -5732,7 +5731,7 @@
     .line 23
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 26
     .line 27
@@ -5752,7 +5751,7 @@
 
     .line 4
     .line 5
-    sget-object v2, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v2, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 6
     .line 7
@@ -6123,7 +6122,7 @@
 
     .line 180
     .line 181
-    sget-object v9, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v9, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 182
     .line 183
@@ -6137,7 +6136,7 @@
 
     .line 187
     .line 188
-    sget-object v7, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v7, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 189
     .line 190
@@ -6174,7 +6173,7 @@
     .line 205
     .line 206
     .line 207
-    invoke-virtual {v15, v4}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v4}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 208
     .line 209
@@ -6184,7 +6183,7 @@
     .line 211
     .line 212
     .line 213
-    invoke-virtual {v15, v13}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v13}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 214
     .line 215
@@ -6194,7 +6193,7 @@
     .line 217
     .line 218
     .line 219
-    invoke-virtual {v15, v5}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v5}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 220
     .line 221
@@ -6502,7 +6501,7 @@
 
     .line 360
     .line 361
-    sget-object v2, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v2, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 362
     .line 363
@@ -6733,7 +6732,7 @@
     .line 475
     .line 476
     .line 477
-    invoke-virtual {v15, v12}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v12}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 478
     .line 479
@@ -6755,7 +6754,7 @@
     .line 487
     .line 488
     .line 489
-    invoke-virtual {v15, v9}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v9}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 490
     .line 491
@@ -7038,7 +7037,7 @@
     .line 615
     .line 616
     .line 617
-    invoke-virtual {v15, v9}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v9}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 618
     .line 619
@@ -7312,7 +7311,7 @@
     .line 738
     .line 739
     .line 740
-    invoke-virtual {v15, v10}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v10}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 741
     .line 742
@@ -7322,7 +7321,7 @@
     .line 744
     .line 745
     .line 746
-    invoke-virtual {v15, v11}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v11}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 747
     .line 748
@@ -7332,7 +7331,7 @@
     .line 750
     .line 751
     .line 752
-    invoke-virtual {v15, v5}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v5}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 753
     .line 754
@@ -7499,7 +7498,7 @@
     .line 74
     .line 75
     .line 76
-    invoke-virtual {v2, v4}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v4}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 77
     .line 78
@@ -7509,7 +7508,7 @@
     .line 80
     .line 81
     .line 82
-    invoke-virtual {v2, v5}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v5}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 83
     .line 84
@@ -7529,7 +7528,7 @@
     .line 89
     .line 90
     .line 91
-    invoke-virtual {v2, v4}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v4}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 92
     .line 93
@@ -7539,7 +7538,7 @@
     .line 95
     .line 96
     .line 97
-    invoke-virtual {v2, v5}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v5}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 98
     .line 99
@@ -7947,7 +7946,7 @@
     .line 281
     .line 282
     .line 283
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 284
     .line 285
@@ -7955,7 +7954,7 @@
 
     .line 286
     .line 287
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 288
     .line 289
@@ -7987,11 +7986,11 @@
 
     .line 302
     .line 303
-    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 304
     .line 305
-    invoke-virtual {v1}, Lr0/p1;->b()I
+    invoke-virtual {v1}, Lr0/t1;->b()I
 
     .line 306
     .line 307
@@ -8010,11 +8009,11 @@
 
     .line 313
     .line 314
-    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 315
     .line 316
-    invoke-virtual {v1}, Lr0/p1;->d()I
+    invoke-virtual {v1}, Lr0/t1;->d()I
 
     .line 317
     .line 318
@@ -8033,11 +8032,11 @@
 
     .line 324
     .line 325
-    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 326
     .line 327
-    invoke-virtual {v1}, Lr0/p1;->c()I
+    invoke-virtual {v1}, Lr0/t1;->c()I
 
     .line 328
     .line 329
@@ -8056,11 +8055,11 @@
 
     .line 335
     .line 336
-    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/p1;
+    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->H:Lr0/t1;
 
     .line 337
     .line 338
-    invoke-virtual {v1}, Lr0/p1;->a()I
+    invoke-virtual {v1}, Lr0/t1;->a()I
 
     .line 339
     .line 340
@@ -8171,7 +8170,7 @@
     .line 390
     .line 391
     .line 392
-    invoke-virtual {v2, v9}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v9}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 393
     .line 394
@@ -8181,7 +8180,7 @@
     .line 396
     .line 397
     .line 398
-    invoke-virtual {v2, v10}, Lq0/e;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v10}, Lq0/e;->g(Ljava/lang/Object;)Z
 
     .line 399
     .line 400
@@ -8421,7 +8420,7 @@
 
     .line 37
     .line 38
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 39
     .line 40
@@ -8483,7 +8482,7 @@
     .line 66
     .line 67
     :cond_4
-    sget-object p1, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 68
     .line 69
@@ -8716,7 +8715,7 @@
 
     .line 46
     :cond_1
-    sget-object v5, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->Q:Ld0/i;
+    sget-object v5, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->Q:Ld0/h;
 
     .line 47
     .line 48
@@ -8953,19 +8952,19 @@
     .line 4
     .line 5
     .line 6
-    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lub/o;
+    iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->v:Lac/b0;
 
     .line 7
     .line 8
-    iget-object v2, v1, Lub/o;->v:Ljava/lang/Object;
+    iget-object v2, v1, Lac/b0;->v:Ljava/lang/Object;
 
     .line 9
     .line 10
-    check-cast v2, Lt/i;
+    check-cast v2, Lt/j;
 
     .line 11
     .line 12
-    iget-object v3, v1, Lub/o;->u:Ljava/lang/Object;
+    iget-object v3, v1, Lac/b0;->u:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -8973,15 +8972,15 @@
 
     .line 15
     .line 16
-    iget-object v4, v1, Lub/o;->v:Ljava/lang/Object;
+    iget-object v4, v1, Lac/b0;->v:Ljava/lang/Object;
 
     .line 17
     .line 18
-    check-cast v4, Lt/i;
+    check-cast v4, Lt/j;
 
     .line 19
     .line 20
-    iget v5, v2, Lt/i;->w:I
+    iget v5, v2, Lt/j;->w:I
 
     .line 21
     .line 22
@@ -8996,7 +8995,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {v2, v7}, Lt/i;->j(I)Ljava/lang/Object;
+    invoke-virtual {v2, v7}, Lt/j;->j(I)Ljava/lang/Object;
 
     .line 27
     .line 28
@@ -9017,7 +9016,7 @@
     .line 35
     .line 36
     .line 37
-    invoke-virtual {v3, v8}, Lq0/d;->b(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v8}, Lq0/d;->g(Ljava/lang/Object;)Z
 
     .line 38
     .line 39
@@ -9031,7 +9030,7 @@
 
     .line 43
     :cond_1
-    invoke-virtual {v2}, Lt/i;->clear()V
+    invoke-virtual {v2}, Lt/j;->clear()V
 
     .line 44
     .line 45
@@ -9378,7 +9377,7 @@
     .line 199
     .line 200
     :goto_6
-    invoke-virtual {v4, v7}, Lt/i;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v7}, Lt/j;->containsKey(Ljava/lang/Object;)Z
 
     .line 201
     .line 202
@@ -9390,7 +9389,7 @@
 
     .line 205
     .line 206
-    invoke-virtual {v4, v7, v11}, Lt/i;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v7, v11}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 207
     .line 208
@@ -9428,7 +9427,7 @@
 
     .line 222
     .line 223
-    sget-object v12, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v12, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 224
     .line 225
@@ -9513,7 +9512,7 @@
     .line 263
     :cond_13
     :goto_8
-    invoke-virtual {v4, v10}, Lt/i;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v10}, Lt/j;->containsKey(Ljava/lang/Object;)Z
 
     .line 264
     .line 265
@@ -9525,7 +9524,7 @@
 
     .line 268
     .line 269
-    invoke-virtual {v4, v10}, Lt/i;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v10}, Lt/j;->containsKey(Ljava/lang/Object;)Z
 
     .line 270
     .line 271
@@ -9537,13 +9536,13 @@
 
     .line 274
     .line 275
-    invoke-virtual {v4, v10, v11}, Lt/i;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v10, v11}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 276
     .line 277
     .line 278
     :cond_14
-    invoke-virtual {v4, v10}, Lt/i;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v10}, Lt/j;->containsKey(Ljava/lang/Object;)Z
 
     .line 279
     .line 280
@@ -9555,7 +9554,7 @@
 
     .line 283
     .line 284
-    invoke-virtual {v4, v7}, Lt/i;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v7}, Lt/j;->containsKey(Ljava/lang/Object;)Z
 
     .line 285
     .line 286
@@ -9567,7 +9566,7 @@
 
     .line 289
     .line 290
-    invoke-virtual {v4, v10}, Lt/i;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v10}, Lt/j;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 291
     .line 292
@@ -9583,7 +9582,7 @@
 
     .line 297
     .line 298
-    invoke-virtual {v3}, Lq0/d;->j()Ljava/lang/Object;
+    invoke-virtual {v3}, Lq0/d;->m()Ljava/lang/Object;
 
     .line 299
     .line 300
@@ -9609,7 +9608,7 @@
     .line 310
     .line 311
     :cond_15
-    invoke-virtual {v4, v10, v12}, Lt/i;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v10, v12}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 312
     .line 313
@@ -9725,7 +9724,7 @@
 
     .line 368
     :cond_1b
-    iget-object v2, v1, Lub/o;->w:Ljava/lang/Object;
+    iget-object v2, v1, Lac/b0;->w:Ljava/lang/Object;
 
     .line 369
     .line 370
@@ -9738,7 +9737,7 @@
     .line 373
     .line 374
     .line 375
-    iget-object v3, v1, Lub/o;->x:Ljava/lang/Object;
+    iget-object v3, v1, Lac/b0;->x:Ljava/lang/Object;
 
     .line 376
     .line 377
@@ -9751,7 +9750,7 @@
     .line 380
     .line 381
     .line 382
-    iget v5, v4, Lt/i;->w:I
+    iget v5, v4, Lt/j;->w:I
 
     .line 383
     .line 384
@@ -9760,7 +9759,7 @@
 
     .line 385
     .line 386
-    invoke-virtual {v4, v6}, Lt/i;->f(I)Ljava/lang/Object;
+    invoke-virtual {v4, v6}, Lt/j;->f(I)Ljava/lang/Object;
 
     .line 387
     .line 388
@@ -9768,7 +9767,7 @@
     move-result-object v7
 
     .line 390
-    invoke-virtual {v1, v7, v2, v3}, Lub/o;->j(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/HashSet;)V
+    invoke-virtual {v1, v7, v2, v3}, Lac/b0;->h(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/HashSet;)V
 
     .line 391
     .line 392
@@ -10007,10 +10006,10 @@
 .end method
 
 .method public final y()V
-    .locals 2
+    .locals 1
 
     .line 1
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -10026,7 +10025,7 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->L:Lu5/d;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->L:Lx5/d;
 
     .line 10
     .line 11
@@ -10034,52 +10033,49 @@
 
     .line 12
     .line 13
-    new-instance v0, Lu5/d;
+    new-instance v0, Lx5/d;
 
     .line 14
     .line 15
-    const/4 v1, 0x7
+    invoke-direct {v0, p0}, Lx5/d;-><init>(Ljava/lang/Object;)V
 
     .line 16
-    invoke-direct {v0, v1, p0}, Lu5/d;-><init>(ILjava/lang/Object;)V
-
     .line 17
     .line 18
+    iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->L:Lx5/d;
+
     .line 19
-    iput-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->L:Lu5/d;
-
     .line 20
-    .line 21
     :cond_0
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->L:Lu5/d;
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->L:Lx5/d;
 
+    .line 21
     .line 22
-    .line 23
-    invoke-static {p0, v0}, Lr0/e0;->l(Landroid/view/View;Lr0/o;)V
+    invoke-static {p0, v0}, Lr0/g0;->l(Landroid/view/View;Lr0/o;)V
 
+    .line 23
     .line 24
     .line 25
-    .line 26
     const/16 v0, 0x500
 
+    .line 26
     .line 27
-    .line 28
     invoke-virtual {p0, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
 
+    .line 28
     .line 29
     .line 30
-    .line 31
     return-void
 
-    .line 32
+    .line 31
     :cond_1
     const/4 v0, 0x0
 
-    .line 33
-    invoke-static {p0, v0}, Lr0/e0;->l(Landroid/view/View;Lr0/o;)V
+    .line 32
+    invoke-static {p0, v0}, Lr0/g0;->l(Landroid/view/View;Lr0/o;)V
 
+    .line 33
     .line 34
     .line 35
-    .line 36
     return-void
 .end method

@@ -1,16 +1,16 @@
 .class public final Landroidx/media3/decoder/SimpleDecoderOutputBuffer;
-.super Ly1/h;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lb2/j;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final u:Landroidx/media3/decoder/ffmpeg/b;
+.field public final u:Laa/m;
 
 .field public v:Ljava/nio/ByteBuffer;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/media3/decoder/ffmpeg/b;)V
+.method public constructor <init>(Laa/m;)V
     .locals 0
 
     .line 1
@@ -19,7 +19,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;->u:Landroidx/media3/decoder/ffmpeg/b;
+    iput-object p1, p0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;->u:Laa/m;
 
     .line 5
     .line 6
@@ -32,7 +32,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0}, Ly1/h;->clear()V
+    invoke-super {p0}, Lb2/j;->clear()V
 
     .line 2
     .line 3
@@ -58,11 +58,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;->u:Landroidx/media3/decoder/ffmpeg/b;
+    iget-object v0, p0, Landroidx/media3/decoder/SimpleDecoderOutputBuffer;->u:Laa/m;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p0}, Landroidx/media3/decoder/ffmpeg/b;->a(Ly1/h;)V
+    invoke-virtual {v0, p0}, Laa/m;->b(Lb2/j;)V
 
     .line 4
     .line 5

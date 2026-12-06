@@ -1,150 +1,117 @@
 .class public final Lcom/google/android/material/datepicker/s;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Landroid/widget/AdapterView$OnItemClickListener;
+.super Lt4/w0;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic u:Lcom/google/android/material/datepicker/MaterialCalendarGridView;
+.field public final u:Landroid/widget/TextView;
 
-.field public final synthetic v:Lcom/google/android/material/datepicker/u;
+.field public final v:Lcom/google/android/material/datepicker/MaterialCalendarGridView;
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/material/datepicker/u;Lcom/google/android/material/datepicker/MaterialCalendarGridView;)V
-    .locals 0
+.method public constructor <init>(Landroid/widget/LinearLayout;Z)V
+    .locals 8
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Lt4/w0;-><init>(Landroid/view/View;)V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/google/android/material/datepicker/s;->v:Lcom/google/android/material/datepicker/u;
+    sget v0, Lu8/g;->month_title:I
 
     .line 5
     .line 6
-    iput-object p2, p0, Lcom/google/android/material/datepicker/s;->u:Lcom/google/android/material/datepicker/MaterialCalendarGridView;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lcom/google/android/material/datepicker/s;->u:Lcom/google/android/material/datepicker/MaterialCalendarGridView;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Lcom/google/android/material/datepicker/MaterialCalendarGridView;->a()Lcom/google/android/material/datepicker/r;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p2
-
-    .line 7
-    invoke-virtual {p2}, Lcom/google/android/material/datepicker/r;->a()I
-
     .line 8
     .line 9
+    move-result-object v0
+
     .line 10
-    move-result p4
+    check-cast v0, Landroid/widget/TextView;
 
     .line 11
-    if-lt p3, p4, :cond_1
-
     .line 12
-    .line 13
-    invoke-virtual {p2}, Lcom/google/android/material/datepicker/r;->c()I
+    iput-object v0, p0, Lcom/google/android/material/datepicker/s;->u:Landroid/widget/TextView;
 
+    .line 13
     .line 14
+    sget-object v1, Lr0/p0;->a:Ljava/util/WeakHashMap;
+
     .line 15
     .line 16
-    move-result p2
+    new-instance v2, Lr0/c0;
 
     .line 17
-    if-gt p3, p2, :cond_1
-
     .line 18
-    .line 19
-    iget-object p2, p0, Lcom/google/android/material/datepicker/s;->v:Lcom/google/android/material/datepicker/u;
+    sget v3, Le0/c;->tag_accessibility_heading:I
 
+    .line 19
     .line 20
+    const/4 v5, 0x0
+
     .line 21
-    iget-object p2, p2, Lcom/google/android/material/datepicker/u;->e:Ltc/c;
+    const/4 v7, 0x3
 
     .line 22
-    .line 23
-    invoke-virtual {p1}, Lcom/google/android/material/datepicker/MaterialCalendarGridView;->a()Lcom/google/android/material/datepicker/r;
+    const-class v4, Ljava/lang/Boolean;
 
+    .line 23
     .line 24
+    const/16 v6, 0x1c
+
     .line 25
     .line 26
-    move-result-object p1
+    invoke-direct/range {v2 .. v7}, Lr0/c0;-><init>(ILjava/lang/Class;III)V
 
     .line 27
-    invoke-virtual {p1, p3}, Lcom/google/android/material/datepicker/r;->b(I)Ljava/lang/Long;
-
     .line 28
     .line 29
-    .line 30
-    move-result-object p1
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
+    .line 30
     .line 31
-    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {v2, v0, v1}, Lce/f;->f(Landroid/view/View;Ljava/lang/Object;)V
 
     .line 32
     .line 33
     .line 34
-    move-result-wide p3
+    sget v1, Lu8/g;->month_grid:I
 
     .line 35
-    iget-object p1, p2, Ltc/c;->u:Ljava/lang/Object;
-
     .line 36
-    .line 37
-    check-cast p1, Lcom/google/android/material/datepicker/m;
+    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 37
     .line 38
     .line 39
-    iget-object p1, p1, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/b;
+    move-result-object p1
 
     .line 40
+    check-cast p1, Lcom/google/android/material/datepicker/MaterialCalendarGridView;
+
     .line 41
-    iget-object p1, p1, Lcom/google/android/material/datepicker/b;->w:Lcom/google/android/material/datepicker/d;
-
     .line 42
+    iput-object p1, p0, Lcom/google/android/material/datepicker/s;->v:Lcom/google/android/material/datepicker/MaterialCalendarGridView;
+
     .line 43
-    iget-wide p1, p1, Lcom/google/android/material/datepicker/d;->u:J
-
     .line 44
+    if-nez p2, :cond_0
+
     .line 45
-    cmp-long p1, p3, p1
-
     .line 46
+    const/16 p1, 0x8
+
     .line 47
-    if-gez p1, :cond_0
-
     .line 48
+    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
+
     .line 49
-    return-void
-
     .line 50
-    :cond_0
-    const/4 p1, 0x0
-
     .line 51
-    throw p1
-
-    .line 52
-    :cond_1
+    :cond_0
     return-void
 .end method

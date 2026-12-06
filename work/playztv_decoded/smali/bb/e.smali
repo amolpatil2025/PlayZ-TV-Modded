@@ -1,73 +1,139 @@
 .class public final Lbb/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lbb/j;
+
+
+# static fields
+.field public static final w:Lv9/e;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final u:Ljava/lang/Object;
 
-.field public final b:Ljava/lang/String;
-
-.field public final c:Ljava/lang/String;
-
-.field public final d:Ljava/lang/String;
-
-.field public final e:Lta/u;
-
-.field public final f:Ljava/lang/String;
-
-.field public final g:Ljava/lang/String;
-
-.field public final h:Ljava/lang/String;
-
-.field public final i:I
+.field public v:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lta/u;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lv9/e;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x2
+
+    .line 4
+    invoke-direct {v0, v1}, Lv9/e;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lbb/e;->w:Lv9/e;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(Lfb/d;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
+    iput-object p1, p0, Lbb/e;->u:Ljava/lang/Object;
+
     .line 3
+    sget-object p1, Lbb/e;->w:Lv9/e;
+
+    iput-object p1, p0, Lbb/e;->v:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>([B[I)V
+    .locals 0
+
     .line 4
-    iput-object p1, p0, Lbb/e;->a:Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    iput-object p1, p0, Lbb/e;->u:Ljava/lang/Object;
+
+    iput-object p2, p0, Lbb/e;->v:Ljava/lang/Object;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lbb/i;I)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lbb/e;->v:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, [I
+
+    .line 4
     .line 5
+    :try_start_0
+    iget-object v1, p0, Lbb/e;->u:Ljava/lang/Object;
+
     .line 6
-    iput-object p2, p0, Lbb/e;->b:Ljava/lang/String;
-
     .line 7
-    .line 8
-    iput-object p3, p0, Lbb/e;->c:Ljava/lang/String;
+    check-cast v1, [B
 
+    .line 8
     .line 9
+    const/4 v2, 0x0
+
     .line 10
-    iput-object p4, p0, Lbb/e;->d:Ljava/lang/String;
+    aget v3, v0, v2
 
     .line 11
     .line 12
-    iput-object p5, p0, Lbb/e;->e:Lta/u;
+    invoke-virtual {p1, v1, v3, p2}, Lbb/i;->read([BII)I
 
     .line 13
     .line 14
-    iput-object p6, p0, Lbb/e;->f:Ljava/lang/String;
-
     .line 15
-    .line 16
-    iput-object p7, p0, Lbb/e;->g:Ljava/lang/String;
+    aget v1, v0, v2
 
+    .line 16
     .line 17
+    add-int/2addr v1, p2
+
     .line 18
-    iput-object p8, p0, Lbb/e;->h:Ljava/lang/String;
+    aput v1, v0, v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 19
     .line 20
-    iput p9, p0, Lbb/e;->i:I
+    invoke-virtual {p1}, Ljava/io/InputStream;->close()V
 
     .line 21
     .line 22
+    .line 23
     return-void
+
+    .line 24
+    :catchall_0
+    move-exception p2
+
+    .line 25
+    invoke-virtual {p1}, Ljava/io/InputStream;->close()V
+
+    .line 26
+    .line 27
+    .line 28
+    throw p2
 .end method

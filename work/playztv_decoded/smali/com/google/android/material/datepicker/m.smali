@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/material/datepicker/m;
-.super Lcom/google/android/material/datepicker/v;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lcom/google/android/material/datepicker/u;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -9,7 +9,7 @@
         "<S:",
         "Ljava/lang/Object;",
         ">",
-        "Lcom/google/android/material/datepicker/v;"
+        "Lcom/google/android/material/datepicker/u;"
     }
 .end annotation
 
@@ -21,21 +21,21 @@
 
 .field public C0:Landroid/view/View;
 
-.field public D0:Landroid/view/View;
+.field public s0:I
 
-.field public t0:I
+.field public t0:Lcom/google/android/material/datepicker/b;
 
-.field public u0:Lcom/google/android/material/datepicker/b;
+.field public u0:Lcom/google/android/material/datepicker/p;
 
-.field public v0:Lcom/google/android/material/datepicker/q;
+.field public v0:I
 
-.field public w0:I
+.field public w0:Lcom/google/android/material/datepicker/c;
 
-.field public x0:Lcom/google/android/material/datepicker/c;
+.field public x0:Landroidx/recyclerview/widget/RecyclerView;
 
 .field public y0:Landroidx/recyclerview/widget/RecyclerView;
 
-.field public z0:Landroidx/recyclerview/widget/RecyclerView;
+.field public z0:Landroid/view/View;
 
 
 # direct methods
@@ -43,7 +43,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lcom/google/android/material/datepicker/v;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/material/datepicker/u;-><init>()V
 
     .line 2
     .line 3
@@ -61,7 +61,7 @@
 
     .line 2
     .line 3
-    iget v1, p0, Lcom/google/android/material/datepicker/m;->t0:I
+    iget v1, p0, Lcom/google/android/material/datepicker/m;->s0:I
 
     .line 4
     .line 5
@@ -86,7 +86,7 @@
 
     .line 15
     .line 16
-    iget-object v2, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/b;
+    iget-object v2, p0, Lcom/google/android/material/datepicker/m;->t0:Lcom/google/android/material/datepicker/b;
 
     .line 17
     .line 18
@@ -108,7 +108,7 @@
 
     .line 27
     .line 28
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->v0:Lcom/google/android/material/datepicker/q;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/p;
 
     .line 29
     .line 30
@@ -120,15 +120,15 @@
     return-void
 .end method
 
-.method public final R(Lcom/google/android/material/datepicker/q;)V
+.method public final R(Lcom/google/android/material/datepicker/p;)V
     .locals 6
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lq4/b0;
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lt4/z;
 
     .line 4
     .line 5
@@ -136,19 +136,19 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lcom/google/android/material/datepicker/u;
+    check-cast v0, Lcom/google/android/material/datepicker/t;
 
     .line 8
     .line 9
-    iget-object v1, v0, Lcom/google/android/material/datepicker/u;->d:Lcom/google/android/material/datepicker/b;
+    iget-object v1, v0, Lcom/google/android/material/datepicker/t;->d:Lcom/google/android/material/datepicker/b;
 
     .line 10
     .line 11
-    iget-object v1, v1, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/q;
+    iget-object v1, v1, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/p;
 
     .line 12
     .line 13
-    invoke-virtual {v1, p1}, Lcom/google/android/material/datepicker/q;->d(Lcom/google/android/material/datepicker/q;)I
+    invoke-virtual {v1, p1}, Lcom/google/android/material/datepicker/p;->d(Lcom/google/android/material/datepicker/p;)I
 
     .line 14
     .line 15
@@ -156,19 +156,19 @@
     move-result v1
 
     .line 17
-    iget-object v2, p0, Lcom/google/android/material/datepicker/m;->v0:Lcom/google/android/material/datepicker/q;
+    iget-object v2, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/p;
 
     .line 18
     .line 19
-    iget-object v0, v0, Lcom/google/android/material/datepicker/u;->d:Lcom/google/android/material/datepicker/b;
+    iget-object v0, v0, Lcom/google/android/material/datepicker/t;->d:Lcom/google/android/material/datepicker/b;
 
     .line 20
     .line 21
-    iget-object v0, v0, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/q;
+    iget-object v0, v0, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/p;
 
     .line 22
     .line 23
-    invoke-virtual {v0, v2}, Lcom/google/android/material/datepicker/q;->d(Lcom/google/android/material/datepicker/q;)I
+    invoke-virtual {v0, v2}, Lcom/google/android/material/datepicker/p;->d(Lcom/google/android/material/datepicker/p;)I
 
     .line 24
     .line 25
@@ -220,7 +220,7 @@
 
     .line 44
     :cond_1
-    iput-object p1, p0, Lcom/google/android/material/datepicker/m;->v0:Lcom/google/android/material/datepicker/q;
+    iput-object p1, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/p;
 
     .line 45
     .line 46
@@ -232,7 +232,7 @@
 
     .line 49
     .line 50
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 51
     .line 52
@@ -245,18 +245,18 @@
     .line 55
     .line 56
     .line 57
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 58
     .line 59
-    new-instance v0, Landroidx/emoji2/text/k;
+    new-instance v0, Lcom/google/android/material/datepicker/g;
 
     .line 60
     .line 61
-    const/4 v2, 0x1
+    const/4 v2, 0x0
 
     .line 62
-    invoke-direct {v0, v1, v2, p0}, Landroidx/emoji2/text/k;-><init>(IILjava/lang/Object;)V
+    invoke-direct {v0, v1, v2, p0}, Lcom/google/android/material/datepicker/g;-><init>(IILjava/lang/Object;)V
 
     .line 63
     .line 64
@@ -274,7 +274,7 @@
 
     .line 70
     .line 71
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 72
     .line 73
@@ -287,18 +287,18 @@
     .line 76
     .line 77
     .line 78
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 79
     .line 80
-    new-instance v0, Landroidx/emoji2/text/k;
+    new-instance v0, Lcom/google/android/material/datepicker/g;
 
     .line 81
     .line 82
-    const/4 v2, 0x1
+    const/4 v2, 0x0
 
     .line 83
-    invoke-direct {v0, v1, v2, p0}, Landroidx/emoji2/text/k;-><init>(IILjava/lang/Object;)V
+    invoke-direct {v0, v1, v2, p0}, Lcom/google/android/material/datepicker/g;-><init>(IILjava/lang/Object;)V
 
     .line 84
     .line 85
@@ -312,18 +312,18 @@
 
     .line 90
     :cond_3
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 91
     .line 92
-    new-instance v0, Landroidx/emoji2/text/k;
+    new-instance v0, Lcom/google/android/material/datepicker/g;
 
     .line 93
     .line 94
-    const/4 v2, 0x1
+    const/4 v2, 0x0
 
     .line 95
-    invoke-direct {v0, v1, v2, p0}, Landroidx/emoji2/text/k;-><init>(IILjava/lang/Object;)V
+    invoke-direct {v0, v1, v2, p0}, Lcom/google/android/material/datepicker/g;-><init>(IILjava/lang/Object;)V
 
     .line 96
     .line 97
@@ -340,7 +340,7 @@
     .locals 4
 
     .line 1
-    iput p1, p0, Lcom/google/android/material/datepicker/m;->w0:I
+    iput p1, p0, Lcom/google/android/material/datepicker/m;->v0:I
 
     .line 2
     .line 3
@@ -358,11 +358,11 @@
 
     .line 8
     .line 9
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->x0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 10
     .line 11
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lq4/j0;
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Lt4/h0;
 
     .line 12
     .line 13
@@ -370,11 +370,11 @@
     move-result-object p1
 
     .line 15
-    iget-object v0, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, p0, Lcom/google/android/material/datepicker/m;->x0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 16
     .line 17
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lq4/b0;
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Lt4/z;
 
     .line 18
     .line 19
@@ -382,43 +382,43 @@
     move-result-object v0
 
     .line 21
-    check-cast v0, Lcom/google/android/material/datepicker/a0;
+    check-cast v0, Lcom/google/android/material/datepicker/z;
 
     .line 22
     .line 23
-    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->v0:Lcom/google/android/material/datepicker/q;
+    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/p;
 
     .line 24
     .line 25
-    iget v3, v3, Lcom/google/android/material/datepicker/q;->w:I
+    iget v3, v3, Lcom/google/android/material/datepicker/p;->w:I
 
     .line 26
     .line 27
-    iget-object v0, v0, Lcom/google/android/material/datepicker/a0;->d:Lcom/google/android/material/datepicker/m;
+    iget-object v0, v0, Lcom/google/android/material/datepicker/z;->d:Lcom/google/android/material/datepicker/m;
 
     .line 28
     .line 29
-    iget-object v0, v0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/b;
+    iget-object v0, v0, Lcom/google/android/material/datepicker/m;->t0:Lcom/google/android/material/datepicker/b;
 
     .line 30
     .line 31
-    iget-object v0, v0, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/q;
+    iget-object v0, v0, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/p;
 
     .line 32
     .line 33
-    iget v0, v0, Lcom/google/android/material/datepicker/q;->w:I
+    iget v0, v0, Lcom/google/android/material/datepicker/p;->w:I
 
     .line 34
     .line 35
     sub-int/2addr v3, v0
 
     .line 36
-    invoke-virtual {p1, v3}, Lq4/j0;->r0(I)V
+    invoke-virtual {p1, v3}, Lt4/h0;->r0(I)V
 
     .line 37
     .line 38
     .line 39
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->C0:Landroid/view/View;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->B0:Landroid/view/View;
 
     .line 40
     .line 41
@@ -427,7 +427,7 @@
     .line 42
     .line 43
     .line 44
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->D0:Landroid/view/View;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->C0:Landroid/view/View;
 
     .line 45
     .line 46
@@ -436,7 +436,7 @@
     .line 47
     .line 48
     .line 49
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->A0:Landroid/view/View;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroid/view/View;
 
     .line 50
     .line 51
@@ -445,7 +445,7 @@
     .line 52
     .line 53
     .line 54
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->B0:Landroid/view/View;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->A0:Landroid/view/View;
 
     .line 55
     .line 56
@@ -465,7 +465,7 @@
 
     .line 62
     .line 63
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->C0:Landroid/view/View;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->B0:Landroid/view/View;
 
     .line 64
     .line 65
@@ -474,7 +474,7 @@
     .line 66
     .line 67
     .line 68
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->D0:Landroid/view/View;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->C0:Landroid/view/View;
 
     .line 69
     .line 70
@@ -483,7 +483,7 @@
     .line 71
     .line 72
     .line 73
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->A0:Landroid/view/View;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroid/view/View;
 
     .line 74
     .line 75
@@ -492,7 +492,7 @@
     .line 76
     .line 77
     .line 78
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->B0:Landroid/view/View;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->A0:Landroid/view/View;
 
     .line 79
     .line 80
@@ -501,11 +501,11 @@
     .line 81
     .line 82
     .line 83
-    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->v0:Lcom/google/android/material/datepicker/q;
+    iget-object p1, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/p;
 
     .line 84
     .line 85
-    invoke-virtual {p0, p1}, Lcom/google/android/material/datepicker/m;->R(Lcom/google/android/material/datepicker/q;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/datepicker/m;->R(Lcom/google/android/material/datepicker/p;)V
 
     .line 86
     .line 87
@@ -514,11 +514,11 @@
     return-void
 .end method
 
-.method public final v(Landroid/os/Bundle;)V
+.method public final u(Landroid/os/Bundle;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Landroidx/fragment/app/t;->v(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Lk1/t;->u(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
@@ -527,7 +527,7 @@
 
     .line 5
     .line 6
-    iget-object p1, p0, Landroidx/fragment/app/t;->A:Landroid/os/Bundle;
+    iget-object p1, p0, Lk1/t;->A:Landroid/os/Bundle;
 
     .line 7
     .line 8
@@ -544,7 +544,7 @@
     move-result v0
 
     .line 14
-    iput v0, p0, Lcom/google/android/material/datepicker/m;->t0:I
+    iput v0, p0, Lcom/google/android/material/datepicker/m;->s0:I
 
     .line 15
     .line 16
@@ -580,7 +580,7 @@
 
     .line 31
     .line 32
-    iput-object v0, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/b;
+    iput-object v0, p0, Lcom/google/android/material/datepicker/m;->t0:Lcom/google/android/material/datepicker/b;
 
     .line 33
     .line 34
@@ -612,11 +612,11 @@
     move-result-object p1
 
     .line 48
-    check-cast p1, Lcom/google/android/material/datepicker/q;
+    check-cast p1, Lcom/google/android/material/datepicker/p;
 
     .line 49
     .line 50
-    iput-object p1, p0, Lcom/google/android/material/datepicker/m;->v0:Lcom/google/android/material/datepicker/q;
+    iput-object p1, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/p;
 
     .line 51
     .line 52
@@ -649,7 +649,7 @@
     throw p1
 .end method
 
-.method public final w(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Landroid/view/View;
+.method public final v(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;)Landroid/view/View;
     .locals 11
 
     .line 1
@@ -657,7 +657,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Landroidx/fragment/app/t;->j()Landroid/content/Context;
+    invoke-virtual {p0}, Lk1/t;->i()Landroid/content/Context;
 
     .line 4
     .line 5
@@ -665,7 +665,7 @@
     move-result-object v1
 
     .line 7
-    iget v2, p0, Lcom/google/android/material/datepicker/m;->t0:I
+    iget v2, p0, Lcom/google/android/material/datepicker/m;->s0:I
 
     .line 8
     .line 9
@@ -683,7 +683,7 @@
     .line 15
     .line 16
     .line 17
-    iput-object v1, p0, Lcom/google/android/material/datepicker/m;->x0:Lcom/google/android/material/datepicker/c;
+    iput-object v1, p0, Lcom/google/android/material/datepicker/m;->w0:Lcom/google/android/material/datepicker/c;
 
     .line 18
     .line 19
@@ -695,11 +695,11 @@
     move-result-object p1
 
     .line 23
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/b;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->t0:Lcom/google/android/material/datepicker/b;
 
     .line 24
     .line 25
-    iget-object v1, v1, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/q;
+    iget-object v1, v1, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/p;
 
     .line 26
     .line 27
@@ -708,7 +708,7 @@
     .line 28
     .line 29
     .line 30
-    invoke-static {v0, v2}, Lcom/google/android/material/datepicker/o;->W(Landroid/content/Context;I)Z
+    invoke-static {v0, v2}, Lcom/google/android/material/datepicker/n;->W(Landroid/content/Context;I)Z
 
     .line 31
     .line 32
@@ -726,7 +726,7 @@
 
     .line 37
     .line 38
-    sget v3, Lp8/i;->mtrl_calendar_vertical:I
+    sget v3, Lu8/i;->mtrl_calendar_vertical:I
 
     .line 39
     .line 40
@@ -737,7 +737,7 @@
 
     .line 42
     :cond_0
-    sget v3, Lp8/i;->mtrl_calendar_horizontal:I
+    sget v3, Lu8/i;->mtrl_calendar_horizontal:I
 
     .line 43
     .line 44
@@ -753,7 +753,7 @@
     move-result-object p1
 
     .line 49
-    invoke-virtual {p0}, Landroidx/fragment/app/t;->J()Landroid/content/Context;
+    invoke-virtual {p0}, Lk1/t;->J()Landroid/content/Context;
 
     .line 50
     .line 51
@@ -769,7 +769,7 @@
     move-result-object p2
 
     .line 57
-    sget v3, Lp8/e;->mtrl_calendar_navigation_height:I
+    sget v3, Lu8/e;->mtrl_calendar_navigation_height:I
 
     .line 58
     .line 59
@@ -781,7 +781,7 @@
     move-result v3
 
     .line 63
-    sget v7, Lp8/e;->mtrl_calendar_navigation_top_padding:I
+    sget v7, Lu8/e;->mtrl_calendar_navigation_top_padding:I
 
     .line 64
     .line 65
@@ -796,7 +796,7 @@
     add-int/2addr v7, v3
 
     .line 70
-    sget v3, Lp8/e;->mtrl_calendar_navigation_bottom_padding:I
+    sget v3, Lu8/e;->mtrl_calendar_navigation_bottom_padding:I
 
     .line 71
     .line 72
@@ -811,7 +811,7 @@
     add-int/2addr v3, v7
 
     .line 77
-    sget v7, Lp8/e;->mtrl_calendar_days_of_week_height:I
+    sget v7, Lu8/e;->mtrl_calendar_days_of_week_height:I
 
     .line 78
     .line 79
@@ -823,11 +823,11 @@
     move-result v7
 
     .line 83
-    sget v8, Lcom/google/android/material/datepicker/r;->x:I
+    sget v8, Lcom/google/android/material/datepicker/q;->x:I
 
     .line 84
     .line 85
-    sget v9, Lp8/e;->mtrl_calendar_day_height:I
+    sget v9, Lu8/e;->mtrl_calendar_day_height:I
 
     .line 86
     .line 87
@@ -845,7 +845,7 @@
     sub-int/2addr v8, v5
 
     .line 93
-    sget v10, Lp8/e;->mtrl_calendar_month_vertical_padding:I
+    sget v10, Lu8/e;->mtrl_calendar_month_vertical_padding:I
 
     .line 94
     .line 95
@@ -863,7 +863,7 @@
     add-int/2addr v10, v9
 
     .line 101
-    sget v8, Lp8/e;->mtrl_calendar_bottom_padding:I
+    sget v8, Lu8/e;->mtrl_calendar_bottom_padding:I
 
     .line 102
     .line 103
@@ -889,7 +889,7 @@
     .line 111
     .line 112
     .line 113
-    sget p2, Lp8/g;->mtrl_calendar_days_of_week:I
+    sget p2, Lu8/g;->mtrl_calendar_days_of_week:I
 
     .line 114
     .line 115
@@ -905,24 +905,24 @@
 
     .line 120
     .line 121
-    new-instance v3, Lcom/google/android/material/datepicker/g;
+    new-instance v3, Lcom/google/android/material/datepicker/h;
 
     .line 122
     .line 123
     const/4 v7, 0x0
 
     .line 124
-    invoke-direct {v3, v7}, Lcom/google/android/material/datepicker/g;-><init>(I)V
+    invoke-direct {v3, v7}, Lcom/google/android/material/datepicker/h;-><init>(I)V
 
     .line 125
     .line 126
     .line 127
-    invoke-static {p2, v3}, Lr0/n0;->n(Landroid/view/View;Lr0/b;)V
+    invoke-static {p2, v3}, Lr0/p0;->n(Landroid/view/View;Lr0/b;)V
 
     .line 128
     .line 129
     .line 130
-    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/b;
+    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->t0:Lcom/google/android/material/datepicker/b;
 
     .line 131
     .line 132
@@ -958,7 +958,7 @@
     .line 146
     .line 147
     .line 148
-    iget v1, v1, Lcom/google/android/material/datepicker/q;->x:I
+    iget v1, v1, Lcom/google/android/material/datepicker/p;->x:I
 
     .line 149
     .line 150
@@ -972,7 +972,7 @@
     .line 154
     .line 155
     .line 156
-    sget p2, Lp8/g;->mtrl_calendar_months:I
+    sget p2, Lu8/g;->mtrl_calendar_months:I
 
     .line 157
     .line 158
@@ -988,29 +988,29 @@
 
     .line 163
     .line 164
-    iput-object p2, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object p2, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 165
     .line 166
-    new-instance p2, Lcom/google/android/material/datepicker/h;
+    new-instance p2, Lcom/google/android/material/datepicker/i;
 
     .line 167
     .line 168
-    invoke-direct {p2, p0, v6, v6}, Lcom/google/android/material/datepicker/h;-><init>(Lcom/google/android/material/datepicker/m;II)V
+    invoke-direct {p2, p0, v6, v6}, Lcom/google/android/material/datepicker/i;-><init>(Lcom/google/android/material/datepicker/m;II)V
 
     .line 169
     .line 170
     .line 171
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 172
     .line 173
-    invoke-virtual {v1, p2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lq4/j0;)V
+    invoke-virtual {v1, p2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lt4/h0;)V
 
     .line 174
     .line 175
     .line 176
-    iget-object p2, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p2, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 177
     .line 178
@@ -1023,33 +1023,33 @@
     .line 181
     .line 182
     .line 183
-    new-instance p2, Lcom/google/android/material/datepicker/u;
+    new-instance p2, Lcom/google/android/material/datepicker/t;
 
     .line 184
     .line 185
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/b;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->t0:Lcom/google/android/material/datepicker/b;
 
     .line 186
     .line 187
-    new-instance v3, Ltc/c;
+    new-instance v3, Lx5/c;
 
     .line 188
     .line 189
-    invoke-direct {v3, p0}, Ltc/c;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v3, p0}, Lx5/c;-><init>(Ljava/lang/Object;)V
 
     .line 190
     .line 191
     .line 192
-    invoke-direct {p2, v0, v1, v3}, Lcom/google/android/material/datepicker/u;-><init>(Landroid/view/ContextThemeWrapper;Lcom/google/android/material/datepicker/b;Ltc/c;)V
+    invoke-direct {p2, v0, v1, v3}, Lcom/google/android/material/datepicker/t;-><init>(Landroid/view/ContextThemeWrapper;Lcom/google/android/material/datepicker/b;Lx5/c;)V
 
     .line 193
     .line 194
     .line 195
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 196
     .line 197
-    invoke-virtual {v1, p2}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Lq4/b0;)V
+    invoke-virtual {v1, p2}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Lt4/z;)V
 
     .line 198
     .line 199
@@ -1062,7 +1062,7 @@
     move-result-object v1
 
     .line 204
-    sget v3, Lp8/h;->mtrl_calendar_year_selector_span:I
+    sget v3, Lu8/h;->mtrl_calendar_year_selector_span:I
 
     .line 205
     .line 206
@@ -1074,7 +1074,7 @@
     move-result v1
 
     .line 210
-    sget v3, Lp8/g;->mtrl_calendar_year_selector_frame:I
+    sget v3, Lu8/g;->mtrl_calendar_year_selector_frame:I
 
     .line 211
     .line 212
@@ -1090,7 +1090,7 @@
 
     .line 217
     .line 218
-    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->x0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 219
     .line 220
@@ -1103,7 +1103,7 @@
     .line 223
     .line 224
     .line 225
-    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->x0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 226
     .line 227
@@ -1116,34 +1116,34 @@
     .line 230
     .line 231
     .line 232
-    invoke-virtual {v3, v6}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lq4/j0;)V
+    invoke-virtual {v3, v6}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lt4/h0;)V
 
     .line 233
     .line 234
     .line 235
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->x0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 236
     .line 237
-    new-instance v3, Lcom/google/android/material/datepicker/a0;
+    new-instance v3, Lcom/google/android/material/datepicker/z;
 
     .line 238
     .line 239
-    invoke-direct {v3, p0}, Lcom/google/android/material/datepicker/a0;-><init>(Lcom/google/android/material/datepicker/m;)V
+    invoke-direct {v3, p0}, Lcom/google/android/material/datepicker/z;-><init>(Lcom/google/android/material/datepicker/m;)V
 
     .line 240
     .line 241
     .line 242
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Lq4/b0;)V
+    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Lt4/z;)V
 
     .line 243
     .line 244
     .line 245
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->x0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 246
     .line 247
-    new-instance v3, Lcom/google/android/material/datepicker/i;
+    new-instance v3, Lcom/google/android/material/datepicker/j;
 
     .line 248
     .line 249
@@ -1155,23 +1155,23 @@
     const/4 v4, 0x0
 
     .line 253
-    invoke-static {v4}, Lcom/google/android/material/datepicker/y;->c(Ljava/util/Calendar;)Ljava/util/Calendar;
+    invoke-static {v4}, Lcom/google/android/material/datepicker/x;->c(Ljava/util/Calendar;)Ljava/util/Calendar;
 
     .line 254
     .line 255
     .line 256
-    invoke-static {v4}, Lcom/google/android/material/datepicker/y;->c(Ljava/util/Calendar;)Ljava/util/Calendar;
+    invoke-static {v4}, Lcom/google/android/material/datepicker/x;->c(Ljava/util/Calendar;)Ljava/util/Calendar;
 
     .line 257
     .line 258
     .line 259
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->i(Lq4/h0;)V
+    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->i(Lt4/f0;)V
 
     .line 260
     .line 261
     .line 262
     :cond_2
-    sget v1, Lp8/g;->month_navigation_fragment_toggle:I
+    sget v1, Lu8/g;->month_navigation_fragment_toggle:I
 
     .line 263
     .line 264
@@ -1187,7 +1187,7 @@
 
     .line 269
     .line 270
-    sget v1, Lp8/g;->month_navigation_fragment_toggle:I
+    sget v1, Lu8/g;->month_navigation_fragment_toggle:I
 
     .line 271
     .line 272
@@ -1212,24 +1212,24 @@
     .line 281
     .line 282
     .line 283
-    new-instance v3, Lcom/google/android/material/datepicker/j;
+    new-instance v3, Lb9/e;
 
     .line 284
     .line 285
-    const/4 v4, 0x0
+    const/4 v4, 0x1
 
     .line 286
-    invoke-direct {v3, v4, p0}, Lcom/google/android/material/datepicker/j;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v3, v4, p0}, Lb9/e;-><init>(ILjava/lang/Object;)V
 
     .line 287
     .line 288
     .line 289
-    invoke-static {v1, v3}, Lr0/n0;->n(Landroid/view/View;Lr0/b;)V
+    invoke-static {v1, v3}, Lr0/p0;->n(Landroid/view/View;Lr0/b;)V
 
     .line 290
     .line 291
     .line 292
-    sget v3, Lp8/g;->month_navigation_previous:I
+    sget v3, Lu8/g;->month_navigation_previous:I
 
     .line 293
     .line 294
@@ -1241,7 +1241,7 @@
     move-result-object v3
 
     .line 298
-    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->A0:Landroid/view/View;
+    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->z0:Landroid/view/View;
 
     .line 299
     .line 300
@@ -1254,7 +1254,7 @@
     .line 303
     .line 304
     .line 305
-    sget v3, Lp8/g;->month_navigation_next:I
+    sget v3, Lu8/g;->month_navigation_next:I
 
     .line 306
     .line 307
@@ -1266,7 +1266,7 @@
     move-result-object v3
 
     .line 311
-    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->B0:Landroid/view/View;
+    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->A0:Landroid/view/View;
 
     .line 312
     .line 313
@@ -1279,7 +1279,7 @@
     .line 316
     .line 317
     .line 318
-    sget v3, Lp8/g;->mtrl_calendar_year_selector_frame:I
+    sget v3, Lu8/g;->mtrl_calendar_year_selector_frame:I
 
     .line 319
     .line 320
@@ -1291,11 +1291,11 @@
     move-result-object v3
 
     .line 324
-    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->C0:Landroid/view/View;
+    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->B0:Landroid/view/View;
 
     .line 325
     .line 326
-    sget v3, Lp8/g;->mtrl_calendar_day_selector_frame:I
+    sget v3, Lu8/g;->mtrl_calendar_day_selector_frame:I
 
     .line 327
     .line 328
@@ -1307,7 +1307,7 @@
     move-result-object v3
 
     .line 332
-    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->D0:Landroid/view/View;
+    iput-object v3, p0, Lcom/google/android/material/datepicker/m;->C0:Landroid/view/View;
 
     .line 333
     .line 334
@@ -1316,11 +1316,11 @@
     .line 335
     .line 336
     .line 337
-    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->v0:Lcom/google/android/material/datepicker/q;
+    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/p;
 
     .line 338
     .line 339
-    invoke-virtual {v3}, Lcom/google/android/material/datepicker/q;->c()Ljava/lang/String;
+    invoke-virtual {v3}, Lcom/google/android/material/datepicker/p;->c()Ljava/lang/String;
 
     .line 340
     .line 341
@@ -1333,7 +1333,7 @@
     .line 344
     .line 345
     .line 346
-    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 347
     .line 348
@@ -1341,12 +1341,12 @@
 
     .line 349
     .line 350
-    invoke-direct {v4, p0, p2, v1}, Lcom/google/android/material/datepicker/k;-><init>(Lcom/google/android/material/datepicker/m;Lcom/google/android/material/datepicker/u;Lcom/google/android/material/button/MaterialButton;)V
+    invoke-direct {v4, p0, p2, v1}, Lcom/google/android/material/datepicker/k;-><init>(Lcom/google/android/material/datepicker/m;Lcom/google/android/material/datepicker/t;Lcom/google/android/material/button/MaterialButton;)V
 
     .line 351
     .line 352
     .line 353
-    invoke-virtual {v3, v4}, Landroidx/recyclerview/widget/RecyclerView;->j(Lq4/m0;)V
+    invoke-virtual {v3, v4}, Landroidx/recyclerview/widget/RecyclerView;->j(Lt4/k0;)V
 
     .line 354
     .line 355
@@ -1368,7 +1368,7 @@
     .line 363
     .line 364
     .line 365
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->B0:Landroid/view/View;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->A0:Landroid/view/View;
 
     .line 366
     .line 367
@@ -1379,7 +1379,7 @@
     const/4 v4, 0x1
 
     .line 370
-    invoke-direct {v3, p0, p2, v4}, Lcom/google/android/material/datepicker/f;-><init>(Lcom/google/android/material/datepicker/m;Lcom/google/android/material/datepicker/u;I)V
+    invoke-direct {v3, p0, p2, v4}, Lcom/google/android/material/datepicker/f;-><init>(Lcom/google/android/material/datepicker/m;Lcom/google/android/material/datepicker/t;I)V
 
     .line 371
     .line 372
@@ -1389,7 +1389,7 @@
     .line 374
     .line 375
     .line 376
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->A0:Landroid/view/View;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroid/view/View;
 
     .line 377
     .line 378
@@ -1400,7 +1400,7 @@
     const/4 v4, 0x0
 
     .line 381
-    invoke-direct {v3, p0, p2, v4}, Lcom/google/android/material/datepicker/f;-><init>(Lcom/google/android/material/datepicker/m;Lcom/google/android/material/datepicker/u;I)V
+    invoke-direct {v3, p0, p2, v4}, Lcom/google/android/material/datepicker/f;-><init>(Lcom/google/android/material/datepicker/m;Lcom/google/android/material/datepicker/t;I)V
 
     .line 382
     .line 383
@@ -1411,7 +1411,7 @@
     .line 386
     .line 387
     :cond_3
-    invoke-static {v0, v2}, Lcom/google/android/material/datepicker/o;->W(Landroid/content/Context;I)Z
+    invoke-static {v0, v2}, Lcom/google/android/material/datepicker/n;->W(Landroid/content/Context;I)Z
 
     .line 388
     .line 389
@@ -1423,20 +1423,20 @@
 
     .line 392
     .line 393
-    new-instance v0, Lq4/x;
+    new-instance v0, Lt4/v;
 
     .line 394
     .line 395
-    invoke-direct {v0}, Lq4/x;-><init>()V
+    invoke-direct {v0}, Lt4/v;-><init>()V
 
     .line 396
     .line 397
     .line 398
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 399
     .line 400
-    iget-object v2, v0, Lq4/x;->a:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, v0, Lt4/v;->a:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 401
     .line 402
@@ -1448,7 +1448,7 @@
 
     .line 405
     :cond_4
-    iget-object v3, v0, Lq4/x;->b:Lq4/c1;
+    iget-object v3, v0, Lt4/v;->b:Lt4/z0;
 
     .line 406
     .line 407
@@ -1470,20 +1470,20 @@
     .line 415
     .line 416
     :cond_5
-    iget-object v2, v0, Lq4/x;->a:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, v0, Lt4/v;->a:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 417
     .line 418
     const/4 v4, 0x0
 
     .line 419
-    invoke-virtual {v2, v4}, Landroidx/recyclerview/widget/RecyclerView;->setOnFlingListener(Lq4/l0;)V
+    invoke-virtual {v2, v4}, Landroidx/recyclerview/widget/RecyclerView;->setOnFlingListener(Lt4/j0;)V
 
     .line 420
     .line 421
     .line 422
     :cond_6
-    iput-object v1, v0, Lq4/x;->a:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v1, v0, Lt4/v;->a:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 423
     .line 424
@@ -1491,7 +1491,7 @@
 
     .line 425
     .line 426
-    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->getOnFlingListener()Lq4/l0;
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->getOnFlingListener()Lt4/j0;
 
     .line 427
     .line 428
@@ -1503,20 +1503,20 @@
 
     .line 431
     .line 432
-    iget-object v1, v0, Lq4/x;->a:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, v0, Lt4/v;->a:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 433
     .line 434
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->j(Lq4/m0;)V
+    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->j(Lt4/k0;)V
 
     .line 435
     .line 436
     .line 437
-    iget-object v1, v0, Lq4/x;->a:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, v0, Lt4/v;->a:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 438
     .line 439
-    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setOnFlingListener(Lq4/l0;)V
+    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setOnFlingListener(Lt4/j0;)V
 
     .line 440
     .line 441
@@ -1525,7 +1525,7 @@
 
     .line 443
     .line 444
-    iget-object v2, v0, Lq4/x;->a:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, v0, Lt4/v;->a:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 445
     .line 446
@@ -1551,7 +1551,7 @@
     .line 456
     .line 457
     .line 458
-    invoke-virtual {v0}, Lq4/x;->f()V
+    invoke-virtual {v0}, Lt4/v;->f()V
 
     .line 459
     .line 460
@@ -1578,23 +1578,23 @@
     .line 470
     :cond_8
     :goto_2
-    iget-object v0, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 471
     .line 472
-    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->v0:Lcom/google/android/material/datepicker/q;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/m;->u0:Lcom/google/android/material/datepicker/p;
 
     .line 473
     .line 474
-    iget-object p2, p2, Lcom/google/android/material/datepicker/u;->d:Lcom/google/android/material/datepicker/b;
+    iget-object p2, p2, Lcom/google/android/material/datepicker/t;->d:Lcom/google/android/material/datepicker/b;
 
     .line 475
     .line 476
-    iget-object p2, p2, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/q;
+    iget-object p2, p2, Lcom/google/android/material/datepicker/b;->u:Lcom/google/android/material/datepicker/p;
 
     .line 477
     .line 478
-    invoke-virtual {p2, v1}, Lcom/google/android/material/datepicker/q;->d(Lcom/google/android/material/datepicker/q;)I
+    invoke-virtual {p2, v1}, Lcom/google/android/material/datepicker/p;->d(Lcom/google/android/material/datepicker/p;)I
 
     .line 479
     .line 480
@@ -1607,23 +1607,23 @@
     .line 483
     .line 484
     .line 485
-    iget-object p2, p0, Lcom/google/android/material/datepicker/m;->z0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p2, p0, Lcom/google/android/material/datepicker/m;->y0:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 486
     .line 487
-    new-instance v0, Lcom/google/android/material/datepicker/g;
+    new-instance v0, Lcom/google/android/material/datepicker/h;
 
     .line 488
     .line 489
     const/4 v1, 0x1
 
     .line 490
-    invoke-direct {v0, v1}, Lcom/google/android/material/datepicker/g;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/google/android/material/datepicker/h;-><init>(I)V
 
     .line 491
     .line 492
     .line 493
-    invoke-static {p2, v0}, Lr0/n0;->n(Landroid/view/View;Lr0/b;)V
+    invoke-static {p2, v0}, Lr0/p0;->n(Landroid/view/View;Lr0/b;)V
 
     .line 494
     .line 495

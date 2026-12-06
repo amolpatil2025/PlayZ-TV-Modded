@@ -1,71 +1,85 @@
 .class public final Lge/b;
-.super Lge/a;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lee/c;
 
 
-# instance fields
-.field public final v:Lb8/j;
+# static fields
+.field public static final u:Lge/b;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lge/b;
 
     .line 2
     .line 3
-    .line 4
-    new-instance v0, Lb8/j;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    const/4 v1, 0x2
+    sput-object v0, Lge/b;->u:Lge/b;
 
     .line 7
-    invoke-direct {v0, v1}, Lb8/j;-><init>(I)V
-
     .line 8
-    .line 9
-    .line 10
-    iput-object v0, p0, Lge/b;->v:Lb8/j;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/util/Random;
+.method public final f()Lee/h;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lge/b;->v:Lb8/j;
+    new-instance v0, Ljava/lang/IllegalStateException;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
+    const-string v1, "This continuation is already complete"
 
     .line 4
     .line 5
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
     .line 6
-    move-result-object v0
-
     .line 7
-    const-string v1, "get(...)"
-
     .line 8
-    .line 9
-    invoke-static {v0, v1}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    throw v0
+.end method
 
-    .line 10
-    .line 11
-    .line 12
-    check-cast v0, Ljava/util/Random;
+.method public final g(Ljava/lang/Object;)V
+    .locals 1
 
-    .line 13
-    .line 14
+    .line 1
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 2
+    .line 3
+    const-string v0, "This continuation is already complete"
+
+    .line 4
+    .line 5
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string v0, "This continuation is already complete"
+
+    .line 2
+    .line 3
     return-object v0
 .end method

@@ -1,75 +1,29 @@
-.class public final Lv9/k;
-.super Li9/m;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public abstract Lv9/k;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final synthetic u:Lv9/m;
+# static fields
+.field public static final a:Lc2/l1;
 
 
 # direct methods
-.method public constructor <init>(Lv9/m;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lc2/l1;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lv9/k;->u:Lv9/m;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final afterTextChanged(Landroid/text/Editable;)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lv9/k;->u:Lv9/m;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Lv9/m;->b()Lv9/n;
+    invoke-direct {v0}, Lc2/l1;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    move-result-object p1
+    sput-object v0, Lv9/k;->a:Lc2/l1;
 
     .line 7
-    invoke-virtual {p1}, Lv9/n;->a()V
-
     .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public final beforeTextChanged(Ljava/lang/CharSequence;III)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lv9/k;->u:Lv9/m;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Lv9/m;->b()Lv9/n;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    invoke-virtual {p1}, Lv9/n;->b()V
-
-    .line 8
-    .line 9
-    .line 10
     return-void
 .end method

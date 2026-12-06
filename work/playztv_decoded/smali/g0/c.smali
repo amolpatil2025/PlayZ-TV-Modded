@@ -1,6 +1,6 @@
 .class public abstract Lg0/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -51,11 +51,11 @@
 
     .line 16
     .line 17
-    new-instance p1, Lf0/r;
+    new-instance p1, Lf0/s;
 
     .line 18
     .line 19
-    invoke-direct {p1, p0}, Lf0/r;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, p0}, Lf0/s;-><init>(Landroid/content/Context;)V
 
     .line 20
     .line 21
@@ -71,11 +71,11 @@
 
     .line 26
     .line 27
-    iget-object p0, p1, Lf0/r;->a:Landroid/app/NotificationManager;
+    iget-object p0, p1, Lf0/s;->a:Landroid/app/NotificationManager;
 
     .line 28
     .line 29
-    invoke-static {p0}, Lf0/n;->a(Landroid/app/NotificationManager;)Z
+    invoke-static {p0}, Lf0/o;->a(Landroid/app/NotificationManager;)Z
 
     .line 30
     .line 31
@@ -995,4 +995,57 @@
 
     .line 147
     throw p0
+.end method
+
+.method public static d(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)V
+    .locals 2
+
+    .line 1
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 2
+    .line 3
+    const/16 v1, 0x21
+
+    .line 4
+    .line 5
+    if-lt v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    invoke-static {p0, p1, p2}, Lg0/b;->b(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+
+    .line 11
+    :cond_0
+    const/16 v1, 0x1a
+
+    .line 12
+    .line 13
+    if-lt v0, v1, :cond_1
+
+    .line 14
+    .line 15
+    invoke-static {p0, p1, p2}, Lg0/b;->a(Landroid/content/Context;Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 20
+    invoke-virtual {p0, p1, p2, v0, v0}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;Landroid/os/Handler;)Landroid/content/Intent;
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
 .end method

@@ -1,115 +1,113 @@
 .class public final Lb7/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lgb/d;
+.implements Ljava/util/concurrent/Executor;
 
 
-# static fields
-.field public static final a:Lb7/f;
-
-.field public static final b:Lgb/c;
-
-.field public static final c:Lgb/c;
+# instance fields
+.field public final synthetic u:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lb7/f;
+    iput p1, p0, Lb7/f;->u:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lb7/f;->a:Lb7/f;
-
-    .line 7
-    .line 8
-    const-string v0, "clearBlob"
-
-    .line 9
-    .line 10
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
-
-    .line 14
-    sput-object v0, Lb7/f;->b:Lgb/c;
-
-    .line 15
-    .line 16
-    const-string v0, "encryptedBlob"
-
-    .line 17
-    .line 18
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    sput-object v0, Lb7/f;->c:Lgb/c;
-
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 2
+.method public final execute(Ljava/lang/Runnable;)V
+    .locals 1
 
     .line 1
-    check-cast p1, Lb7/c0;
+    iget v0, p0, Lb7/f;->u:I
 
     .line 2
     .line 3
-    check-cast p2, Lgb/e;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    check-cast p1, Lb7/p;
-
     .line 6
-    .line 7
-    iget-object v0, p1, Lb7/p;->a:[B
+    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
 
+    .line 7
     .line 8
     .line 9
-    sget-object v1, Lb7/f;->b:Lgb/c;
+    return-void
 
     .line 10
-    .line 11
-    invoke-interface {p2, v1, v0}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    :pswitch_0
+    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
 
+    .line 11
     .line 12
     .line 13
+    return-void
+
     .line 14
-    sget-object v0, Lb7/f;->c:Lgb/c;
+    :pswitch_1
+    new-instance v0, Ljava/lang/Thread;
 
     .line 15
     .line 16
-    iget-object p1, p1, Lb7/p;->b:[B
+    invoke-direct {v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
     .line 17
     .line 18
-    invoke-interface {p2, v0, p1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
-
     .line 19
+    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
+
     .line 20
     .line 21
+    .line 22
     return-void
+
+    .line 23
+    :pswitch_2
+    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
+
+    .line 24
+    .line 25
+    .line 26
+    return-void
+
+    .line 27
+    :pswitch_3
+    invoke-static {}, Lb7/o;->f()Landroid/os/Handler;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v0
+
+    .line 31
+    invoke-virtual {v0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 32
+    .line 33
+    .line 34
+    return-void
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

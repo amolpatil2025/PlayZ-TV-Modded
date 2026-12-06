@@ -1,14 +1,3 @@
-.class public interface abstract Lva/c;
+.class public final Lva/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# virtual methods
-.method public abstract a()V
-.end method
-
-.method public abstract c()Ljava/lang/String;
-.end method
-
-.method public abstract d(Ljava/lang/String;J)V
-.end method
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"

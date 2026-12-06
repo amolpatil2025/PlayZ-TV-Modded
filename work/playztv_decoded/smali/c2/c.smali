@@ -1,151 +1,266 @@
 .class public final Lc2/c;
-.super Landroid/media/AudioDeviceCallback;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic a:Lc2/f;
+.field public a:I
 
+.field public b:I
 
-# direct methods
-.method public constructor <init>(Lc2/f;)V
-    .locals 0
+.field public c:I
 
-    .line 1
-    iput-object p1, p0, Lc2/c;->a:Lc2/f;
+.field public d:I
 
-    .line 2
-    .line 3
-    invoke-direct {p0}, Landroid/media/AudioDeviceCallback;-><init>()V
+.field public e:I
 
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public f:I
+
+.field public g:I
+
+.field public h:I
+
+.field public i:I
+
+.field public j:I
+
+.field public k:J
+
+.field public l:I
 
 
 # virtual methods
-.method public final onAudioDevicesAdded([Landroid/media/AudioDeviceInfo;)V
-    .locals 3
+.method public final toString()Ljava/lang/String;
+    .locals 16
 
     .line 1
-    iget-object p1, p0, Lc2/c;->a:Lc2/f;
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    iget-object v0, p1, Lc2/f;->b:Ljava/lang/Object;
+    iget v1, v0, Lc2/c;->a:I
 
     .line 4
     .line 5
-    check-cast v0, Landroid/content/Context;
+    iget v2, v0, Lc2/c;->b:I
 
     .line 6
     .line 7
-    iget-object v1, p1, Lc2/f;->j:Ljava/lang/Object;
+    iget v3, v0, Lc2/c;->c:I
 
     .line 8
     .line 9
-    check-cast v1, Lp1/d;
+    iget v4, v0, Lc2/c;->d:I
 
     .line 10
     .line 11
-    iget-object v2, p1, Lc2/f;->i:Ljava/lang/Object;
+    iget v5, v0, Lc2/c;->e:I
 
     .line 12
     .line 13
-    check-cast v2, Lu5/d;
+    iget v6, v0, Lc2/c;->f:I
 
     .line 14
     .line 15
-    invoke-static {v0, v1, v2}, Lc2/b;->c(Landroid/content/Context;Lp1/d;Lu5/d;)Lc2/b;
+    iget v7, v0, Lc2/c;->g:I
 
     .line 16
     .line 17
-    .line 18
-    move-result-object v0
+    iget v8, v0, Lc2/c;->h:I
 
+    .line 18
     .line 19
-    invoke-virtual {p1, v0}, Lc2/f;->a(Lc2/b;)V
+    iget v9, v0, Lc2/c;->i:I
 
     .line 20
     .line 21
+    iget v10, v0, Lc2/c;->j:I
+
     .line 22
-    return-void
-.end method
-
-.method public final onAudioDevicesRemoved([Landroid/media/AudioDeviceInfo;)V
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lc2/c;->a:Lc2/f;
-
-    .line 2
-    .line 3
-    iget-object v1, v0, Lc2/f;->i:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    check-cast v1, Lu5/d;
-
-    .line 6
-    .line 7
-    invoke-static {p1, v1}, Ls1/b0;->l([Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p1
-
-    .line 11
-    if-eqz p1, :cond_0
-
-    .line 12
-    .line 13
-    const/4 p1, 0x0
-
-    .line 14
-    iput-object p1, v0, Lc2/f;->i:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    :cond_0
-    iget-object p1, v0, Lc2/f;->b:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    check-cast p1, Landroid/content/Context;
-
-    .line 19
-    .line 20
-    iget-object v1, v0, Lc2/f;->j:Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    check-cast v1, Lp1/d;
-
     .line 23
+    iget-wide v11, v0, Lc2/c;->k:J
+
     .line 24
-    iget-object v2, v0, Lc2/f;->i:Ljava/lang/Object;
-
     .line 25
+    iget v13, v0, Lc2/c;->l:I
+
     .line 26
-    check-cast v2, Lu5/d;
-
     .line 27
-    .line 28
-    invoke-static {p1, v1, v2}, Lc2/b;->c(Landroid/content/Context;Lp1/d;Lu5/d;)Lc2/b;
+    sget v14, Lv1/m0;->a:I
 
+    .line 28
     .line 29
+    sget-object v14, Ljava/util/Locale;->US:Ljava/util/Locale;
+
     .line 30
     .line 31
-    move-result-object p1
+    const-string v14, ",\n decoderReleases="
 
     .line 32
-    invoke-virtual {v0, p1}, Lc2/f;->a(Lc2/b;)V
-
     .line 33
+    const-string v15, "\n queuedInputBuffers="
+
     .line 34
     .line 35
-    return-void
+    const-string v0, "DecoderCounters {\n decoderInits="
+
+    .line 36
+    .line 37
+    invoke-static {v1, v2, v0, v14, v15}, Lo4/a;->p(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v0
+
+    .line 41
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 42
+    .line 43
+    .line 44
+    const-string v1, "\n skippedInputBuffers="
+
+    .line 45
+    .line 46
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 50
+    .line 51
+    .line 52
+    const-string v1, "\n renderedOutputBuffers="
+
+    .line 53
+    .line 54
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 58
+    .line 59
+    .line 60
+    const-string v1, "\n skippedOutputBuffers="
+
+    .line 61
+    .line 62
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 63
+    .line 64
+    .line 65
+    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 66
+    .line 67
+    .line 68
+    const-string v1, "\n droppedBuffers="
+
+    .line 69
+    .line 70
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 71
+    .line 72
+    .line 73
+    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 74
+    .line 75
+    .line 76
+    const-string v1, "\n droppedInputBuffers="
+
+    .line 77
+    .line 78
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 79
+    .line 80
+    .line 81
+    invoke-virtual {v0, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 82
+    .line 83
+    .line 84
+    const-string v1, "\n maxConsecutiveDroppedBuffers="
+
+    .line 85
+    .line 86
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 87
+    .line 88
+    .line 89
+    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 90
+    .line 91
+    .line 92
+    const-string v1, "\n droppedToKeyframeEvents="
+
+    .line 93
+    .line 94
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 95
+    .line 96
+    .line 97
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 98
+    .line 99
+    .line 100
+    const-string v1, "\n totalVideoFrameProcessingOffsetUs="
+
+    .line 101
+    .line 102
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 103
+    .line 104
+    .line 105
+    invoke-virtual {v0, v11, v12}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 106
+    .line 107
+    .line 108
+    const-string v1, "\n videoFrameProcessingOffsetCount="
+
+    .line 109
+    .line 110
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 111
+    .line 112
+    .line 113
+    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 114
+    .line 115
+    .line 116
+    const-string v1, "\n}"
+
+    .line 117
+    .line 118
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 119
+    .line 120
+    .line 121
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object v0
+
+    .line 125
+    return-object v0
 .end method

@@ -1,112 +1,143 @@
-.class public final Lk8/a;
+.class public abstract Lk8/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lk8/a2;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final a:Lcom/google/android/gms/internal/measurement/x0;
-
-.field public final synthetic b:Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+# static fields
+.field public static final synthetic a:I
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;Lcom/google/android/gms/internal/measurement/x0;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v0, Lk8/a;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lk8/a;->b:Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lk8/a;->a:Lcom/google/android/gms/internal/measurement/x0;
-
-    .line 7
-    .line 8
     return-void
 .end method
 
-
-# virtual methods
-.method public final a(JLandroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 6
+.method public static a(Landroid/os/Parcel;Landroid/os/Parcelable$Creator;)Landroid/os/Parcelable;
+    .locals 1
 
     .line 1
-    :try_start_0
-    iget-object v0, p0, Lk8/a;->a:Lcom/google/android/gms/internal/measurement/x0;
+    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
 
     .line 2
     .line 3
-    move-wide v1, p1
-
     .line 4
-    move-object v3, p3
+    move-result v0
 
     .line 5
-    move-object v4, p4
+    if-nez v0, :cond_0
 
     .line 6
-    move-object v5, p5
-
     .line 7
-    invoke-interface/range {v0 .. v5}, Lcom/google/android/gms/internal/measurement/x0;->v(JLandroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_0
-    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+    const/4 p0, 0x0
 
     .line 8
+    return-object p0
+
     .line 9
+    :cond_0
+    invoke-interface {p1, p0}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+
     .line 10
-    return-void
-
     .line 11
-    :catch_0
-    move-exception v0
-
     .line 12
-    move-object p1, v0
+    move-result-object p0
 
     .line 13
-    iget-object p2, p0, Lk8/a;->b:Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;
+    check-cast p0, Landroid/os/Parcelable;
 
     .line 14
     .line 15
-    iget-object p2, p2, Lcom/google/android/gms/measurement/internal/AppMeasurementDynamiteService;->d:Lk8/h1;
+    return-object p0
+.end method
+
+.method public static b(Landroid/os/Parcel;)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroid/os/Parcel;->dataAvail()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    if-gtz p0, :cond_0
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_0
+    new-instance v0, Landroid/os/BadParcelableException;
+
+    .line 9
+    .line 10
+    const-string v1, "Parcel data not fully consumed, unread size: "
+
+    .line 11
+    .line 12
+    invoke-static {v1, p0}, Li7/c;->j(Ljava/lang/String;I)Ljava/lang/String;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p0
 
     .line 16
-    .line 17
-    if-eqz p2, :cond_0
+    invoke-direct {v0, p0}, Landroid/os/BadParcelableException;-><init>(Ljava/lang/String;)V
 
+    .line 17
     .line 18
     .line 19
-    iget-object p2, p2, Lk8/h1;->C:Lk8/o0;
+    throw v0
+.end method
 
-    .line 20
-    .line 21
-    invoke-static {p2}, Lk8/h1;->f(Lk8/u1;)V
+.method public static c(Landroid/os/Parcel;Landroid/os/IInterface;)V
+    .locals 0
 
-    .line 22
-    .line 23
-    .line 24
-    iget-object p2, p2, Lk8/o0;->D:Lbf/b;
+    .line 1
+    if-nez p1, :cond_0
 
-    .line 25
-    .line 26
-    const-string p3, "Event listener threw exception"
+    .line 2
+    .line 3
+    const/4 p1, 0x0
 
-    .line 27
-    .line 28
-    invoke-virtual {p2, p1, p3}, Lbf/b;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 4
+    invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
 
-    .line 29
-    .line 30
-    .line 31
+    .line 5
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
     :cond_0
+    invoke-interface {p1}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    invoke-virtual {p0, p1}, Landroid/os/Parcel;->writeStrongBinder(Landroid/os/IBinder;)V
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method

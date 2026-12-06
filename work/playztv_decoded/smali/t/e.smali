@@ -1,6 +1,6 @@
 .class public Lt/e;
-.super Lt/i;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lt/j;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Ljava/util/Map;
@@ -22,12 +22,12 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-direct {p0, v0}, Lt/i;-><init>(I)V
+    invoke-direct {p0, v0}, Lt/j;-><init>(I)V
 
     .line 3
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Lt/i;->g(Lt/e;)V
+    invoke-virtual {p0, p1}, Lt/j;->g(Lt/e;)V
 
     .line 6
     .line 7
@@ -102,7 +102,7 @@
     move-result-object v0
 
     .line 15
-    invoke-super {p0, v0}, Lt/i;->containsKey(Ljava/lang/Object;)Z
+    invoke-super {p0, v0}, Lt/j;->containsKey(Ljava/lang/Object;)Z
 
     .line 16
     .line 17
@@ -160,7 +160,7 @@
     .locals 2
 
     .line 1
-    iget v0, p0, Lt/i;->w:I
+    iget v0, p0, Lt/j;->w:I
 
     .line 2
     .line 3
@@ -193,7 +193,7 @@
     move-result-object v1
 
     .line 17
-    invoke-super {p0, v1}, Lt/i;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-super {p0, v1}, Lt/j;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -202,7 +202,7 @@
 
     .line 21
     :cond_0
-    iget p1, p0, Lt/i;->w:I
+    iget p1, p0, Lt/j;->w:I
 
     .line 22
     .line 23
@@ -227,7 +227,7 @@
     .locals 2
 
     .line 1
-    iget v0, p0, Lt/i;->w:I
+    iget v0, p0, Lt/j;->w:I
 
     .line 2
     .line 3
@@ -242,7 +242,7 @@
     add-int/2addr v1, v0
 
     .line 8
-    invoke-virtual {p0, v1}, Lt/i;->b(I)V
+    invoke-virtual {p0, v1}, Lt/j;->b(I)V
 
     .line 9
     .line 10
@@ -304,7 +304,7 @@
     move-result-object v0
 
     .line 39
-    invoke-virtual {p0, v1, v0}, Lt/i;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v1, v0}, Lt/j;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 40
     .line 41

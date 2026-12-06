@@ -1,22 +1,22 @@
 .class public Lj0/i;
 .super Lj0/g;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final h:Ljava/lang/Class;
+.field public final k:Ljava/lang/Class;
 
-.field public final i:Ljava/lang/reflect/Constructor;
-
-.field public final j:Ljava/lang/reflect/Method;
-
-.field public final k:Ljava/lang/reflect/Method;
-
-.field public final l:Ljava/lang/reflect/Method;
+.field public final l:Ljava/lang/reflect/Constructor;
 
 .field public final m:Ljava/lang/reflect/Method;
 
 .field public final n:Ljava/lang/reflect/Method;
+
+.field public final o:Ljava/lang/reflect/Method;
+
+.field public final p:Ljava/lang/reflect/Method;
+
+.field public final q:Ljava/lang/reflect/Method;
 
 
 # direct methods
@@ -24,7 +24,7 @@
     .locals 10
 
     .line 1
-    invoke-direct {p0}, Lb8/h;-><init>()V
+    invoke-direct {p0}, Lqf/d;-><init>()V
 
     .line 2
     .line 3
@@ -53,7 +53,7 @@
     move-result-object v2
 
     .line 15
-    invoke-static {v1}, Lj0/i;->V(Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-static {v1}, Lj0/i;->C(Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     .line 16
     .line 17
@@ -151,7 +151,7 @@
     move-result-object v6
 
     .line 61
-    invoke-virtual {p0, v1}, Lj0/i;->W(Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {p0, v1}, Lj0/i;->D(Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     .line 62
     .line 63
@@ -242,38 +242,38 @@
 
     .line 97
     :goto_1
-    iput-object v0, p0, Lj0/i;->h:Ljava/lang/Class;
+    iput-object v0, p0, Lj0/i;->k:Ljava/lang/Class;
 
     .line 98
     .line 99
-    iput-object v2, p0, Lj0/i;->i:Ljava/lang/reflect/Constructor;
+    iput-object v2, p0, Lj0/i;->l:Ljava/lang/reflect/Constructor;
 
     .line 100
     .line 101
-    iput-object v3, p0, Lj0/i;->j:Ljava/lang/reflect/Method;
+    iput-object v3, p0, Lj0/i;->m:Ljava/lang/reflect/Method;
 
     .line 102
     .line 103
-    iput-object v4, p0, Lj0/i;->k:Ljava/lang/reflect/Method;
+    iput-object v4, p0, Lj0/i;->n:Ljava/lang/reflect/Method;
 
     .line 104
     .line 105
-    iput-object v5, p0, Lj0/i;->l:Ljava/lang/reflect/Method;
+    iput-object v5, p0, Lj0/i;->o:Ljava/lang/reflect/Method;
 
     .line 106
     .line 107
-    iput-object v6, p0, Lj0/i;->m:Ljava/lang/reflect/Method;
+    iput-object v6, p0, Lj0/i;->p:Ljava/lang/reflect/Method;
 
     .line 108
     .line 109
-    iput-object v1, p0, Lj0/i;->n:Ljava/lang/reflect/Method;
+    iput-object v1, p0, Lj0/i;->q:Ljava/lang/reflect/Method;
 
     .line 110
     .line 111
     return-void
 .end method
 
-.method public static V(Ljava/lang/Class;)Ljava/lang/reflect/Method;
+.method public static C(Ljava/lang/Class;)Ljava/lang/reflect/Method;
     .locals 4
 
     .line 1
@@ -378,154 +378,7 @@
 
 
 # virtual methods
-.method public final S(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/String;III[Landroid/graphics/fonts/FontVariationAxis;)Z
-    .locals 4
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    :try_start_0
-    iget-object v1, p0, Lj0/i;->j:Ljava/lang/reflect/Method;
-
-    .line 3
-    .line 4
-    invoke-virtual {p1}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
-
-    .line 5
-    .line 6
-    .line 7
-    move-result-object p1
-
-    .line 8
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v2
-
-    .line 12
-    invoke-static {p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p4
-
-    .line 16
-    invoke-static {p5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p5
-
-    .line 20
-    invoke-static {p6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p6
-
-    .line 24
-    const/16 v3, 0x8
-
-    .line 25
-    .line 26
-    new-array v3, v3, [Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    aput-object p1, v3, v0
-
-    .line 29
-    .line 30
-    const/4 p1, 0x1
-
-    .line 31
-    aput-object p3, v3, p1
-
-    .line 32
-    .line 33
-    const/4 p1, 0x2
-
-    .line 34
-    aput-object v2, v3, p1
-
-    .line 35
-    .line 36
-    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 37
-    .line 38
-    const/4 p3, 0x3
-
-    .line 39
-    aput-object p1, v3, p3
-
-    .line 40
-    .line 41
-    const/4 p1, 0x4
-
-    .line 42
-    aput-object p4, v3, p1
-
-    .line 43
-    .line 44
-    const/4 p1, 0x5
-
-    .line 45
-    aput-object p5, v3, p1
-
-    .line 46
-    .line 47
-    const/4 p1, 0x6
-
-    .line 48
-    aput-object p6, v3, p1
-
-    .line 49
-    .line 50
-    const/4 p1, 0x7
-
-    .line 51
-    aput-object p7, v3, p1
-
-    .line 52
-    .line 53
-    invoke-virtual {v1, p2, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 54
-    .line 55
-    .line 56
-    move-result-object p1
-
-    .line 57
-    check-cast p1, Ljava/lang/Boolean;
-
-    .line 58
-    .line 59
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    .line 60
-    .line 61
-    .line 62
-    move-result p1
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 63
-    return p1
-
-    .line 64
-    :catch_0
-    return v0
-.end method
-
-.method public T(Ljava/lang/Object;)Landroid/graphics/Typeface;
+.method public A(Ljava/lang/Object;)Landroid/graphics/Typeface;
     .locals 6
 
     .line 1
@@ -544,7 +397,7 @@
 
     .line 7
     :try_start_0
-    iget-object v2, p0, Lj0/i;->h:Ljava/lang/Class;
+    iget-object v2, p0, Lj0/i;->k:Ljava/lang/Class;
 
     .line 8
     .line 9
@@ -567,7 +420,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object p1, p0, Lj0/i;->n:Ljava/lang/reflect/Method;
+    iget-object p1, p0, Lj0/i;->q:Ljava/lang/reflect/Method;
 
     .line 19
     .line 20
@@ -615,12 +468,12 @@
     return-object v1
 .end method
 
-.method public final U(Ljava/lang/Object;)Z
+.method public final B(Ljava/lang/Object;)Z
     .locals 2
 
     .line 1
     :try_start_0
-    iget-object v0, p0, Lj0/i;->l:Ljava/lang/reflect/Method;
+    iget-object v0, p0, Lj0/i;->o:Ljava/lang/reflect/Method;
 
     .line 2
     .line 3
@@ -660,7 +513,7 @@
     return p1
 .end method
 
-.method public W(Ljava/lang/Class;)Ljava/lang/reflect/Method;
+.method public D(Ljava/lang/Class;)Ljava/lang/reflect/Method;
     .locals 3
 
     .line 1
@@ -736,11 +589,11 @@
     return-object p1
 .end method
 
-.method public final g(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
+.method public final e(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lj0/i;->j:Ljava/lang/reflect/Method;
+    iget-object v0, p0, Lj0/i;->m:Ljava/lang/reflect/Method;
 
     .line 2
     .line 3
@@ -770,7 +623,7 @@
 
     .line 15
     :try_start_0
-    iget-object p4, p0, Lj0/i;->i:Ljava/lang/reflect/Constructor;
+    iget-object p4, p0, Lj0/i;->l:Ljava/lang/reflect/Constructor;
 
     .line 16
     .line 17
@@ -864,7 +717,7 @@
     move-object v1, p1
 
     .line 53
-    invoke-virtual/range {v0 .. v7}, Lj0/i;->S(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/String;III[Landroid/graphics/fonts/FontVariationAxis;)Z
+    invoke-virtual/range {v0 .. v7}, Lj0/i;->z(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/String;III[Landroid/graphics/fonts/FontVariationAxis;)Z
 
     .line 54
     .line 55
@@ -877,7 +730,7 @@
     .line 58
     .line 59
     :try_start_1
-    iget-object p1, v0, Lj0/i;->m:Ljava/lang/reflect/Method;
+    iget-object p1, v0, Lj0/i;->p:Ljava/lang/reflect/Method;
 
     .line 60
     .line 61
@@ -907,7 +760,7 @@
     move-object v0, p0
 
     .line 70
-    invoke-virtual {p0, v2}, Lj0/i;->U(Ljava/lang/Object;)Z
+    invoke-virtual {p0, v2}, Lj0/i;->B(Ljava/lang/Object;)Z
 
     .line 71
     .line 72
@@ -925,7 +778,7 @@
 
     .line 77
     :cond_4
-    invoke-virtual {p0, v2}, Lj0/i;->T(Ljava/lang/Object;)Landroid/graphics/Typeface;
+    invoke-virtual {p0, v2}, Lj0/i;->A(Ljava/lang/Object;)Landroid/graphics/Typeface;
 
     .line 78
     .line 79
@@ -943,7 +796,7 @@
     move-object v1, p1
 
     .line 84
-    invoke-super {p0, v1, p2, p3, p4}, Lj0/g;->g(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
+    invoke-super {p0, v1, p2, p3, p4}, Lj0/g;->e(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
 
     .line 85
     .line 86
@@ -954,7 +807,7 @@
     return-object p1
 .end method
 
-.method public final h(Landroid/content/Context;[Lo0/j;I)Landroid/graphics/Typeface;
+.method public final f(Landroid/content/Context;[Lo0/i;I)Landroid/graphics/Typeface;
     .locals 17
 
     .line 1
@@ -988,7 +841,7 @@
     .line 13
     .line 14
     :cond_0
-    iget-object v3, v1, Lj0/i;->j:Ljava/lang/reflect/Method;
+    iget-object v3, v1, Lj0/i;->m:Ljava/lang/reflect/Method;
 
     .line 15
     .line 16
@@ -1041,7 +894,7 @@
 
     .line 38
     .line 39
-    iget v10, v9, Lo0/j;->e:I
+    iget v10, v9, Lo0/i;->e:I
 
     .line 40
     .line 41
@@ -1058,7 +911,7 @@
 
     .line 46
     :cond_2
-    iget-object v9, v9, Lo0/j;->a:Landroid/net/Uri;
+    iget-object v9, v9, Lo0/i;->a:Landroid/net/Uri;
 
     .line 47
     .line 48
@@ -1082,7 +935,7 @@
 
     .line 56
     .line 57
-    invoke-static {v10, v9}, Lcom/bumptech/glide/c;->y(Landroid/content/Context;Landroid/net/Uri;)Ljava/nio/MappedByteBuffer;
+    invoke-static {v10, v9}, Lw9/a;->t(Landroid/content/Context;Landroid/net/Uri;)Ljava/nio/MappedByteBuffer;
 
     .line 58
     .line 59
@@ -1113,7 +966,7 @@
 
     .line 71
     :try_start_0
-    iget-object v6, v1, Lj0/i;->i:Ljava/lang/reflect/Constructor;
+    iget-object v6, v1, Lj0/i;->l:Ljava/lang/reflect/Constructor;
 
     .line 72
     .line 73
@@ -1156,7 +1009,7 @@
 
     .line 86
     :goto_4
-    iget-object v11, v1, Lj0/i;->m:Ljava/lang/reflect/Method;
+    iget-object v11, v1, Lj0/i;->p:Ljava/lang/reflect/Method;
 
     .line 87
     .line 88
@@ -1168,7 +1021,7 @@
 
     .line 91
     .line 92
-    iget-object v13, v12, Lo0/j;->a:Landroid/net/Uri;
+    iget-object v13, v12, Lo0/i;->a:Landroid/net/Uri;
 
     .line 93
     .line 94
@@ -1196,20 +1049,20 @@
 
     .line 105
     :cond_6
-    iget v10, v12, Lo0/j;->b:I
+    iget v10, v12, Lo0/i;->b:I
 
     .line 106
     .line 107
-    iget v14, v12, Lo0/j;->c:I
+    iget v14, v12, Lo0/i;->c:I
 
     .line 108
     .line 109
-    iget-boolean v12, v12, Lo0/j;->d:Z
+    iget-boolean v12, v12, Lo0/i;->d:Z
 
     .line 110
     .line 111
     :try_start_1
-    iget-object v15, v1, Lj0/i;->k:Ljava/lang/reflect/Method;
+    iget-object v15, v1, Lj0/i;->n:Ljava/lang/reflect/Method;
 
     .line 112
     .line 113
@@ -1364,7 +1217,7 @@
 
     .line 176
     :cond_9
-    invoke-virtual {v1, v6}, Lj0/i;->U(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v6}, Lj0/i;->B(Ljava/lang/Object;)Z
 
     .line 177
     .line 178
@@ -1380,7 +1233,7 @@
 
     .line 183
     :cond_a
-    invoke-virtual {v1, v6}, Lj0/i;->T(Ljava/lang/Object;)Landroid/graphics/Typeface;
+    invoke-virtual {v1, v6}, Lj0/i;->A(Ljava/lang/Object;)Landroid/graphics/Typeface;
 
     .line 184
     .line 185
@@ -1412,7 +1265,7 @@
 
     .line 196
     .line 197
-    invoke-virtual {v1, v0, v2}, Lb8/h;->s([Lo0/j;I)Lo0/j;
+    invoke-virtual {v1, v0, v2}, Lqf/d;->m([Lo0/i;I)Lo0/i;
 
     .line 198
     .line 199
@@ -1429,7 +1282,7 @@
 
     .line 205
     :try_start_4
-    iget-object v3, v0, Lo0/j;->a:Landroid/net/Uri;
+    iget-object v3, v0, Lo0/i;->a:Landroid/net/Uri;
 
     .line 206
     .line 207
@@ -1482,7 +1335,7 @@
     .line 228
     .line 229
     .line 230
-    iget v5, v0, Lo0/j;->c:I
+    iget v5, v0, Lo0/i;->c:I
 
     .line 231
     .line 232
@@ -1494,7 +1347,7 @@
     move-result-object v3
 
     .line 236
-    iget-boolean v0, v0, Lo0/j;->d:Z
+    iget-boolean v0, v0, Lo0/i;->d:Z
 
     .line 237
     .line 238
@@ -1567,11 +1420,11 @@
     return-object v4
 .end method
 
-.method public final k(Landroid/content/Context;Landroid/content/res/Resources;ILjava/lang/String;I)Landroid/graphics/Typeface;
+.method public final i(Landroid/content/Context;Landroid/content/res/Resources;ILjava/lang/String;I)Landroid/graphics/Typeface;
     .locals 9
 
     .line 1
-    iget-object v0, p0, Lj0/i;->j:Ljava/lang/reflect/Method;
+    iget-object v0, p0, Lj0/i;->m:Ljava/lang/reflect/Method;
 
     .line 2
     .line 3
@@ -1601,7 +1454,7 @@
 
     .line 15
     :try_start_0
-    iget-object p3, p0, Lj0/i;->i:Ljava/lang/reflect/Constructor;
+    iget-object p3, p0, Lj0/i;->l:Ljava/lang/reflect/Constructor;
 
     .line 16
     .line 17
@@ -1660,7 +1513,7 @@
     move-object v3, p4
 
     .line 35
-    invoke-virtual/range {v0 .. v7}, Lj0/i;->S(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/String;III[Landroid/graphics/fonts/FontVariationAxis;)Z
+    invoke-virtual/range {v0 .. v7}, Lj0/i;->z(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/String;III[Landroid/graphics/fonts/FontVariationAxis;)Z
 
     .line 36
     .line 37
@@ -1673,7 +1526,7 @@
     .line 40
     .line 41
     :try_start_1
-    iget-object p1, v0, Lj0/i;->m:Ljava/lang/reflect/Method;
+    iget-object p1, v0, Lj0/i;->p:Ljava/lang/reflect/Method;
 
     .line 42
     .line 43
@@ -1689,7 +1542,7 @@
 
     .line 47
     :cond_2
-    invoke-virtual {p0, v2}, Lj0/i;->U(Ljava/lang/Object;)Z
+    invoke-virtual {p0, v2}, Lj0/i;->B(Ljava/lang/Object;)Z
 
     .line 48
     .line 49
@@ -1707,7 +1560,7 @@
 
     .line 54
     :cond_3
-    invoke-virtual {p0, v2}, Lj0/i;->T(Ljava/lang/Object;)Landroid/graphics/Typeface;
+    invoke-virtual {p0, v2}, Lj0/i;->A(Ljava/lang/Object;)Landroid/graphics/Typeface;
 
     .line 55
     .line 56
@@ -1737,7 +1590,7 @@
     move v8, p5
 
     .line 65
-    invoke-super/range {v3 .. v8}, Lb8/h;->k(Landroid/content/Context;Landroid/content/res/Resources;ILjava/lang/String;I)Landroid/graphics/Typeface;
+    invoke-super/range {v3 .. v8}, Lqf/d;->i(Landroid/content/Context;Landroid/content/res/Resources;ILjava/lang/String;I)Landroid/graphics/Typeface;
 
     .line 66
     .line 67
@@ -1746,4 +1599,151 @@
 
     .line 69
     return-object p1
+.end method
+
+.method public final z(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/String;III[Landroid/graphics/fonts/FontVariationAxis;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    :try_start_0
+    iget-object v1, p0, Lj0/i;->m:Ljava/lang/reflect/Method;
+
+    .line 3
+    .line 4
+    invoke-virtual {p1}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v2
+
+    .line 12
+    invoke-static {p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p4
+
+    .line 16
+    invoke-static {p5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p5
+
+    .line 20
+    invoke-static {p6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p6
+
+    .line 24
+    const/16 v3, 0x8
+
+    .line 25
+    .line 26
+    new-array v3, v3, [Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    aput-object p1, v3, v0
+
+    .line 29
+    .line 30
+    const/4 p1, 0x1
+
+    .line 31
+    aput-object p3, v3, p1
+
+    .line 32
+    .line 33
+    const/4 p1, 0x2
+
+    .line 34
+    aput-object v2, v3, p1
+
+    .line 35
+    .line 36
+    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 37
+    .line 38
+    const/4 p3, 0x3
+
+    .line 39
+    aput-object p1, v3, p3
+
+    .line 40
+    .line 41
+    const/4 p1, 0x4
+
+    .line 42
+    aput-object p4, v3, p1
+
+    .line 43
+    .line 44
+    const/4 p1, 0x5
+
+    .line 45
+    aput-object p5, v3, p1
+
+    .line 46
+    .line 47
+    const/4 p1, 0x6
+
+    .line 48
+    aput-object p6, v3, p1
+
+    .line 49
+    .line 50
+    const/4 p1, 0x7
+
+    .line 51
+    aput-object p7, v3, p1
+
+    .line 52
+    .line 53
+    invoke-virtual {v1, p2, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p1
+
+    .line 57
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 58
+    .line 59
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 60
+    .line 61
+    .line 62
+    move-result p1
+    :try_end_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 63
+    return p1
+
+    .line 64
+    :catch_0
+    return v0
 .end method

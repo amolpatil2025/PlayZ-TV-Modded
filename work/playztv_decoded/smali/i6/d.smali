@@ -1,267 +1,209 @@
 .class public final Li6/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lcom/bumptech/glide/load/data/e;
+.implements Li6/h;
 
 
 # instance fields
-.field public final synthetic u:I
+.field public final a:Li6/e;
 
-.field public final v:Ljava/lang/Object;
+.field public b:I
+
+.field public c:Ljava/lang/Class;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public constructor <init>(Li6/e;)V
     .locals 0
 
     .line 1
-    iput p1, p0, Li6/d;->u:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p2, p0, Li6/d;->v:Ljava/lang/Object;
-
     .line 4
+    iput-object p1, p0, Li6/d;->a:Li6/e;
+
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method private final d()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final f()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final g()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final h()V
-    .locals 0
-
-    .line 1
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Class;
+.method public final a()V
     .locals 1
 
     .line 1
-    iget v0, p0, Li6/d;->u:I
+    iget-object v0, p0, Li6/d;->a:Li6/e;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v0, p0}, Lf0/n;->i1(Li6/h;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Li6/d;->v:Ljava/lang/Object;
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    .line 1
+    instance-of v0, p1, Li6/d;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    .line 6
+    check-cast p1, Li6/d;
 
     .line 7
     .line 8
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v0, p0, Li6/d;->b:I
 
     .line 9
     .line 10
-    .line 11
-    move-result-object v0
+    iget v2, p1, Li6/d;->b:I
 
+    .line 11
     .line 12
-    return-object v0
-
-    .line 13
-    :pswitch_0
-    const-class v0, Ljava/nio/ByteBuffer;
-
-    .line 14
-    .line 15
-    return-object v0
-
-    .line 16
-    nop
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final b()V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Li6/d;->u:I
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final c()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Li6/d;->u:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    const/4 v0, 0x1
-
-    .line 7
-    return v0
-
-    .line 8
-    :pswitch_0
-    const/4 v0, 0x1
-
-    .line 9
-    return v0
-
-    .line 10
-    nop
-
-    .line 11
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final cancel()V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Li6/d;->u:I
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public final e(Lcom/bumptech/glide/g;Lcom/bumptech/glide/load/data/d;)V
-    .locals 2
-
-    .line 1
-    iget p1, p0, Li6/d;->u:I
-
-    .line 2
-    .line 3
-    packed-switch p1, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object p1, p0, Li6/d;->v:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->q(Ljava/lang/Object;)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-
-    .line 12
-    :pswitch_0
-    :try_start_0
-    iget-object p1, p0, Li6/d;->v:Ljava/lang/Object;
+    if-ne v0, v2, :cond_0
 
     .line 13
     .line 14
-    check-cast p1, Ljava/io/File;
+    iget-object v0, p0, Li6/d;->c:Ljava/lang/Class;
 
     .line 15
     .line 16
-    invoke-static {p1}, Lx6/b;->a(Ljava/io/File;)Ljava/nio/MappedByteBuffer;
+    iget-object p1, p1, Li6/d;->c:Ljava/lang/Class;
 
     .line 17
     .line 18
-    .line 19
-    move-result-object p1
+    if-ne v0, p1, :cond_0
 
+    .line 19
     .line 20
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->q(Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    const/4 p1, 0x1
+
+    .line 21
+    return p1
+
+    .line 22
+    :cond_0
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    .line 1
+    iget v0, p0, Li6/d;->b:I
+
+    .line 2
+    .line 3
+    mul-int/lit8 v0, v0, 0x1f
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Li6/d;->c:Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v1
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 15
+    :goto_0
+    add-int/2addr v0, v1
+
+    .line 16
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Key{size="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Li6/d;->b:I
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, "array="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v1, p0, Li6/d;->c:Ljava/lang/Class;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
     .line 23
-    goto :goto_0
+    const/16 v1, 0x7d
 
     .line 24
-    :catch_0
-    move-exception p1
-
     .line 25
-    const/4 v0, 0x3
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 26
-    const-string v1, "ByteBufferFileLoader"
-
     .line 27
     .line 28
-    invoke-static {v1, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 29
     .line 30
     .line 31
-    move-result v0
+    move-result-object v0
 
     .line 32
-    if-eqz v0, :cond_0
-
-    .line 33
-    .line 34
-    const-string v0, "Failed to obtain ByteBuffer for file"
-
-    .line 35
-    .line 36
-    invoke-static {v1, v0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    .line 37
-    .line 38
-    .line 39
-    :cond_0
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->m(Ljava/lang/Exception;)V
-
-    .line 40
-    .line 41
-    .line 42
-    :goto_0
-    return-void
-
-    .line 43
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

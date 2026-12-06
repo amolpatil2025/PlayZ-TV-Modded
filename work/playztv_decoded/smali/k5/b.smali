@@ -1,25 +1,22 @@
 .class public final Lk5/b;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Landroid/view/animation/Interpolator;
+.super Landroid/graphics/drawable/Animatable2$AnimationCallback;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lq9/c;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public constructor <init>(Lq9/c;)V
     .locals 0
 
     .line 1
-    iput p1, p0, Lk5/b;->a:I
+    iput-object p1, p0, Lk5/b;->a:Lq9/c;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroid/graphics/drawable/Animatable2$AnimationCallback;-><init>()V
 
     .line 4
     .line 5
@@ -29,52 +26,34 @@
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 2
+.method public final onAnimationEnd(Landroid/graphics/drawable/Drawable;)V
+    .locals 1
 
     .line 1
-    iget v0, p0, Lk5/b;->a:I
+    iget-object v0, p0, Lk5/b;->a:Lq9/c;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v0, p1}, Lq9/c;->a(Landroid/graphics/drawable/Drawable;)V
 
     .line 4
     .line 5
     .line 6
-    :pswitch_0
-    const/high16 v0, 0x3f800000    # 1.0f
+    return-void
+.end method
 
-    .line 7
-    .line 8
-    sub-float/2addr p1, v0
+.method public final onAnimationStart(Landroid/graphics/drawable/Drawable;)V
+    .locals 1
 
-    .line 9
-    mul-float v1, p1, p1
+    .line 1
+    iget-object v0, p0, Lk5/b;->a:Lq9/c;
 
-    .line 10
-    .line 11
-    mul-float/2addr v1, p1
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lq9/c;->b(Landroid/graphics/drawable/Drawable;)V
 
-    .line 12
-    mul-float/2addr v1, p1
-
-    .line 13
-    mul-float/2addr v1, p1
-
-    .line 14
-    add-float/2addr v1, v0
-
-    .line 15
-    return v1
-
-    .line 16
-    nop
-
-    .line 17
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public Landroidx/datastore/preferences/protobuf/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Ljava/lang/Iterable;
@@ -170,7 +170,7 @@
 
     .line 23
     .line 24
-    invoke-static {p1, v0, p2, v1}, Ll4/a;->k(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, p2, v1}, Lo4/a;->k(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 25
     .line 26
@@ -199,7 +199,7 @@
 
     .line 37
     .line 38
-    invoke-static {v0, v1, p1, p2}, Ll4/a;->k(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p1, p2}, Lo4/a;->k(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 39
     .line 40
@@ -228,7 +228,7 @@
 
     .line 51
     .line 52
-    invoke-static {p1, p2, v0}, Lef/b;->k(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, Li7/c;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 53
     .line 54
@@ -539,123 +539,112 @@
 
     .line 98
     .line 99
-    new-instance v2, Ljava/lang/StringBuilder;
+    const-string v2, "Ran off end of other: 0, "
 
     .line 100
     .line 101
-    const-string v3, "Ran off end of other: 0, "
+    const-string v3, ", "
 
     .line 102
     .line 103
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {v0, v2, v3}, Li7/c;->l(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 104
     .line 105
     .line 106
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-result-object v0
 
     .line 107
+    invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/g;->size()I
+
     .line 108
     .line 109
-    const-string v0, ", "
-
     .line 110
+    move-result p1
+
     .line 111
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 112
     .line 113
     .line 114
-    invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/g;->size()I
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 115
     .line 116
     .line 117
-    move-result p1
+    move-result-object p1
 
     .line 118
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-direct {v1, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     .line 119
     .line 120
     .line 121
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 122
-    .line 123
-    .line 124
-    move-result-object p1
-
-    .line 125
-    invoke-direct {v1, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 126
-    .line 127
-    .line 128
     throw v1
 
-    .line 129
+    .line 122
     :cond_8
     new-instance p1, Ljava/lang/IllegalArgumentException;
 
+    .line 123
+    .line 124
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 125
+    .line 126
+    const-string v2, "Length too large: "
+
+    .line 127
+    .line 128
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 129
     .line 130
     .line 131
-    new-instance v1, Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 132
     .line 133
-    const-string v2, "Length too large: "
-
     .line 134
-    .line 135
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/g;->size()I
 
+    .line 135
     .line 136
     .line 137
+    move-result v0
+
     .line 138
     invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     .line 139
     .line 140
     .line 141
-    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/g;->size()I
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 142
     .line 143
     .line 144
-    move-result v0
+    move-result-object v0
 
     .line 145
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     .line 146
     .line 147
     .line 148
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 149
-    .line 150
-    .line 151
-    move-result-object v0
-
-    .line 152
-    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 153
-    .line 154
-    .line 155
     throw p1
 
-    .line 156
+    .line 149
     :cond_9
     invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    .line 157
-    .line 158
-    .line 159
+    .line 150
+    .line 151
+    .line 152
     move-result p1
 
-    .line 160
+    .line 153
     return p1
 .end method
 

@@ -1,6 +1,6 @@
 .class public abstract Lcom/bumptech/glide/load/data/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lcom/bumptech/glide/load/data/e;
@@ -41,14 +41,14 @@
     return-void
 .end method
 
-.method private final d()V
+.method private final b()V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method private final f()V
+.method private final c()V
     .locals 0
 
     .line 1
@@ -57,7 +57,18 @@
 
 
 # virtual methods
-.method public final b()V
+.method public final cancel()V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/bumptech/glide/load/data/b;->u:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final d()V
     .locals 1
 
     .line 1
@@ -79,7 +90,7 @@
     .line 9
     .line 10
     :try_start_0
-    invoke-virtual {p0, v0}, Lcom/bumptech/glide/load/data/b;->g(Ljava/lang/Object;)V
+    invoke-virtual {p0, v0}, Lcom/bumptech/glide/load/data/b;->e(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -105,7 +116,7 @@
     .line 19
     :cond_1
     :try_start_1
-    invoke-virtual {p0, v0}, Lcom/bumptech/glide/load/data/b;->g(Ljava/lang/Object;)V
+    invoke-virtual {p0, v0}, Lcom/bumptech/glide/load/data/b;->e(Ljava/lang/Object;)V
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -123,7 +134,10 @@
     .end packed-switch
 .end method
 
-.method public final c()I
+.method public abstract e(Ljava/lang/Object;)V
+.end method
+
+.method public final f()I
     .locals 1
 
     .line 1
@@ -158,18 +172,10 @@
     .end packed-switch
 .end method
 
-.method public final cancel()V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lcom/bumptech/glide/load/data/b;->u:I
-
-    .line 2
-    .line 3
-    return-void
+.method public abstract g(Landroid/content/res/AssetManager;Ljava/lang/String;)Ljava/lang/Object;
 .end method
 
-.method public final e(Lcom/bumptech/glide/g;Lcom/bumptech/glide/load/data/d;)V
+.method public final h(Lcom/bumptech/glide/f;Lcom/bumptech/glide/load/data/d;)V
     .locals 2
 
     .line 1
@@ -211,7 +217,7 @@
 
     .line 19
     .line 20
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->q(Ljava/lang/Object;)V
+    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->g(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -254,7 +260,7 @@
     .line 38
     .line 39
     :cond_0
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->m(Ljava/lang/Exception;)V
+    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->e(Ljava/lang/Exception;)V
 
     .line 40
     .line 41
@@ -281,7 +287,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {p0, p1, v0}, Lcom/bumptech/glide/load/data/b;->h(Landroid/content/res/AssetManager;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v0}, Lcom/bumptech/glide/load/data/b;->g(Landroid/content/res/AssetManager;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 52
     .line 53
@@ -293,7 +299,7 @@
 
     .line 56
     .line 57
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->q(Ljava/lang/Object;)V
+    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->g(Ljava/lang/Object;)V
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -336,7 +342,7 @@
     .line 75
     .line 76
     :cond_1
-    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->m(Ljava/lang/Exception;)V
+    invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/d;->e(Ljava/lang/Exception;)V
 
     .line 77
     .line 78
@@ -352,12 +358,6 @@
     .packed-switch 0x0
         :pswitch_0
     .end packed-switch
-.end method
-
-.method public abstract g(Ljava/lang/Object;)V
-.end method
-
-.method public abstract h(Landroid/content/res/AssetManager;Ljava/lang/String;)Ljava/lang/Object;
 .end method
 
 .method public abstract i(Landroid/net/Uri;Landroid/content/ContentResolver;)Ljava/lang/Object;

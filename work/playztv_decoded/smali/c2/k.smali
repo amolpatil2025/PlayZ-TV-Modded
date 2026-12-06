@@ -1,55 +1,38 @@
 .class public final Lc2/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# instance fields
-.field public final a:I
-
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:Z
-
-.field public final e:Z
-
-.field public final f:I
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public constructor <init>(IIIZZI)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lc2/j;->n()V
 
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lc2/k;->a:I
+    sget-object v0, Lfa/n0;->v:Lfa/l0;
 
     .line 5
     .line 6
-    iput p2, p0, Lc2/k;->b:I
+    sget-object v0, Lfa/z1;->y:Lfa/z1;
 
     .line 7
     .line 8
-    iput p3, p0, Lc2/k;->c:I
+    invoke-static {v0}, Lc2/j;->g(Lfa/z1;)Landroid/media/RouteDiscoveryPreference$Builder;
 
     .line 9
     .line 10
-    iput-boolean p4, p0, Lc2/k;->d:Z
-
     .line 11
+    move-result-object v0
+
     .line 12
-    iput-boolean p5, p0, Lc2/k;->e:Z
+    invoke-static {v0}, Lc2/j;->h(Landroid/media/RouteDiscoveryPreference$Builder;)Landroid/media/RouteDiscoveryPreference;
 
     .line 13
     .line 14
-    iput p6, p0, Lc2/k;->f:I
-
     .line 15
-    .line 16
     return-void
 .end method

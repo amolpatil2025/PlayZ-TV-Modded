@@ -1,35 +1,39 @@
-.class public final Lx8/b;
-.super Landroid/graphics/drawable/InsetDrawable;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public abstract synthetic Lx8/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# virtual methods
-.method public final getMinimumHeight()I
-    .locals 1
-
-    .line 1
-    const/4 v0, -0x1
-
-    .line 2
-    return v0
-.end method
-
-.method public final getMinimumWidth()I
-    .locals 1
-
-    .line 1
-    const/4 v0, -0x1
-
-    .line 2
-    return v0
-.end method
-
-.method public final getPadding(Landroid/graphics/Rect;)Z
+# direct methods
+.method public static bridge synthetic a(Landroid/os/LocaleList;)Ljava/lang/String;
     .locals 0
 
     .line 1
-    const/4 p1, 0x0
+    invoke-virtual {p0}, Landroid/os/LocaleList;->toLanguageTags()Ljava/lang/String;
 
     .line 2
-    return p1
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic b()Ljava/util/Locale;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ljava/util/Locale$Category;->FORMAT:Ljava/util/Locale$Category;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/util/Locale;->getDefault(Ljava/util/Locale$Category;)Ljava/util/Locale;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
 .end method

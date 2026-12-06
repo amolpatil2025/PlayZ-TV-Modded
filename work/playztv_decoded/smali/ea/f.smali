@@ -1,33 +1,30 @@
 .class public final Lea/f;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.super Lea/e;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final u:Lea/e0;
+.field public final synthetic u:I
 
-.field public final v:Lea/y;
+.field public final v:C
 
 
 # direct methods
-.method public constructor <init>(Lea/e0;Lea/y;)V
+.method public synthetic constructor <init>(CI)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lea/f;->u:I
 
     .line 2
     .line 3
+    iput-char p1, p0, Lea/f;->v:C
+
     .line 4
-    iput-object p1, p0, Lea/f;->u:Lea/e0;
-
     .line 5
-    .line 6
-    iput-object p2, p0, Lea/f;->v:Lea/y;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
     return-void
@@ -35,71 +32,253 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final c(C)Z
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lea/f;->u:Lea/e0;
+    iget v0, p0, Lea/f;->u:I
 
     .line 2
     .line 3
-    iget-object v0, v0, Lea/p;->u:Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    if-eq v0, p0, :cond_0
-
     .line 6
-    .line 7
-    goto :goto_0
+    iget-char v0, p0, Lea/f;->v:C
 
+    .line 7
     .line 8
-    :cond_0
-    iget-object v0, p0, Lea/f;->v:Lea/y;
+    if-eq p1, v0, :cond_0
 
     .line 9
     .line 10
-    invoke-static {v0}, Lea/p;->h(Lea/y;)Ljava/lang/Object;
+    const/4 p1, 0x1
+
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 13
+    :goto_0
+    return p1
+
+    .line 14
+    :pswitch_0
+    iget-char v0, p0, Lea/f;->v:C
+
+    .line 15
+    .line 16
+    if-ne p1, v0, :cond_1
+
+    .line 17
+    .line 18
+    const/4 p1, 0x1
+
+    .line 19
+    goto :goto_1
+
+    .line 20
+    :cond_1
+    const/4 p1, 0x0
+
+    .line 21
+    :goto_1
+    return p1
+
+    .line 22
+    nop
+
+    .line 23
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final d()Lea/j;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lea/f;->u:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Lea/f;
+
+    .line 7
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    iget-char v2, p0, Lea/f;->v:C
+
+    .line 10
+    .line 11
+    invoke-direct {v0, v2, v1}, Lea/f;-><init>(CI)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object v0
+
+    .line 15
+    :pswitch_0
+    new-instance v0, Lea/f;
+
+    .line 16
+    .line 17
+    const/4 v1, 0x1
+
+    .line 18
+    iget-char v2, p0, Lea/f;->v:C
+
+    .line 19
+    .line 20
+    invoke-direct {v0, v2, v1}, Lea/f;-><init>(CI)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-object v0
+
+    .line 24
+    nop
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lea/f;->u:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 7
+    .line 8
+    const-string v1, "CharMatcher.isNot(\'"
+
+    .line 9
+    .line 10
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 11
     .line 12
     .line 13
-    move-result-object v0
+    iget-char v1, p0, Lea/f;->v:C
 
     .line 14
-    sget-object v1, Lea/p;->z:La/a;
-
     .line 15
-    .line 16
-    iget-object v2, p0, Lea/f;->u:Lea/e0;
+    invoke-static {v1}, Lea/j;->a(C)Ljava/lang/String;
 
+    .line 16
     .line 17
     .line 18
-    invoke-virtual {v1, v2, p0, v0}, La/a;->j(Lea/p;Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result-object v1
 
     .line 19
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 20
     .line 21
-    move-result v0
-
     .line 22
-    if-eqz v0, :cond_1
+    const-string v1, "\')"
 
     .line 23
     .line 24
-    iget-object v0, p0, Lea/f;->u:Lea/e0;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 25
     .line 26
-    const/4 v1, 0x0
-
     .line 27
-    invoke-static {v0, v1}, Lea/p;->d(Lea/p;Z)V
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 28
     .line 29
     .line 30
-    :cond_1
-    :goto_0
-    return-void
+    move-result-object v0
+
+    .line 31
+    return-object v0
+
+    .line 32
+    :pswitch_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 33
+    .line 34
+    const-string v1, "CharMatcher.is(\'"
+
+    .line 35
+    .line 36
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 37
+    .line 38
+    .line 39
+    iget-char v1, p0, Lea/f;->v:C
+
+    .line 40
+    .line 41
+    invoke-static {v1}, Lea/j;->a(C)Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v1
+
+    .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    const-string v1, "\')"
+
+    .line 49
+    .line 50
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object v0
+
+    .line 57
+    return-object v0
+
+    .line 58
+    nop
+
+    .line 59
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

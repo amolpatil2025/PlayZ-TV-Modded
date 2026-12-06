@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
 .super Ld0/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public final A:Lg4/n1;
+.field public final A:La9/j;
 
 .field public final B:Landroid/animation/ValueAnimator;
 
@@ -85,7 +85,7 @@
 
 .field public final d:I
 
-.field public final d0:Lr9/b;
+.field public final d0:La9/e;
 
 .field public e:I
 
@@ -95,7 +95,7 @@
 
 .field public final h:I
 
-.field public final i:Lq9/g;
+.field public final i:Lv9/g;
 
 .field public final j:Landroid/content/res/ColorStateList;
 
@@ -127,7 +127,7 @@
 
 .field public final x:Z
 
-.field public final y:Lq9/j;
+.field public final y:Lv9/j;
 
 .field public z:Z
 
@@ -137,7 +137,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lp8/l;->Widget_Design_BottomSheet_Modal:I
+    sget v0, Lu8/l;->Widget_Design_BottomSheet_Modal:I
 
     .line 2
     .line 3
@@ -173,11 +173,11 @@
     iput v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->l:I
 
     .line 6
-    new-instance v2, Lg4/n1;
+    new-instance v2, La9/j;
 
-    invoke-direct {v2, p0}, Lg4/n1;-><init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;)V
+    invoke-direct {v2, p0}, La9/j;-><init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;)V
 
-    iput-object v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->A:Lg4/n1;
+    iput-object v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->A:La9/j;
 
     const/high16 v2, 0x3f000000    # 0.5f
 
@@ -220,19 +220,19 @@
     iput-object v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c0:Landroid/util/SparseIntArray;
 
     .line 15
-    new-instance v0, Lr9/b;
+    new-instance v0, La9/e;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Lr9/b;-><init>(Ld0/b;I)V
+    invoke-direct {v0, p0, v1}, La9/e;-><init>(Ld0/b;I)V
 
-    iput-object v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d0:Lr9/b;
+    iput-object v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d0:La9/e;
 
     return-void
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 11
+    .locals 10
 
     .line 16
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -256,11 +256,11 @@
     iput v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->l:I
 
     .line 21
-    new-instance v3, Lg4/n1;
+    new-instance v3, La9/j;
 
-    invoke-direct {v3, p0}, Lg4/n1;-><init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;)V
+    invoke-direct {v3, p0}, La9/j;-><init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;)V
 
-    iput-object v3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->A:Lg4/n1;
+    iput-object v3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->A:La9/j;
 
     const/high16 v3, 0x3f000000    # 0.5f
 
@@ -303,18 +303,18 @@
     iput-object v6, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->c0:Landroid/util/SparseIntArray;
 
     .line 30
-    new-instance v6, Lr9/b;
+    new-instance v6, La9/e;
 
-    invoke-direct {v6, p0, v1}, Lr9/b;-><init>(Ld0/b;I)V
+    invoke-direct {v6, p0, v0}, La9/e;-><init>(Ld0/b;I)V
 
-    iput-object v6, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d0:Lr9/b;
+    iput-object v6, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d0:La9/e;
 
     .line 31
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
-    sget v7, Lp8/e;->mtrl_min_touch_target_size:I
+    sget v7, Lu8/e;->mtrl_min_touch_target_size:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -323,14 +323,14 @@
     iput v6, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->h:I
 
     .line 32
-    sget-object v6, Lp8/m;->BottomSheetBehavior_Layout:[I
+    sget-object v6, Lu8/m;->BottomSheetBehavior_Layout:[I
 
     invoke-virtual {p1, p2, v6}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object v6
 
     .line 33
-    sget v7, Lp8/m;->BottomSheetBehavior_Layout_backgroundTint:I
+    sget v7, Lu8/m;->BottomSheetBehavior_Layout_backgroundTint:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -339,9 +339,9 @@
     if-eqz v7, :cond_0
 
     .line 34
-    sget v7, Lp8/m;->BottomSheetBehavior_Layout_backgroundTint:I
+    sget v7, Lu8/m;->BottomSheetBehavior_Layout_backgroundTint:I
 
-    invoke-static {p1, v6, v7}, Lwa/t1;->l(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {p1, v6, v7}, Ll5/a;->l(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object v7
 
@@ -349,7 +349,7 @@
 
     .line 35
     :cond_0
-    sget v7, Lp8/m;->BottomSheetBehavior_Layout_shapeAppearance:I
+    sget v7, Lu8/m;->BottomSheetBehavior_Layout_shapeAppearance:I
 
     invoke-virtual {v6, v7}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -358,25 +358,25 @@
     if-eqz v7, :cond_1
 
     .line 36
-    sget v7, Lp8/c;->bottomSheetStyle:I
+    sget v7, Lu8/c;->bottomSheetStyle:I
 
     sget v8, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->e0:I
 
     .line 37
-    invoke-static {p1, p2, v7, v8}, Lq9/j;->b(Landroid/content/Context;Landroid/util/AttributeSet;II)Lkc/h;
+    invoke-static {p1, p2, v7, v8}, Lv9/j;->b(Landroid/content/Context;Landroid/util/AttributeSet;II)Lrc/h;
 
     move-result-object p2
 
     .line 38
-    invoke-virtual {p2}, Lkc/h;->a()Lq9/j;
+    invoke-virtual {p2}, Lrc/h;->a()Lv9/j;
 
     move-result-object p2
 
-    iput-object p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->y:Lq9/j;
+    iput-object p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->y:Lv9/j;
 
     .line 39
     :cond_1
-    iget-object p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->y:Lq9/j;
+    iget-object p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->y:Lv9/j;
 
     if-nez p2, :cond_2
 
@@ -384,14 +384,14 @@
 
     .line 40
     :cond_2
-    new-instance v7, Lq9/g;
+    new-instance v7, Lv9/g;
 
-    invoke-direct {v7, p2}, Lq9/g;-><init>(Lq9/j;)V
+    invoke-direct {v7, p2}, Lv9/g;-><init>(Lv9/j;)V
 
-    iput-object v7, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lq9/g;
+    iput-object v7, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lv9/g;
 
     .line 41
-    invoke-virtual {v7, p1}, Lq9/g;->j(Landroid/content/Context;)V
+    invoke-virtual {v7, p1}, Lv9/g;->j(Landroid/content/Context;)V
 
     .line 42
     iget-object p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->j:Landroid/content/res/ColorStateList;
@@ -399,9 +399,9 @@
     if-eqz p2, :cond_3
 
     .line 43
-    iget-object v7, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lq9/g;
+    iget-object v7, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lv9/g;
 
-    invoke-virtual {v7, p2}, Lq9/g;->l(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v7, p2}, Lv9/g;->l(Landroid/content/res/ColorStateList;)V
 
     goto :goto_0
 
@@ -421,11 +421,11 @@
     invoke-virtual {v7, v8, p2, v1}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
 
     .line 46
-    iget-object v7, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lq9/g;
+    iget-object v7, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lv9/g;
 
     iget p2, p2, Landroid/util/TypedValue;->data:I
 
-    invoke-virtual {v7, p2}, Lq9/g;->setTint(I)V
+    invoke-virtual {v7, p2}, Lv9/g;->setTint(I)V
 
     .line 47
     :goto_0
@@ -435,36 +435,36 @@
 
     const/4 v7, 0x2
 
-    new-array v8, v7, [F
+    new-array v7, v7, [F
 
-    aput p2, v8, v0
+    aput p2, v7, v0
 
     const/high16 p2, 0x3f800000    # 1.0f
 
-    aput p2, v8, v1
+    aput p2, v7, v1
 
-    invoke-static {v8}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    invoke-static {v7}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    move-result-object v8
+    move-result-object v7
 
-    iput-object v8, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->B:Landroid/animation/ValueAnimator;
+    iput-object v7, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->B:Landroid/animation/ValueAnimator;
 
-    const-wide/16 v9, 0x1f4
+    const-wide/16 v8, 0x1f4
 
     .line 48
-    invoke-virtual {v8, v9, v10}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {v7, v8, v9}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
     .line 49
-    iget-object v8, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->B:Landroid/animation/ValueAnimator;
+    iget-object v7, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->B:Landroid/animation/ValueAnimator;
 
-    new-instance v9, Lq4/j;
+    new-instance v8, La9/c;
 
-    invoke-direct {v9, v7, p0}, Lq4/j;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v8, v0, p0}, La9/c;-><init>(ILjava/lang/Object;)V
 
-    invoke-virtual {v8, v9}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v7, v8}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     .line 50
-    sget v7, Lp8/m;->BottomSheetBehavior_Layout_android_elevation:I
+    sget v7, Lu8/m;->BottomSheetBehavior_Layout_android_elevation:I
 
     invoke-virtual {v6, v7, v4}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
@@ -473,7 +473,7 @@
     iput v4, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->H:F
 
     .line 51
-    sget v4, Lp8/m;->BottomSheetBehavior_Layout_android_maxWidth:I
+    sget v4, Lu8/m;->BottomSheetBehavior_Layout_android_maxWidth:I
 
     invoke-virtual {v6, v4}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -482,7 +482,7 @@
     if-eqz v4, :cond_4
 
     .line 52
-    sget v4, Lp8/m;->BottomSheetBehavior_Layout_android_maxWidth:I
+    sget v4, Lu8/m;->BottomSheetBehavior_Layout_android_maxWidth:I
 
     .line 53
     invoke-virtual {v6, v4, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -494,7 +494,7 @@
 
     .line 55
     :cond_4
-    sget v4, Lp8/m;->BottomSheetBehavior_Layout_android_maxHeight:I
+    sget v4, Lu8/m;->BottomSheetBehavior_Layout_android_maxHeight:I
 
     invoke-virtual {v6, v4}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -503,7 +503,7 @@
     if-eqz v4, :cond_5
 
     .line 56
-    sget v4, Lp8/m;->BottomSheetBehavior_Layout_android_maxHeight:I
+    sget v4, Lu8/m;->BottomSheetBehavior_Layout_android_maxHeight:I
 
     .line 57
     invoke-virtual {v6, v4, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -515,7 +515,7 @@
 
     .line 59
     :cond_5
-    sget v4, Lp8/m;->BottomSheetBehavior_Layout_behavior_peekHeight:I
+    sget v4, Lu8/m;->BottomSheetBehavior_Layout_behavior_peekHeight:I
 
     invoke-virtual {v6, v4}, Landroid/content/res/TypedArray;->peekValue(I)Landroid/util/TypedValue;
 
@@ -535,7 +535,7 @@
 
     .line 62
     :cond_6
-    sget v4, Lp8/m;->BottomSheetBehavior_Layout_behavior_peekHeight:I
+    sget v4, Lu8/m;->BottomSheetBehavior_Layout_behavior_peekHeight:I
 
     .line 63
     invoke-virtual {v6, v4, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -547,7 +547,7 @@
 
     .line 65
     :goto_1
-    sget v2, Lp8/m;->BottomSheetBehavior_Layout_behavior_hideable:I
+    sget v2, Lu8/m;->BottomSheetBehavior_Layout_behavior_hideable:I
 
     invoke-virtual {v6, v2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -579,7 +579,7 @@
 
     .line 71
     :cond_8
-    sget v2, Lp8/m;->BottomSheetBehavior_Layout_gestureInsetBottomIgnored:I
+    sget v2, Lu8/m;->BottomSheetBehavior_Layout_gestureInsetBottomIgnored:I
 
     .line 72
     invoke-virtual {v6, v2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -590,7 +590,7 @@
     iput-boolean v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->n:Z
 
     .line 74
-    sget v2, Lp8/m;->BottomSheetBehavior_Layout_behavior_fitToContents:I
+    sget v2, Lu8/m;->BottomSheetBehavior_Layout_behavior_fitToContents:I
 
     .line 75
     invoke-virtual {v6, v2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -648,7 +648,7 @@
 
     .line 83
     :goto_3
-    sget v2, Lp8/m;->BottomSheetBehavior_Layout_behavior_skipCollapsed:I
+    sget v2, Lu8/m;->BottomSheetBehavior_Layout_behavior_skipCollapsed:I
 
     .line 84
     invoke-virtual {v6, v2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -659,7 +659,7 @@
     iput-boolean v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->J:Z
 
     .line 86
-    sget v2, Lp8/m;->BottomSheetBehavior_Layout_behavior_draggable:I
+    sget v2, Lu8/m;->BottomSheetBehavior_Layout_behavior_draggable:I
 
     invoke-virtual {v6, v2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -669,7 +669,7 @@
     iput-boolean v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->K:Z
 
     .line 88
-    sget v2, Lp8/m;->BottomSheetBehavior_Layout_behavior_saveFlags:I
+    sget v2, Lu8/m;->BottomSheetBehavior_Layout_behavior_saveFlags:I
 
     invoke-virtual {v6, v2, v0}, Landroid/content/res/TypedArray;->getInt(II)I
 
@@ -679,7 +679,7 @@
     iput v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->a:I
 
     .line 90
-    sget v2, Lp8/m;->BottomSheetBehavior_Layout_behavior_halfExpandedRatio:I
+    sget v2, Lu8/m;->BottomSheetBehavior_Layout_behavior_halfExpandedRatio:I
 
     .line 91
     invoke-virtual {v6, v2, v3}, Landroid/content/res/TypedArray;->getFloat(IF)F
@@ -719,7 +719,7 @@
 
     .line 95
     :cond_c
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_behavior_expandedOffset:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_behavior_expandedOffset:I
 
     invoke-virtual {v6, p2}, Landroid/content/res/TypedArray;->peekValue(I)Landroid/util/TypedValue;
 
@@ -761,7 +761,7 @@
 
     .line 101
     :cond_e
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_behavior_expandedOffset:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_behavior_expandedOffset:I
 
     .line 102
     invoke-virtual {v6, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
@@ -780,7 +780,7 @@
 
     .line 105
     :goto_4
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_behavior_significantVelocityThreshold:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_behavior_significantVelocityThreshold:I
 
     const/16 v2, 0x1f4
 
@@ -793,7 +793,7 @@
     iput p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d:I
 
     .line 108
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_paddingBottomSystemWindowInsets:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_paddingBottomSystemWindowInsets:I
 
     .line 109
     invoke-virtual {v6, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -803,7 +803,7 @@
     iput-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->o:Z
 
     .line 110
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_paddingLeftSystemWindowInsets:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_paddingLeftSystemWindowInsets:I
 
     .line 111
     invoke-virtual {v6, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -813,7 +813,7 @@
     iput-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->p:Z
 
     .line 112
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_paddingRightSystemWindowInsets:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_paddingRightSystemWindowInsets:I
 
     .line 113
     invoke-virtual {v6, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -823,7 +823,7 @@
     iput-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->q:Z
 
     .line 114
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_paddingTopSystemWindowInsets:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_paddingTopSystemWindowInsets:I
 
     .line 115
     invoke-virtual {v6, p2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -833,7 +833,7 @@
     iput-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->r:Z
 
     .line 116
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_marginLeftSystemWindowInsets:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_marginLeftSystemWindowInsets:I
 
     .line 117
     invoke-virtual {v6, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -843,7 +843,7 @@
     iput-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->s:Z
 
     .line 118
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_marginRightSystemWindowInsets:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_marginRightSystemWindowInsets:I
 
     .line 119
     invoke-virtual {v6, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -853,7 +853,7 @@
     iput-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->t:Z
 
     .line 120
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_marginTopSystemWindowInsets:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_marginTopSystemWindowInsets:I
 
     .line 121
     invoke-virtual {v6, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -863,7 +863,7 @@
     iput-boolean p2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->u:Z
 
     .line 122
-    sget p2, Lp8/m;->BottomSheetBehavior_Layout_shouldRemoveExpandedCorners:I
+    sget p2, Lu8/m;->BottomSheetBehavior_Layout_shouldRemoveExpandedCorners:I
 
     .line 123
     invoke-virtual {v6, p2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
@@ -930,11 +930,11 @@
 
     .line 8
     :cond_0
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 9
     .line 10
-    invoke-static {p0}, Lr0/e0;->h(Landroid/view/View;)Z
+    invoke-static {p0}, Lr0/g0;->h(Landroid/view/View;)Z
 
     .line 11
     .line 12
@@ -1437,11 +1437,11 @@
 
     .line 71
     .line 72
-    new-instance v1, Lo/p0;
+    new-instance v1, La9/b;
 
     .line 73
     .line 74
-    invoke-direct {v1, p0, p1, v0}, Lo/p0;-><init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;Landroid/view/View;I)V
+    invoke-direct {v1, p0, p1, v0}, La9/b;-><init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;Landroid/view/View;I)V
 
     .line 75
     .line 76
@@ -1470,7 +1470,7 @@
 
     .line 88
     .line 89
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 90
     .line 91
@@ -1495,7 +1495,7 @@
 
     .line 101
     :cond_4
-    invoke-virtual {v1}, Lo/p0;->run()V
+    invoke-virtual {v1}, La9/b;->run()V
 
     .line 102
     .line 103
@@ -1553,7 +1553,7 @@
 
     .line 126
     .line 127
-    invoke-static {v2, p1, v0}, Ll4/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p1, v0}, Lo4/a;->o(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 128
     .line 129
@@ -1720,7 +1720,7 @@
 
     .line 66
     :cond_7
-    invoke-static {v4, p1}, Lef/b;->h(ILjava/util/ArrayList;)Ljava/lang/ClassCastException;
+    invoke-static {v4, p1}, Lo4/a;->i(ILjava/util/ArrayList;)Ljava/lang/ClassCastException;
 
     .line 67
     .line 68
@@ -1972,11 +1972,11 @@
     .line 57
     .line 58
     .line 59
-    iget-object p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->A:Lg4/n1;
+    iget-object p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->A:La9/j;
 
     .line 60
     .line 61
-    invoke-virtual {p1, p2}, Lg4/n1;->a(I)V
+    invoke-virtual {p1, p2}, La9/j;->a(I)V
 
     .line 62
     .line 63
@@ -2030,7 +2030,7 @@
 
     .line 16
     .line 17
-    invoke-static {v0, v1}, Lr0/n0;->k(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lr0/p0;->k(Landroid/view/View;I)V
 
     .line 18
     .line 19
@@ -2038,7 +2038,7 @@
     const/4 v1, 0x0
 
     .line 21
-    invoke-static {v0, v1}, Lr0/n0;->h(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lr0/p0;->h(Landroid/view/View;I)V
 
     .line 22
     .line 23
@@ -2047,12 +2047,12 @@
 
     .line 25
     .line 26
-    invoke-static {v0, v2}, Lr0/n0;->k(Landroid/view/View;I)V
+    invoke-static {v0, v2}, Lr0/p0;->k(Landroid/view/View;I)V
 
     .line 27
     .line 28
     .line 29
-    invoke-static {v0, v1}, Lr0/n0;->h(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lr0/p0;->h(Landroid/view/View;I)V
 
     .line 30
     .line 31
@@ -2061,12 +2061,12 @@
 
     .line 33
     .line 34
-    invoke-static {v0, v2}, Lr0/n0;->k(Landroid/view/View;I)V
+    invoke-static {v0, v2}, Lr0/p0;->k(Landroid/view/View;I)V
 
     .line 35
     .line 36
     .line 37
-    invoke-static {v0, v1}, Lr0/n0;->h(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lr0/p0;->h(Landroid/view/View;I)V
 
     .line 38
     .line 39
@@ -2090,12 +2090,12 @@
 
     .line 48
     .line 49
-    invoke-static {v0, v4}, Lr0/n0;->k(Landroid/view/View;I)V
+    invoke-static {v0, v4}, Lr0/p0;->k(Landroid/view/View;I)V
 
     .line 50
     .line 51
     .line 52
-    invoke-static {v0, v1}, Lr0/n0;->h(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lr0/p0;->h(Landroid/view/View;I)V
 
     .line 53
     .line 54
@@ -2125,7 +2125,7 @@
 
     .line 66
     .line 67
-    sget v4, Lp8/k;->bottomsheet_action_expand_halfway:I
+    sget v4, Lu8/k;->bottomsheet_action_expand_halfway:I
 
     .line 68
     .line 69
@@ -2145,525 +2145,543 @@
     move-result-object v10
 
     .line 77
-    new-instance v11, Le6/i;
+    new-instance v11, La9/f;
 
     .line 78
     .line 79
-    invoke-direct {v11, v5, p0}, Le6/i;-><init>(ILjava/lang/Object;)V
+    const/4 v4, 0x0
 
     .line 80
+    invoke-direct {v11, v5, v4, p0}, La9/f;-><init>(IILjava/lang/Object;)V
+
     .line 81
     .line 82
-    invoke-static {v0}, Lr0/n0;->f(Landroid/view/View;)Ljava/util/ArrayList;
-
     .line 83
+    invoke-static {v0}, Lr0/p0;->f(Landroid/view/View;)Ljava/util/ArrayList;
+
     .line 84
     .line 85
+    .line 86
     move-result-object v4
 
-    .line 86
+    .line 87
     move v6, v1
 
-    .line 87
+    .line 88
     :goto_0
     invoke-interface {v4}, Ljava/util/List;->size()I
 
-    .line 88
     .line 89
     .line 90
-    move-result v7
-
     .line 91
-    if-ge v6, v7, :cond_3
+    move-result v7
 
     .line 92
+    if-ge v6, v7, :cond_3
+
     .line 93
+    .line 94
     invoke-interface {v4, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    .line 94
     .line 95
     .line 96
-    move-result-object v7
-
     .line 97
-    check-cast v7, Ls0/d;
+    move-result-object v7
 
     .line 98
+    check-cast v7, Ls0/d;
+
     .line 99
+    .line 100
     iget-object v7, v7, Ls0/d;->a:Ljava/lang/Object;
 
-    .line 100
     .line 101
+    .line 102
     check-cast v7, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
 
-    .line 102
     .line 103
+    .line 104
     invoke-virtual {v7}, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->getLabel()Ljava/lang/CharSequence;
 
-    .line 104
     .line 105
     .line 106
+    .line 107
     move-result-object v7
 
-    .line 107
+    .line 108
     invoke-static {v10, v7}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
-    .line 108
     .line 109
     .line 110
+    .line 111
     move-result v7
 
-    .line 111
+    .line 112
     if-eqz v7, :cond_2
 
-    .line 112
     .line 113
+    .line 114
     invoke-interface {v4, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    .line 114
     .line 115
     .line 116
+    .line 117
     move-result-object v4
 
-    .line 117
+    .line 118
     check-cast v4, Ls0/d;
 
-    .line 118
     .line 119
+    .line 120
     invoke-virtual {v4}, Ls0/d;->a()I
 
-    .line 120
     .line 121
     .line 122
+    .line 123
     move-result v4
 
-    .line 123
+    .line 124
     move v9, v4
 
-    .line 124
+    .line 125
     goto :goto_4
 
-    .line 125
+    .line 126
     :cond_2
     add-int/lit8 v6, v6, 0x1
 
-    .line 126
     .line 127
+    .line 128
     goto :goto_0
 
-    .line 128
+    .line 129
     :cond_3
     move v7, v1
 
-    .line 129
+    .line 130
     move v6, v3
 
-    .line 130
-    :goto_1
-    sget-object v8, Lr0/n0;->d:[I
-
     .line 131
+    :goto_1
+    sget-object v8, Lr0/p0;->d:[I
+
     .line 132
+    .line 133
     const/16 v9, 0x20
 
-    .line 133
     .line 134
+    .line 135
     if-ge v7, v9, :cond_7
 
-    .line 135
     .line 136
+    .line 137
     if-ne v6, v3, :cond_7
 
-    .line 137
     .line 138
+    .line 139
     aget v8, v8, v7
 
-    .line 139
     .line 140
+    .line 141
     const/4 v9, 0x1
 
-    .line 141
+    .line 142
     move v12, v1
 
-    .line 142
+    .line 143
     move v13, v9
 
-    .line 143
+    .line 144
     :goto_2
     invoke-interface {v4}, Ljava/util/List;->size()I
 
-    .line 144
     .line 145
     .line 146
-    move-result v14
-
     .line 147
-    if-ge v12, v14, :cond_5
+    move-result v14
 
     .line 148
+    if-ge v12, v14, :cond_5
+
     .line 149
+    .line 150
     invoke-interface {v4, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    .line 150
     .line 151
     .line 152
+    .line 153
     move-result-object v14
 
-    .line 153
+    .line 154
     check-cast v14, Ls0/d;
 
-    .line 154
     .line 155
+    .line 156
     invoke-virtual {v14}, Ls0/d;->a()I
 
-    .line 156
     .line 157
     .line 158
+    .line 159
     move-result v14
 
-    .line 159
+    .line 160
     if-eq v14, v8, :cond_4
 
-    .line 160
     .line 161
+    .line 162
     move v14, v9
 
-    .line 162
+    .line 163
     goto :goto_3
 
-    .line 163
+    .line 164
     :cond_4
     move v14, v1
 
-    .line 164
+    .line 165
     :goto_3
     and-int/2addr v13, v14
 
-    .line 165
+    .line 166
     add-int/lit8 v12, v12, 0x1
 
-    .line 166
     .line 167
+    .line 168
     goto :goto_2
 
-    .line 168
+    .line 169
     :cond_5
     if-eqz v13, :cond_6
 
-    .line 169
     .line 170
+    .line 171
     move v6, v8
 
-    .line 171
+    .line 172
     :cond_6
     add-int/lit8 v7, v7, 0x1
 
-    .line 172
     .line 173
+    .line 174
     goto :goto_1
 
-    .line 174
+    .line 175
     :cond_7
     move v9, v6
 
-    .line 175
+    .line 176
     :goto_4
     if-eq v9, v3, :cond_b
 
-    .line 176
     .line 177
+    .line 178
     new-instance v7, Ls0/d;
 
-    .line 178
     .line 179
+    .line 180
     const/4 v8, 0x0
 
-    .line 180
+    .line 181
     const/4 v12, 0x0
 
-    .line 181
+    .line 182
     invoke-direct/range {v7 .. v12}, Ls0/d;-><init>(Ljava/lang/Object;ILjava/lang/String;Ls0/o;Ljava/lang/Class;)V
 
-    .line 182
     .line 183
     .line 184
-    invoke-static {v0}, Lr0/n0;->d(Landroid/view/View;)Landroid/view/View$AccessibilityDelegate;
-
     .line 185
+    invoke-static {v0}, Lr0/p0;->d(Landroid/view/View;)Landroid/view/View$AccessibilityDelegate;
+
     .line 186
     .line 187
+    .line 188
     move-result-object v3
 
-    .line 188
+    .line 189
     if-nez v3, :cond_8
 
-    .line 189
     .line 190
+    .line 191
     const/4 v3, 0x0
 
-    .line 191
+    .line 192
     goto :goto_5
 
-    .line 192
+    .line 193
     :cond_8
     instance-of v4, v3, Lr0/a;
 
-    .line 193
     .line 194
+    .line 195
     if-eqz v4, :cond_9
 
-    .line 195
     .line 196
+    .line 197
     check-cast v3, Lr0/a;
 
-    .line 197
     .line 198
+    .line 199
     iget-object v3, v3, Lr0/a;->a:Lr0/b;
 
-    .line 199
     .line 200
+    .line 201
     goto :goto_5
 
-    .line 201
+    .line 202
     :cond_9
     new-instance v4, Lr0/b;
 
-    .line 202
     .line 203
+    .line 204
     invoke-direct {v4, v3}, Lr0/b;-><init>(Landroid/view/View$AccessibilityDelegate;)V
 
-    .line 204
     .line 205
     .line 206
+    .line 207
     move-object v3, v4
 
-    .line 207
+    .line 208
     :goto_5
     if-nez v3, :cond_a
 
-    .line 208
     .line 209
+    .line 210
     new-instance v3, Lr0/b;
 
-    .line 210
     .line 211
+    .line 212
     invoke-direct {v3}, Lr0/b;-><init>()V
 
-    .line 212
     .line 213
     .line 214
-    :cond_a
-    invoke-static {v0, v3}, Lr0/n0;->n(Landroid/view/View;Lr0/b;)V
-
     .line 215
+    :cond_a
+    invoke-static {v0, v3}, Lr0/p0;->n(Landroid/view/View;Lr0/b;)V
+
     .line 216
     .line 217
+    .line 218
     invoke-virtual {v7}, Ls0/d;->a()I
 
-    .line 218
     .line 219
     .line 220
+    .line 221
     move-result v3
 
-    .line 221
-    invoke-static {v0, v3}, Lr0/n0;->k(Landroid/view/View;I)V
-
     .line 222
+    invoke-static {v0, v3}, Lr0/p0;->k(Landroid/view/View;I)V
+
     .line 223
     .line 224
-    invoke-static {v0}, Lr0/n0;->f(Landroid/view/View;)Ljava/util/ArrayList;
-
     .line 225
+    invoke-static {v0}, Lr0/p0;->f(Landroid/view/View;)Ljava/util/ArrayList;
+
     .line 226
     .line 227
+    .line 228
     move-result-object v3
 
-    .line 228
+    .line 229
     invoke-interface {v3, v7}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    .line 229
     .line 230
     .line 231
-    invoke-static {v0, v1}, Lr0/n0;->h(Landroid/view/View;I)V
-
     .line 232
+    invoke-static {v0, v1}, Lr0/p0;->h(Landroid/view/View;I)V
+
     .line 233
     .line 234
+    .line 235
     :cond_b
     invoke-virtual {v2, v1, v9}, Landroid/util/SparseIntArray;->put(II)V
 
-    .line 235
     .line 236
     .line 237
+    .line 238
     :cond_c
     iget-boolean v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->I:Z
 
-    .line 238
     .line 239
+    .line 240
     if-eqz v1, :cond_d
 
-    .line 240
     .line 241
+    .line 242
     iget v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->L:I
 
-    .line 242
     .line 243
+    .line 244
     const/4 v2, 0x5
 
-    .line 244
+    .line 245
     if-eq v1, v2, :cond_d
 
-    .line 245
     .line 246
+    .line 247
     sget-object v1, Ls0/d;->j:Ls0/d;
 
-    .line 247
     .line 248
-    new-instance v3, Le6/i;
-
     .line 249
+    new-instance v3, La9/f;
+
     .line 250
-    invoke-direct {v3, v2, p0}, Le6/i;-><init>(ILjava/lang/Object;)V
-
     .line 251
-    .line 252
-    .line 253
-    invoke-static {v0, v1, v3}, Lr0/n0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+    const/4 v4, 0x0
 
+    .line 252
+    invoke-direct {v3, v2, v4, p0}, La9/f;-><init>(IILjava/lang/Object;)V
+
+    .line 253
     .line 254
     .line 255
+    invoke-static {v0, v1, v3}, Lr0/p0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+
     .line 256
+    .line 257
+    .line 258
     :cond_d
     iget v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->L:I
 
-    .line 257
-    .line 258
+    .line 259
+    .line 260
     const/4 v2, 0x4
 
-    .line 259
+    .line 261
     const/4 v3, 0x3
 
-    .line 260
-    if-eq v1, v3, :cond_11
-
-    .line 261
     .line 262
-    if-eq v1, v2, :cond_f
+    if-eq v1, v3, :cond_11
 
     .line 263
     .line 264
-    if-eq v1, v5, :cond_e
+    if-eq v1, v2, :cond_f
 
     .line 265
     .line 266
-    goto :goto_6
+    if-eq v1, v5, :cond_e
 
     .line 267
+    .line 268
+    goto :goto_6
+
+    .line 269
     :cond_e
     sget-object v1, Ls0/d;->i:Ls0/d;
 
-    .line 268
-    .line 269
-    new-instance v4, Le6/i;
-
     .line 270
     .line 271
-    invoke-direct {v4, v2, p0}, Le6/i;-><init>(ILjava/lang/Object;)V
+    new-instance v4, La9/f;
 
     .line 272
     .line 273
+    const/4 v5, 0x0
+
     .line 274
-    invoke-static {v0, v1, v4}, Lr0/n0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+    invoke-direct {v4, v2, v5, p0}, La9/f;-><init>(IILjava/lang/Object;)V
 
     .line 275
     .line 276
     .line 277
-    sget-object v1, Ls0/d;->h:Ls0/d;
+    invoke-static {v0, v1, v4}, Lr0/p0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
 
     .line 278
     .line 279
-    new-instance v2, Le6/i;
-
     .line 280
-    .line 281
-    invoke-direct {v2, v3, p0}, Le6/i;-><init>(ILjava/lang/Object;)V
+    sget-object v1, Ls0/d;->h:Ls0/d;
 
+    .line 281
     .line 282
+    new-instance v2, La9/f;
+
     .line 283
     .line 284
-    invoke-static {v0, v1, v2}, Lr0/n0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+    const/4 v4, 0x0
 
     .line 285
+    invoke-direct {v2, v3, v4, p0}, La9/f;-><init>(IILjava/lang/Object;)V
+
     .line 286
     .line 287
-    return-void
-
     .line 288
-    :cond_f
-    iget-boolean v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b:Z
+    invoke-static {v0, v1, v2}, Lr0/p0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
 
     .line 289
     .line 290
-    if-eqz v1, :cond_10
-
     .line 291
+    return-void
+
     .line 292
-    move v5, v3
+    :cond_f
+    iget-boolean v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b:Z
 
     .line 293
+    .line 294
+    if-eqz v1, :cond_10
+
+    .line 295
+    .line 296
+    move v5, v3
+
+    .line 297
     :cond_10
     sget-object v1, Ls0/d;->h:Ls0/d;
 
-    .line 294
-    .line 295
-    new-instance v2, Le6/i;
-
-    .line 296
-    .line 297
-    invoke-direct {v2, v5, p0}, Le6/i;-><init>(ILjava/lang/Object;)V
-
     .line 298
     .line 299
-    .line 300
-    invoke-static {v0, v1, v2}, Lr0/n0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+    new-instance v2, La9/f;
 
+    .line 300
     .line 301
+    const/4 v3, 0x0
+
     .line 302
+    invoke-direct {v2, v5, v3, p0}, La9/f;-><init>(IILjava/lang/Object;)V
+
     .line 303
+    .line 304
+    .line 305
+    invoke-static {v0, v1, v2}, Lr0/p0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+
+    .line 306
+    .line 307
+    .line 308
     return-void
 
-    .line 304
+    .line 309
     :cond_11
     iget-boolean v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->b:Z
 
-    .line 305
-    .line 306
-    if-eqz v1, :cond_12
-
-    .line 307
-    .line 308
-    move v5, v2
-
-    .line 309
-    :cond_12
-    sget-object v1, Ls0/d;->i:Ls0/d;
-
     .line 310
     .line 311
-    new-instance v2, Le6/i;
+    if-eqz v1, :cond_12
 
     .line 312
     .line 313
-    invoke-direct {v2, v5, p0}, Le6/i;-><init>(ILjava/lang/Object;)V
+    move v5, v2
 
     .line 314
+    :cond_12
+    sget-object v1, Ls0/d;->i:Ls0/d;
+
     .line 315
     .line 316
-    invoke-static {v0, v1, v2}, Lr0/n0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+    new-instance v2, La9/f;
 
     .line 317
     .line 318
+    const/4 v3, 0x0
+
     .line 319
+    invoke-direct {v2, v5, v3, p0}, La9/f;-><init>(IILjava/lang/Object;)V
+
+    .line 320
+    .line 321
+    .line 322
+    invoke-static {v0, v1, v2}, Lr0/p0;->l(Landroid/view/View;Ls0/d;Ls0/o;)V
+
+    .line 323
+    .line 324
+    .line 325
     :cond_13
     :goto_6
     return-void
@@ -2741,7 +2759,7 @@
 
     .line 28
     .line 29
-    iget-object v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lq9/g;
+    iget-object v1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lv9/g;
 
     .line 30
     .line 31
@@ -2794,11 +2812,11 @@
 
     .line 54
     :cond_4
-    iget-object p2, v1, Lq9/g;->u:Lq9/f;
+    iget-object p2, v1, Lv9/g;->u:Lv9/f;
 
     .line 55
     .line 56
-    iget p2, p2, Lq9/f;->i:F
+    iget p2, p2, Lv9/f;->i:F
 
     .line 57
     .line 58
@@ -2880,7 +2898,7 @@
 
     .line 96
     :cond_8
-    invoke-virtual {v1, v5}, Lq9/g;->m(F)V
+    invoke-virtual {v1, v5}, Lv9/g;->m(F)V
 
     .line 97
     .line 98
@@ -3655,7 +3673,7 @@
     .locals 8
 
     .line 1
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -3715,7 +3733,7 @@
     move-result-object v0
 
     .line 30
-    sget v4, Lp8/e;->design_bottom_sheet_peek_height_min:I
+    sget v4, Lu8/e;->design_bottom_sheet_peek_height_min:I
 
     .line 31
     .line 32
@@ -3826,7 +3844,7 @@
 
     .line 82
     :cond_2
-    new-instance v4, Le6/e0;
+    new-instance v4, La9/d;
 
     .line 83
     .line 84
@@ -3835,15 +3853,15 @@
     .line 85
     .line 86
     .line 87
-    iput-object p0, v4, Le6/e0;->v:Ljava/lang/Object;
+    iput-object p0, v4, La9/d;->v:Ljava/lang/Object;
 
     .line 88
     .line 89
-    iput-boolean v0, v4, Le6/e0;->u:Z
+    iput-boolean v0, v4, La9/d;->u:Z
 
     .line 90
     .line 91
-    new-instance v0, Lb8/d;
+    new-instance v0, Lb3/c;
 
     .line 92
     .line 93
@@ -3881,32 +3899,32 @@
     .line 109
     .line 110
     .line 111
-    iput v5, v0, Lb8/d;->a:I
+    iput v5, v0, Lb3/c;->a:I
 
     .line 112
     .line 113
-    iput v6, v0, Lb8/d;->b:I
+    iput v6, v0, Lb3/c;->b:I
 
     .line 114
     .line 115
-    iput v7, v0, Lb8/d;->c:I
+    iput v7, v0, Lb3/c;->c:I
 
     .line 116
     .line 117
-    new-instance v5, Lcom/google/android/gms/internal/measurement/k4;
+    new-instance v5, Lk4/v;
 
     .line 118
     .line 119
-    const/16 v6, 0x13
+    const/16 v6, 0x1c
 
     .line 120
     .line 121
-    invoke-direct {v5, v4, v6, v0}, Lcom/google/android/gms/internal/measurement/k4;-><init>(Ljava/lang/Object;ILjava/lang/Object;)V
+    invoke-direct {v5, v4, v0, v6}, Lk4/v;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 122
     .line 123
     .line 124
-    invoke-static {p2, v5}, Lr0/e0;->l(Landroid/view/View;Lr0/o;)V
+    invoke-static {p2, v5}, Lr0/g0;->l(Landroid/view/View;Lr0/o;)V
 
     .line 125
     .line 126
@@ -3923,7 +3941,7 @@
 
     .line 132
     .line 133
-    invoke-static {p2}, Lr0/c0;->c(Landroid/view/View;)V
+    invoke-static {p2}, Lr0/e0;->c(Landroid/view/View;)V
 
     .line 134
     .line 135
@@ -3932,7 +3950,7 @@
 
     .line 137
     :cond_3
-    new-instance v0, Li9/q;
+    new-instance v0, Ln9/r;
 
     .line 138
     .line 139
@@ -3947,16 +3965,16 @@
     .line 144
     .line 145
     :goto_1
-    new-instance v0, Lv8/b;
+    new-instance v0, La9/k;
 
     .line 146
     .line 147
-    invoke-direct {v0, p2}, Lv8/b;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p2}, La9/k;-><init>(Landroid/view/View;)V
 
     .line 148
     .line 149
     .line 150
-    invoke-static {p2, v0}, Lr0/n0;->p(Landroid/view/View;Lc3/e;)V
+    invoke-static {p2, v0}, Lr0/p0;->p(Landroid/view/View;Lf0/n;)V
 
     .line 151
     .line 152
@@ -3982,7 +4000,7 @@
     move-result-object v0
 
     .line 164
-    sget v4, Lp8/c;->motionEasingStandardDecelerateInterpolator:I
+    sget v4, Lu8/c;->motionEasingStandardDecelerateInterpolator:I
 
     .line 165
     .line 166
@@ -3998,12 +4016,12 @@
     .line 170
     .line 171
     .line 172
-    invoke-static {v0, v4, v5}, Lz7/a;->o(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v0, v4, v5}, Le8/a;->z(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 173
     .line 174
     .line 175
-    sget v4, Lp8/c;->motionDurationMedium2:I
+    sget v4, Lu8/c;->motionDurationMedium2:I
 
     .line 176
     .line 177
@@ -4011,12 +4029,12 @@
 
     .line 178
     .line 179
-    invoke-static {v0, v4, v5}, Lz7/a;->n(Landroid/content/Context;II)I
+    invoke-static {v0, v4, v5}, Le8/a;->y(Landroid/content/Context;II)I
 
     .line 180
     .line 181
     .line 182
-    sget v4, Lp8/c;->motionDurationShort3:I
+    sget v4, Lu8/c;->motionDurationShort3:I
 
     .line 183
     .line 184
@@ -4024,12 +4042,12 @@
 
     .line 185
     .line 186
-    invoke-static {v0, v4, v5}, Lz7/a;->n(Landroid/content/Context;II)I
+    invoke-static {v0, v4, v5}, Le8/a;->y(Landroid/content/Context;II)I
 
     .line 187
     .line 188
     .line 189
-    sget v4, Lp8/c;->motionDurationShort2:I
+    sget v4, Lu8/c;->motionDurationShort2:I
 
     .line 190
     .line 191
@@ -4037,7 +4055,7 @@
 
     .line 192
     .line 193
-    invoke-static {v0, v4, v5}, Lz7/a;->n(Landroid/content/Context;II)I
+    invoke-static {v0, v4, v5}, Le8/a;->y(Landroid/content/Context;II)I
 
     .line 194
     .line 195
@@ -4050,7 +4068,7 @@
     move-result-object v0
 
     .line 200
-    sget v4, Lp8/e;->m3_back_progress_bottom_container_max_scale_x_distance:I
+    sget v4, Lu8/e;->m3_back_progress_bottom_container_max_scale_x_distance:I
 
     .line 201
     .line 202
@@ -4059,7 +4077,7 @@
     .line 203
     .line 204
     .line 205
-    sget v4, Lp8/e;->m3_back_progress_bottom_container_max_scale_y_distance:I
+    sget v4, Lu8/e;->m3_back_progress_bottom_container_max_scale_y_distance:I
 
     .line 206
     .line 207
@@ -4068,7 +4086,7 @@
     .line 208
     .line 209
     .line 210
-    iget-object v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lq9/g;
+    iget-object v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lv9/g;
 
     .line 211
     .line 212
@@ -4097,7 +4115,7 @@
 
     .line 224
     .line 225
-    invoke-static {p2}, Lr0/e0;->e(Landroid/view/View;)F
+    invoke-static {p2}, Lr0/g0;->e(Landroid/view/View;)F
 
     .line 226
     .line 227
@@ -4106,7 +4124,7 @@
 
     .line 229
     :cond_4
-    invoke-virtual {v0, v5}, Lq9/g;->k(F)V
+    invoke-virtual {v0, v5}, Lv9/g;->k(F)V
 
     .line 230
     .line 231
@@ -4123,7 +4141,7 @@
 
     .line 236
     .line 237
-    invoke-static {p2, v0}, Lr0/e0;->i(Landroid/view/View;Landroid/content/res/ColorStateList;)V
+    invoke-static {p2, v0}, Lr0/g0;->i(Landroid/view/View;Landroid/content/res/ColorStateList;)V
 
     .line 238
     .line 239
@@ -4173,11 +4191,11 @@
     move-result-object v4
 
     .line 262
-    iget-object v5, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d0:Lr9/b;
+    iget-object v5, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->d0:La9/e;
 
     .line 263
     .line 264
-    invoke-direct {v0, v4, p1, v5}, Lz0/e;-><init>(Landroid/content/Context;Landroidx/coordinatorlayout/widget/CoordinatorLayout;Li5/a;)V
+    invoke-direct {v0, v4, p1, v5}, Lz0/e;-><init>(Landroid/content/Context;Landroidx/coordinatorlayout/widget/CoordinatorLayout;Lg8/g;)V
 
     .line 265
     .line 266
@@ -4546,7 +4564,7 @@
 
     .line 435
     :cond_13
-    invoke-static {v3, p1}, Lef/b;->h(ILjava/util/ArrayList;)Ljava/lang/ClassCastException;
+    invoke-static {v3, p1}, Lo4/a;->i(ILjava/util/ArrayList;)Ljava/lang/ClassCastException;
 
     .line 436
     .line 437
@@ -4839,7 +4857,7 @@
     neg-int p3, p4
 
     .line 44
-    sget-object p4, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p4, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 45
     .line 46
@@ -4875,7 +4893,7 @@
     neg-int p3, p5
 
     .line 60
-    sget-object p4, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p4, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 61
     .line 62
@@ -4942,7 +4960,7 @@
     neg-int p3, p4
 
     .line 91
-    sget-object p4, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p4, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 92
     .line 93
@@ -4980,7 +4998,7 @@
     neg-int p3, p5
 
     .line 107
-    sget-object p4, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p4, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 108
     .line 109
@@ -5031,7 +5049,7 @@
     .locals 5
 
     .line 1
-    check-cast p2, Lv8/a;
+    check-cast p2, La9/h;
 
     .line 2
     .line 3
@@ -5072,7 +5090,7 @@
     .line 17
     .line 18
     :cond_1
-    iget v4, p2, Lv8/a;->x:I
+    iget v4, p2, La9/h;->x:I
 
     .line 19
     .line 20
@@ -5094,7 +5112,7 @@
     .line 27
     .line 28
     :cond_3
-    iget-boolean v4, p2, Lv8/a;->y:Z
+    iget-boolean v4, p2, La9/h;->y:Z
 
     .line 29
     .line 30
@@ -5116,7 +5134,7 @@
     .line 37
     .line 38
     :cond_5
-    iget-boolean v4, p2, Lv8/a;->z:Z
+    iget-boolean v4, p2, La9/h;->z:Z
 
     .line 39
     .line 40
@@ -5141,7 +5159,7 @@
     .line 48
     .line 49
     :cond_7
-    iget-boolean v2, p2, Lv8/a;->A:Z
+    iget-boolean v2, p2, La9/h;->A:Z
 
     .line 50
     .line 51
@@ -5151,7 +5169,7 @@
     .line 53
     :cond_8
     :goto_0
-    iget p2, p2, Lv8/a;->w:I
+    iget p2, p2, La9/h;->w:I
 
     .line 54
     .line 55
@@ -5187,7 +5205,7 @@
     .locals 1
 
     .line 1
-    new-instance p1, Lv8/a;
+    new-instance p1, La9/h;
 
     .line 2
     .line 3
@@ -5195,7 +5213,7 @@
 
     .line 4
     .line 5
-    invoke-direct {p1, p0}, Lv8/a;-><init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;)V
+    invoke-direct {p1, p0}, La9/h;-><init>(Lcom/google/android/material/bottomsheet/BottomSheetBehavior;)V
 
     .line 6
     .line 7
@@ -5960,7 +5978,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lq9/g;
+    iget-object v0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lv9/g;
 
     .line 2
     .line 3
@@ -6043,11 +6061,11 @@
 
     .line 41
     .line 42
-    iget-object v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lq9/g;
+    iget-object v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lv9/g;
 
     .line 43
     .line 44
-    invoke-virtual {v2}, Lq9/g;->h()F
+    invoke-virtual {v2}, Lv9/g;->h()F
 
     .line 45
     .line 46
@@ -6055,7 +6073,7 @@
     move-result v2
 
     .line 48
-    invoke-static {v0}, Lc2/v;->m(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
+    invoke-static {v0}, La9/a;->o(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
 
     .line 49
     .line 50
@@ -6067,7 +6085,7 @@
 
     .line 53
     .line 54
-    invoke-static {v3}, Lc2/v;->e(Landroid/view/RoundedCorner;)I
+    invoke-static {v3}, La9/a;->a(Landroid/view/RoundedCorner;)I
 
     .line 55
     .line 56
@@ -6105,23 +6123,23 @@
 
     .line 70
     :goto_0
-    iget-object v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lq9/g;
+    iget-object v2, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:Lv9/g;
 
     .line 71
     .line 72
-    iget-object v4, v2, Lq9/g;->u:Lq9/f;
+    iget-object v4, v2, Lv9/g;->u:Lv9/f;
 
     .line 73
     .line 74
-    iget-object v4, v4, Lq9/f;->a:Lq9/j;
+    iget-object v4, v4, Lv9/f;->a:Lv9/j;
 
     .line 75
     .line 76
-    iget-object v4, v4, Lq9/j;->f:Lq9/c;
+    iget-object v4, v4, Lv9/j;->f:Lv9/c;
 
     .line 77
     .line 78
-    invoke-virtual {v2}, Lq9/g;->g()Landroid/graphics/RectF;
+    invoke-virtual {v2}, Lv9/g;->g()Landroid/graphics/RectF;
 
     .line 79
     .line 80
@@ -6129,7 +6147,7 @@
     move-result-object v2
 
     .line 82
-    invoke-interface {v4, v2}, Lq9/c;->a(Landroid/graphics/RectF;)F
+    invoke-interface {v4, v2}, Lv9/c;->a(Landroid/graphics/RectF;)F
 
     .line 83
     .line 84
@@ -6137,7 +6155,7 @@
     move-result v2
 
     .line 86
-    invoke-static {v0}, Lc2/v;->z(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
+    invoke-static {v0}, La9/a;->w(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
 
     .line 87
     .line 88
@@ -6149,7 +6167,7 @@
 
     .line 91
     .line 92
-    invoke-static {v0}, Lc2/v;->e(Landroid/view/RoundedCorner;)I
+    invoke-static {v0}, La9/a;->a(Landroid/view/RoundedCorner;)I
 
     .line 93
     .line 94
@@ -6413,7 +6431,7 @@
     const/4 p1, 0x0
 
     .line 41
-    invoke-static {p1, v0}, Lef/b;->h(ILjava/util/ArrayList;)Ljava/lang/ClassCastException;
+    invoke-static {p1, v0}, Lo4/a;->i(ILjava/util/ArrayList;)Ljava/lang/ClassCastException;
 
     .line 42
     .line 43
@@ -6532,7 +6550,7 @@
 
     .line 19
     .line 20
-    invoke-static {v1, p1}, Lef/b;->m(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, p1}, Li7/c;->j(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 21
     .line 22

@@ -1,104 +1,202 @@
 .class public final Lld/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Landroid/os/Parcelable$Creator;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# virtual methods
-.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
-    .locals 3
+# instance fields
+.field public final a:I
+
+.field public final b:I
+
+.field public final synthetic c:I
+
+
+# direct methods
+.method public constructor <init>(III)V
+    .locals 0
 
     .line 1
-    const-string v0, "source"
+    iput p3, p0, Lld/a;->c:I
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    new-instance v0, Lld/b;
+    iput p1, p0, Lld/a;->a:I
 
     .line 7
     .line 8
-    invoke-direct {v0}, Lld/b;-><init>()V
+    iput p2, p0, Lld/a;->b:I
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lc5/b;)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lld/a;->c:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v0, "db"
+
+    .line 7
+    .line 8
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+    const-string v0, "ALTER TABLE \'requests\' ADD COLUMN \'_enqueue_action\' INTEGER NOT NULL DEFAULT 0"
 
     .line 12
     .line 13
+    invoke-interface {p1, v0}, Lc5/b;->m(Ljava/lang/String;)V
+
     .line 14
-    move-result v1
-
     .line 15
-    iput v1, v0, Lld/b;->u:I
-
     .line 16
+    return-void
+
     .line 17
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+    :pswitch_0
+    const-string v0, "db"
 
     .line 18
     .line 19
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 20
-    move-result v1
-
     .line 21
-    iput v1, v0, Lld/b;->v:I
-
     .line 22
-    .line 23
-    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+    const-string v0, "ALTER TABLE \'requests\' ADD COLUMN \'_identifier\' INTEGER NOT NULL DEFAULT 0"
 
+    .line 23
     .line 24
+    invoke-interface {p1, v0}, Lc5/b;->m(Ljava/lang/String;)V
+
     .line 25
     .line 26
-    move-result-wide v1
-
     .line 27
-    iput-wide v1, v0, Lld/b;->w:J
+    return-void
 
     .line 28
-    .line 29
-    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+    :pswitch_1
+    const-string v0, "db"
 
+    .line 29
     .line 30
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 31
     .line 32
-    move-result-wide v1
-
     .line 33
-    iput-wide v1, v0, Lld/b;->x:J
+    const-string v0, "ALTER TABLE \'requests\' ADD COLUMN \'_auto_retry_max_attempts\' INTEGER NOT NULL DEFAULT \'0\'"
 
     .line 34
     .line 35
-    invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
+    invoke-interface {p1, v0}, Lc5/b;->m(Ljava/lang/String;)V
 
     .line 36
     .line 37
     .line 38
-    move-result-wide v1
+    const-string v0, "ALTER TABLE \'requests\' ADD COLUMN \'_auto_retry_attempts\' INTEGER NOT NULL DEFAULT \'0\'"
 
     .line 39
-    iput-wide v1, v0, Lld/b;->y:J
-
     .line 40
+    invoke-interface {p1, v0}, Lc5/b;->m(Ljava/lang/String;)V
+
     .line 41
-    return-object v0
-.end method
+    .line 42
+    .line 43
+    return-void
 
-.method public final newArray(I)[Ljava/lang/Object;
-    .locals 0
+    .line 44
+    :pswitch_2
+    const-string v0, "db"
 
-    .line 1
-    new-array p1, p1, [Lld/b;
+    .line 45
+    .line 46
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2
-    .line 3
-    return-object p1
+    .line 47
+    .line 48
+    .line 49
+    const-string v0, "ALTER TABLE \'requests\' ADD COLUMN \'_tag\' TEXT NULL DEFAULT NULL"
+
+    .line 50
+    .line 51
+    invoke-interface {p1, v0}, Lc5/b;->m(Ljava/lang/String;)V
+
+    .line 52
+    .line 53
+    .line 54
+    return-void
+
+    .line 55
+    :pswitch_3
+    const-string v0, "db"
+
+    .line 56
+    .line 57
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 58
+    .line 59
+    .line 60
+    const-string v0, "ALTER TABLE \'requests\' ADD COLUMN \'_download_on_enqueue\' INTEGER NOT NULL DEFAULT 1"
+
+    .line 61
+    .line 62
+    invoke-interface {p1, v0}, Lc5/b;->m(Ljava/lang/String;)V
+
+    .line 63
+    .line 64
+    .line 65
+    return-void
+
+    .line 66
+    :pswitch_4
+    const-string v0, "db"
+
+    .line 67
+    .line 68
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 69
+    .line 70
+    .line 71
+    const-string v0, "ALTER TABLE \'requests\' ADD COLUMN \'_extras\' TEXT NOT NULL DEFAULT \'{}\'"
+
+    .line 72
+    .line 73
+    invoke-interface {p1, v0}, Lc5/b;->m(Ljava/lang/String;)V
+
+    .line 74
+    .line 75
+    .line 76
+    return-void
+
+    .line 77
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

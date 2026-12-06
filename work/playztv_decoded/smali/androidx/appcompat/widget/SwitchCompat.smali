@@ -1,10 +1,10 @@
 .class public Landroidx/appcompat/widget/SwitchCompat;
 .super Landroid/widget/CompoundButton;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final o0:Lg5/b;
+.field public static final o0:Lj5/b;
 
 .field public static final p0:[I
 
@@ -78,9 +78,9 @@
 
 .field public k0:Landroid/animation/ObjectAnimator;
 
-.field public l0:Lo/t;
+.field public l0:Lo/s;
 
-.field public m0:Lg1/h;
+.field public m0:Lh1/h;
 
 .field public final n0:Landroid/graphics/Rect;
 
@@ -102,7 +102,7 @@
     .locals 4
 
     .line 1
-    new-instance v0, Lg5/b;
+    new-instance v0, Lj5/b;
 
     .line 2
     .line 3
@@ -110,40 +110,39 @@
 
     .line 4
     .line 5
-    const/16 v2, 0xa
+    const/4 v2, 0x7
 
     .line 6
-    .line 7
     const-class v3, Ljava/lang/Float;
 
+    .line 7
     .line 8
-    .line 9
-    invoke-direct {v0, v3, v1, v2}, Lg5/b;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v1, v2}, Lj5/b;-><init>(Ljava/lang/Class;Ljava/lang/String;I)V
 
+    .line 9
     .line 10
     .line 11
-    .line 12
-    sput-object v0, Landroidx/appcompat/widget/SwitchCompat;->o0:Lg5/b;
+    sput-object v0, Landroidx/appcompat/widget/SwitchCompat;->o0:Lj5/b;
 
+    .line 12
     .line 13
-    .line 14
     const v0, 0x10100a0
 
+    .line 14
     .line 15
     .line 16
-    .line 17
     filled-new-array {v0}, [I
 
+    .line 17
     .line 18
     .line 19
-    .line 20
     move-result-object v0
 
-    .line 21
+    .line 20
     sput-object v0, Landroidx/appcompat/widget/SwitchCompat;->p0:[I
 
+    .line 21
     .line 22
-    .line 23
     return-void
 .end method
 
@@ -238,7 +237,7 @@
     move-result-object v0
 
     .line 44
-    invoke-static {p0, v0}, Lo/y2;->a(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p0, v0}, Lo/w2;->a(Landroid/view/View;Landroid/content/Context;)V
 
     .line 45
     .line 46
@@ -284,7 +283,7 @@
 
     .line 67
     .line 68
-    invoke-static {p1, p2, v0, v5}, Lkc/c;->F(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lkc/c;
+    invoke-static {p1, p2, v0, v5}, Lj4/t0;->D(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lj4/t0;
 
     .line 69
     .line 70
@@ -292,7 +291,7 @@
     move-result-object v10
 
     .line 72
-    iget-object v0, v10, Lkc/c;->w:Ljava/lang/Object;
+    iget-object v0, v10, Lj4/t0;->w:Ljava/lang/Object;
 
     .line 73
     .line 74
@@ -316,7 +315,7 @@
     move-object v3, p2
 
     .line 82
-    invoke-static/range {v0 .. v5}, Lr0/n0;->m(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+    invoke-static/range {v0 .. v5}, Lr0/p0;->m(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
 
     .line 83
     .line 84
@@ -325,7 +324,7 @@
 
     .line 86
     .line 87
-    invoke-virtual {v10, p1}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v10, p1}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 88
     .line 89
@@ -351,7 +350,7 @@
 
     .line 99
     .line 100
-    invoke-virtual {v10, p1}, Lkc/c;->v(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v10, p1}, Lj4/t0;->v(I)Landroid/graphics/drawable/Drawable;
 
     .line 101
     .line 102
@@ -491,7 +490,7 @@
 
     .line 170
     .line 171
-    invoke-virtual {v10, p1}, Lkc/c;->s(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v10, p1}, Lj4/t0;->t(I)Landroid/content/res/ColorStateList;
 
     .line 172
     .line 173
@@ -527,7 +526,7 @@
     move-result p1
 
     .line 188
-    invoke-static {p1, v6}, Lo/k1;->c(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+    invoke-static {p1, v6}, Lo/h1;->c(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
 
     .line 189
     .line 190
@@ -579,7 +578,7 @@
 
     .line 212
     .line 213
-    invoke-virtual {v10, p1}, Lkc/c;->s(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v10, p1}, Lj4/t0;->t(I)Landroid/content/res/ColorStateList;
 
     .line 214
     .line 215
@@ -612,7 +611,7 @@
     move-result p1
 
     .line 229
-    invoke-static {p1, v6}, Lo/k1;->c(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+    invoke-static {p1, v6}, Lo/h1;->c(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
 
     .line 230
     .line 231
@@ -1097,21 +1096,21 @@
     .line 455
     .line 456
     :cond_16
-    new-instance p1, Lo/u0;
+    new-instance p1, Lo/r0;
 
     .line 457
     .line 458
-    invoke-direct {p1, p0}, Lo/u0;-><init>(Landroid/widget/TextView;)V
+    invoke-direct {p1, p0}, Lo/r0;-><init>(Landroid/widget/TextView;)V
 
     .line 459
     .line 460
     .line 461
-    invoke-virtual {p1, v3, v5}, Lo/u0;->f(Landroid/util/AttributeSet;I)V
+    invoke-virtual {p1, v3, v5}, Lo/r0;->f(Landroid/util/AttributeSet;I)V
 
     .line 462
     .line 463
     .line 464
-    invoke-virtual {v10}, Lkc/c;->H()V
+    invoke-virtual {v10}, Lj4/t0;->F()V
 
     .line 465
     .line 466
@@ -1148,7 +1147,7 @@
 
     .line 482
     .line 483
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/t;
+    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/s;
 
     .line 484
     .line 485
@@ -1156,7 +1155,7 @@
     move-result-object p1
 
     .line 487
-    invoke-virtual {p1, v3, v5}, Lo/t;->b(Landroid/util/AttributeSet;I)V
+    invoke-virtual {p1, v3, v5}, Lo/s;->b(Landroid/util/AttributeSet;I)V
 
     .line 488
     .line 489
@@ -1182,11 +1181,11 @@
     return-void
 .end method
 
-.method private getEmojiTextViewHelper()Lo/t;
+.method private getEmojiTextViewHelper()Lo/s;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->l0:Lo/t;
+    iget-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->l0:Lo/s;
 
     .line 2
     .line 3
@@ -1194,21 +1193,21 @@
 
     .line 4
     .line 5
-    new-instance v0, Lo/t;
+    new-instance v0, Lo/s;
 
     .line 6
     .line 7
-    invoke-direct {v0, p0}, Lo/t;-><init>(Landroid/widget/TextView;)V
+    invoke-direct {v0, p0}, Lo/s;-><init>(Landroid/widget/TextView;)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->l0:Lo/t;
+    iput-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->l0:Lo/s;
 
     .line 11
     .line 12
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->l0:Lo/t;
+    iget-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->l0:Lo/s;
 
     .line 13
     .line 14
@@ -1252,7 +1251,7 @@
     .locals 2
 
     .line 1
-    sget-boolean v0, Lo/r3;->a:Z
+    sget-boolean v0, Lo/p3;->a:Z
 
     .line 2
     .line 3
@@ -1347,7 +1346,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0}, Lo/k1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
+    invoke-static {v0}, Lo/h1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
 
     .line 15
     .line 16
@@ -1359,7 +1358,7 @@
 
     .line 19
     :cond_0
-    sget-object v0, Lo/k1;->c:Landroid/graphics/Rect;
+    sget-object v0, Lo/h1;->c:Landroid/graphics/Rect;
 
     .line 20
     .line 21
@@ -1421,7 +1420,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/t;
+    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/s;
 
     .line 4
     .line 5
@@ -1429,15 +1428,15 @@
     move-result-object v0
 
     .line 7
-    iget-object v0, v0, Lo/t;->b:Lwb/c;
+    iget-object v0, v0, Lo/s;->b:Lx5/d;
 
     .line 8
     .line 9
-    iget-object v0, v0, Lwb/c;->u:Ljava/lang/Object;
+    iget-object v0, v0, Lx5/d;->u:Ljava/lang/Object;
 
     .line 10
     .line 11
-    check-cast v0, Lff/l;
+    check-cast v0, Lg8/g;
 
     .line 12
     .line 13
@@ -1445,7 +1444,7 @@
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Lff/l;->R(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+    invoke-virtual {v0, v1}, Lg8/g;->K(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
 
     .line 16
     .line 17
@@ -1502,7 +1501,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/t;
+    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/s;
 
     .line 4
     .line 5
@@ -1510,15 +1509,15 @@
     move-result-object v0
 
     .line 7
-    iget-object v0, v0, Lo/t;->b:Lwb/c;
+    iget-object v0, v0, Lo/s;->b:Lx5/d;
 
     .line 8
     .line 9
-    iget-object v0, v0, Lwb/c;->u:Ljava/lang/Object;
+    iget-object v0, v0, Lx5/d;->u:Ljava/lang/Object;
 
     .line 10
     .line 11
-    check-cast v0, Lff/l;
+    check-cast v0, Lg8/g;
 
     .line 12
     .line 13
@@ -1526,7 +1525,7 @@
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Lff/l;->R(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+    invoke-virtual {v0, v1}, Lg8/g;->K(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
 
     .line 16
     .line 17
@@ -1847,7 +1846,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->m0:Lg1/h;
+    iget-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->m0:Lh1/h;
 
     .line 2
     .line 3
@@ -1855,23 +1854,23 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->l0:Lo/t;
+    iget-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->l0:Lo/s;
 
     .line 6
     .line 7
-    iget-object v0, v0, Lo/t;->b:Lwb/c;
+    iget-object v0, v0, Lo/s;->b:Lx5/d;
 
     .line 8
     .line 9
-    iget-object v0, v0, Lwb/c;->u:Ljava/lang/Object;
+    iget-object v0, v0, Lx5/d;->u:Ljava/lang/Object;
 
     .line 10
     .line 11
-    check-cast v0, Lff/l;
+    check-cast v0, Lg8/g;
 
     .line 12
     .line 13
-    invoke-virtual {v0}, Lff/l;->B()Z
+    invoke-virtual {v0}, Lg8/g;->t()Z
 
     .line 14
     .line 15
@@ -1887,7 +1886,7 @@
 
     .line 20
     :cond_0
-    sget-object v0, Landroidx/emoji2/text/m;->k:Landroidx/emoji2/text/m;
+    sget-object v0, Lf1/k;->k:Lf1/k;
 
     .line 21
     .line 22
@@ -1895,7 +1894,7 @@
 
     .line 23
     .line 24
-    invoke-static {}, Landroidx/emoji2/text/m;->a()Landroidx/emoji2/text/m;
+    invoke-static {}, Lf1/k;->a()Lf1/k;
 
     .line 25
     .line 26
@@ -1903,7 +1902,7 @@
     move-result-object v0
 
     .line 28
-    invoke-virtual {v0}, Landroidx/emoji2/text/m;->b()I
+    invoke-virtual {v0}, Lf1/k;->b()I
 
     .line 29
     .line 30
@@ -1923,20 +1922,20 @@
     .line 36
     .line 37
     :cond_1
-    new-instance v1, Lg1/h;
+    new-instance v1, Lh1/h;
 
     .line 38
     .line 39
-    invoke-direct {v1, p0}, Lg1/h;-><init>(Landroidx/appcompat/widget/SwitchCompat;)V
+    invoke-direct {v1, p0}, Lh1/h;-><init>(Landroidx/appcompat/widget/SwitchCompat;)V
 
     .line 40
     .line 41
     .line 42
-    iput-object v1, p0, Landroidx/appcompat/widget/SwitchCompat;->m0:Lg1/h;
+    iput-object v1, p0, Landroidx/appcompat/widget/SwitchCompat;->m0:Lh1/h;
 
     .line 43
     .line 44
-    invoke-virtual {v0, v1}, Landroidx/emoji2/text/m;->f(Landroidx/emoji2/text/j;)V
+    invoke-virtual {v0, v1}, Lf1/k;->f(Lf1/i;)V
 
     .line 45
     .line 46
@@ -1985,7 +1984,7 @@
 
     .line 17
     .line 18
-    invoke-static {v5}, Lo/k1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
+    invoke-static {v5}, Lo/h1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
 
     .line 19
     .line 20
@@ -1997,7 +1996,7 @@
 
     .line 23
     :cond_0
-    sget-object v5, Lo/k1;->c:Landroid/graphics/Rect;
+    sget-object v5, Lo/h1;->c:Landroid/graphics/Rect;
 
     .line 24
     .line 25
@@ -2350,7 +2349,7 @@
     .locals 2
 
     .line 1
-    sget-boolean v0, Lo/r3;->a:Z
+    sget-boolean v0, Lo/p3;->a:Z
 
     .line 2
     .line 3
@@ -2431,7 +2430,7 @@
     .locals 2
 
     .line 1
-    sget-boolean v0, Lo/r3;->a:Z
+    sget-boolean v0, Lo/p3;->a:Z
 
     .line 2
     .line 3
@@ -2520,7 +2519,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0}, Lz7/a;->w(Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode$Callback;
+    invoke-static {v0}, Lcom/bumptech/glide/d;->O(Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode$Callback;
 
     .line 6
     .line 7
@@ -2881,7 +2880,7 @@
 
     .line 36
     .line 37
-    invoke-static {v4}, Lo/k1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
+    invoke-static {v4}, Lo/h1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
 
     .line 38
     .line 39
@@ -3360,7 +3359,7 @@
 
     .line 24
     .line 25
-    invoke-static {p2}, Lo/k1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
+    invoke-static {p2}, Lo/h1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
 
     .line 26
     .line 27
@@ -3414,7 +3413,7 @@
 
     .line 49
     :goto_1
-    sget-boolean p2, Lo/r3;->a:Z
+    sget-boolean p2, Lo/p3;->a:Z
 
     .line 50
     .line 51
@@ -4016,7 +4015,7 @@
 
     .line 163
     .line 164
-    invoke-static {v4}, Lo/k1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
+    invoke-static {v4}, Lo/h1;->b(Landroid/graphics/drawable/Drawable;)Landroid/graphics/Rect;
 
     .line 165
     .line 166
@@ -4337,7 +4336,7 @@
 
     .line 62
     :goto_0
-    sget-boolean v0, Lo/r3;->a:Z
+    sget-boolean v0, Lo/p3;->a:Z
 
     .line 63
     .line 64
@@ -4616,7 +4615,7 @@
 
     .line 190
     .line 191
-    sget-boolean v1, Lo/r3;->a:Z
+    sget-boolean v1, Lo/p3;->a:Z
 
     .line 192
     .line 193
@@ -4930,7 +4929,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/t;
+    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/s;
 
     .line 5
     .line 6
@@ -4938,7 +4937,7 @@
     move-result-object v0
 
     .line 8
-    invoke-virtual {v0, p1}, Lo/t;->c(Z)V
+    invoke-virtual {v0, p1}, Lo/s;->c(Z)V
 
     .line 9
     .line 10
@@ -5019,11 +5018,11 @@
     move-object v6, v0
 
     .line 35
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 36
     .line 37
-    new-instance v0, Lr0/a0;
+    new-instance v0, Lr0/c0;
 
     .line 38
     .line 39
@@ -5034,12 +5033,12 @@
     const/4 v5, 0x2
 
     .line 42
-    invoke-direct/range {v0 .. v5}, Lr0/a0;-><init>(ILjava/lang/Class;III)V
+    invoke-direct/range {v0 .. v5}, Lr0/c0;-><init>(ILjava/lang/Class;III)V
 
     .line 43
     .line 44
     .line 45
-    invoke-virtual {v0, p0, v6}, Lf1/c;->f(Landroid/view/View;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, v6}, Lce/f;->f(Landroid/view/View;Ljava/lang/Object;)V
 
     .line 46
     .line 47
@@ -5088,11 +5087,11 @@
     move-object v6, v0
 
     .line 68
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 69
     .line 70
-    new-instance v0, Lr0/a0;
+    new-instance v0, Lr0/c0;
 
     .line 71
     .line 72
@@ -5103,12 +5102,12 @@
     const/4 v5, 0x2
 
     .line 75
-    invoke-direct/range {v0 .. v5}, Lr0/a0;-><init>(ILjava/lang/Class;III)V
+    invoke-direct/range {v0 .. v5}, Lr0/c0;-><init>(ILjava/lang/Class;III)V
 
     .line 76
     .line 77
     .line 78
-    invoke-virtual {v0, p0, v6}, Lf1/c;->f(Landroid/view/View;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, v6}, Lce/f;->f(Landroid/view/View;Ljava/lang/Object;)V
 
     .line 79
     .line 80
@@ -5168,7 +5167,7 @@
 
     .line 104
     .line 105
-    sget-object v1, Landroidx/appcompat/widget/SwitchCompat;->o0:Lg5/b;
+    sget-object v1, Landroidx/appcompat/widget/SwitchCompat;->o0:Lj5/b;
 
     .line 106
     .line 107
@@ -5249,7 +5248,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1, p0}, Lz7/a;->x(Landroid/view/ActionMode$Callback;Landroid/widget/TextView;)Landroid/view/ActionMode$Callback;
+    invoke-static {p1, p0}, Lcom/bumptech/glide/d;->P(Landroid/view/ActionMode$Callback;Landroid/widget/TextView;)Landroid/view/ActionMode$Callback;
 
     .line 2
     .line 3
@@ -5269,7 +5268,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/t;
+    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/s;
 
     .line 2
     .line 3
@@ -5277,7 +5276,7 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {v0, p1}, Lo/t;->d(Z)V
+    invoke-virtual {v0, p1}, Lo/s;->d(Z)V
 
     .line 6
     .line 7
@@ -5328,7 +5327,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/t;
+    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Lo/s;
 
     .line 2
     .line 3
@@ -5336,7 +5335,7 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {v0, p1}, Lo/t;->a([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+    invoke-virtual {v0, p1}, Lo/s;->a([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
 
     .line 6
     .line 7
@@ -5578,11 +5577,11 @@
 
     .line 33
     :cond_0
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 34
     .line 35
-    new-instance v0, Lr0/a0;
+    new-instance v0, Lr0/c0;
 
     .line 36
     .line 37
@@ -5601,12 +5600,12 @@
 
     .line 43
     .line 44
-    invoke-direct/range {v0 .. v5}, Lr0/a0;-><init>(ILjava/lang/Class;III)V
+    invoke-direct/range {v0 .. v5}, Lr0/c0;-><init>(ILjava/lang/Class;III)V
 
     .line 45
     .line 46
     .line 47
-    invoke-virtual {v0, p0, p1}, Lf1/c;->f(Landroid/view/View;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, p1}, Lce/f;->f(Landroid/view/View;Ljava/lang/Object;)V
 
     .line 48
     .line 49
@@ -5682,11 +5681,11 @@
 
     .line 33
     :cond_0
-    sget-object v0, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 34
     .line 35
-    new-instance v0, Lr0/a0;
+    new-instance v0, Lr0/c0;
 
     .line 36
     .line 37
@@ -5705,12 +5704,12 @@
 
     .line 43
     .line 44
-    invoke-direct/range {v0 .. v5}, Lr0/a0;-><init>(ILjava/lang/Class;III)V
+    invoke-direct/range {v0 .. v5}, Lr0/c0;-><init>(ILjava/lang/Class;III)V
 
     .line 45
     .line 46
     .line 47
-    invoke-virtual {v0, p0, p1}, Lf1/c;->f(Landroid/view/View;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, p1}, Lce/f;->f(Landroid/view/View;Ljava/lang/Object;)V
 
     .line 48
     .line 49
@@ -5790,7 +5789,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p1}, Li5/a;->p(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Landroid/support/v4/media/session/b;->s(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
@@ -5923,7 +5922,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p1}, Li5/a;->p(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Landroid/support/v4/media/session/b;->s(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7

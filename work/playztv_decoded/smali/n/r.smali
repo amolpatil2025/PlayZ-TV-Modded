@@ -1,19 +1,19 @@
 .class public final Ln/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/view/MenuItem$OnMenuItemClickListener;
+.implements Landroid/view/MenuItem$OnActionExpandListener;
 
 
 # instance fields
-.field public final a:Landroid/view/MenuItem$OnMenuItemClickListener;
+.field public final a:Landroid/view/MenuItem$OnActionExpandListener;
 
-.field public final synthetic b:Ln/s;
+.field public final synthetic b:Ln/t;
 
 
 # direct methods
-.method public constructor <init>(Ln/s;Landroid/view/MenuItem$OnMenuItemClickListener;)V
+.method public constructor <init>(Ln/t;Landroid/view/MenuItem$OnActionExpandListener;)V
     .locals 0
 
     .line 1
@@ -22,11 +22,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ln/r;->b:Ln/s;
+    iput-object p1, p0, Ln/r;->b:Ln/t;
 
     .line 5
     .line 6
-    iput-object p2, p0, Ln/r;->a:Landroid/view/MenuItem$OnMenuItemClickListener;
+    iput-object p2, p0, Ln/r;->a:Landroid/view/MenuItem$OnActionExpandListener;
 
     .line 7
     .line 8
@@ -35,15 +35,15 @@
 
 
 # virtual methods
-.method public final onMenuItemClick(Landroid/view/MenuItem;)Z
+.method public final onMenuItemActionCollapse(Landroid/view/MenuItem;)Z
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ln/r;->b:Ln/s;
+    iget-object v0, p0, Ln/r;->b:Ln/t;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Landroidx/fragment/app/g;->h(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+    invoke-virtual {v0, p1}, Lh/y;->h(Landroid/view/MenuItem;)Landroid/view/MenuItem;
 
     .line 4
     .line 5
@@ -51,11 +51,42 @@
     move-result-object p1
 
     .line 7
-    iget-object v0, p0, Ln/r;->a:Landroid/view/MenuItem$OnMenuItemClickListener;
+    iget-object v0, p0, Ln/r;->a:Landroid/view/MenuItem$OnActionExpandListener;
 
     .line 8
     .line 9
-    invoke-interface {v0, p1}, Landroid/view/MenuItem$OnMenuItemClickListener;->onMenuItemClick(Landroid/view/MenuItem;)Z
+    invoke-interface {v0, p1}, Landroid/view/MenuItem$OnActionExpandListener;->onMenuItemActionCollapse(Landroid/view/MenuItem;)Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    return p1
+.end method
+
+.method public final onMenuItemActionExpand(Landroid/view/MenuItem;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ln/r;->b:Ln/t;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lh/y;->h(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    iget-object v0, p0, Ln/r;->a:Landroid/view/MenuItem$OnActionExpandListener;
+
+    .line 8
+    .line 9
+    invoke-interface {v0, p1}, Landroid/view/MenuItem$OnActionExpandListener;->onMenuItemActionExpand(Landroid/view/MenuItem;)Z
 
     .line 10
     .line 11

@@ -1,12 +1,12 @@
 .class public final Lcom/google/firebase/sessions/SessionLifecycleService;
 .super Landroid/app/Service;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
 .field public final u:Landroid/os/HandlerThread;
 
-.field public v:Lcc/q0;
+.field public v:Lic/p0;
 
 .field public w:Landroid/os/Messenger;
 
@@ -122,7 +122,7 @@
 
     .line 38
     .line 39
-    invoke-static {p1}, Lc/a;->g(Landroid/content/Intent;)Ljava/lang/Object;
+    invoke-static {p1}, Lc/a;->j(Landroid/content/Intent;)Ljava/lang/Object;
 
     .line 40
     .line 41
@@ -177,7 +177,7 @@
 
     .line 63
     .line 64
-    iget-object p1, p0, Lcom/google/firebase/sessions/SessionLifecycleService;->v:Lcc/q0;
+    iget-object p1, p0, Lcom/google/firebase/sessions/SessionLifecycleService;->v:Lic/p0;
 
     .line 65
     .line 66
@@ -232,7 +232,7 @@
     .line 7
     .line 8
     .line 9
-    new-instance v1, Lcc/q0;
+    new-instance v1, Lic/p0;
 
     .line 10
     .line 11
@@ -248,17 +248,17 @@
 
     .line 16
     .line 17
-    invoke-static {v0, v2}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-direct {v1, v0}, Lcc/q0;-><init>(Landroid/os/Looper;)V
+    invoke-direct {v1, v0}, Lic/p0;-><init>(Landroid/os/Looper;)V
 
     .line 21
     .line 22
     .line 23
-    iput-object v1, p0, Lcom/google/firebase/sessions/SessionLifecycleService;->v:Lcc/q0;
+    iput-object v1, p0, Lcom/google/firebase/sessions/SessionLifecycleService;->v:Lic/p0;
 
     .line 24
     .line 25
@@ -266,7 +266,7 @@
 
     .line 26
     .line 27
-    iget-object v1, p0, Lcom/google/firebase/sessions/SessionLifecycleService;->v:Lcc/q0;
+    iget-object v1, p0, Lcom/google/firebase/sessions/SessionLifecycleService;->v:Lic/p0;
 
     .line 28
     .line 29

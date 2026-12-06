@@ -1,16 +1,16 @@
 .class public final Landroidx/lifecycle/ProcessLifecycleInitializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lc5/b;
+.implements Lf5/b;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lc5/b;"
+        "Lf5/b;"
     }
 .end annotation
 
@@ -34,7 +34,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lrd/q;->u:Lrd/q;
+    sget-object v0, Lbe/t;->u:Lbe/t;
 
     .line 2
     .line 3
@@ -49,12 +49,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p1}, Lc5/a;->c(Landroid/content/Context;)Lc5/a;
+    invoke-static {p1}, Lf5/a;->c(Landroid/content/Context;)Lf5/a;
 
     .line 7
     .line 8
@@ -66,7 +66,7 @@
 
     .line 11
     .line 12
-    invoke-static {v0, v1}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -75,7 +75,7 @@
 
     .line 16
     .line 17
-    iget-object v0, v0, Lc5/a;->b:Ljava/util/HashSet;
+    iget-object v0, v0, Lf5/a;->b:Ljava/util/HashSet;
 
     .line 18
     .line 19
@@ -126,7 +126,7 @@
     move-result-object v0
 
     .line 41
-    invoke-static {v0, v1}, Lee/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Loe/g;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 42
     .line 43
@@ -150,7 +150,7 @@
     .line 53
     .line 54
     :goto_0
-    sget-object v0, Landroidx/lifecycle/e0;->C:Landroidx/lifecycle/e0;
+    sget-object v0, Landroidx/lifecycle/f0;->C:Landroidx/lifecycle/f0;
 
     .line 55
     .line 56
@@ -168,11 +168,11 @@
     .line 62
     .line 63
     .line 64
-    iput-object v2, v0, Landroidx/lifecycle/e0;->y:Landroid/os/Handler;
+    iput-object v2, v0, Landroidx/lifecycle/f0;->y:Landroid/os/Handler;
 
     .line 65
     .line 66
-    iget-object v2, v0, Landroidx/lifecycle/e0;->z:Landroidx/lifecycle/u;
+    iget-object v2, v0, Landroidx/lifecycle/f0;->z:Landroidx/lifecycle/u;
 
     .line 67
     .line 68
@@ -193,7 +193,7 @@
     move-result-object p1
 
     .line 77
-    invoke-static {p1, v1}, Lee/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, Loe/g;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 78
     .line 79
@@ -202,11 +202,11 @@
 
     .line 81
     .line 82
-    new-instance v1, Landroidx/lifecycle/d0;
+    new-instance v1, Landroidx/lifecycle/e0;
 
     .line 83
     .line 84
-    invoke-direct {v1, v0}, Landroidx/lifecycle/d0;-><init>(Landroidx/lifecycle/e0;)V
+    invoke-direct {v1, v0}, Landroidx/lifecycle/e0;-><init>(Landroidx/lifecycle/f0;)V
 
     .line 85
     .line 86

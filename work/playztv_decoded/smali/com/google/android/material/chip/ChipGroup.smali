@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/chip/ChipGroup;
-.super Li9/e;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ln9/f;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -8,13 +8,13 @@
 
 
 # instance fields
-.field public A:La9/i;
+.field public A:Lf9/i;
 
-.field public final B:Li9/a;
+.field public final B:Ln9/a;
 
 .field public final C:I
 
-.field public final D:La9/j;
+.field public final D:Lf9/j;
 
 .field public y:I
 
@@ -26,7 +26,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lp8/l;->Widget_MaterialComponents_ChipGroup:I
+    sget v0, Lu8/l;->Widget_MaterialComponents_ChipGroup:I
 
     .line 2
     .line 3
@@ -41,7 +41,7 @@
     .locals 8
 
     .line 1
-    sget v3, Lp8/c;->chipGroupStyle:I
+    sget v3, Lu8/c;->chipGroupStyle:I
 
     .line 2
     .line 3
@@ -49,7 +49,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, p2, v3, v4}, Lx9/a;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {p1, p2, v3, v4}, Lca/a;->a(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     .line 6
     .line 7
@@ -65,7 +65,7 @@
     const/4 v6, 0x0
 
     .line 13
-    iput-boolean v6, p0, Li9/e;->w:Z
+    iput-boolean v6, p0, Ln9/f;->w:Z
 
     .line 14
     .line 15
@@ -77,7 +77,7 @@
     move-result-object p1
 
     .line 19
-    sget-object v0, Lp8/m;->FlowLayout:[I
+    sget-object v0, Lu8/m;->FlowLayout:[I
 
     .line 20
     .line 21
@@ -89,7 +89,7 @@
     move-result-object p1
 
     .line 25
-    sget v0, Lp8/m;->FlowLayout_lineSpacing:I
+    sget v0, Lu8/m;->FlowLayout_lineSpacing:I
 
     .line 26
     .line 27
@@ -101,11 +101,11 @@
     move-result v0
 
     .line 31
-    iput v0, p0, Li9/e;->u:I
+    iput v0, p0, Ln9/f;->u:I
 
     .line 32
     .line 33
-    sget v0, Lp8/m;->FlowLayout_itemSpacing:I
+    sget v0, Lu8/m;->FlowLayout_itemSpacing:I
 
     .line 34
     .line 35
@@ -117,7 +117,7 @@
     move-result v0
 
     .line 39
-    iput v0, p0, Li9/e;->v:I
+    iput v0, p0, Ln9/f;->v:I
 
     .line 40
     .line 41
@@ -126,29 +126,29 @@
     .line 42
     .line 43
     .line 44
-    new-instance p1, Li9/a;
+    new-instance p1, Ln9/a;
 
     .line 45
     .line 46
-    invoke-direct {p1}, Li9/a;-><init>()V
+    invoke-direct {p1}, Ln9/a;-><init>()V
 
     .line 47
     .line 48
     .line 49
-    iput-object p1, p0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
+    iput-object p1, p0, Lcom/google/android/material/chip/ChipGroup;->B:Ln9/a;
 
     .line 50
     .line 51
-    new-instance v7, La9/j;
+    new-instance v7, Lf9/j;
 
     .line 52
     .line 53
-    invoke-direct {v7, p0}, La9/j;-><init>(Lcom/google/android/material/chip/ChipGroup;)V
+    invoke-direct {v7, p0}, Lf9/j;-><init>(Lcom/google/android/material/chip/ChipGroup;)V
 
     .line 54
     .line 55
     .line 56
-    iput-object v7, p0, Lcom/google/android/material/chip/ChipGroup;->D:La9/j;
+    iput-object v7, p0, Lcom/google/android/material/chip/ChipGroup;->D:Lf9/j;
 
     .line 57
     .line 58
@@ -160,7 +160,7 @@
     move-result-object v0
 
     .line 62
-    sget-object v2, Lp8/m;->ChipGroup:[I
+    sget-object v2, Lu8/m;->ChipGroup:[I
 
     .line 63
     .line 64
@@ -171,7 +171,7 @@
     move-object v1, p2
 
     .line 67
-    invoke-static/range {v0 .. v5}, Li9/n;->d(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
+    invoke-static/range {v0 .. v5}, Ln9/o;->d(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
     .line 68
     .line 69
@@ -179,7 +179,7 @@
     move-result-object p2
 
     .line 71
-    sget v0, Lp8/m;->ChipGroup_chipSpacing:I
+    sget v0, Lu8/m;->ChipGroup_chipSpacing:I
 
     .line 72
     .line 73
@@ -191,7 +191,7 @@
     move-result v0
 
     .line 77
-    sget v1, Lp8/m;->ChipGroup_chipSpacingHorizontal:I
+    sget v1, Lu8/m;->ChipGroup_chipSpacingHorizontal:I
 
     .line 78
     .line 79
@@ -208,7 +208,7 @@
     .line 84
     .line 85
     .line 86
-    sget v1, Lp8/m;->ChipGroup_chipSpacingVertical:I
+    sget v1, Lu8/m;->ChipGroup_chipSpacingVertical:I
 
     .line 87
     .line 88
@@ -225,7 +225,7 @@
     .line 93
     .line 94
     .line 95
-    sget v0, Lp8/m;->ChipGroup_singleLine:I
+    sget v0, Lu8/m;->ChipGroup_singleLine:I
 
     .line 96
     .line 97
@@ -242,7 +242,7 @@
     .line 102
     .line 103
     .line 104
-    sget v0, Lp8/m;->ChipGroup_singleSelection:I
+    sget v0, Lu8/m;->ChipGroup_singleSelection:I
 
     .line 105
     .line 106
@@ -259,7 +259,7 @@
     .line 111
     .line 112
     .line 113
-    sget v0, Lp8/m;->ChipGroup_selectionRequired:I
+    sget v0, Lu8/m;->ChipGroup_selectionRequired:I
 
     .line 114
     .line 115
@@ -276,7 +276,7 @@
     .line 120
     .line 121
     .line 122
-    sget v0, Lp8/m;->ChipGroup_checkedChip:I
+    sget v0, Lu8/m;->ChipGroup_checkedChip:I
 
     .line 123
     .line 124
@@ -300,32 +300,32 @@
     .line 132
     .line 133
     .line 134
-    new-instance p2, Lu5/e;
+    new-instance p2, Lx5/d;
 
     .line 135
     .line 136
-    const/4 v0, 0x1
+    invoke-direct {p2, p0}, Lx5/d;-><init>(Ljava/lang/Object;)V
 
     .line 137
-    invoke-direct {p2, v0, p0}, Lu5/e;-><init>(ILjava/lang/Object;)V
-
     .line 138
     .line 139
-    .line 140
-    iput-object p2, p1, Li9/a;->c:Lu5/e;
+    iput-object p2, p1, Ln9/a;->e:Ljava/lang/Object;
 
+    .line 140
     .line 141
-    .line 142
     invoke-super {p0, v7}, Landroid/view/ViewGroup;->setOnHierarchyChangeListener(Landroid/view/ViewGroup$OnHierarchyChangeListener;)V
 
+    .line 142
     .line 143
     .line 144
-    .line 145
-    sget-object p1, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
+    .line 145
     .line 146
+    const/4 p1, 0x1
+
     .line 147
-    invoke-virtual {p0, v0}, Landroid/view/View;->setImportantForAccessibility(I)V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setImportantForAccessibility(I)V
 
     .line 148
     .line 149
@@ -426,7 +426,7 @@
 
     .line 6
     .line 7
-    instance-of p1, p1, La9/g;
+    instance-of p1, p1, Lf9/g;
 
     .line 8
     .line 9
@@ -451,7 +451,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, La9/g;
+    new-instance v0, Lf9/g;
 
     .line 2
     .line 3
@@ -470,7 +470,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, La9/g;
+    new-instance v0, Lf9/g;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -486,7 +486,7 @@
     .locals 1
 
     .line 3
-    new-instance v0, La9/g;
+    new-instance v0, Lf9/g;
 
     .line 4
     invoke-direct {v0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
@@ -498,11 +498,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Ln9/a;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Li9/a;->c()I
+    invoke-virtual {v0}, Ln9/a;->c()I
 
     .line 4
     .line 5
@@ -525,11 +525,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Ln9/a;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p0}, Li9/a;->b(Landroid/view/ViewGroup;)Ljava/util/ArrayList;
+    invoke-virtual {v0, p0}, Ln9/a;->b(Landroid/view/ViewGroup;)Ljava/util/ArrayList;
 
     .line 4
     .line 5
@@ -582,59 +582,63 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Ln9/a;
 
     .line 10
     .line 11
-    iget-object v2, v0, Li9/a;->a:Ljava/util/HashMap;
+    iget-object v2, v0, Ln9/a;->c:Ljava/lang/Object;
 
     .line 12
     .line 13
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    check-cast v2, Ljava/util/HashMap;
 
     .line 14
     .line 15
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 16
+    .line 17
+    .line 18
     move-result-object v1
 
-    .line 17
+    .line 19
     invoke-virtual {v2, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 18
-    .line 19
     .line 20
+    .line 21
+    .line 22
     move-result-object v1
 
-    .line 21
-    check-cast v1, Li9/h;
-
-    .line 22
     .line 23
-    if-nez v1, :cond_0
+    check-cast v1, Ln9/i;
 
     .line 24
     .line 25
-    goto :goto_0
+    if-nez v1, :cond_0
 
     .line 26
-    :cond_0
-    invoke-virtual {v0, v1}, Li9/a;->a(Li9/h;)Z
-
     .line 27
+    goto :goto_0
+
     .line 28
+    :cond_0
+    invoke-virtual {v0, v1}, Ln9/a;->a(Ln9/i;)Z
+
     .line 29
+    .line 30
+    .line 31
     move-result v1
 
-    .line 30
-    if-eqz v1, :cond_1
-
-    .line 31
     .line 32
-    invoke-virtual {v0}, Li9/a;->d()V
+    if-eqz v1, :cond_1
 
     .line 33
     .line 34
+    invoke-virtual {v0}, Ln9/a;->d()V
+
     .line 35
+    .line 36
+    .line 37
     :cond_1
     :goto_0
     return-void
@@ -649,7 +653,7 @@
     .line 2
     .line 3
     .line 4
-    iget-boolean v0, p0, Li9/e;->w:Z
+    iget-boolean v0, p0, Ln9/f;->w:Z
 
     .line 5
     .line 6
@@ -673,7 +677,7 @@
 
     .line 14
     :goto_0
-    invoke-virtual {p0}, Li9/e;->getRowCount()I
+    invoke-virtual {p0}, Ln9/f;->getRowCount()I
 
     .line 15
     .line 16
@@ -681,11 +685,11 @@
     move-result v1
 
     .line 18
-    iget-object v2, p0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
+    iget-object v2, p0, Lcom/google/android/material/chip/ChipGroup;->B:Ln9/a;
 
     .line 19
     .line 20
-    iget-boolean v2, v2, Li9/a;->d:Z
+    iget-boolean v2, v2, Ln9/a;->a:Z
 
     .line 21
     .line 22
@@ -756,7 +760,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Li9/e;->setItemSpacing(I)V
+    invoke-virtual {p0, p1}, Ln9/f;->setItemSpacing(I)V
 
     .line 8
     .line 9
@@ -842,7 +846,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0, p1}, Li9/e;->setLineSpacing(I)V
+    invoke-virtual {p0, p1}, Ln9/f;->setLineSpacing(I)V
 
     .line 8
     .line 9
@@ -950,7 +954,7 @@
     throw p1
 .end method
 
-.method public setOnCheckedChangeListener(La9/h;)V
+.method public setOnCheckedChangeListener(Lf9/h;)V
     .locals 0
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
@@ -963,7 +967,7 @@
     const/4 p1, 0x0
 
     .line 4
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipGroup;->setOnCheckedStateChangeListener(La9/i;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipGroup;->setOnCheckedStateChangeListener(Lf9/i;)V
 
     .line 5
     .line 6
@@ -972,16 +976,16 @@
 
     .line 8
     :cond_0
-    new-instance p1, Lwb/c;
+    new-instance p1, Lcc/c;
 
     .line 9
     .line 10
-    invoke-direct {p1, p0}, Lwb/c;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p1, p0}, Lcc/c;-><init>(Ljava/lang/Object;)V
 
     .line 11
     .line 12
     .line 13
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipGroup;->setOnCheckedStateChangeListener(La9/i;)V
+    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipGroup;->setOnCheckedStateChangeListener(Lf9/i;)V
 
     .line 14
     .line 15
@@ -989,11 +993,11 @@
     return-void
 .end method
 
-.method public setOnCheckedStateChangeListener(La9/i;)V
+.method public setOnCheckedStateChangeListener(Lf9/i;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/google/android/material/chip/ChipGroup;->A:La9/i;
+    iput-object p1, p0, Lcom/google/android/material/chip/ChipGroup;->A:Lf9/i;
 
     .line 2
     .line 3
@@ -1004,11 +1008,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->D:La9/j;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->D:Lf9/j;
 
     .line 2
     .line 3
-    iput-object p1, v0, La9/j;->u:Landroid/view/ViewGroup$OnHierarchyChangeListener;
+    iput-object p1, v0, Lf9/j;->u:Landroid/view/ViewGroup$OnHierarchyChangeListener;
 
     .line 4
     .line 5
@@ -1019,11 +1023,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Ln9/a;
 
     .line 2
     .line 3
-    iput-boolean p1, v0, Li9/a;->e:Z
+    iput-boolean p1, v0, Ln9/a;->b:Z
 
     .line 4
     .line 5
@@ -1095,7 +1099,7 @@
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Li9/e;->setSingleLine(Z)V
+    invoke-super {p0, p1}, Ln9/f;->setSingleLine(Z)V
 
     return-void
 .end method
@@ -1121,24 +1125,28 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Li9/a;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipGroup;->B:Ln9/a;
 
-    iget-boolean v1, v0, Li9/a;->d:Z
+    iget-boolean v1, v0, Ln9/a;->a:Z
 
     if-eq v1, p1, :cond_1
 
     .line 2
-    iput-boolean p1, v0, Li9/a;->d:Z
+    iput-boolean p1, v0, Ln9/a;->a:Z
 
     .line 3
-    iget-object p1, v0, Li9/a;->b:Ljava/util/HashSet;
+    iget-object p1, v0, Ln9/a;->d:Ljava/lang/Object;
+
+    check-cast p1, Ljava/util/HashSet;
 
     invoke-virtual {p1}, Ljava/util/HashSet;->isEmpty()Z
 
     move-result p1
 
     .line 4
-    iget-object v1, v0, Li9/a;->a:Ljava/util/HashMap;
+    iget-object v1, v0, Ln9/a;->c:Ljava/lang/Object;
+
+    check-cast v1, Ljava/util/HashMap;
 
     invoke-virtual {v1}, Ljava/util/HashMap;->values()Ljava/util/Collection;
 
@@ -1159,12 +1167,12 @@
 
     move-result-object v2
 
-    check-cast v2, Li9/h;
+    check-cast v2, Ln9/i;
 
     const/4 v3, 0x0
 
     .line 5
-    invoke-virtual {v0, v2, v3}, Li9/a;->e(Li9/h;Z)Z
+    invoke-virtual {v0, v2, v3}, Ln9/a;->g(Ln9/i;Z)Z
 
     goto :goto_0
 
@@ -1172,7 +1180,7 @@
     if-nez p1, :cond_1
 
     .line 6
-    invoke-virtual {v0}, Li9/a;->d()V
+    invoke-virtual {v0}, Ln9/a;->d()V
 
     :cond_1
     return-void

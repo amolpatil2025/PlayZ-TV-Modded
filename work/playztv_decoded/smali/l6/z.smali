@@ -1,101 +1,45 @@
 .class public final Ll6/z;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Le6/a0;
+.implements Ll6/r;
 
 
 # instance fields
-.field public final synthetic u:I
+.field public final synthetic a:I
 
-.field public final v:Ljava/lang/Object;
+.field public final b:Ll6/r;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public synthetic constructor <init>(Ll6/r;I)V
     .locals 0
 
     .line 1
-    iput p1, p0, Ll6/z;->u:I
+    iput p2, p0, Ll6/z;->a:I
 
-    iput-object p2, p0, Ll6/z;->v:Ljava/lang/Object;
+    .line 2
+    .line 3
+    iput-object p1, p0, Ll6/z;->b:Ll6/r;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/io/File;)V
-    .locals 1
-
-    const/4 v0, 0x3
-
-    iput v0, p0, Ll6/z;->u:I
-
+    .line 4
     .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    const-string v0, "Argument must not be null"
-
-    invoke-static {p1, v0}, Lx6/f;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 7
-    iput-object p1, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>([B)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, Ll6/z;->u:I
-
-    .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 3
-    const-string v0, "Argument must not be null"
-
-    invoke-static {p1, v0}, Lx6/f;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    iput-object p1, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method private final a()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final e()V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method private final f()V
-    .locals 0
-
-    .line 1
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()I
-    .locals 2
+.method public final bridge synthetic a(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    iget v0, p0, Ll6/z;->u:I
+    iget v0, p0, Ll6/z;->a:I
 
     .line 2
     .line 3
@@ -104,308 +48,223 @@
     .line 4
     .line 5
     .line 6
-    const/4 v0, 0x1
+    check-cast p1, Ljava/net/URL;
 
     .line 7
-    return v0
-
     .line 8
-    :pswitch_0
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
+    :goto_0
+    const/4 p1, 0x1
 
     .line 9
+    return p1
+
     .line 10
-    check-cast v0, Landroid/graphics/drawable/AnimatedImageDrawable;
+    :pswitch_0
+    check-cast p1, Ljava/lang/String;
 
     .line 11
     .line 12
-    invoke-static {v0}, Landroidx/emoji2/text/b;->b(Landroid/graphics/drawable/AnimatedImageDrawable;)I
+    goto :goto_0
 
     .line 13
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final b(Ljava/lang/Object;IILf6/h;)Ll6/q;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Ll6/z;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Ljava/net/URL;
+
+    .line 7
+    .line 8
+    new-instance v0, Ll6/h;
+
+    .line 9
+    .line 10
+    invoke-direct {v0, p1}, Ll6/h;-><init>(Ljava/net/URL;)V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-object p1, p0, Ll6/z;->b:Ll6/r;
+
     .line 14
     .line 15
-    move-result v0
+    invoke-interface {p1, v0, p2, p3, p4}, Ll6/r;->b(Ljava/lang/Object;IILf6/h;)Ll6/q;
 
     .line 16
-    iget-object v1, p0, Ll6/z;->v:Ljava/lang/Object;
-
     .line 17
     .line 18
-    check-cast v1, Landroid/graphics/drawable/AnimatedImageDrawable;
+    move-result-object p1
 
     .line 19
+    return-object p1
+
     .line 20
-    invoke-static {v1}, Landroidx/emoji2/text/b;->y(Landroid/graphics/drawable/AnimatedImageDrawable;)I
+    :pswitch_0
+    check-cast p1, Ljava/lang/String;
 
     .line 21
     .line 22
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
     .line 23
-    move-result v1
-
     .line 24
-    mul-int/2addr v1, v0
-
     .line 25
-    sget-object v0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+    move-result v0
 
     .line 26
+    const/4 v1, 0x0
+
     .line 27
-    invoke-static {v0}, Lx6/m;->d(Landroid/graphics/Bitmap$Config;)I
+    if-eqz v0, :cond_0
 
     .line 28
     .line 29
+    move-object p1, v1
+
     .line 30
-    move-result v0
+    goto :goto_0
 
     .line 31
-    mul-int/2addr v0, v1
+    :cond_0
+    const/4 v0, 0x0
 
     .line 32
-    mul-int/lit8 v0, v0, 0x2
+    invoke-virtual {p1, v0}, Ljava/lang/String;->charAt(I)C
 
     .line 33
     .line 34
-    return v0
-
     .line 35
-    :pswitch_1
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
+    move-result v0
 
     .line 36
+    const/16 v2, 0x2f
+
     .line 37
-    check-cast v0, [B
-
     .line 38
-    .line 39
-    array-length v0, v0
+    if-ne v0, v2, :cond_1
 
+    .line 39
     .line 40
-    return v0
+    new-instance v0, Ljava/io/File;
 
     .line 41
-    :pswitch_2
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
-
     .line 42
-    .line 43
-    check-cast v0, Landroid/graphics/Bitmap;
+    invoke-direct {v0, p1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
+    .line 43
     .line 44
     .line 45
-    invoke-static {v0}, Lx6/m;->c(Landroid/graphics/Bitmap;)I
+    invoke-static {v0}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
 
     .line 46
     .line 47
     .line 48
-    move-result v0
+    move-result-object p1
 
     .line 49
-    return v0
+    goto :goto_0
 
     .line 50
-    nop
+    :cond_1
+    invoke-static {p1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
     .line 51
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final c()Ljava/lang/Class;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Ll6/z;->u:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Ljava/io/File;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 11
-    .line 12
-    .line 13
+    .line 52
+    .line 53
     move-result-object v0
 
-    .line 14
-    return-object v0
+    .line 54
+    invoke-virtual {v0}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
 
-    .line 15
-    :pswitch_0
-    const-class v0, Landroid/graphics/drawable/Drawable;
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v2
 
-    .line 16
-    .line 17
-    return-object v0
+    .line 58
+    if-nez v2, :cond_2
 
-    .line 18
-    :pswitch_1
-    const-class v0, [B
+    .line 59
+    .line 60
+    new-instance v0, Ljava/io/File;
 
-    .line 19
-    .line 20
-    return-object v0
+    .line 61
+    .line 62
+    invoke-direct {v0, p1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    .line 21
-    :pswitch_2
-    const-class v0, Landroid/graphics/Bitmap;
+    .line 63
+    .line 64
+    .line 65
+    invoke-static {v0}, Landroid/net/Uri;->fromFile(Ljava/io/File;)Landroid/net/Uri;
 
-    .line 22
-    .line 23
-    return-object v0
+    .line 66
+    .line 67
+    .line 68
+    move-result-object p1
 
-    .line 24
-    nop
+    .line 69
+    goto :goto_0
 
-    .line 25
+    .line 70
+    :cond_2
+    move-object p1, v0
+
+    .line 71
+    :goto_0
+    if-eqz p1, :cond_4
+
+    .line 72
+    .line 73
+    iget-object v0, p0, Ll6/z;->b:Ll6/r;
+
+    .line 74
+    .line 75
+    invoke-interface {v0, p1}, Ll6/r;->a(Ljava/lang/Object;)Z
+
+    .line 76
+    .line 77
+    .line 78
+    move-result v2
+
+    .line 79
+    if-nez v2, :cond_3
+
+    .line 80
+    .line 81
+    goto :goto_1
+
+    .line 82
+    :cond_3
+    invoke-interface {v0, p1, p2, p3, p4}, Ll6/r;->b(Ljava/lang/Object;IILf6/h;)Ll6/q;
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-object v1
+
+    .line 86
+    :cond_4
+    :goto_1
+    return-object v1
+
+    .line 87
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final d()V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Ll6/z;->u:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :pswitch_0
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast v0, Landroid/graphics/drawable/AnimatedImageDrawable;
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Landroidx/emoji2/text/b;->t(Landroid/graphics/drawable/AnimatedImageDrawable;)V
-
-    .line 12
-    .line 13
-    .line 14
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    check-cast v0, Landroid/graphics/drawable/AnimatedImageDrawable;
-
-    .line 17
-    .line 18
-    invoke-static {v0}, Landroidx/emoji2/text/b;->B(Landroid/graphics/drawable/AnimatedImageDrawable;)V
-
-    .line 19
-    .line 20
-    .line 21
-    :pswitch_1
-    return-void
-
-    .line 22
-    nop
-
-    .line 23
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final get()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Ll6/z;->u:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Ljava/io/File;
-
-    .line 9
-    .line 10
-    return-object v0
-
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v0, Landroid/graphics/drawable/AnimatedImageDrawable;
-
-    .line 14
-    .line 15
-    return-object v0
-
-    .line 16
-    :pswitch_1
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    check-cast v0, [B
-
-    .line 19
-    .line 20
-    return-object v0
-
-    .line 21
-    :pswitch_2
-    iget-object v0, p0, Ll6/z;->v:Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    check-cast v0, Landroid/graphics/Bitmap;
-
-    .line 24
-    .line 25
-    return-object v0
-
-    .line 26
-    nop
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

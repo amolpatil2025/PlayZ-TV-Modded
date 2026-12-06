@@ -1,19 +1,20 @@
 .class public final Lt3/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ljava/lang/Comparable;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final u:J
+.field public final a:I
 
-.field public final v:[B
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:I
 
 
 # direct methods
-.method public constructor <init>(J[B)V
+.method public constructor <init>(IIII)V
     .locals 0
 
     .line 1
@@ -22,42 +23,21 @@
     .line 2
     .line 3
     .line 4
-    iput-wide p1, p0, Lt3/g;->u:J
+    iput p1, p0, Lt3/g;->a:I
 
     .line 5
     .line 6
-    iput-object p3, p0, Lt3/g;->v:[B
+    iput p2, p0, Lt3/g;->b:I
 
     .line 7
     .line 8
-    return-void
-.end method
+    iput p3, p0, Lt3/g;->c:I
 
-
-# virtual methods
-.method public final compareTo(Ljava/lang/Object;)I
-    .locals 4
-
-    .line 1
-    check-cast p1, Lt3/g;
-
-    .line 2
-    .line 3
-    iget-wide v0, p0, Lt3/g;->u:J
-
-    .line 4
-    .line 5
-    iget-wide v2, p1, Lt3/g;->u:J
-
-    .line 6
-    .line 7
-    invoke-static {v0, v1, v2, v3}, Ljava/lang/Long;->compare(JJ)I
-
-    .line 8
     .line 9
     .line 10
-    move-result p1
+    iput p4, p0, Lt3/g;->d:I
 
     .line 11
-    return p1
+    .line 12
+    return-void
 .end method

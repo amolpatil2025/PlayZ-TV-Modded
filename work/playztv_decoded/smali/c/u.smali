@@ -1,61 +1,34 @@
-.class public final Lc/u;
+.class public Lc/u;
 .super Lc/t;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final a:Lc/u;
-
-
-# direct methods
-.method static constructor <clinit>()V
+# virtual methods
+.method public b(Landroid/view/Window;)V
     .locals 1
 
     .line 1
-    new-instance v0, Lc/u;
+    const-string v0, "window"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lc/u;->a:Lc/u;
+    invoke-virtual {p1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
 
     .line 7
     .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    invoke-static {p1}, Lc/r;->C(Landroid/view/WindowManager$LayoutParams;)V
+
+    .line 11
+    .line 12
+    .line 13
     return-void
-.end method
-
-
-# virtual methods
-.method public final a(Landroid/view/inputmethod/InputMethodManager;)Z
-    .locals 0
-
-    .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return p1
-.end method
-
-.method public final b(Landroid/view/inputmethod/InputMethodManager;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return-object p1
-.end method
-
-.method public final c(Landroid/view/inputmethod/InputMethodManager;)Landroid/view/View;
-    .locals 0
-
-    .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return-object p1
 .end method

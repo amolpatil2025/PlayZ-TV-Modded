@@ -1,241 +1,313 @@
 .class public final Le7/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lpd/a;
-
-
-# static fields
-.field public static final w:Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public volatile u:Le7/b;
+.field public final a:Ljava/lang/Object;
 
-.field public volatile v:Ljava/lang/Object;
+.field public final b:Le7/d;
+
+.field public final c:Le7/b;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Ljava/lang/Object;Le7/d;Le7/b;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Le7/a;->a:Ljava/lang/Object;
+
     .line 5
     .line 6
-    sput-object v0, Le7/a;->w:Ljava/lang/Object;
+    iput-object p2, p0, Le7/a;->b:Le7/d;
 
     .line 7
     .line 8
-    return-void
-.end method
-
-.method public static a(Le7/b;)Lpd/a;
-    .locals 2
-
-    .line 1
-    instance-of v0, p0, Le7/a;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    return-object p0
-
-    .line 6
-    :cond_0
-    new-instance v0, Le7/a;
-
-    .line 7
-    .line 8
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Le7/a;->c:Le7/b;
 
     .line 9
     .line 10
-    .line 11
-    sget-object v1, Le7/a;->w:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    iput-object v1, v0, Le7/a;->v:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    iput-object p0, v0, Le7/a;->u:Le7/b;
-
-    .line 16
-    .line 17
-    return-object v0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final get()Ljava/lang/Object;
+.method public final equals(Ljava/lang/Object;)Z
     .locals 5
 
     .line 1
-    iget-object v0, p0, Le7/a;->v:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    sget-object v1, Le7/a;->w:Ljava/lang/Object;
+    if-ne p1, p0, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    if-ne v0, v1, :cond_3
+    :cond_0
+    instance-of v1, p1, Le7/a;
 
     .line 6
     .line 7
-    monitor-enter p0
+    const/4 v2, 0x0
 
     .line 8
-    :try_start_0
-    iget-object v0, p0, Le7/a;->v:Ljava/lang/Object;
+    if-eqz v1, :cond_2
 
     .line 9
     .line 10
-    if-ne v0, v1, :cond_2
+    check-cast p1, Le7/a;
 
     .line 11
     .line 12
-    iget-object v0, p0, Le7/a;->u:Le7/b;
+    iget-object v1, p1, Le7/a;->c:Le7/b;
 
     .line 13
     .line 14
-    invoke-interface {v0}, Lpd/a;->get()Ljava/lang/Object;
+    iget-object v3, p0, Le7/a;->a:Ljava/lang/Object;
 
     .line 15
     .line 16
-    .line 17
-    move-result-object v0
+    iget-object v4, p1, Le7/a;->a:Ljava/lang/Object;
 
+    .line 17
     .line 18
-    iget-object v2, p0, Le7/a;->v:Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 19
     .line 20
-    if-eq v2, v1, :cond_1
-
     .line 21
+    move-result v3
+
     .line 22
-    if-ne v2, v0, :cond_0
+    if-eqz v3, :cond_2
 
     .line 23
     .line 24
-    goto :goto_0
+    iget-object v3, p0, Le7/a;->b:Le7/d;
 
     .line 25
-    :cond_0
-    new-instance v1, Ljava/lang/IllegalStateException;
-
     .line 26
+    iget-object p1, p1, Le7/a;->b:Le7/d;
+
     .line 27
-    new-instance v3, Ljava/lang/StringBuilder;
-
     .line 28
-    .line 29
-    const-string v4, "Scoped provider was invoked recursively returning different results: "
+    invoke-virtual {v3, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
+    .line 29
     .line 30
     .line 31
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result p1
 
     .line 32
+    if-eqz p1, :cond_2
+
     .line 33
     .line 34
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-object p1, p0, Le7/a;->c:Le7/b;
 
     .line 35
     .line 36
+    if-nez p1, :cond_1
+
     .line 37
-    const-string v2, " & "
-
     .line 38
+    if-nez v1, :cond_2
+
     .line 39
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 40
-    .line 41
-    .line 42
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    goto :goto_0
 
+    .line 41
+    :cond_1
+    invoke-virtual {p1, v1}, Le7/b;->equals(Ljava/lang/Object;)Z
+
+    .line 42
     .line 43
     .line 44
+    move-result p1
+
     .line 45
-    const-string v0, ". This is likely due to a circular dependency."
+    if-eqz p1, :cond_2
 
     .line 46
     .line 47
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :goto_0
+    return v0
 
     .line 48
-    .line 49
-    .line 50
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_2
+    return v2
+.end method
 
-    .line 51
-    .line 52
-    .line 53
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    const v0, 0xf4243
+
+    .line 2
+    .line 3
+    .line 4
+    mul-int v1, v0, v0
+
+    .line 5
+    .line 6
+    iget-object v2, p0, Le7/a;->a:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v2
+
+    .line 12
+    xor-int/2addr v1, v2
+
+    .line 13
+    mul-int/2addr v1, v0
+
+    .line 14
+    iget-object v2, p0, Le7/a;->b:Le7/d;
+
+    .line 15
+    .line 16
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v2
+
+    .line 20
+    xor-int/2addr v1, v2
+
+    .line 21
+    mul-int/2addr v1, v0
+
+    .line 22
+    iget-object v2, p0, Le7/a;->c:Le7/b;
+
+    .line 23
+    .line 24
+    if-nez v2, :cond_0
+
+    .line 25
+    .line 26
+    const/4 v2, 0x0
+
+    .line 27
+    goto :goto_0
+
+    .line 28
+    :cond_0
+    invoke-virtual {v2}, Le7/b;->hashCode()I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v2
+
+    .line 32
+    :goto_0
+    xor-int/2addr v1, v2
+
+    .line 33
+    mul-int/2addr v1, v0
+
+    .line 34
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Event{code=null, payload="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Le7/a;->a:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", priority="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v1, p0, Le7/a;->b:Le7/d;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", productData="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object v1, p0, Le7/a;->c:Le7/b;
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    const-string v1, ", eventContext=null}"
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 39
+    .line 40
+    .line 41
     move-result-object v0
 
-    .line 54
-    invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 55
-    .line 56
-    .line 57
-    throw v1
-
-    .line 58
-    :cond_1
-    :goto_0
-    iput-object v0, p0, Le7/a;->v:Ljava/lang/Object;
-
-    .line 59
-    .line 60
-    const/4 v1, 0x0
-
-    .line 61
-    iput-object v1, p0, Le7/a;->u:Le7/b;
-
-    .line 62
-    .line 63
-    goto :goto_1
-
-    .line 64
-    :catchall_0
-    move-exception v0
-
-    .line 65
-    goto :goto_2
-
-    .line 66
-    :cond_2
-    :goto_1
-    monitor-exit p0
-
-    .line 67
-    return-object v0
-
-    .line 68
-    :goto_2
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 69
-    throw v0
-
-    .line 70
-    :cond_3
+    .line 42
     return-object v0
 .end method

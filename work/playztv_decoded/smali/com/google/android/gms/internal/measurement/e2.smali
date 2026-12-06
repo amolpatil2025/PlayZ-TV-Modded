@@ -1,9 +1,9 @@
 .class public final Lcom/google/android/gms/internal/measurement/e2;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lcom/google/android/gms/internal/measurement/n5;
+.implements Lcom/google/android/gms/internal/measurement/p5;
 
 
 # static fields
@@ -195,7 +195,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {p1}, Ll4/a;->f(I)I
+    invoke-static {p1}, Lo4/a;->d(I)I
 
     .line 7
     .line 8
@@ -310,7 +310,7 @@
 
     .line 50
     :pswitch_3
-    invoke-static {p1}, Ll4/a;->e(I)I
+    invoke-static {p1}, Lo4/a;->c(I)I
 
     .line 51
     .line 52
@@ -383,7 +383,7 @@
 
     .line 77
     :pswitch_7
-    invoke-static {p1}, Ll4/a;->d(I)I
+    invoke-static {p1}, Lo4/a;->b(I)I
 
     .line 78
     .line 79

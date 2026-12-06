@@ -1,6 +1,6 @@
 .class public final Lr0/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lr0/c;
@@ -182,20 +182,20 @@
     throw p1
 .end method
 
-.method public static d(Lga/g;)Ljava/lang/String;
+.method public static c(Lma/g;)Ljava/lang/String;
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Lga/g;->a()V
+    invoke-virtual {p0}, Lma/g;->a()V
 
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lga/g;->c:Lga/j;
+    iget-object v0, p0, Lma/g;->c:Lma/j;
 
     .line 5
     .line 6
-    iget-object v1, v0, Lga/j;->e:Ljava/lang/String;
+    iget-object v1, v0, Lma/j;->e:Ljava/lang/String;
 
     .line 7
     .line 8
@@ -207,12 +207,12 @@
 
     .line 11
     :cond_0
-    invoke-virtual {p0}, Lga/g;->a()V
+    invoke-virtual {p0}, Lma/g;->a()V
 
     .line 12
     .line 13
     .line 14
-    iget-object p0, v0, Lga/j;->b:Ljava/lang/String;
+    iget-object p0, v0, Lma/j;->b:Ljava/lang/String;
 
     .line 15
     .line 16
@@ -293,22 +293,29 @@
 
 
 # virtual methods
-.method public a()Landroid/content/ClipData;
-    .locals 1
+.method public D(Landroid/net/Uri;)V
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lr0/d;->v:Ljava/lang/Object;
+    iput-object p1, p0, Lr0/d;->y:Ljava/lang/Comparable;
 
     .line 2
     .line 3
-    check-cast v0, Landroid/content/ClipData;
-
-    .line 4
-    .line 5
-    return-object v0
+    return-void
 .end method
 
-.method public declared-synchronized b()Ljava/lang/String;
+.method public J(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lr0/d;->x:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public declared-synchronized a()Ljava/lang/String;
     .locals 1
 
     .line 1
@@ -328,7 +335,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Lr0/d;->i()V
+    invoke-virtual {p0}, Lr0/d;->h()V
 
     .line 9
     .line 10
@@ -346,6 +353,69 @@
     :cond_0
     :goto_0
     iget-object v0, p0, Lr0/d;->y:Ljava/lang/Comparable;
+
+    .line 15
+    .line 16
+    check-cast v0, Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 17
+    .line 18
+    monitor-exit p0
+
+    .line 19
+    return-object v0
+
+    .line 20
+    :goto_1
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 21
+    throw v0
+.end method
+
+.method public declared-synchronized b()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    monitor-enter p0
+
+    .line 2
+    :try_start_0
+    iget-object v0, p0, Lr0/d;->z:Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    check-cast v0, Ljava/lang/String;
+
+    .line 5
+    .line 6
+    if-nez v0, :cond_0
+
+    .line 7
+    .line 8
+    invoke-virtual {p0}, Lr0/d;->h()V
+
+    .line 9
+    .line 10
+    .line 11
+    goto :goto_0
+
+    .line 12
+    :catchall_0
+    move-exception v0
+
+    .line 13
+    goto :goto_1
+
+    .line 14
+    :cond_0
+    :goto_0
+    iget-object v0, p0, Lr0/d;->z:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -396,92 +466,7 @@
     return-object v0
 .end method
 
-.method public declared-synchronized c()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    :try_start_0
-    iget-object v0, p0, Lr0/d;->z:Ljava/lang/Object;
-
-    .line 3
-    .line 4
-    check-cast v0, Ljava/lang/String;
-
-    .line 5
-    .line 6
-    if-nez v0, :cond_0
-
-    .line 7
-    .line 8
-    invoke-virtual {p0}, Lr0/d;->i()V
-
-    .line 9
-    .line 10
-    .line 11
-    goto :goto_0
-
-    .line 12
-    :catchall_0
-    move-exception v0
-
-    .line 13
-    goto :goto_1
-
-    .line 14
-    :cond_0
-    :goto_0
-    iget-object v0, p0, Lr0/d;->z:Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    check-cast v0, Ljava/lang/String;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 17
-    .line 18
-    monitor-exit p0
-
-    .line 19
-    return-object v0
-
-    .line 20
-    :goto_1
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 21
-    throw v0
-.end method
-
-.method public e(Landroid/net/Uri;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lr0/d;->y:Ljava/lang/Comparable;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public f(I)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Lr0/d;->x:I
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public g(Ljava/lang/String;)Landroid/content/pm/PackageInfo;
+.method public d(Ljava/lang/String;)Landroid/content/pm/PackageInfo;
     .locals 2
 
     .line 1
@@ -563,7 +548,7 @@
     return-object p1
 .end method
 
-.method public h()Z
+.method public e()Z
     .locals 5
 
     .line 1
@@ -668,7 +653,7 @@
     .line 42
     :cond_1
     :try_start_2
-    invoke-static {}, Lx7/b;->d()Z
+    invoke-static {}, Lc8/b;->d()Z
 
     .line 43
     .line 44
@@ -822,7 +807,7 @@
     .line 112
     .line 113
     .line 114
-    invoke-static {}, Lx7/b;->d()Z
+    invoke-static {}, Lc8/b;->d()Z
 
     .line 115
     .line 116
@@ -878,7 +863,33 @@
     throw v0
 .end method
 
-.method public declared-synchronized i()V
+.method public f()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lr0/d;->x:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public g()Landroid/content/ClipData;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr0/d;->v:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Landroid/content/ClipData;
+
+    .line 4
+    .line 5
+    return-object v0
+.end method
+
+.method public declared-synchronized h()V
     .locals 2
 
     .line 1
@@ -902,7 +913,7 @@
     move-result-object v0
 
     .line 10
-    invoke-virtual {p0, v0}, Lr0/d;->g(Ljava/lang/String;)Landroid/content/pm/PackageInfo;
+    invoke-virtual {p0, v0}, Lr0/d;->d(Ljava/lang/String;)Landroid/content/pm/PackageInfo;
 
     .line 11
     .line 12
@@ -968,18 +979,7 @@
     throw v0
 .end method
 
-.method public m()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lr0/d;->x:I
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public n()Landroid/view/ContentInfo;
+.method public o()Landroid/view/ContentInfo;
     .locals 1
 
     .line 1
@@ -989,7 +989,7 @@
     return-object v0
 .end method
 
-.method public q()I
+.method public r()I
     .locals 1
 
     .line 1
@@ -1332,7 +1332,7 @@
 
     .line 149
     .line 150
-    invoke-static {v1, v2, v0}, Ll4/a;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v0}, Lo4/a;->o(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 151
     .line 152

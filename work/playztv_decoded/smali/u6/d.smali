@@ -1,32 +1,72 @@
-.class public interface abstract Lu6/d;
+.class public final Lu6/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lcom/bumptech/glide/manager/h;
+.implements Landroid/view/ViewTreeObserver$OnDrawListener;
+
+
+# instance fields
+.field public final synthetic u:Landroid/view/View;
+
+.field public final synthetic v:Lod/m;
+
+
+# direct methods
+.method public constructor <init>(Lod/m;Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lu6/d;->v:Lod/m;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lu6/d;->u:Landroid/view/View;
+
+    .line 7
+    .line 8
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract a(Ljava/lang/Object;)V
-.end method
+.method public final onDraw()V
+    .locals 3
 
-.method public abstract b(Lt6/h;)V
-.end method
+    .line 1
+    new-instance v0, Lka/v;
 
-.method public abstract c(Landroid/graphics/drawable/Drawable;)V
-.end method
+    .line 2
+    .line 3
+    const/16 v1, 0x1d
 
-.method public abstract e(Landroid/graphics/drawable/Drawable;)V
-.end method
+    .line 4
+    .line 5
+    const/4 v2, 0x0
 
-.method public abstract g()Lt6/c;
-.end method
+    .line 6
+    invoke-direct {v0, p0, p0, v2, v1}, Lka/v;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZI)V
 
-.method public abstract h(Landroid/graphics/drawable/Drawable;)V
-.end method
+    .line 7
+    .line 8
+    .line 9
+    invoke-static {}, Lb7/o;->f()Landroid/os/Handler;
 
-.method public abstract j(Lt6/c;)V
-.end method
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
 
-.method public abstract k(Lt6/h;)V
+    .line 13
+    invoke-virtual {v1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
 .end method

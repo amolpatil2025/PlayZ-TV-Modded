@@ -1,207 +1,263 @@
 .class public final Landroidx/lifecycle/e0;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Landroidx/lifecycle/s;
-
-
-# static fields
-.field public static final C:Landroidx/lifecycle/e0;
+.super Landroidx/lifecycle/g;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final A:La2/a;
-
-.field public final B:Lu5/e;
-
-.field public u:I
-
-.field public v:I
-
-.field public w:Z
-
-.field public x:Z
-
-.field public y:Landroid/os/Handler;
-
-.field public final z:Landroidx/lifecycle/u;
+.field final synthetic this$0:Landroidx/lifecycle/f0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Landroidx/lifecycle/f0;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Landroidx/lifecycle/e0;
+    iput-object p1, p0, Landroidx/lifecycle/e0;->this$0:Landroidx/lifecycle/f0;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroidx/lifecycle/e0;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Landroidx/lifecycle/e0;->C:Landroidx/lifecycle/e0;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 2
-
-    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    .line 3
     .line 4
-    const/4 v0, 0x1
-
     .line 5
-    iput-boolean v0, p0, Landroidx/lifecycle/e0;->w:Z
-
     .line 6
-    .line 7
-    iput-boolean v0, p0, Landroidx/lifecycle/e0;->x:Z
-
-    .line 8
-    .line 9
-    new-instance v0, Landroidx/lifecycle/u;
-
-    .line 10
-    .line 11
-    invoke-direct {v0, p0}, Landroidx/lifecycle/u;-><init>(Landroidx/lifecycle/s;)V
-
-    .line 12
-    .line 13
-    .line 14
-    iput-object v0, p0, Landroidx/lifecycle/e0;->z:Landroidx/lifecycle/u;
-
-    .line 15
-    .line 16
-    new-instance v0, La2/a;
-
-    .line 17
-    .line 18
-    const/4 v1, 0x5
-
-    .line 19
-    invoke-direct {v0, v1, p0}, La2/a;-><init>(ILjava/lang/Object;)V
-
-    .line 20
-    .line 21
-    .line 22
-    iput-object v0, p0, Landroidx/lifecycle/e0;->A:La2/a;
-
-    .line 23
-    .line 24
-    new-instance v0, Lu5/e;
-
-    .line 25
-    .line 26
-    const/4 v1, 0x3
-
-    .line 27
-    invoke-direct {v0, v1, p0}, Lu5/e;-><init>(ILjava/lang/Object;)V
-
-    .line 28
-    .line 29
-    .line 30
-    iput-object v0, p0, Landroidx/lifecycle/e0;->B:Lu5/e;
-
-    .line 31
-    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()V
-    .locals 2
+.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 1
 
     .line 1
-    iget v0, p0, Landroidx/lifecycle/e0;->v:I
+    const-string p2, "activity"
 
     .line 2
     .line 3
-    const/4 v1, 0x1
+    invoke-static {p1, p2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    add-int/2addr v0, v1
-
     .line 5
-    iput v0, p0, Landroidx/lifecycle/e0;->v:I
-
     .line 6
+    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+
     .line 7
-    if-ne v0, v1, :cond_1
-
     .line 8
+    const/16 v0, 0x1d
+
     .line 9
-    iget-boolean v0, p0, Landroidx/lifecycle/e0;->w:Z
-
     .line 10
+    if-ge p2, v0, :cond_0
+
     .line 11
-    if-eqz v0, :cond_0
-
     .line 12
+    sget p2, Landroidx/lifecycle/i0;->v:I
+
     .line 13
-    iget-object v0, p0, Landroidx/lifecycle/e0;->z:Landroidx/lifecycle/u;
-
     .line 14
-    .line 15
-    sget-object v1, Landroidx/lifecycle/m;->ON_RESUME:Landroidx/lifecycle/m;
+    invoke-virtual {p1}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
 
+    .line 15
     .line 16
     .line 17
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/u;->d(Landroidx/lifecycle/m;)V
+    move-result-object p1
 
     .line 18
+    const-string p2, "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag"
+
     .line 19
     .line 20
-    const/4 v0, 0x0
+    invoke-virtual {p1, p2}, Landroid/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroid/app/Fragment;
 
     .line 21
-    iput-boolean v0, p0, Landroidx/lifecycle/e0;->w:Z
-
     .line 22
     .line 23
-    return-void
+    move-result-object p1
 
     .line 24
-    :cond_0
-    iget-object v0, p0, Landroidx/lifecycle/e0;->y:Landroid/os/Handler;
+    const-string p2, "null cannot be cast to non-null type androidx.lifecycle.ReportFragment"
 
     .line 25
     .line 26
-    invoke-static {v0}, Lee/h;->b(Ljava/lang/Object;)V
+    invoke-static {p1, p2}, Loe/g;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 27
     .line 28
     .line 29
-    iget-object v1, p0, Landroidx/lifecycle/e0;->A:La2/a;
+    check-cast p1, Landroidx/lifecycle/i0;
 
     .line 30
     .line 31
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+    iget-object p2, p0, Landroidx/lifecycle/e0;->this$0:Landroidx/lifecycle/f0;
 
     .line 32
     .line 33
+    iget-object p2, p2, Landroidx/lifecycle/f0;->B:Lx5/c;
+
     .line 34
-    :cond_1
+    .line 35
+    iput-object p2, p1, Landroidx/lifecycle/i0;->u:Lx5/c;
+
+    .line 36
+    .line 37
+    :cond_0
     return-void
 .end method
 
-.method public final f()Landroidx/lifecycle/u;
-    .locals 1
+.method public onActivityPaused(Landroid/app/Activity;)V
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/lifecycle/e0;->z:Landroidx/lifecycle/u;
+    const-string v0, "activity"
 
     .line 2
     .line 3
-    return-object v0
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p1, p0, Landroidx/lifecycle/e0;->this$0:Landroidx/lifecycle/f0;
+
+    .line 7
+    .line 8
+    iget v0, p1, Landroidx/lifecycle/f0;->v:I
+
+    .line 9
+    .line 10
+    add-int/lit8 v0, v0, -0x1
+
+    .line 11
+    .line 12
+    iput v0, p1, Landroidx/lifecycle/f0;->v:I
+
+    .line 13
+    .line 14
+    if-nez v0, :cond_0
+
+    .line 15
+    .line 16
+    iget-object v0, p1, Landroidx/lifecycle/f0;->y:Landroid/os/Handler;
+
+    .line 17
+    .line 18
+    invoke-static {v0}, Loe/g;->b(Ljava/lang/Object;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object p1, p1, Landroidx/lifecycle/f0;->A:Laa/d;
+
+    .line 22
+    .line 23
+    const-wide/16 v1, 0x2bc
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, p1, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 26
+    .line 27
+    .line 28
+    :cond_0
+    return-void
+.end method
+
+.method public onActivityPreCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 1
+
+    .line 1
+    const-string p2, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance p2, Landroidx/lifecycle/e0$a;
+
+    .line 7
+    .line 8
+    iget-object v0, p0, Landroidx/lifecycle/e0;->this$0:Landroidx/lifecycle/f0;
+
+    .line 9
+    .line 10
+    invoke-direct {p2, v0}, Landroidx/lifecycle/e0$a;-><init>(Landroidx/lifecycle/f0;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-static {p1, p2}, Landroidx/lifecycle/d0;->a(Landroid/app/Activity;Landroid/app/Application$ActivityLifecycleCallbacks;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+.end method
+
+.method public onActivityStopped(Landroid/app/Activity;)V
+    .locals 2
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p1, p0, Landroidx/lifecycle/e0;->this$0:Landroidx/lifecycle/f0;
+
+    .line 7
+    .line 8
+    iget v0, p1, Landroidx/lifecycle/f0;->u:I
+
+    .line 9
+    .line 10
+    add-int/lit8 v0, v0, -0x1
+
+    .line 11
+    .line 12
+    iput v0, p1, Landroidx/lifecycle/f0;->u:I
+
+    .line 13
+    .line 14
+    if-nez v0, :cond_0
+
+    .line 15
+    .line 16
+    iget-boolean v0, p1, Landroidx/lifecycle/f0;->w:Z
+
+    .line 17
+    .line 18
+    if-eqz v0, :cond_0
+
+    .line 19
+    .line 20
+    iget-object v0, p1, Landroidx/lifecycle/f0;->z:Landroidx/lifecycle/u;
+
+    .line 21
+    .line 22
+    sget-object v1, Landroidx/lifecycle/m;->ON_STOP:Landroidx/lifecycle/m;
+
+    .line 23
+    .line 24
+    invoke-virtual {v0, v1}, Landroidx/lifecycle/u;->d(Landroidx/lifecycle/m;)V
+
+    .line 25
+    .line 26
+    .line 27
+    const/4 v0, 0x1
+
+    .line 28
+    iput-boolean v0, p1, Landroidx/lifecycle/f0;->x:Z
+
+    .line 29
+    .line 30
+    :cond_0
+    return-void
 .end method

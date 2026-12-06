@@ -1,29 +1,27 @@
-.class public final synthetic Lpa/a;
+.class public final Lpa/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lsa/a;
-.implements Lra/a;
-.implements Lnb/a;
+.implements Lp8/l2;
 
 
 # instance fields
-.field public final synthetic u:Landroidx/emoji2/text/g;
+.field public final synthetic a:Lcom/google/android/gms/internal/measurement/i1;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/emoji2/text/g;)V
+.method public constructor <init>(Lcom/google/android/gms/internal/measurement/i1;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lpa/a;->u:Landroidx/emoji2/text/g;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
     .line 5
     .line 6
     return-void
@@ -31,382 +29,621 @@
 
 
 # virtual methods
-.method public a(Lta/n;)V
-    .locals 2
+.method public final a(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)V
+    .locals 6
 
     .line 1
-    iget-object v0, p0, Lpa/a;->u:Landroidx/emoji2/text/g;
+    new-instance v0, Lcom/google/android/gms/internal/measurement/m1;
 
     .line 2
     .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    iget-object v1, v0, Landroidx/emoji2/text/g;->b:Ljava/lang/Object;
-
-    .line 5
-    .line 6
-    check-cast v1, Lsa/a;
-
-    .line 7
-    .line 8
-    instance-of v1, v1, Lsa/b;
-
-    .line 9
-    .line 10
-    if-eqz v1, :cond_0
-
-    .line 11
-    .line 12
-    iget-object v1, v0, Landroidx/emoji2/text/g;->c:Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    check-cast v1, Ljava/util/ArrayList;
-
-    .line 15
-    .line 16
-    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 17
-    .line 18
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :catchall_0
-    move-exception p1
-
-    .line 21
-    goto :goto_1
-
-    .line 22
-    :cond_0
-    :goto_0
-    iget-object v1, v0, Landroidx/emoji2/text/g;->b:Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    check-cast v1, Lsa/a;
-
-    .line 25
-    .line 26
-    invoke-interface {v1, p1}, Lsa/a;->a(Lta/n;)V
-
-    .line 27
-    .line 28
-    .line 29
-    monitor-exit v0
-
-    .line 30
-    return-void
-
-    .line 31
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 32
-    throw p1
-.end method
-
-.method public d(Lnb/b;)V
-    .locals 8
-
-    .line 1
-    iget-object v0, p0, Lpa/a;->u:Landroidx/emoji2/text/g;
-
-    .line 2
-    .line 3
-    sget-object v1, Lqa/c;->a:Lqa/c;
-
-    .line 4
-    .line 5
-    const-string v2, "AnalyticsConnector now available."
-
-    .line 6
-    .line 7
-    invoke-virtual {v1, v2}, Lqa/c;->b(Ljava/lang/String;)V
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-interface {p1}, Lnb/b;->get()Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    check-cast p1, Lka/b;
-
-    .line 15
-    .line 16
-    new-instance v2, Lqe/m;
-
-    .line 17
-    .line 18
-    invoke-direct {v2, p1}, Lqe/m;-><init>(Ljava/lang/Object;)V
-
-    .line 19
-    .line 20
-    .line 21
-    new-instance v3, Lh4/z;
-
-    .line 22
-    .line 23
-    const/16 v4, 0x1d
-
-    .line 24
-    .line 25
     const/4 v5, 0x0
 
-    .line 26
-    invoke-direct {v3, v4, v5}, Lh4/z;-><init>(IZ)V
+    .line 4
+    iget-object v1, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
 
+    .line 5
+    .line 6
+    move-object v2, p1
+
+    .line 7
+    move-object v3, p2
+
+    .line 8
+    move-object v4, p3
+
+    .line 9
+    invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/internal/measurement/m1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;I)V
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v1, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final b(Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1, p2}, Lcom/google/android/gms/internal/measurement/i1;->c(Ljava/lang/String;Ljava/lang/String;)Ljava/util/List;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method
+
+.method public final c(Ljava/lang/String;)V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/o1;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    iget-object v2, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, v2, p1, v1}, Lcom/google/android/gms/internal/measurement/o1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/String;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v2, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final d(Ljava/lang/String;)I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Lcom/google/android/gms/internal/measurement/i1;->a(Ljava/lang/String;)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method
+
+.method public final e(Ljava/lang/String;)V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/o1;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget-object v2, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, v2, p1, v1}, Lcom/google/android/gms/internal/measurement/o1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/String;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v2, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final f()Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
+
+    .line 7
+    .line 8
+    const/4 v2, 0x4
+
+    .line 9
+    iget-object v3, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 10
+    .line 11
+    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const-wide/16 v1, 0x1f4
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    const-class v1, Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 26
     .line 27
     .line 28
+    move-result-object v0
+
     .line 29
-    const-string v4, "FirebaseCrashlytics"
+    check-cast v0, Ljava/lang/String;
 
     .line 30
     .line 31
-    const-string v5, "clx"
+    return-object v0
+.end method
+
+.method public final g(Landroid/os/Bundle;)V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/j1;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    iget-object v2, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, v2, p1, v1}, Lcom/google/android/gms/internal/measurement/j1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/Object;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-virtual {v2, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public final h()Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
+
+    .line 7
+    .line 8
+    const/4 v2, 0x1
+
+    .line 9
+    iget-object v3, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 10
+    .line 11
+    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const-wide/16 v1, 0x1f4
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    const-class v1, Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    check-cast v0, Ljava/lang/String;
+
+    .line 30
+    .line 31
+    return-object v0
+.end method
+
+.method public final i()J
+    .locals 6
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
+
+    .line 7
+    .line 8
+    const/4 v2, 0x3
+
+    .line 9
+    iget-object v3, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 10
+    .line 11
+    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const-wide/16 v1, 0x1f4
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    const-class v1, Ljava/lang/Long;
+
+    .line 24
+    .line 25
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    check-cast v0, Ljava/lang/Long;
+
+    .line 30
+    .line 31
+    if-nez v0, :cond_0
 
     .line 32
     .line 33
-    check-cast p1, Lka/c;
+    new-instance v0, Ljava/util/Random;
 
     .line 34
     .line 35
-    invoke-virtual {p1, v5, v3}, Lka/c;->b(Ljava/lang/String;Lh4/z;)Lk8/a0;
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
 
     .line 36
     .line 37
     .line 38
-    move-result-object v5
+    move-result-wide v1
 
     .line 39
-    const/4 v6, 0x0
+    iget-object v4, v3, Lcom/google/android/gms/internal/measurement/i1;->b:Lc8/a;
 
     .line 40
-    if-nez v5, :cond_1
-
     .line 41
-    .line 42
-    const-string v5, "Could not register AnalyticsConnectorListener with Crashlytics origin."
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 42
     .line 43
     .line 44
-    const/4 v7, 0x3
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     .line 45
-    invoke-static {v4, v7}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
     .line 46
     .line 47
+    move-result-wide v4
+
     .line 48
-    move-result v7
+    xor-long/2addr v1, v4
 
     .line 49
-    if-eqz v7, :cond_0
+    invoke-direct {v0, v1, v2}, Ljava/util/Random;-><init>(J)V
 
     .line 50
     .line 51
-    invoke-static {v4, v5, v6}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
     .line 52
+    invoke-virtual {v0}, Ljava/util/Random;->nextLong()J
+
     .line 53
     .line 54
-    :cond_0
-    const-string v5, "crash"
-
     .line 55
+    move-result-wide v0
+
     .line 56
-    invoke-virtual {p1, v5, v3}, Lka/c;->b(Ljava/lang/String;Lh4/z;)Lk8/a0;
+    iget v2, v3, Lcom/google/android/gms/internal/measurement/i1;->f:I
 
     .line 57
     .line 58
-    .line 59
-    move-result-object v5
+    add-int/lit8 v2, v2, 0x1
 
+    .line 59
     .line 60
-    if-eqz v5, :cond_1
+    iput v2, v3, Lcom/google/android/gms/internal/measurement/i1;->f:I
 
     .line 61
     .line 62
-    const-string p1, "A new version of the Google Analytics for Firebase SDK is now available. For improved performance and compatibility with Crashlytics, please update to the latest version."
+    int-to-long v2, v2
 
     .line 63
+    add-long/2addr v0, v2
+
     .line 64
-    invoke-static {v4, p1, v6}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    return-wide v0
 
     .line 65
+    :cond_0
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
     .line 66
     .line 67
-    :cond_1
-    if-eqz v5, :cond_3
-
     .line 68
+    move-result-wide v0
+
     .line 69
-    const-string p1, "Registered Firebase Analytics listener."
-
-    .line 70
-    .line 71
-    invoke-virtual {v1, p1}, Lqa/c;->b(Ljava/lang/String;)V
-
-    .line 72
-    .line 73
-    .line 74
-    new-instance p1, Lo3/c;
-
-    .line 75
-    .line 76
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    .line 77
-    .line 78
-    .line 79
-    new-instance v1, Lkc/c;
-
-    .line 80
-    .line 81
-    sget-object v4, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
-
-    .line 82
-    .line 83
-    invoke-direct {v1, v2}, Lkc/c;-><init>(Lqe/m;)V
-
-    .line 84
-    .line 85
-    .line 86
-    monitor-enter v0
-
-    .line 87
-    :try_start_0
-    iget-object v2, v0, Landroidx/emoji2/text/g;->c:Ljava/lang/Object;
-
-    .line 88
-    .line 89
-    check-cast v2, Ljava/util/ArrayList;
-
-    .line 90
-    .line 91
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
-    .line 92
-    .line 93
-    .line 94
-    move-result v4
-
-    .line 95
-    const/4 v5, 0x0
-
-    .line 96
-    :goto_0
-    if-ge v5, v4, :cond_2
-
-    .line 97
-    .line 98
-    invoke-virtual {v2, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object v6
-
-    .line 102
-    add-int/lit8 v5, v5, 0x1
-
-    .line 103
-    .line 104
-    check-cast v6, Lta/n;
-
-    .line 105
-    .line 106
-    invoke-virtual {p1, v6}, Lo3/c;->a(Lta/n;)V
-
-    .line 107
-    .line 108
-    .line 109
-    goto :goto_0
-
-    .line 110
-    :catchall_0
-    move-exception p1
-
-    .line 111
-    goto :goto_1
-
-    .line 112
-    :cond_2
-    iput-object p1, v3, Lh4/z;->w:Ljava/lang/Object;
-
-    .line 113
-    .line 114
-    iput-object v1, v3, Lh4/z;->v:Ljava/lang/Object;
-
-    .line 115
-    .line 116
-    iput-object p1, v0, Landroidx/emoji2/text/g;->b:Ljava/lang/Object;
-
-    .line 117
-    .line 118
-    iput-object v1, v0, Landroidx/emoji2/text/g;->a:Ljava/lang/Object;
-
-    .line 119
-    .line 120
-    monitor-exit v0
-
-    .line 121
-    return-void
-
-    .line 122
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 123
-    throw p1
-
-    .line 124
-    :cond_3
-    const-string p1, "Could not register Firebase Analytics listener; a listener is already registered."
-
-    .line 125
-    .line 126
-    invoke-virtual {v1, p1, v6}, Lqa/c;->f(Ljava/lang/String;Ljava/lang/Exception;)V
-
-    .line 127
-    .line 128
-    .line 129
-    return-void
+    return-wide v0
 .end method
 
-.method public l(Landroid/os/Bundle;)V
+.method public final j(Ljava/lang/String;Ljava/lang/String;Z)Ljava/util/Map;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lpa/a;->u:Landroidx/emoji2/text/g;
+    iget-object v0, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
 
     .line 2
     .line 3
-    iget-object v0, v0, Landroidx/emoji2/text/g;->a:Ljava/lang/Object;
+    invoke-virtual {v0, p1, p2, p3}, Lcom/google/android/gms/internal/measurement/i1;->d(Ljava/lang/String;Ljava/lang/String;Z)Ljava/util/Map;
 
     .line 4
     .line 5
-    check-cast v0, Lra/a;
-
     .line 6
+    move-result-object p1
+
     .line 7
-    invoke-interface {v0, p1}, Lra/a;->l(Landroid/os/Bundle;)V
+    return-object p1
+.end method
+
+.method public final k()Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
+
+    .line 7
+    .line 8
+    const/4 v2, 0x2
+
+    .line 9
+    iget-object v3, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 10
+    .line 11
+    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const-wide/16 v1, 0x1f4
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    const-class v1, Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    check-cast v0, Ljava/lang/String;
+
+    .line 30
+    .line 31
+    return-object v0
+.end method
+
+.method public final l(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)V
+    .locals 6
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/m1;
+
+    .line 2
+    .line 3
+    const/4 v5, 0x1
+
+    .line 4
+    iget-object v1, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 5
+    .line 6
+    move-object v2, p1
+
+    .line 7
+    move-object v3, p2
 
     .line 8
+    move-object v4, p3
+
     .line 9
+    invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/internal/measurement/m1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;I)V
+
     .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v1, v0}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 13
+    .line 14
+    .line 15
     return-void
+.end method
+
+.method public final m()Ljava/lang/String;
+    .locals 4
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/measurement/t0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/google/android/gms/internal/measurement/t0;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Lcom/google/android/gms/internal/measurement/p1;
+
+    .line 7
+    .line 8
+    const/4 v2, 0x0
+
+    .line 9
+    iget-object v3, p0, Lpa/a;->a:Lcom/google/android/gms/internal/measurement/i1;
+
+    .line 10
+    .line 11
+    invoke-direct {v1, v3, v0, v2}, Lcom/google/android/gms/internal/measurement/p1;-><init>(Lcom/google/android/gms/internal/measurement/i1;Lcom/google/android/gms/internal/measurement/t0;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v3, v1}, Lcom/google/android/gms/internal/measurement/i1;->e(Lcom/google/android/gms/internal/measurement/f1;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const-wide/16 v1, 0x32
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/measurement/t0;->e(J)Landroid/os/Bundle;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    const-class v1, Ljava/lang/String;
+
+    .line 24
+    .line 25
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/measurement/t0;->f(Landroid/os/Bundle;Ljava/lang/Class;)Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    check-cast v0, Ljava/lang/String;
+
+    .line 30
+    .line 31
+    return-object v0
 .end method

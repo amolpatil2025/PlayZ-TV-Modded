@@ -1,9 +1,9 @@
 .class public Landroidx/media3/ui/DefaultTimeBar;
 .super Landroid/view/View;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Li4/t0;
+.implements Ll4/s0;
 
 
 # static fields
@@ -43,7 +43,7 @@
 
 .field public final P:Ljava/util/Formatter;
 
-.field public final Q:La2/a;
+.field public final Q:Laa/d;
 
 .field public final R:Ljava/util/concurrent/CopyOnWriteArraySet;
 
@@ -282,7 +282,7 @@
 
     move-result-object v3
 
-    sget-object v11, Li4/m0;->DefaultTimeBar:[I
+    sget-object v11, Ll4/m0;->DefaultTimeBar:[I
 
     move-object/from16 v17, v7
 
@@ -299,7 +299,7 @@
 
     .line 28
     :try_start_0
-    sget v0, Li4/m0;->DefaultTimeBar_scrubber_drawable:I
+    sget v0, Ll4/m0;->DefaultTimeBar_scrubber_drawable:I
 
     invoke-virtual {v3, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -310,7 +310,7 @@
     if-eqz v0, :cond_2
 
     .line 29
-    sget v7, Ls1/b0;->a:I
+    sget v7, Lv1/m0;->a:I
 
     const/16 v8, 0x17
 
@@ -357,7 +357,7 @@
     .line 32
     :cond_2
     :goto_1
-    sget v0, Li4/m0;->DefaultTimeBar_bar_height:I
+    sget v0, Ll4/m0;->DefaultTimeBar_bar_height:I
 
     .line 33
     invoke-virtual {v3, v0, v13}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -367,7 +367,7 @@
     iput v0, v1, Landroidx/media3/ui/DefaultTimeBar;->F:I
 
     .line 34
-    sget v0, Li4/m0;->DefaultTimeBar_touch_target_height:I
+    sget v0, Ll4/m0;->DefaultTimeBar_touch_target_height:I
 
     .line 35
     invoke-virtual {v3, v0, v14}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -377,7 +377,7 @@
     iput v0, v1, Landroidx/media3/ui/DefaultTimeBar;->G:I
 
     .line 36
-    sget v0, Li4/m0;->DefaultTimeBar_bar_gravity:I
+    sget v0, Ll4/m0;->DefaultTimeBar_bar_gravity:I
 
     const/4 v7, 0x0
 
@@ -388,7 +388,7 @@
     iput v0, v1, Landroidx/media3/ui/DefaultTimeBar;->H:I
 
     .line 37
-    sget v0, Li4/m0;->DefaultTimeBar_ad_marker_width:I
+    sget v0, Ll4/m0;->DefaultTimeBar_ad_marker_width:I
 
     .line 38
     invoke-virtual {v3, v0, v12}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -398,7 +398,7 @@
     iput v0, v1, Landroidx/media3/ui/DefaultTimeBar;->I:I
 
     .line 39
-    sget v0, Li4/m0;->DefaultTimeBar_scrubber_enabled_size:I
+    sget v0, Ll4/m0;->DefaultTimeBar_scrubber_enabled_size:I
 
     .line 40
     invoke-virtual {v3, v0, v15}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -408,7 +408,7 @@
     iput v0, v1, Landroidx/media3/ui/DefaultTimeBar;->J:I
 
     .line 41
-    sget v0, Li4/m0;->DefaultTimeBar_scrubber_disabled_size:I
+    sget v0, Ll4/m0;->DefaultTimeBar_scrubber_disabled_size:I
 
     .line 42
     invoke-virtual {v3, v0, v10}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -418,7 +418,7 @@
     iput v0, v1, Landroidx/media3/ui/DefaultTimeBar;->K:I
 
     .line 43
-    sget v0, Li4/m0;->DefaultTimeBar_scrubber_dragged_size:I
+    sget v0, Ll4/m0;->DefaultTimeBar_scrubber_dragged_size:I
 
     .line 44
     invoke-virtual {v3, v0, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -428,7 +428,7 @@
     iput v0, v1, Landroidx/media3/ui/DefaultTimeBar;->L:I
 
     .line 45
-    sget v0, Li4/m0;->DefaultTimeBar_played_color:I
+    sget v0, Ll4/m0;->DefaultTimeBar_played_color:I
 
     const/4 v2, -0x1
 
@@ -437,7 +437,7 @@
     move-result v0
 
     .line 46
-    sget v7, Li4/m0;->DefaultTimeBar_scrubber_color:I
+    sget v7, Ll4/m0;->DefaultTimeBar_scrubber_color:I
 
     .line 47
     invoke-virtual {v3, v7, v2}, Landroid/content/res/TypedArray;->getInt(II)I
@@ -445,7 +445,7 @@
     move-result v2
 
     .line 48
-    sget v7, Li4/m0;->DefaultTimeBar_buffered_color:I
+    sget v7, Ll4/m0;->DefaultTimeBar_buffered_color:I
 
     const v8, -0x33000001    # -1.3421772E8f
 
@@ -455,7 +455,7 @@
     move-result v7
 
     .line 50
-    sget v8, Li4/m0;->DefaultTimeBar_unplayed_color:I
+    sget v8, Ll4/m0;->DefaultTimeBar_unplayed_color:I
 
     const v10, 0x33ffffff
 
@@ -465,7 +465,7 @@
     move-result v8
 
     .line 52
-    sget v10, Li4/m0;->DefaultTimeBar_ad_marker_color:I
+    sget v10, Ll4/m0;->DefaultTimeBar_ad_marker_color:I
 
     const v11, -0x4d000100
 
@@ -475,7 +475,7 @@
     move-result v10
 
     .line 54
-    sget v11, Li4/m0;->DefaultTimeBar_played_ad_marker_color:I
+    sget v11, Ll4/m0;->DefaultTimeBar_played_ad_marker_color:I
 
     const v12, 0x33ffff00
 
@@ -600,13 +600,13 @@
     iput-object v2, v1, Landroidx/media3/ui/DefaultTimeBar;->P:Ljava/util/Formatter;
 
     .line 80
-    new-instance v0, La2/a;
+    new-instance v0, Laa/d;
 
-    const/16 v2, 0x16
+    const/16 v2, 0x18
 
-    invoke-direct {v0, v2, v1}, La2/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v2, v1}, Laa/d;-><init>(ILjava/lang/Object;)V
 
-    iput-object v0, v1, Landroidx/media3/ui/DefaultTimeBar;->Q:La2/a;
+    iput-object v0, v1, Landroidx/media3/ui/DefaultTimeBar;->Q:Laa/d;
 
     .line 81
     iget-object v0, v1, Landroidx/media3/ui/DefaultTimeBar;->E:Landroid/graphics/drawable/Drawable;
@@ -663,11 +663,11 @@
     iput-object v0, v1, Landroidx/media3/ui/DefaultTimeBar;->b0:Landroid/animation/ValueAnimator;
 
     .line 87
-    new-instance v2, Li4/d;
+    new-instance v2, Laa/j;
 
-    const/4 v3, 0x0
+    const/4 v3, 0x2
 
-    invoke-direct {v2, v3, v1}, Li4/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, v1}, Laa/j;-><init>(ILjava/lang/Object;)V
 
     invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -799,7 +799,7 @@
 
     .line 6
     .line 7
-    invoke-static {v3, v0, v1, v2}, Ls1/b0;->C(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
+    invoke-static {v3, v0, v1, v2}, Lv1/m0;->H(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
 
     .line 8
     .line 9
@@ -963,7 +963,7 @@
 
     .line 24
     .line 25
-    invoke-static/range {v0 .. v5}, Ls1/b0;->j(JJJ)J
+    invoke-static/range {v0 .. v5}, Lv1/m0;->k(JJJ)J
 
     .line 26
     .line 27
@@ -1092,19 +1092,19 @@
     move-result-object v2
 
     .line 34
-    check-cast v2, Li4/g;
+    check-cast v2, Ll4/g;
 
     .line 35
     .line 36
-    iget-object v2, v2, Li4/g;->u:Li4/r;
+    iget-object v2, v2, Ll4/g;->u:Ll4/r;
 
     .line 37
     .line 38
-    iput-boolean v0, v2, Li4/r;->I0:Z
+    iput-boolean v0, v2, Ll4/r;->I0:Z
 
     .line 39
     .line 40
-    iget-object v3, v2, Li4/r;->a0:Landroid/widget/TextView;
+    iget-object v3, v2, Ll4/r;->a0:Landroid/widget/TextView;
 
     .line 41
     .line 42
@@ -1112,15 +1112,15 @@
 
     .line 43
     .line 44
-    iget-object v4, v2, Li4/r;->c0:Ljava/lang/StringBuilder;
+    iget-object v4, v2, Ll4/r;->c0:Ljava/lang/StringBuilder;
 
     .line 45
     .line 46
-    iget-object v5, v2, Li4/r;->d0:Ljava/util/Formatter;
+    iget-object v5, v2, Ll4/r;->d0:Ljava/util/Formatter;
 
     .line 47
     .line 48
-    invoke-static {v4, v5, p1, p2}, Ls1/b0;->C(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
+    invoke-static {v4, v5, p1, p2}, Lv1/m0;->H(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
 
     .line 49
     .line 50
@@ -1134,11 +1134,11 @@
     .line 54
     .line 55
     :cond_1
-    iget-object v2, v2, Li4/r;->u:Li4/w;
+    iget-object v2, v2, Ll4/r;->u:Ll4/w;
 
     .line 56
     .line 57
-    invoke-virtual {v2}, Li4/w;->f()V
+    invoke-virtual {v2}, Ll4/w;->f()V
 
     .line 58
     .line 59
@@ -1154,7 +1154,7 @@
     .locals 12
 
     .line 1
-    iget-object v0, p0, Landroidx/media3/ui/DefaultTimeBar;->Q:La2/a;
+    iget-object v0, p0, Landroidx/media3/ui/DefaultTimeBar;->Q:Laa/d;
 
     .line 2
     .line 3
@@ -1231,7 +1231,7 @@
     move-result-object v2
 
     .line 40
-    check-cast v2, Li4/g;
+    check-cast v2, Ll4/g;
 
     .line 41
     .line 42
@@ -1239,11 +1239,11 @@
 
     .line 43
     .line 44
-    iget-object v2, v2, Li4/g;->u:Li4/r;
+    iget-object v2, v2, Ll4/g;->u:Ll4/r;
 
     .line 45
     .line 46
-    iput-boolean v0, v2, Li4/r;->I0:Z
+    iput-boolean v0, v2, Ll4/r;->I0:Z
 
     .line 47
     .line 48
@@ -1251,7 +1251,7 @@
 
     .line 49
     .line 50
-    iget-object v5, v2, Li4/r;->B0:Lp1/w0;
+    iget-object v5, v2, Ll4/r;->B0:Ls1/b1;
 
     .line 51
     .line 52
@@ -1259,7 +1259,7 @@
 
     .line 53
     .line 54
-    iget-boolean v6, v2, Li4/r;->H0:Z
+    iget-boolean v6, v2, Ll4/r;->H0:Z
 
     .line 55
     .line 56
@@ -1271,7 +1271,7 @@
 
     .line 59
     .line 60
-    invoke-interface {v5, v6}, Lp1/w0;->e0(I)Z
+    invoke-interface {v5, v6}, Ls1/b1;->f0(I)Z
 
     .line 61
     .line 62
@@ -1287,7 +1287,7 @@
 
     .line 67
     .line 68
-    invoke-interface {v5, v6}, Lp1/w0;->e0(I)Z
+    invoke-interface {v5, v6}, Ls1/b1;->f0(I)Z
 
     .line 69
     .line 70
@@ -1299,7 +1299,7 @@
 
     .line 73
     .line 74
-    invoke-interface {v5}, Lp1/w0;->w0()Lp1/f1;
+    invoke-interface {v5}, Ls1/b1;->y0()Ls1/k1;
 
     .line 75
     .line 76
@@ -1307,7 +1307,7 @@
     move-result-object v6
 
     .line 78
-    invoke-virtual {v6}, Lp1/f1;->o()I
+    invoke-virtual {v6}, Ls1/k1;->o()I
 
     .line 79
     .line 80
@@ -1319,7 +1319,7 @@
 
     .line 83
     :goto_1
-    iget-object v9, v2, Li4/r;->f0:Lp1/e1;
+    iget-object v9, v2, Ll4/r;->f0:Ls1/j1;
 
     .line 84
     .line 85
@@ -1327,7 +1327,7 @@
 
     .line 86
     .line 87
-    invoke-virtual {v6, v8, v9, v10, v11}, Lp1/f1;->m(ILp1/e1;J)Lp1/e1;
+    invoke-virtual {v6, v8, v9, v10, v11}, Ls1/k1;->m(ILs1/j1;J)Ls1/j1;
 
     .line 88
     .line 89
@@ -1335,11 +1335,11 @@
     move-result-object v9
 
     .line 91
-    iget-wide v9, v9, Lp1/e1;->m:J
+    iget-wide v9, v9, Ls1/j1;->m:J
 
     .line 92
     .line 93
-    invoke-static {v9, v10}, Ls1/b0;->b0(J)J
+    invoke-static {v9, v10}, Lv1/m0;->h0(J)J
 
     .line 94
     .line 95
@@ -1371,7 +1371,7 @@
 
     .line 107
     :goto_2
-    invoke-interface {v5, v8, v3, v4}, Lp1/w0;->u(IJ)V
+    invoke-interface {v5, v8, v3, v4}, Ls1/b1;->w(IJ)V
 
     .line 108
     .line 109
@@ -1394,7 +1394,7 @@
     const/4 v6, 0x5
 
     .line 116
-    invoke-interface {v5, v6}, Lp1/w0;->e0(I)Z
+    invoke-interface {v5, v6}, Ls1/b1;->f0(I)Z
 
     .line 117
     .line 118
@@ -1406,24 +1406,24 @@
 
     .line 121
     .line 122
-    invoke-interface {v5, v3, v4}, Lp1/w0;->F0(J)V
+    invoke-interface {v5, v3, v4}, Ls1/b1;->J0(J)V
 
     .line 123
     .line 124
     .line 125
     :cond_4
     :goto_3
-    invoke-virtual {v2}, Li4/r;->o()V
+    invoke-virtual {v2}, Ll4/r;->o()V
 
     .line 126
     .line 127
     .line 128
     :cond_5
-    iget-object v2, v2, Li4/r;->u:Li4/w;
+    iget-object v2, v2, Ll4/r;->u:Ll4/w;
 
     .line 129
     .line 130
-    invoke-virtual {v2}, Li4/w;->g()V
+    invoke-virtual {v2}, Ll4/w;->g()V
 
     .line 131
     .line 132
@@ -1741,15 +1741,15 @@
     move-result-object v1
 
     .line 26
-    check-cast v1, Li4/g;
+    check-cast v1, Ll4/g;
 
     .line 27
     .line 28
-    iget-object v1, v1, Li4/g;->u:Li4/r;
+    iget-object v1, v1, Ll4/g;->u:Ll4/r;
 
     .line 29
     .line 30
-    iget-object v2, v1, Li4/r;->a0:Landroid/widget/TextView;
+    iget-object v2, v1, Ll4/r;->a0:Landroid/widget/TextView;
 
     .line 31
     .line 32
@@ -1757,15 +1757,15 @@
 
     .line 33
     .line 34
-    iget-object v3, v1, Li4/r;->c0:Ljava/lang/StringBuilder;
+    iget-object v3, v1, Ll4/r;->c0:Ljava/lang/StringBuilder;
 
     .line 35
     .line 36
-    iget-object v1, v1, Li4/r;->d0:Ljava/util/Formatter;
+    iget-object v1, v1, Ll4/r;->d0:Ljava/util/Formatter;
 
     .line 37
     .line 38
-    invoke-static {v3, v1, p1, p2}, Ls1/b0;->C(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
+    invoke-static {v3, v1, p1, p2}, Lv1/m0;->H(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
 
     .line 39
     .line 40
@@ -2235,7 +2235,7 @@
 
     .line 155
     .line 156
-    invoke-static/range {v17 .. v22}, Ls1/b0;->j(JJJ)J
+    invoke-static/range {v17 .. v22}, Lv1/m0;->k(JJJ)J
 
     .line 157
     .line 158
@@ -2414,7 +2414,7 @@
 
     .line 233
     .line 234
-    invoke-static {v2, v3, v4}, Ls1/b0;->i(III)I
+    invoke-static {v2, v3, v4}, Lv1/m0;->j(III)I
 
     .line 235
     .line 236
@@ -2763,7 +2763,7 @@
 
     .line 25
     :cond_0
-    sget v0, Ls1/b0;->a:I
+    sget v0, Lv1/m0;->a:I
 
     .line 26
     .line 27
@@ -2878,7 +2878,7 @@
 
     .line 26
     .line 27
-    iget-object p1, p0, Landroidx/media3/ui/DefaultTimeBar;->Q:La2/a;
+    iget-object p1, p0, Landroidx/media3/ui/DefaultTimeBar;->Q:Laa/d;
 
     .line 28
     .line 29
@@ -3124,7 +3124,7 @@
     .line 79
     .line 80
     .line 81
-    sget p1, Ls1/b0;->a:I
+    sget p1, Lv1/m0;->a:I
 
     .line 82
     .line 83
@@ -3197,7 +3197,7 @@
     move-result-object p1
 
     .line 117
-    invoke-static {p0, p1}, Landroidx/lifecycle/g0;->s(Landroidx/media3/ui/DefaultTimeBar;Ljava/util/List;)V
+    invoke-static {p0, p1}, Ll2/q;->o(Landroidx/media3/ui/DefaultTimeBar;Ljava/util/List;)V
 
     .line 118
     .line 119
@@ -3342,7 +3342,7 @@
 
     .line 4
     .line 5
-    sget v1, Ls1/b0;->a:I
+    sget v1, Lv1/m0;->a:I
 
     .line 6
     .line 7
@@ -3542,7 +3542,7 @@
 
     .line 75
     .line 76
-    invoke-static {p1, v0, v1}, Ls1/b0;->i(III)I
+    invoke-static {p1, v0, v1}, Lv1/m0;->j(III)I
 
     .line 77
     .line 78
@@ -3576,7 +3576,7 @@
 
     .line 90
     .line 91
-    invoke-static {p1, v0, v1}, Ls1/b0;->i(III)I
+    invoke-static {p1, v0, v1}, Lv1/m0;->j(III)I
 
     .line 92
     .line 93
@@ -3685,7 +3685,7 @@
 
     .line 141
     .line 142
-    invoke-static {p1, v0, v1}, Ls1/b0;->i(III)I
+    invoke-static {p1, v0, v1}, Lv1/m0;->j(III)I
 
     .line 143
     .line 144
@@ -4062,7 +4062,7 @@
 
     .line 6
     :goto_0
-    invoke-static {v0}, Ls1/d;->b(Z)V
+    invoke-static {v0}, Lma/b;->i(Z)V
 
     .line 7
     .line 8
@@ -4112,7 +4112,7 @@
 
     .line 10
     :goto_0
-    invoke-static {v0}, Ls1/d;->b(Z)V
+    invoke-static {v0}, Lma/b;->i(Z)V
 
     .line 11
     .line 12

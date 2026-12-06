@@ -1,19 +1,16 @@
 .class public final Lwa/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lgb/d;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final a:Lwa/a;
+.field public static final c:Lwa/c;
 
-.field public static final b:Lgb/c;
 
-.field public static final c:Lgb/c;
+# instance fields
+.field public final a:Lta/n;
 
-.field public static final d:Lgb/c;
+.field public final b:Ljava/util/concurrent/atomic/AtomicReference;
 
 
 # direct methods
@@ -21,7 +18,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lwa/a;
+    new-instance v0, Lwa/c;
 
     .line 2
     .line 3
@@ -30,117 +27,267 @@
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lwa/a;->a:Lwa/a;
+    sput-object v0, Lwa/a;->c:Lwa/c;
 
     .line 7
     .line 8
-    const-string v0, "arch"
+    return-void
+.end method
 
+.method public constructor <init>(Lta/n;)V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 5
+    .line 6
+    const/4 v1, 0x0
+
+    .line 7
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+
+    .line 8
     .line 9
     .line 10
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
+    iput-object v0, p0, Lwa/a;->b:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 11
     .line 12
-    .line 13
-    move-result-object v0
+    iput-object p1, p0, Lwa/a;->a:Lta/n;
 
+    .line 13
     .line 14
-    sput-object v0, Lwa/a;->b:Lgb/c;
+    new-instance v0, Li2/j;
 
     .line 15
     .line 16
-    const-string v0, "libraryName"
+    const/16 v1, 0x1b
 
     .line 17
     .line 18
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
+    invoke-direct {v0, v1, p0}, Li2/j;-><init>(ILjava/lang/Object;)V
 
     .line 19
     .line 20
     .line 21
-    move-result-object v0
+    invoke-virtual {p1, v0}, Lta/n;->a(Ltb/a;)V
 
     .line 22
-    sput-object v0, Lwa/a;->c:Lgb/c;
-
     .line 23
     .line 24
-    const-string v0, "buildId"
-
-    .line 25
-    .line 26
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v0
-
-    .line 30
-    sput-object v0, Lwa/a;->d:Lgb/c;
-
-    .line 31
-    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 2
+.method public final a(Ljava/lang/String;)Lwa/c;
+    .locals 1
 
     .line 1
-    check-cast p1, Lwa/o1;
+    iget-object v0, p0, Lwa/a;->b:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 2
     .line 3
-    check-cast p2, Lgb/e;
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast p1, Lwa/e0;
-
     .line 6
+    move-result-object v0
+
     .line 7
-    iget-object v0, p1, Lwa/e0;->a:Ljava/lang/String;
+    check-cast v0, Lwa/a;
 
     .line 8
     .line 9
-    sget-object v1, Lwa/a;->b:Lgb/c;
+    if-nez v0, :cond_0
 
     .line 10
     .line 11
-    invoke-interface {p2, v1, v0}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    sget-object p1, Lwa/a;->c:Lwa/c;
+
+    .line 12
+    .line 13
+    return-object p1
+
+    .line 14
+    :cond_0
+    invoke-virtual {v0, p1}, Lwa/a;->a(Ljava/lang/String;)Lwa/c;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    return-object p1
+.end method
+
+.method public final b()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lwa/a;->b:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Lwa/a;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Lwa/a;->b()Z
 
     .line 12
     .line 13
     .line 14
-    sget-object v0, Lwa/a;->c:Lgb/c;
+    move-result v0
+
+    .line 15
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    const/4 v0, 0x1
+
+    .line 18
+    return v0
+
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    return v0
+.end method
+
+.method public final c(Ljava/lang/String;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lwa/a;->b:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Lwa/a;
+
+    .line 8
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, p1}, Lwa/a;->c(Ljava/lang/String;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p1
+
+    .line 15
+    if-eqz p1, :cond_0
+
+    .line 16
+    .line 17
+    const/4 p1, 0x1
+
+    .line 18
+    return p1
+
+    .line 19
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 20
+    return p1
+.end method
+
+.method public final d(Ljava/lang/String;JLcb/k1;)V
+    .locals 3
+
+    .line 1
+    const-string v0, "Deferring native open session: "
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1}, Lo4/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    const-string v1, "FirebaseCrashlytics"
+
+    .line 8
+    .line 9
+    const/4 v2, 0x2
+
+    .line 10
+    invoke-static {v1, v2}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v2
+
+    .line 14
+    if-eqz v2, :cond_0
 
     .line 15
     .line 16
-    iget-object v1, p1, Lwa/e0;->b:Ljava/lang/String;
+    const/4 v2, 0x0
 
     .line 17
-    .line 18
-    invoke-interface {p2, v0, v1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    invoke-static {v1, v0, v2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
+    .line 18
     .line 19
     .line 20
+    :cond_0
+    new-instance v0, Lec/f;
+
     .line 21
-    sget-object v0, Lwa/a;->d:Lgb/c;
-
     .line 22
-    .line 23
-    iget-object p1, p1, Lwa/e0;->c:Ljava/lang/String;
+    invoke-direct {v0, p1, p2, p3, p4}, Lec/f;-><init>(Ljava/lang/Object;JLjava/lang/Object;)V
 
+    .line 23
     .line 24
     .line 25
-    invoke-interface {p2, v0, p1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    iget-object p1, p0, Lwa/a;->a:Lta/n;
 
     .line 26
     .line 27
+    invoke-virtual {p1, v0}, Lta/n;->a(Ltb/a;)V
+
     .line 28
+    .line 29
+    .line 30
     return-void
 .end method

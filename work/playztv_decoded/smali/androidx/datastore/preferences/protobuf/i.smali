@@ -1,6 +1,6 @@
 .class public final Landroidx/datastore/preferences/protobuf/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -1301,7 +1301,7 @@
     move-result-object p1
 
     .line 25
-    invoke-interface {v1, p1}, Landroidx/datastore/preferences/protobuf/e0;->m(Landroidx/datastore/preferences/protobuf/g;)V
+    invoke-interface {v1, p1}, Landroidx/datastore/preferences/protobuf/e0;->l(Landroidx/datastore/preferences/protobuf/g;)V
 
     .line 26
     .line 27
@@ -2112,7 +2112,7 @@
     return v0
 .end method
 
-.method public a(Lt4/f;)V
+.method public a(Lw4/g;)V
     .locals 6
 
     .line 1
@@ -2177,7 +2177,7 @@
     const/4 v5, 0x0
 
     .line 30
-    invoke-static {v5, v1, p1, v0, v4}, Lrd/h;->C(III[Ljava/lang/Object;[Ljava/lang/Object;)V
+    invoke-static {v5, v1, p1, v0, v4}, Lbe/j;->F(III[Ljava/lang/Object;[Ljava/lang/Object;)V
 
     .line 31
     .line 32
@@ -2194,7 +2194,7 @@
 
     .line 38
     .line 39
-    invoke-static {v2, v5, v1, v0, v4}, Lrd/h;->C(III[Ljava/lang/Object;[Ljava/lang/Object;)V
+    invoke-static {v2, v5, v1, v0, v4}, Lbe/j;->F(III[Ljava/lang/Object;[Ljava/lang/Object;)V
 
     .line 40
     .line 41
@@ -2277,7 +2277,7 @@
     sub-int/2addr v1, v2
 
     .line 15
-    sget-object v2, Lr0/n0;->a:Ljava/util/WeakHashMap;
+    sget-object v2, Lr0/p0;->a:Ljava/util/WeakHashMap;
 
     .line 16
     .line 17

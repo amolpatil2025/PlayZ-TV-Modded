@@ -1,59 +1,43 @@
-.class public final Le2/h;
+.class public final synthetic Le2/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Ljava/util/function/Function;
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:J
-
-.field public final c:Ljava/util/List;
-
-.field public final d:Ljava/util/List;
-
-
-# direct methods
-.method public constructor <init>(Ljava/lang/String;JLjava/util/ArrayList;Ljava/util/List;)V
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    check-cast p1, Ljava/lang/Integer;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Le2/h;->a:Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
+    .line 4
     .line 5
     .line 6
-    iput-wide p2, p0, Le2/h;->b:J
+    move-result p1
 
     .line 7
-    .line 8
-    invoke-static {p4}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+    invoke-static {p1}, Ljava/lang/Integer;->bitCount(I)I
 
+    .line 8
     .line 9
     .line 10
+    move-result p1
+
     .line 11
-    move-result-object p1
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 12
-    iput-object p1, p0, Le2/h;->c:Ljava/util/List;
-
     .line 13
     .line 14
-    invoke-static {p5}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
-
-    .line 15
-    .line 16
-    .line 17
     move-result-object p1
 
-    .line 18
-    iput-object p1, p0, Le2/h;->d:Ljava/util/List;
-
-    .line 19
-    .line 20
-    return-void
+    .line 15
+    return-object p1
 .end method

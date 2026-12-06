@@ -1,20 +1,725 @@
-.class public abstract synthetic Lcom/bumptech/glide/k;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lcom/bumptech/glide/k;
+.super Lx6/a;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public final K:Landroid/content/Context;
 
-.field public static final synthetic b:[I
+.field public final L:Lcom/bumptech/glide/m;
+
+.field public final M:Ljava/lang/Class;
+
+.field public final N:Lcom/bumptech/glide/e;
+
+.field public O:Lcom/bumptech/glide/a;
+
+.field public P:Ljava/lang/Object;
+
+.field public Q:Ljava/util/ArrayList;
+
+.field public R:Lcom/bumptech/glide/k;
+
+.field public S:Lcom/bumptech/glide/k;
+
+.field public final T:Z
+
+.field public U:Z
+
+.field public V:Z
 
 
 # direct methods
 .method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lx6/g;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lx6/a;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v1, Lh6/k;->c:Lh6/k;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, v1}, Lx6/a;->d(Lh6/k;)Lx6/a;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    check-cast v0, Lx6/g;
+
+    .line 13
+    .line 14
+    invoke-virtual {v0}, Lx6/a;->i()Lx6/a;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    check-cast v0, Lx6/g;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0}, Lx6/a;->n()Lx6/a;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    check-cast v0, Lx6/g;
+
+    .line 25
+    .line 26
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/bumptech/glide/b;Lcom/bumptech/glide/m;Ljava/lang/Class;Landroid/content/Context;)V
+    .locals 3
+
+    .line 1
+    invoke-direct {p0}, Lx6/a;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x1
+
+    .line 5
+    iput-boolean v0, p0, Lcom/bumptech/glide/k;->T:Z
+
+    .line 6
+    .line 7
+    iput-object p2, p0, Lcom/bumptech/glide/k;->L:Lcom/bumptech/glide/m;
+
+    .line 8
+    .line 9
+    iput-object p3, p0, Lcom/bumptech/glide/k;->M:Ljava/lang/Class;
+
+    .line 10
+    .line 11
+    iput-object p4, p0, Lcom/bumptech/glide/k;->K:Landroid/content/Context;
+
+    .line 12
+    .line 13
+    iget-object p4, p2, Lcom/bumptech/glide/m;->u:Lcom/bumptech/glide/b;
+
+    .line 14
+    .line 15
+    iget-object p4, p4, Lcom/bumptech/glide/b;->w:Lcom/bumptech/glide/e;
+
+    .line 16
+    .line 17
+    iget-object p4, p4, Lcom/bumptech/glide/e;->f:Lt/e;
+
+    .line 18
+    .line 19
+    invoke-virtual {p4, p3}, Lt/j;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    check-cast v0, Lcom/bumptech/glide/a;
+
+    .line 24
+    .line 25
+    if-nez v0, :cond_1
+
+    .line 26
+    .line 27
+    invoke-virtual {p4}, Lt/e;->entrySet()Ljava/util/Set;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object p4
+
+    .line 31
+    check-cast p4, Landroidx/datastore/preferences/protobuf/i1;
+
+    .line 32
+    .line 33
+    invoke-virtual {p4}, Landroidx/datastore/preferences/protobuf/i1;->iterator()Ljava/util/Iterator;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object p4
+
+    .line 37
+    :cond_0
+    :goto_0
+    invoke-interface {p4}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v1
+
+    .line 41
+    if-eqz v1, :cond_1
+
+    .line 42
+    .line 43
+    invoke-interface {p4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v1
+
+    .line 47
+    check-cast v1, Ljava/util/Map$Entry;
+
+    .line 48
+    .line 49
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v2
+
+    .line 53
+    check-cast v2, Ljava/lang/Class;
+
+    .line 54
+    .line 55
+    invoke-virtual {v2, p3}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v2
+
+    .line 59
+    if-eqz v2, :cond_0
+
+    .line 60
+    .line 61
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v0
+
+    .line 65
+    check-cast v0, Lcom/bumptech/glide/a;
+
+    .line 66
+    .line 67
+    goto :goto_0
+
+    .line 68
+    :cond_1
+    if-nez v0, :cond_2
+
+    .line 69
+    .line 70
+    sget-object v0, Lcom/bumptech/glide/e;->k:Lcom/bumptech/glide/a;
+
+    .line 71
+    .line 72
+    :cond_2
+    iput-object v0, p0, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
+
+    .line 73
+    .line 74
+    iget-object p1, p1, Lcom/bumptech/glide/b;->w:Lcom/bumptech/glide/e;
+
+    .line 75
+    .line 76
+    iput-object p1, p0, Lcom/bumptech/glide/k;->N:Lcom/bumptech/glide/e;
+
+    .line 77
+    .line 78
+    iget-object p1, p2, Lcom/bumptech/glide/m;->C:Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    .line 79
+    .line 80
+    invoke-virtual {p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-object p1
+
+    .line 84
+    :goto_1
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 85
+    .line 86
+    .line 87
+    move-result p3
+
+    .line 88
+    if-eqz p3, :cond_3
+
+    .line 89
+    .line 90
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object p3
+
+    .line 94
+    check-cast p3, Lx6/f;
+
+    .line 95
+    .line 96
+    invoke-virtual {p0, p3}, Lcom/bumptech/glide/k;->s(Lx6/f;)Lcom/bumptech/glide/k;
+
+    .line 97
+    .line 98
+    .line 99
+    goto :goto_1
+
+    .line 100
+    :cond_3
+    monitor-enter p2
+
+    .line 101
+    :try_start_0
+    iget-object p1, p2, Lcom/bumptech/glide/m;->D:Lx6/g;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 102
+    .line 103
+    monitor-exit p2
+
+    .line 104
+    invoke-virtual {p0, p1}, Lcom/bumptech/glide/k;->t(Lx6/a;)Lcom/bumptech/glide/k;
+
+    .line 105
+    .line 106
+    .line 107
+    return-void
+
+    .line 108
+    :catchall_0
+    move-exception p1
+
+    .line 109
+    :try_start_1
+    monitor-exit p2
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 110
+    throw p1
+.end method
+
+
+# virtual methods
+.method public final A(Ljava/lang/Integer;)Lcom/bumptech/glide/k;
     .locals 6
 
     .line 1
-    invoke-static {}, Lcom/bumptech/glide/g;->values()[Lcom/bumptech/glide/g;
+    invoke-virtual {p0, p1}, Lcom/bumptech/glide/k;->B(Ljava/lang/Object;)Lcom/bumptech/glide/k;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    iget-object v0, p0, Lcom/bumptech/glide/k;->K:Landroid/content/Context;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    invoke-virtual {p1, v1}, Lx6/a;->o(Landroid/content/res/Resources$Theme;)Lx6/a;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    check-cast p1, Lcom/bumptech/glide/k;
+
+    .line 16
+    .line 17
+    sget-object v1, La7/b;->a:Ljava/util/concurrent/ConcurrentHashMap;
+
+    .line 18
+    .line 19
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v1
+
+    .line 23
+    sget-object v2, La7/b;->a:Ljava/util/concurrent/ConcurrentHashMap;
+
+    .line 24
+    .line 25
+    invoke-virtual {v2, v1}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v3
+
+    .line 29
+    check-cast v3, Lf6/e;
+
+    .line 30
+    .line 31
+    if-nez v3, :cond_2
+
+    .line 32
+    .line 33
+    :try_start_0
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v3
+
+    .line 37
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v4
+
+    .line 41
+    const/4 v5, 0x0
+
+    .line 42
+    invoke-virtual {v3, v4, v5}, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v3
+    :try_end_0
+    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :catch_0
+    move-exception v3
+
+    .line 48
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 49
+    .line 50
+    const-string v5, "Cannot resolve info for"
+
+    .line 51
+    .line 52
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v5
+
+    .line 59
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 63
+    .line 64
+    .line 65
+    move-result-object v4
+
+    .line 66
+    const-string v5, "AppVersionSignature"
+
+    .line 67
+    .line 68
+    invoke-static {v5, v4, v3}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 69
+    .line 70
+    .line 71
+    const/4 v3, 0x0
+
+    .line 72
+    :goto_0
+    if-eqz v3, :cond_0
+
+    .line 73
+    .line 74
+    iget v3, v3, Landroid/content/pm/PackageInfo;->versionCode:I
+
+    .line 75
+    .line 76
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object v3
+
+    .line 80
+    goto :goto_1
+
+    .line 81
+    :cond_0
+    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object v3
+
+    .line 85
+    invoke-virtual {v3}, Ljava/util/UUID;->toString()Ljava/lang/String;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object v3
+
+    .line 89
+    :goto_1
+    new-instance v4, La7/d;
+
+    .line 90
+    .line 91
+    invoke-direct {v4, v3}, La7/d;-><init>(Ljava/lang/Object;)V
+
+    .line 92
+    .line 93
+    .line 94
+    invoke-virtual {v2, v1, v4}, Ljava/util/concurrent/ConcurrentHashMap;->putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object v1
+
+    .line 98
+    check-cast v1, Lf6/e;
+
+    .line 99
+    .line 100
+    if-nez v1, :cond_1
+
+    .line 101
+    .line 102
+    move-object v3, v4
+
+    .line 103
+    goto :goto_2
+
+    .line 104
+    :cond_1
+    move-object v3, v1
+
+    .line 105
+    :cond_2
+    :goto_2
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    .line 106
+    .line 107
+    .line 108
+    move-result-object v0
+
+    .line 109
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    .line 110
+    .line 111
+    .line 112
+    move-result-object v0
+
+    .line 113
+    iget v0, v0, Landroid/content/res/Configuration;->uiMode:I
+
+    .line 114
+    .line 115
+    and-int/lit8 v0, v0, 0x30
+
+    .line 116
+    .line 117
+    new-instance v1, La7/a;
+
+    .line 118
+    .line 119
+    invoke-direct {v1, v0, v3}, La7/a;-><init>(ILf6/e;)V
+
+    .line 120
+    .line 121
+    .line 122
+    invoke-virtual {p1, v1}, Lx6/a;->m(Lf6/e;)Lx6/a;
+
+    .line 123
+    .line 124
+    .line 125
+    move-result-object p1
+
+    .line 126
+    check-cast p1, Lcom/bumptech/glide/k;
+
+    .line 127
+    .line 128
+    return-object p1
+.end method
+
+.method public final B(Ljava/lang/Object;)Lcom/bumptech/glide/k;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lx6/a;->H:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0, p1}, Lcom/bumptech/glide/k;->B(Ljava/lang/Object;)Lcom/bumptech/glide/k;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    return-object p1
+
+    .line 14
+    :cond_0
+    iput-object p1, p0, Lcom/bumptech/glide/k;->P:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    const/4 p1, 0x1
+
+    .line 17
+    iput-boolean p1, p0, Lcom/bumptech/glide/k;->U:Z
+
+    .line 18
+    .line 19
+    invoke-virtual {p0}, Lx6/a;->k()V
+
+    .line 20
+    .line 21
+    .line 22
+    return-object p0
+.end method
+
+.method public final C(Lcom/bumptech/glide/k;)Lcom/bumptech/glide/k;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lx6/a;->H:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0, p1}, Lcom/bumptech/glide/k;->C(Lcom/bumptech/glide/k;)Lcom/bumptech/glide/k;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    return-object p1
+
+    .line 14
+    :cond_0
+    iput-object p1, p0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lx6/a;->k()V
+
+    .line 17
+    .line 18
+    .line 19
+    return-object p0
+.end method
+
+.method public final bridge synthetic a(Lx6/a;)Lx6/a;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lcom/bumptech/glide/k;->t(Lx6/a;)Lcom/bumptech/glide/k;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    return-object p1
+.end method
+
+.method public final bridge synthetic b()Lx6/a;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
 
     .line 2
     .line 3
@@ -22,295 +727,2003 @@
     move-result-object v0
 
     .line 5
-    array-length v0, v0
+    return-object v0
+.end method
+
+.method public final bridge synthetic clone()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    return-object v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    instance-of v0, p1, Lcom/bumptech/glide/k;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    check-cast p1, Lcom/bumptech/glide/k;
 
     .line 6
-    new-array v0, v0, [I
-
     .line 7
-    .line 8
-    sput-object v0, Lcom/bumptech/glide/k;->b:[I
+    invoke-super {p0, p1}, Lx6/a;->equals(Ljava/lang/Object;)Z
 
+    .line 8
     .line 9
     .line 10
-    const/4 v1, 0x1
+    move-result v0
 
     .line 11
-    const/4 v2, 0x3
+    if-eqz v0, :cond_0
 
     .line 12
-    :try_start_0
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 13
-    .line 14
-    :catch_0
-    const/4 v0, 0x2
+    iget-object v0, p0, Lcom/bumptech/glide/k;->M:Ljava/lang/Class;
 
+    .line 14
     .line 15
-    :try_start_1
-    sget-object v3, Lcom/bumptech/glide/k;->b:[I
+    iget-object v1, p1, Lcom/bumptech/glide/k;->M:Ljava/lang/Class;
 
     .line 16
     .line 17
-    aput v0, v3, v0
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    invoke-static {v0, v1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
-    :catch_1
-    :try_start_2
-    sget-object v3, Lcom/bumptech/glide/k;->b:[I
-
     .line 20
+    move-result v0
+
     .line 21
-    aput v2, v3, v1
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    if-eqz v0, :cond_0
 
     .line 22
     .line 23
-    :catch_2
-    const/4 v3, 0x4
+    iget-object v0, p0, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
 
     .line 24
-    :try_start_3
-    sget-object v4, Lcom/bumptech/glide/k;->b:[I
-
     .line 25
-    .line 26
-    const/4 v5, 0x0
+    iget-object v1, p1, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
 
+    .line 26
     .line 27
-    aput v3, v4, v5
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+    invoke-virtual {v0, v1}, Lcom/bumptech/glide/a;->equals(Ljava/lang/Object;)Z
 
     .line 28
     .line 29
-    :catch_3
-    invoke-static {}, Landroid/widget/ImageView$ScaleType;->values()[Landroid/widget/ImageView$ScaleType;
+    .line 30
+    move-result v0
+
+    .line 31
+    if-eqz v0, :cond_0
+
+    .line 32
+    .line 33
+    iget-object v0, p0, Lcom/bumptech/glide/k;->P:Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    iget-object v1, p1, Lcom/bumptech/glide/k;->P:Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    invoke-static {v0, v1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v0
+
+    .line 41
+    if-eqz v0, :cond_0
+
+    .line 42
+    .line 43
+    iget-object v0, p0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 44
+    .line 45
+    iget-object v1, p1, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 46
+    .line 47
+    invoke-static {v0, v1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v0
+
+    .line 51
+    if-eqz v0, :cond_0
+
+    .line 52
+    .line 53
+    iget-object v0, p0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 54
+    .line 55
+    iget-object v1, p1, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 56
+    .line 57
+    invoke-static {v0, v1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v0
+
+    .line 61
+    if-eqz v0, :cond_0
+
+    .line 62
+    .line 63
+    iget-object v0, p0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 64
+    .line 65
+    iget-object v1, p1, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 66
+    .line 67
+    invoke-static {v0, v1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v0
+
+    .line 71
+    if-eqz v0, :cond_0
+
+    .line 72
+    .line 73
+    iget-boolean v0, p0, Lcom/bumptech/glide/k;->T:Z
+
+    .line 74
+    .line 75
+    iget-boolean v1, p1, Lcom/bumptech/glide/k;->T:Z
+
+    .line 76
+    .line 77
+    if-ne v0, v1, :cond_0
+
+    .line 78
+    .line 79
+    iget-boolean v0, p0, Lcom/bumptech/glide/k;->U:Z
+
+    .line 80
+    .line 81
+    iget-boolean p1, p1, Lcom/bumptech/glide/k;->U:Z
+
+    .line 82
+    .line 83
+    if-ne v0, p1, :cond_0
+
+    .line 84
+    .line 85
+    const/4 p1, 0x1
+
+    .line 86
+    return p1
+
+    .line 87
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 88
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    .line 1
+    invoke-super {p0}, Lx6/a;->hashCode()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    iget-object v1, p0, Lcom/bumptech/glide/k;->M:Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    invoke-static {v0, v1}, Lb7/o;->h(ILjava/lang/Object;)I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    iget-object v1, p0, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
+
+    .line 12
+    .line 13
+    invoke-static {v0, v1}, Lb7/o;->h(ILjava/lang/Object;)I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    iget-object v1, p0, Lcom/bumptech/glide/k;->P:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    invoke-static {v0, v1}, Lb7/o;->h(ILjava/lang/Object;)I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    iget-object v1, p0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 24
+    .line 25
+    invoke-static {v0, v1}, Lb7/o;->h(ILjava/lang/Object;)I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v0
+
+    .line 29
+    iget-object v1, p0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 30
+    .line 31
+    invoke-static {v0, v1}, Lb7/o;->h(ILjava/lang/Object;)I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result v0
+
+    .line 35
+    iget-object v1, p0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 36
+    .line 37
+    invoke-static {v0, v1}, Lb7/o;->h(ILjava/lang/Object;)I
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v0
+
+    .line 41
+    const/4 v1, 0x0
+
+    .line 42
+    invoke-static {v0, v1}, Lb7/o;->h(ILjava/lang/Object;)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v0
+
+    .line 46
+    iget-boolean v1, p0, Lcom/bumptech/glide/k;->T:Z
+
+    .line 47
+    .line 48
+    invoke-static {v1, v0}, Lb7/o;->g(II)I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    iget-boolean v1, p0, Lcom/bumptech/glide/k;->U:Z
+
+    .line 53
+    .line 54
+    invoke-static {v1, v0}, Lb7/o;->g(II)I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v0
+
+    .line 58
+    return v0
+.end method
+
+.method public final s(Lx6/f;)Lcom/bumptech/glide/k;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lx6/a;->H:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0, p1}, Lcom/bumptech/glide/k;->s(Lx6/f;)Lcom/bumptech/glide/k;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    return-object p1
+
+    .line 14
+    :cond_0
+    if-eqz p1, :cond_2
+
+    .line 15
+    .line 16
+    iget-object v0, p0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 17
+    .line 18
+    if-nez v0, :cond_1
+
+    .line 19
+    .line 20
+    new-instance v0, Ljava/util/ArrayList;
+
+    .line 21
+    .line 22
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    .line 23
+    .line 24
+    .line 25
+    iput-object v0, p0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 26
+    .line 27
+    :cond_1
+    iget-object v0, p0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 28
+    .line 29
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 30
     .line 31
     .line 32
-    move-result-object v4
+    :cond_2
+    invoke-virtual {p0}, Lx6/a;->k()V
 
     .line 33
-    array-length v4, v4
-
     .line 34
-    new-array v4, v4, [I
+    .line 35
+    return-object p0
+.end method
+
+.method public final t(Lx6/a;)Lcom/bumptech/glide/k;
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Lb7/g;->b(Ljava/lang/Object;)V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-super {p0, p1}, Lx6/a;->a(Lx6/a;)Lx6/a;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object p1
+
+    .line 8
+    check-cast p1, Lcom/bumptech/glide/k;
+
+    .line 9
+    .line 10
+    return-object p1
+.end method
+
+.method public final u(Ljava/lang/Object;Ly6/d;Lx6/f;Lx6/d;Lcom/bumptech/glide/a;Lcom/bumptech/glide/f;IILx6/a;Ljava/util/concurrent/Executor;)Lx6/c;
+    .locals 23
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v2, p1
+
+    .line 4
+    .line 5
+    move-object/from16 v1, p5
+
+    .line 6
+    .line 7
+    move-object/from16 v7, p9
+
+    .line 8
+    .line 9
+    iget-object v3, v0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 10
+    .line 11
+    if-eqz v3, :cond_0
+
+    .line 12
+    .line 13
+    new-instance v3, Lx6/b;
+
+    .line 14
+    .line 15
+    move-object/from16 v4, p4
+
+    .line 16
+    .line 17
+    invoke-direct {v3, v2, v4}, Lx6/b;-><init>(Ljava/lang/Object;Lx6/d;)V
+
+    .line 18
+    .line 19
+    .line 20
+    move-object v14, v3
+
+    .line 21
+    move-object/from16 v18, v14
+
+    .line 22
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_0
+    move-object/from16 v4, p4
+
+    .line 25
+    .line 26
+    const/4 v3, 0x0
+
+    .line 27
+    move-object/from16 v18, v3
+
+    .line 28
+    .line 29
+    move-object v14, v4
+
+    .line 30
+    :goto_0
+    iget-object v3, v0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 31
+    .line 32
+    if-eqz v3, :cond_8
+
+    .line 33
+    .line 34
+    iget-boolean v4, v0, Lcom/bumptech/glide/k;->V:Z
 
     .line 35
     .line 36
-    sput-object v4, Lcom/bumptech/glide/k;->a:[I
+    if-nez v4, :cond_7
 
     .line 37
     .line 38
-    :try_start_4
-    sget-object v5, Landroid/widget/ImageView$ScaleType;->CENTER_CROP:Landroid/widget/ImageView$ScaleType;
+    iget-object v4, v3, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
 
     .line 39
     .line 40
-    invoke-virtual {v5}, Ljava/lang/Enum;->ordinal()I
+    iget-boolean v5, v3, Lcom/bumptech/glide/k;->T:Z
 
     .line 41
     .line 42
-    .line 43
-    move-result v5
+    if-eqz v5, :cond_1
 
+    .line 43
     .line 44
-    aput v1, v4, v5
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+    move-object/from16 v19, v1
 
     .line 45
     .line 46
-    :catch_4
-    :try_start_5
-    sget-object v1, Lcom/bumptech/glide/k;->a:[I
+    goto :goto_1
 
     .line 47
+    :cond_1
+    move-object/from16 v19, v4
+
     .line 48
-    sget-object v4, Landroid/widget/ImageView$ScaleType;->CENTER_INSIDE:Landroid/widget/ImageView$ScaleType;
-
     .line 49
-    .line 50
-    invoke-virtual {v4}, Ljava/lang/Enum;->ordinal()I
+    :goto_1
+    const/16 v4, 0x8
 
+    .line 50
     .line 51
+    iget v3, v3, Lx6/a;->u:I
+
     .line 52
     .line 53
-    move-result v4
+    invoke-static {v3, v4}, Lx6/a;->f(II)Z
 
     .line 54
-    aput v0, v1, v4
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
-
     .line 55
     .line 56
-    :catch_5
-    :try_start_6
-    sget-object v0, Lcom/bumptech/glide/k;->a:[I
+    move-result v3
 
     .line 57
+    const/4 v4, 0x1
+
     .line 58
-    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_CENTER:Landroid/widget/ImageView$ScaleType;
+    if-eqz v3, :cond_2
 
     .line 59
     .line 60
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    iget-object v3, v0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
 
     .line 61
     .line 62
-    .line 63
-    move-result v1
+    iget-object v3, v3, Lx6/a;->w:Lcom/bumptech/glide/f;
 
+    .line 63
     .line 64
-    aput v2, v0, v1
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+    :goto_2
+    move-object/from16 v20, v3
 
     .line 65
     .line 66
-    :catch_6
-    :try_start_7
-    sget-object v0, Lcom/bumptech/glide/k;->a:[I
+    goto :goto_3
 
     .line 67
-    .line 68
-    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_START:Landroid/widget/ImageView$ScaleType;
+    :cond_2
+    invoke-virtual/range {p6 .. p6}, Ljava/lang/Enum;->ordinal()I
 
+    .line 68
     .line 69
     .line 70
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    move-result v3
 
     .line 71
+    if-eqz v3, :cond_5
+
     .line 72
     .line 73
-    move-result v1
+    if-eq v3, v4, :cond_5
 
     .line 74
-    aput v3, v0, v1
-    :try_end_7
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_7 .. :try_end_7} :catch_7
-
     .line 75
+    const/4 v5, 0x2
+
     .line 76
-    :catch_7
-    :try_start_8
-    sget-object v0, Lcom/bumptech/glide/k;->a:[I
+    if-eq v3, v5, :cond_4
 
     .line 77
     .line 78
-    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_END:Landroid/widget/ImageView$ScaleType;
+    const/4 v5, 0x3
 
     .line 79
-    .line 80
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    if-ne v3, v5, :cond_3
 
+    .line 80
     .line 81
+    sget-object v3, Lcom/bumptech/glide/f;->w:Lcom/bumptech/glide/f;
+
     .line 82
     .line 83
-    move-result v1
+    goto :goto_2
 
     .line 84
-    const/4 v2, 0x5
+    :cond_3
+    new-instance v1, Ljava/lang/IllegalArgumentException;
 
     .line 85
-    aput v2, v0, v1
-    :try_end_8
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_8 .. :try_end_8} :catch_8
-
     .line 86
+    new-instance v2, Ljava/lang/StringBuilder;
+
     .line 87
-    :catch_8
-    :try_start_9
-    sget-object v0, Lcom/bumptech/glide/k;->a:[I
-
     .line 88
+    const-string v3, "unknown priority: "
+
     .line 89
-    sget-object v1, Landroid/widget/ImageView$ScaleType;->FIT_XY:Landroid/widget/ImageView$ScaleType;
-
     .line 90
-    .line 91
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 91
     .line 92
     .line 93
-    .line 94
-    move-result v1
+    iget-object v3, v0, Lx6/a;->w:Lcom/bumptech/glide/f;
 
+    .line 94
     .line 95
-    const/4 v2, 0x6
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 96
-    aput v2, v0, v1
-    :try_end_9
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_9 .. :try_end_9} :catch_9
-
     .line 97
     .line 98
-    :catch_9
-    :try_start_a
-    sget-object v0, Lcom/bumptech/glide/k;->a:[I
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 99
     .line 100
-    sget-object v1, Landroid/widget/ImageView$ScaleType;->CENTER:Landroid/widget/ImageView$ScaleType;
-
     .line 101
+    move-result-object v2
+
     .line 102
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-direct {v1, v2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     .line 103
     .line 104
     .line 105
-    move-result v1
+    throw v1
 
     .line 106
-    const/4 v2, 0x7
+    :cond_4
+    sget-object v3, Lcom/bumptech/glide/f;->v:Lcom/bumptech/glide/f;
 
     .line 107
-    aput v2, v0, v1
-    :try_end_a
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_a .. :try_end_a} :catch_a
-
     .line 108
+    goto :goto_2
+
     .line 109
-    :catch_a
-    :try_start_b
-    sget-object v0, Lcom/bumptech/glide/k;->a:[I
+    :cond_5
+    sget-object v3, Lcom/bumptech/glide/f;->u:Lcom/bumptech/glide/f;
 
     .line 110
     .line 111
-    sget-object v1, Landroid/widget/ImageView$ScaleType;->MATRIX:Landroid/widget/ImageView$ScaleType;
+    goto :goto_2
+
+    .line 112
+    :goto_3
+    iget-object v3, v0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 113
+    .line 114
+    iget v5, v3, Lx6/a;->z:I
+
+    .line 115
+    .line 116
+    iget v3, v3, Lx6/a;->y:I
+
+    .line 117
+    .line 118
+    invoke-static/range {p7 .. p8}, Lb7/o;->i(II)Z
+
+    .line 119
+    .line 120
+    .line 121
+    move-result v6
+
+    .line 122
+    if-eqz v6, :cond_6
+
+    .line 123
+    .line 124
+    iget-object v6, v0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 125
+    .line 126
+    iget v8, v6, Lx6/a;->z:I
+
+    .line 127
+    .line 128
+    iget v6, v6, Lx6/a;->y:I
+
+    .line 129
+    .line 130
+    invoke-static {v8, v6}, Lb7/o;->i(II)Z
+
+    .line 131
+    .line 132
+    .line 133
+    move-result v6
+
+    .line 134
+    if-nez v6, :cond_6
+
+    .line 135
+    .line 136
+    iget v5, v7, Lx6/a;->z:I
+
+    .line 137
+    .line 138
+    iget v3, v7, Lx6/a;->y:I
+
+    .line 139
+    .line 140
+    :cond_6
+    move/from16 v21, v3
+
+    .line 141
+    .line 142
+    move/from16 v22, v5
+
+    .line 143
+    .line 144
+    new-instance v5, Lx6/i;
+
+    .line 145
+    .line 146
+    invoke-direct {v5, v2, v14}, Lx6/i;-><init>(Ljava/lang/Object;Lx6/d;)V
+
+    .line 147
+    .line 148
+    .line 149
+    iget-object v2, v0, Lcom/bumptech/glide/k;->K:Landroid/content/Context;
+
+    .line 150
+    .line 151
+    iget-object v3, v0, Lcom/bumptech/glide/k;->N:Lcom/bumptech/glide/e;
+
+    .line 152
+    .line 153
+    move-object v14, v5
+
+    .line 154
+    iget-object v5, v0, Lcom/bumptech/glide/k;->P:Ljava/lang/Object;
+
+    .line 155
+    .line 156
+    iget-object v6, v0, Lcom/bumptech/glide/k;->M:Ljava/lang/Class;
+
+    .line 157
+    .line 158
+    iget-object v13, v0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 159
+    .line 160
+    iget-object v15, v3, Lcom/bumptech/glide/e;->g:Lh6/l;
+
+    .line 161
+    .line 162
+    iget-object v1, v1, Lcom/bumptech/glide/a;->u:Lz6/a;
+
+    .line 163
+    .line 164
+    move-object/from16 v16, v1
+
+    .line 165
+    .line 166
+    new-instance v1, Lx6/h;
+
+    .line 167
+    .line 168
+    move-object/from16 v4, p1
+
+    .line 169
+    .line 170
+    move-object/from16 v11, p2
+
+    .line 171
+    .line 172
+    move-object/from16 v12, p3
+
+    .line 173
+    .line 174
+    move-object/from16 v10, p6
+
+    .line 175
+    .line 176
+    move/from16 v8, p7
+
+    .line 177
+    .line 178
+    move/from16 v9, p8
+
+    .line 179
+    .line 180
+    move-object/from16 v17, p10
+
+    .line 181
+    .line 182
+    invoke-direct/range {v1 .. v17}, Lx6/h;-><init>(Landroid/content/Context;Lcom/bumptech/glide/e;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Lx6/a;IILcom/bumptech/glide/f;Ly6/d;Lx6/f;Ljava/util/ArrayList;Lx6/d;Lh6/l;Lz6/a;Ljava/util/concurrent/Executor;)V
+
+    .line 183
+    .line 184
+    .line 185
+    move-object v12, v1
+
+    .line 186
+    const/4 v1, 0x1
+
+    .line 187
+    iput-boolean v1, v0, Lcom/bumptech/glide/k;->V:Z
+
+    .line 188
+    .line 189
+    iget-object v1, v0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 190
+    .line 191
+    move-object v10, v1
+
+    .line 192
+    move-object/from16 v2, p1
+
+    .line 193
+    .line 194
+    move-object/from16 v3, p2
+
+    .line 195
+    .line 196
+    move-object/from16 v4, p3
+
+    .line 197
+    .line 198
+    move-object/from16 v11, p10
+
+    .line 199
+    .line 200
+    move-object v5, v14
+
+    .line 201
+    move-object/from16 v6, v19
+
+    .line 202
+    .line 203
+    move-object/from16 v7, v20
+
+    .line 204
+    .line 205
+    move/from16 v9, v21
+
+    .line 206
+    .line 207
+    move/from16 v8, v22
+
+    .line 208
+    .line 209
+    invoke-virtual/range {v1 .. v11}, Lcom/bumptech/glide/k;->u(Ljava/lang/Object;Ly6/d;Lx6/f;Lx6/d;Lcom/bumptech/glide/a;Lcom/bumptech/glide/f;IILx6/a;Ljava/util/concurrent/Executor;)Lx6/c;
+
+    .line 210
+    .line 211
+    .line 212
+    move-result-object v1
+
+    .line 213
+    const/4 v2, 0x0
+
+    .line 214
+    iput-boolean v2, v0, Lcom/bumptech/glide/k;->V:Z
+
+    .line 215
+    .line 216
+    iput-object v12, v14, Lx6/i;->c:Lx6/h;
+
+    .line 217
+    .line 218
+    iput-object v1, v14, Lx6/i;->d:Lx6/c;
+
+    .line 219
+    .line 220
+    move-object/from16 v7, p9
+
+    .line 221
+    .line 222
+    goto :goto_4
+
+    .line 223
+    :cond_7
+    new-instance v1, Ljava/lang/IllegalStateException;
+
+    .line 224
+    .line 225
+    const-string v2, "You cannot use a request as both the main request and a thumbnail, consider using clone() on the request(s) passed to thumbnail()"
+
+    .line 226
+    .line 227
+    invoke-direct {v1, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 228
+    .line 229
+    .line 230
+    throw v1
+
+    .line 231
+    :cond_8
+    iget-object v2, v0, Lcom/bumptech/glide/k;->K:Landroid/content/Context;
+
+    .line 232
+    .line 233
+    iget-object v3, v0, Lcom/bumptech/glide/k;->N:Lcom/bumptech/glide/e;
+
+    .line 234
+    .line 235
+    iget-object v5, v0, Lcom/bumptech/glide/k;->P:Ljava/lang/Object;
+
+    .line 236
+    .line 237
+    iget-object v6, v0, Lcom/bumptech/glide/k;->M:Ljava/lang/Class;
+
+    .line 238
+    .line 239
+    iget-object v13, v0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 240
+    .line 241
+    iget-object v15, v3, Lcom/bumptech/glide/e;->g:Lh6/l;
+
+    .line 242
+    .line 243
+    iget-object v1, v1, Lcom/bumptech/glide/a;->u:Lz6/a;
+
+    .line 244
+    .line 245
+    move-object/from16 v16, v1
+
+    .line 246
+    .line 247
+    new-instance v1, Lx6/h;
+
+    .line 248
+    .line 249
+    move-object/from16 v4, p1
+
+    .line 250
+    .line 251
+    move-object/from16 v11, p2
+
+    .line 252
+    .line 253
+    move-object/from16 v12, p3
+
+    .line 254
+    .line 255
+    move-object/from16 v10, p6
+
+    .line 256
+    .line 257
+    move/from16 v8, p7
+
+    .line 258
+    .line 259
+    move/from16 v9, p8
+
+    .line 260
+    .line 261
+    move-object/from16 v7, p9
+
+    .line 262
+    .line 263
+    move-object/from16 v17, p10
+
+    .line 264
+    .line 265
+    invoke-direct/range {v1 .. v17}, Lx6/h;-><init>(Landroid/content/Context;Lcom/bumptech/glide/e;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Lx6/a;IILcom/bumptech/glide/f;Ly6/d;Lx6/f;Ljava/util/ArrayList;Lx6/d;Lh6/l;Lz6/a;Ljava/util/concurrent/Executor;)V
+
+    .line 266
+    .line 267
+    .line 268
+    move-object v14, v1
+
+    .line 269
+    :goto_4
+    if-nez v18, :cond_9
+
+    .line 270
+    .line 271
+    return-object v14
+
+    .line 272
+    :cond_9
+    iget-object v1, v0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 273
+    .line 274
+    iget v2, v1, Lx6/a;->z:I
+
+    .line 275
+    .line 276
+    iget v1, v1, Lx6/a;->y:I
+
+    .line 277
+    .line 278
+    invoke-static/range {p7 .. p8}, Lb7/o;->i(II)Z
+
+    .line 279
+    .line 280
+    .line 281
+    move-result v3
+
+    .line 282
+    if-eqz v3, :cond_a
+
+    .line 283
+    .line 284
+    iget-object v3, v0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 285
+    .line 286
+    iget v4, v3, Lx6/a;->z:I
+
+    .line 287
+    .line 288
+    iget v3, v3, Lx6/a;->y:I
+
+    .line 289
+    .line 290
+    invoke-static {v4, v3}, Lb7/o;->i(II)Z
+
+    .line 291
+    .line 292
+    .line 293
+    move-result v3
+
+    .line 294
+    if-nez v3, :cond_a
+
+    .line 295
+    .line 296
+    iget v2, v7, Lx6/a;->z:I
+
+    .line 297
+    .line 298
+    iget v1, v7, Lx6/a;->y:I
+
+    .line 299
+    .line 300
+    :cond_a
+    move v9, v1
+
+    .line 301
+    move v8, v2
+
+    .line 302
+    iget-object v1, v0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 303
+    .line 304
+    iget-object v6, v1, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
+
+    .line 305
+    .line 306
+    iget-object v7, v1, Lx6/a;->w:Lcom/bumptech/glide/f;
+
+    .line 307
+    .line 308
+    move-object v10, v1
+
+    .line 309
+    move-object/from16 v2, p1
+
+    .line 310
+    .line 311
+    move-object/from16 v3, p2
+
+    .line 312
+    .line 313
+    move-object/from16 v4, p3
+
+    .line 314
+    .line 315
+    move-object/from16 v11, p10
+
+    .line 316
+    .line 317
+    move-object/from16 v5, v18
+
+    .line 318
+    .line 319
+    invoke-virtual/range {v1 .. v11}, Lcom/bumptech/glide/k;->u(Ljava/lang/Object;Ly6/d;Lx6/f;Lx6/d;Lcom/bumptech/glide/a;Lcom/bumptech/glide/f;IILx6/a;Ljava/util/concurrent/Executor;)Lx6/c;
+
+    .line 320
+    .line 321
+    .line 322
+    move-result-object v1
+
+    .line 323
+    iput-object v14, v5, Lx6/b;->c:Lx6/c;
+
+    .line 324
+    .line 325
+    iput-object v1, v5, Lx6/b;->d:Lx6/c;
+
+    .line 326
+    .line 327
+    return-object v5
+.end method
+
+.method public final v()Lcom/bumptech/glide/k;
+    .locals 3
+
+    .line 1
+    invoke-super {p0}, Lx6/a;->b()Lx6/a;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    check-cast v0, Lcom/bumptech/glide/k;
+
+    .line 6
+    .line 7
+    iget-object v1, v0, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
+
+    .line 8
+    .line 9
+    invoke-virtual {v1}, Lcom/bumptech/glide/a;->a()Lcom/bumptech/glide/a;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    iput-object v1, v0, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
+
+    .line 14
+    .line 15
+    iget-object v1, v0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 16
+    .line 17
+    if-eqz v1, :cond_0
+
+    .line 18
+    .line 19
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 20
+    .line 21
+    iget-object v2, v0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 22
+    .line 23
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iput-object v1, v0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 27
+    .line 28
+    :cond_0
+    iget-object v1, v0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 29
+    .line 30
+    if-eqz v1, :cond_1
+
+    .line 31
+    .line 32
+    invoke-virtual {v1}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v1
+
+    .line 36
+    iput-object v1, v0, Lcom/bumptech/glide/k;->R:Lcom/bumptech/glide/k;
+
+    .line 37
+    .line 38
+    :cond_1
+    iget-object v1, v0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 39
+    .line 40
+    if-eqz v1, :cond_2
+
+    .line 41
+    .line 42
+    invoke-virtual {v1}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v1
+
+    .line 46
+    iput-object v1, v0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 47
+    .line 48
+    :cond_2
+    return-object v0
+.end method
+
+.method public final w(Lcom/bumptech/glide/k;)Lcom/bumptech/glide/k;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lx6/a;->H:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0, p1}, Lcom/bumptech/glide/k;->w(Lcom/bumptech/glide/k;)Lcom/bumptech/glide/k;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    return-object p1
+
+    .line 14
+    :cond_0
+    iput-object p1, p0, Lcom/bumptech/glide/k;->S:Lcom/bumptech/glide/k;
+
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Lx6/a;->k()V
+
+    .line 17
+    .line 18
+    .line 19
+    return-object p0
+.end method
+
+.method public final x(Landroid/widget/ImageView;)V
+    .locals 4
+
+    .line 1
+    invoke-static {}, Lb7/o;->a()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-static {p1}, Lb7/g;->b(Ljava/lang/Object;)V
+
+    .line 5
+    .line 6
+    .line 7
+    const/16 v0, 0x800
+
+    .line 8
+    .line 9
+    iget v1, p0, Lx6/a;->u:I
+
+    .line 10
+    .line 11
+    invoke-static {v1, v0}, Lx6/a;->f(II)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-nez v0, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {p1}, Landroid/widget/ImageView;->getScaleType()Landroid/widget/ImageView$ScaleType;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    if-eqz v0, :cond_0
+
+    .line 22
+    .line 23
+    sget-object v0, Lcom/bumptech/glide/j;->a:[I
+
+    .line 24
+    .line 25
+    invoke-virtual {p1}, Landroid/widget/ImageView;->getScaleType()Landroid/widget/ImageView$ScaleType;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v1
+
+    .line 29
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v1
+
+    .line 33
+    aget v0, v0, v1
+
+    .line 34
+    .line 35
+    const/4 v1, 0x1
+
+    .line 36
+    packed-switch v0, :pswitch_data_0
+
+    .line 37
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :pswitch_0
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v0
+
+    .line 44
+    sget-object v2, Lo6/n;->c:Lo6/n;
+
+    .line 45
+    .line 46
+    new-instance v3, Lo6/i;
+
+    .line 47
+    .line 48
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {v0, v2, v3}, Lx6/a;->g(Lo6/n;Lo6/e;)Lx6/a;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    iput-boolean v1, v0, Lx6/a;->I:Z
+
+    .line 56
+    .line 57
+    goto :goto_1
+
+    .line 58
+    :pswitch_1
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object v0
+
+    .line 62
+    sget-object v2, Lo6/n;->b:Lo6/n;
+
+    .line 63
+    .line 64
+    new-instance v3, Lo6/v;
+
+    .line 65
+    .line 66
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-virtual {v0, v2, v3}, Lx6/a;->g(Lo6/n;Lo6/e;)Lx6/a;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object v0
+
+    .line 73
+    iput-boolean v1, v0, Lx6/a;->I:Z
+
+    .line 74
+    .line 75
+    goto :goto_1
+
+    .line 76
+    :pswitch_2
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object v0
+
+    .line 80
+    sget-object v2, Lo6/n;->c:Lo6/n;
+
+    .line 81
+    .line 82
+    new-instance v3, Lo6/i;
+
+    .line 83
+    .line 84
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-virtual {v0, v2, v3}, Lx6/a;->g(Lo6/n;Lo6/e;)Lx6/a;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object v0
+
+    .line 91
+    iput-boolean v1, v0, Lx6/a;->I:Z
+
+    .line 92
+    .line 93
+    goto :goto_1
+
+    .line 94
+    :pswitch_3
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object v0
+
+    .line 98
+    sget-object v1, Lo6/n;->d:Lo6/n;
+
+    .line 99
+    .line 100
+    new-instance v2, Lo6/h;
+
+    .line 101
+    .line 102
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    .line 103
+    .line 104
+    .line 105
+    invoke-virtual {v0, v1, v2}, Lx6/a;->g(Lo6/n;Lo6/e;)Lx6/a;
+
+    .line 106
+    .line 107
+    .line 108
+    move-result-object v0
+
+    .line 109
+    goto :goto_1
+
+    .line 110
+    :cond_0
+    :goto_0
+    move-object v0, p0
+
+    .line 111
+    :goto_1
+    iget-object v1, p0, Lcom/bumptech/glide/k;->N:Lcom/bumptech/glide/e;
 
     .line 112
     .line 113
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    iget-object v1, v1, Lcom/bumptech/glide/e;->c:Lwd/f;
 
     .line 114
     .line 115
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 116
+    .line 117
+    .line 118
+    const-class v1, Landroid/graphics/Bitmap;
+
+    .line 119
+    .line 120
+    iget-object v2, p0, Lcom/bumptech/glide/k;->M:Ljava/lang/Class;
+
+    .line 121
+    .line 122
+    invoke-virtual {v1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 123
+    .line 124
+    .line 125
     move-result v1
 
+    .line 126
+    if-eqz v1, :cond_1
+
+    .line 127
+    .line 128
+    new-instance v1, Ly6/b;
+
+    .line 129
+    .line 130
+    const/4 v2, 0x0
+
+    .line 131
+    invoke-direct {v1, p1, v2}, Ly6/b;-><init>(Landroid/widget/ImageView;I)V
+
+    .line 132
+    .line 133
+    .line 134
+    goto :goto_2
+
+    .line 135
+    :cond_1
+    const-class v1, Landroid/graphics/drawable/Drawable;
+
+    .line 136
+    .line 137
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    .line 138
+    .line 139
+    .line 140
+    move-result v1
+
+    .line 141
+    if-eqz v1, :cond_2
+
+    .line 142
+    .line 143
+    new-instance v1, Ly6/b;
+
+    .line 144
+    .line 145
+    const/4 v2, 0x1
+
+    .line 146
+    invoke-direct {v1, p1, v2}, Ly6/b;-><init>(Landroid/widget/ImageView;I)V
+
+    .line 147
+    .line 148
+    .line 149
+    :goto_2
+    const/4 p1, 0x0
+
+    .line 150
+    sget-object v2, Lb7/g;->a:Lb7/f;
+
+    .line 151
+    .line 152
+    invoke-virtual {p0, v1, p1, v0, v2}, Lcom/bumptech/glide/k;->y(Ly6/d;Lx6/e;Lx6/a;Ljava/util/concurrent/Executor;)V
+
+    .line 153
+    .line 154
+    .line 155
+    return-void
+
+    .line 156
+    :cond_2
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 157
+    .line 158
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 159
+    .line 160
+    const-string v1, "Unhandled class: "
+
+    .line 161
+    .line 162
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 163
+    .line 164
+    .line 165
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 166
+    .line 167
+    .line 168
+    const-string v1, ", try .as*(Class).transcode(ResourceTranscoder)"
+
+    .line 169
+    .line 170
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 171
+    .line 172
+    .line 173
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 174
+    .line 175
+    .line 176
+    move-result-object v0
+
+    .line 177
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 178
+    .line 179
+    .line 180
+    throw p1
+
+    .line 181
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_1
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final y(Ly6/d;Lx6/e;Lx6/a;Ljava/util/concurrent/Executor;)V
+    .locals 12
+
+    .line 1
+    invoke-static {p1}, Lb7/g;->b(Ljava/lang/Object;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-boolean v0, p0, Lcom/bumptech/glide/k;->U:Z
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_5
+
+    .line 7
+    .line 8
+    new-instance v2, Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-object v6, p0, Lcom/bumptech/glide/k;->O:Lcom/bumptech/glide/a;
+
+    .line 14
+    .line 15
+    iget-object v7, p3, Lx6/a;->w:Lcom/bumptech/glide/f;
+
+    .line 16
+    .line 17
+    iget v8, p3, Lx6/a;->z:I
+
+    .line 18
+    .line 19
+    iget v9, p3, Lx6/a;->y:I
+
+    .line 20
+    .line 21
+    const/4 v5, 0x0
+
+    .line 22
+    move-object v1, p0
+
+    .line 23
+    move-object v3, p1
+
+    .line 24
+    move-object v4, p2
+
+    .line 25
+    move-object v10, p3
+
+    .line 26
+    move-object/from16 v11, p4
+
+    .line 27
+    .line 28
+    invoke-virtual/range {v1 .. v11}, Lcom/bumptech/glide/k;->u(Ljava/lang/Object;Ly6/d;Lx6/f;Lx6/d;Lcom/bumptech/glide/a;Lcom/bumptech/glide/f;IILx6/a;Ljava/util/concurrent/Executor;)Lx6/c;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p2
+
+    .line 32
+    invoke-interface {p1}, Ly6/d;->i()Lx6/c;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    invoke-interface {p2, v0}, Lx6/c;->i(Lx6/c;)Z
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v2
+
+    .line 40
+    if-eqz v2, :cond_2
+
+    .line 41
+    .line 42
+    iget-boolean p3, p3, Lx6/a;->x:Z
+
+    .line 43
+    .line 44
+    if-nez p3, :cond_0
+
+    .line 45
+    .line 46
+    invoke-interface {v0}, Lx6/c;->j()Z
+
+    .line 47
+    .line 48
+    .line 49
+    move-result p3
+
+    .line 50
+    if-eqz p3, :cond_0
+
+    .line 51
+    .line 52
+    goto :goto_0
+
+    .line 53
+    :cond_0
+    const-string p1, "Argument must not be null"
+
+    .line 54
+    .line 55
+    invoke-static {v0, p1}, Lb7/g;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-interface {v0}, Lx6/c;->isRunning()Z
+
+    .line 59
+    .line 60
+    .line 61
+    move-result p1
+
+    .line 62
+    if-nez p1, :cond_1
+
+    .line 63
+    .line 64
+    invoke-interface {v0}, Lx6/c;->h()V
+
+    .line 65
+    .line 66
+    .line 67
+    :cond_1
+    return-void
+
+    .line 68
+    :cond_2
+    :goto_0
+    iget-object p3, p0, Lcom/bumptech/glide/k;->L:Lcom/bumptech/glide/m;
+
+    .line 69
+    .line 70
+    invoke-virtual {p3, p1}, Lcom/bumptech/glide/m;->k(Ly6/d;)V
+
+    .line 71
+    .line 72
+    .line 73
+    invoke-interface {p1, p2}, Ly6/d;->b(Lx6/c;)V
+
+    .line 74
+    .line 75
+    .line 76
+    iget-object p3, p0, Lcom/bumptech/glide/k;->L:Lcom/bumptech/glide/m;
+
+    .line 77
+    .line 78
+    monitor-enter p3
+
+    .line 79
+    :try_start_0
+    iget-object v0, p3, Lcom/bumptech/glide/m;->z:Lu6/r;
+
+    .line 80
+    .line 81
+    iget-object v0, v0, Lu6/r;->u:Ljava/util/Set;
+
+    .line 82
+    .line 83
+    invoke-interface {v0, p1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    .line 84
+    .line 85
+    .line 86
+    iget-object p1, p3, Lcom/bumptech/glide/m;->x:Lu6/q;
+
+    .line 87
+    .line 88
+    const-string v0, "RequestTracker"
+
+    .line 89
+    .line 90
+    iget-object v2, p1, Lu6/q;->w:Ljava/lang/Object;
+
+    .line 91
+    .line 92
+    check-cast v2, Ljava/util/Set;
+
+    .line 93
+    .line 94
+    invoke-interface {v2, p2}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+
+    .line 95
+    .line 96
+    .line 97
+    iget-boolean v2, p1, Lu6/q;->v:Z
+
+    .line 98
+    .line 99
+    if-nez v2, :cond_3
+
+    .line 100
+    .line 101
+    invoke-interface {p2}, Lx6/c;->h()V
+
+    .line 102
+    .line 103
+    .line 104
+    goto :goto_1
+
+    .line 105
+    :cond_3
+    invoke-interface {p2}, Lx6/c;->clear()V
+
+    .line 106
+    .line 107
+    .line 108
+    const/4 v2, 0x2
+
+    .line 109
+    invoke-static {v0, v2}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 110
+    .line 111
+    .line 112
+    move-result v2
+
+    .line 113
+    if-eqz v2, :cond_4
+
+    .line 114
+    .line 115
+    const-string v2, "Paused, delaying request"
+
+    .line 116
     .line 117
-    const/16 v2, 0x8
+    invoke-static {v0, v2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 118
     .line 119
-    aput v2, v0, v1
-    :try_end_b
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_b .. :try_end_b} :catch_b
-
     .line 120
+    :cond_4
+    iget-object p1, p1, Lu6/q;->x:Ljava/lang/Object;
+
     .line 121
-    :catch_b
+    .line 122
+    check-cast p1, Ljava/util/HashSet;
+
+    .line 123
+    .line 124
+    invoke-virtual {p1, p2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 125
+    .line 126
+    .line 127
+    :goto_1
+    monitor-exit p3
+
+    .line 128
     return-void
+
+    .line 129
+    :catchall_0
+    move-exception v0
+
+    .line 130
+    move-object p1, v0
+
+    .line 131
+    :try_start_1
+    monitor-exit p3
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 132
+    throw p1
+
+    .line 133
+    :cond_5
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 134
+    .line 135
+    const-string p2, "You must call #load() before calling #into()"
+
+    .line 136
+    .line 137
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 138
+    .line 139
+    .line 140
+    throw p1
+.end method
+
+.method public final z(Lzc/i;)Lcom/bumptech/glide/k;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lx6/a;->H:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/bumptech/glide/k;->v()Lcom/bumptech/glide/k;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0, p1}, Lcom/bumptech/glide/k;->z(Lzc/i;)Lcom/bumptech/glide/k;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    return-object p1
+
+    .line 14
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 15
+    iput-object v0, p0, Lcom/bumptech/glide/k;->Q:Ljava/util/ArrayList;
+
+    .line 16
+    .line 17
+    invoke-virtual {p0, p1}, Lcom/bumptech/glide/k;->s(Lx6/f;)Lcom/bumptech/glide/k;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    return-object p1
 .end method

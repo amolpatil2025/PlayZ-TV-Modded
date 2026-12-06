@@ -1,28 +1,28 @@
 .class public final Ll9/f;
-.super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ll9/g;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic e:I
 
-.field public final synthetic b:Ll9/g;
+.field public final synthetic f:Ll9/j;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ll9/g;I)V
+.method public synthetic constructor <init>(Ll9/j;I)V
     .locals 0
 
     .line 1
-    iput p2, p0, Ll9/f;->a:I
+    iput p2, p0, Ll9/f;->e:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Ll9/f;->b:Ll9/g;
+    iput-object p1, p0, Ll9/f;->f:Ll9/j;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    invoke-direct {p0, p1}, Ll9/g;-><init>(Ll9/j;)V
 
     .line 6
     .line 7
@@ -32,11 +32,11 @@
 
 
 # virtual methods
-.method public onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 4
+.method public final a()F
+    .locals 2
 
     .line 1
-    iget v0, p0, Ll9/f;->a:I
+    iget v0, p0, Ll9/f;->e:I
 
     .line 2
     .line 3
@@ -45,191 +45,59 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
+    iget-object v0, p0, Ll9/f;->f:Ll9/j;
 
     .line 7
     .line 8
-    .line 9
-    return-void
+    iget v0, v0, Ll9/h;->h:F
 
+    .line 9
     .line 10
-    :pswitch_0
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
+    return v0
 
     .line 11
+    :pswitch_0
+    iget-object v0, p0, Ll9/f;->f:Ll9/j;
+
     .line 12
     .line 13
-    iget-object p1, p0, Ll9/f;->b:Ll9/g;
+    iget v1, v0, Ll9/h;->h:F
 
     .line 14
     .line 15
-    invoke-static {p1}, Ll9/g;->a(Ll9/g;)V
+    iget v0, v0, Ll9/h;->j:F
 
     .line 16
     .line 17
+    :goto_0
+    add-float/2addr v1, v0
+
     .line 18
-    iget-object v0, p1, Ll9/g;->z:Ljava/util/ArrayList;
+    return v1
 
     .line 19
+    :pswitch_1
+    iget-object v0, p0, Ll9/f;->f:Ll9/j;
+
     .line 20
-    if-eqz v0, :cond_0
-
     .line 21
+    iget v1, v0, Ll9/h;->h:F
+
     .line 22
-    iget-boolean v1, p1, Ll9/g;->A:Z
-
     .line 23
+    iget v0, v0, Ll9/h;->i:F
+
     .line 24
-    if-nez v1, :cond_0
-
     .line 25
-    .line 26
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 27
-    .line 28
-    .line 29
-    move-result v1
-
-    .line 30
-    const/4 v2, 0x0
-
-    .line 31
-    :goto_0
-    if-ge v2, v1, :cond_0
-
-    .line 32
-    .line 33
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v3
-
-    .line 37
-    add-int/lit8 v2, v2, 0x1
-
-    .line 38
-    .line 39
-    check-cast v3, Ll9/c;
-
-    .line 40
-    .line 41
-    invoke-virtual {v3, p1}, Ll9/c;->a(Landroid/graphics/drawable/Drawable;)V
-
-    .line 42
-    .line 43
-    .line 44
     goto :goto_0
 
-    .line 45
-    :cond_0
-    return-void
-
-    .line 46
+    .line 26
     nop
 
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public onAnimationStart(Landroid/animation/Animator;)V
-    .locals 4
-
-    .line 1
-    iget v0, p0, Ll9/f;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p1, p0, Ll9/f;->b:Ll9/g;
-
-    .line 14
-    .line 15
-    iget-object v0, p1, Ll9/g;->z:Ljava/util/ArrayList;
-
-    .line 16
-    .line 17
-    if-eqz v0, :cond_0
-
-    .line 18
-    .line 19
-    iget-boolean v1, p1, Ll9/g;->A:Z
-
-    .line 20
-    .line 21
-    if-nez v1, :cond_0
-
-    .line 22
-    .line 23
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v1
-
     .line 27
-    const/4 v2, 0x0
-
-    .line 28
-    :goto_0
-    if-ge v2, v1, :cond_0
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object v3
-
-    .line 34
-    add-int/lit8 v2, v2, 0x1
-
-    .line 35
-    .line 36
-    check-cast v3, Ll9/c;
-
-    .line 37
-    .line 38
-    invoke-virtual {v3, p1}, Ll9/c;->b(Landroid/graphics/drawable/Drawable;)V
-
-    .line 39
-    .line 40
-    .line 41
-    goto :goto_0
-
-    .line 42
-    :cond_0
-    return-void
-
-    .line 43
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

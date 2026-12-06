@@ -1,63 +1,29 @@
 .class public final Lea/v;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lea/y;
-
-
-# static fields
-.field public static final v:Lea/v;
-
-.field public static final w:Lea/x;
+.implements Ljava/util/Iterator;
 
 
 # instance fields
-.field public final u:Ljava/lang/Object;
+.field public final synthetic A:Lcc/c;
+
+.field public u:I
+
+.field public v:Ljava/lang/String;
+
+.field public final w:Ljava/lang/CharSequence;
+
+.field public final x:Lea/j;
+
+.field public y:I
+
+.field public z:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    .line 1
-    new-instance v0, Lea/v;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, v1}, Lea/v;-><init>(Ljava/lang/Object;)V
-
-    .line 5
-    .line 6
-    .line 7
-    sput-object v0, Lea/v;->v:Lea/v;
-
-    .line 8
-    .line 9
-    new-instance v0, Lea/x;
-
-    .line 10
-    .line 11
-    const-class v1, Lea/v;
-
-    .line 12
-    .line 13
-    invoke-direct {v0, v1}, Lea/x;-><init>(Ljava/lang/Class;)V
-
-    .line 14
-    .line 15
-    .line 16
-    sput-object v0, Lea/v;->w:Lea/x;
-
-    .line 17
-    .line 18
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/Object;)V
+.method public constructor <init>(Lcc/c;Ld2/j;Ljava/lang/CharSequence;)V
     .locals 0
 
     .line 1
@@ -66,209 +32,528 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lea/v;->u:Ljava/lang/Object;
+    iput-object p1, p0, Lea/v;->A:Lcc/c;
 
     .line 5
     .line 6
+    const/4 p1, 0x2
+
+    .line 7
+    iput p1, p0, Lea/v;->u:I
+
+    .line 8
+    .line 9
+    const/4 p1, 0x0
+
+    .line 10
+    iput p1, p0, Lea/v;->y:I
+
+    .line 11
+    .line 12
+    iget-object p1, p2, Ld2/j;->w:Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    check-cast p1, Lea/j;
+
+    .line 15
+    .line 16
+    iput-object p1, p0, Lea/v;->x:Lea/j;
+
+    .line 17
+    .line 18
+    iget p1, p2, Ld2/j;->v:I
+
+    .line 19
+    .line 20
+    iput p1, p0, Lea/v;->z:I
+
+    .line 21
+    .line 22
+    iput-object p3, p0, Lea/v;->w:Ljava/lang/CharSequence;
+
+    .line 23
+    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final cancel(Z)Z
-    .locals 0
+.method public final hasNext()Z
+    .locals 10
 
     .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return p1
-.end method
-
-.method public final f(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
-    .locals 5
-
-    .line 1
-    :try_start_0
-    invoke-interface {p2, p1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    iget v0, p0, Lea/v;->u:I
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    return-void
+    const/4 v2, 0x1
 
     .line 5
-    :catch_0
-    move-exception v0
+    const/4 v3, 0x4
 
     .line 6
-    sget-object v1, Lea/v;->w:Lea/x;
+    if-eq v0, v3, :cond_0
 
     .line 7
     .line 8
-    invoke-virtual {v1}, Lea/x;->a()Ljava/util/logging/Logger;
+    move v0, v2
 
     .line 9
+    goto :goto_0
+
     .line 10
+    :cond_0
+    move v0, v1
+
     .line 11
-    move-result-object v1
+    :goto_0
+    invoke-static {v0}, Lma/b;->s(Z)V
 
     .line 12
-    sget-object v2, Ljava/util/logging/Level;->SEVERE:Ljava/util/logging/Level;
-
     .line 13
     .line 14
-    new-instance v3, Ljava/lang/StringBuilder;
+    iget v0, p0, Lea/v;->u:I
 
     .line 15
     .line 16
-    const-string v4, "RuntimeException while executing runnable "
+    invoke-static {v0}, Lw/e;->c(I)I
 
     .line 17
     .line 18
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 19
+    move-result v0
+
     .line 20
+    if-eqz v0, :cond_c
+
     .line 21
-    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
     .line 22
+    const/4 v4, 0x2
+
     .line 23
+    if-eq v0, v4, :cond_b
+
     .line 24
-    const-string p1, " with executor "
-
     .line 25
-    .line 26
-    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput v3, p0, Lea/v;->u:I
 
+    .line 26
     .line 27
+    iget v0, p0, Lea/v;->y:I
+
     .line 28
     .line 29
-    invoke-virtual {v3, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    :cond_1
+    :goto_1
+    iget v3, p0, Lea/v;->y:I
 
     .line 30
     .line 31
+    const/4 v4, -0x1
+
     .line 32
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const/4 v5, 0x3
 
     .line 33
+    if-eq v3, v4, :cond_a
+
     .line 34
     .line 35
-    move-result-object p1
+    iget-object v6, p0, Lea/v;->A:Lcc/c;
 
     .line 36
-    invoke-virtual {v1, v2, p1, v0}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
-
     .line 37
+    iget-object v6, v6, Lcc/c;->u:Ljava/lang/Object;
+
     .line 38
     .line 39
-    return-void
-.end method
+    check-cast v6, Lea/f;
 
-.method public final get()Ljava/lang/Object;
-    .locals 1
+    .line 40
+    .line 41
+    iget-object v7, p0, Lea/v;->w:Ljava/lang/CharSequence;
 
-    .line 1
-    iget-object v0, p0, Lea/v;->u:Ljava/lang/Object;
+    .line 42
+    .line 43
+    invoke-interface {v7}, Ljava/lang/CharSequence;->length()I
 
-    return-object v0
-.end method
+    .line 44
+    .line 45
+    .line 46
+    move-result v8
 
-.method public final get(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
-    .locals 0
+    .line 47
+    invoke-static {v3, v8}, Lma/b;->p(II)V
 
-    .line 2
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 48
+    .line 49
+    .line 50
+    :goto_2
+    if-ge v3, v8, :cond_3
 
-    .line 3
-    iget-object p1, p0, Lea/v;->u:Ljava/lang/Object;
+    .line 51
+    .line 52
+    invoke-interface {v7, v3}, Ljava/lang/CharSequence;->charAt(I)C
 
-    return-object p1
-.end method
+    .line 53
+    .line 54
+    .line 55
+    move-result v9
 
-.method public final isCancelled()Z
-    .locals 1
+    .line 56
+    invoke-virtual {v6, v9}, Lea/f;->c(C)Z
 
-    .line 1
+    .line 57
+    .line 58
+    .line 59
+    move-result v9
+
+    .line 60
+    if-eqz v9, :cond_2
+
+    .line 61
+    .line 62
+    goto :goto_3
+
+    .line 63
+    :cond_2
+    add-int/lit8 v3, v3, 0x1
+
+    .line 64
+    .line 65
+    goto :goto_2
+
+    .line 66
+    :cond_3
+    move v3, v4
+
+    .line 67
+    :goto_3
+    if-ne v3, v4, :cond_4
+
+    .line 68
+    .line 69
+    invoke-interface {v7}, Ljava/lang/CharSequence;->length()I
+
+    .line 70
+    .line 71
+    .line 72
+    move-result v3
+
+    .line 73
+    iput v4, p0, Lea/v;->y:I
+
+    .line 74
+    .line 75
+    goto :goto_4
+
+    .line 76
+    :cond_4
+    add-int/lit8 v6, v3, 0x1
+
+    .line 77
+    .line 78
+    iput v6, p0, Lea/v;->y:I
+
+    .line 79
+    .line 80
+    :goto_4
+    iget v6, p0, Lea/v;->y:I
+
+    .line 81
+    .line 82
+    if-ne v6, v0, :cond_5
+
+    .line 83
+    .line 84
+    add-int/lit8 v6, v6, 0x1
+
+    .line 85
+    .line 86
+    iput v6, p0, Lea/v;->y:I
+
+    .line 87
+    .line 88
+    invoke-interface {v7}, Ljava/lang/CharSequence;->length()I
+
+    .line 89
+    .line 90
+    .line 91
+    move-result v3
+
+    .line 92
+    if-le v6, v3, :cond_1
+
+    .line 93
+    .line 94
+    iput v4, p0, Lea/v;->y:I
+
+    .line 95
+    .line 96
+    goto :goto_1
+
+    .line 97
+    :cond_5
+    :goto_5
+    iget-object v6, p0, Lea/v;->x:Lea/j;
+
+    .line 98
+    .line 99
+    if-ge v0, v3, :cond_6
+
+    .line 100
+    .line 101
+    invoke-interface {v7, v0}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 102
+    .line 103
+    .line 104
+    move-result v8
+
+    .line 105
+    invoke-virtual {v6, v8}, Lea/j;->c(C)Z
+
+    .line 106
+    .line 107
+    .line 108
+    move-result v8
+
+    .line 109
+    if-eqz v8, :cond_6
+
+    .line 110
+    .line 111
+    add-int/lit8 v0, v0, 0x1
+
+    .line 112
+    .line 113
+    goto :goto_5
+
+    .line 114
+    :cond_6
+    :goto_6
+    if-le v3, v0, :cond_7
+
+    .line 115
+    .line 116
+    add-int/lit8 v8, v3, -0x1
+
+    .line 117
+    .line 118
+    invoke-interface {v7, v8}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 119
+    .line 120
+    .line 121
+    move-result v8
+
+    .line 122
+    invoke-virtual {v6, v8}, Lea/j;->c(C)Z
+
+    .line 123
+    .line 124
+    .line 125
+    move-result v8
+
+    .line 126
+    if-eqz v8, :cond_7
+
+    .line 127
+    .line 128
+    add-int/lit8 v3, v3, -0x1
+
+    .line 129
+    .line 130
+    goto :goto_6
+
+    .line 131
+    :cond_7
+    iget v8, p0, Lea/v;->z:I
+
+    .line 132
+    .line 133
+    if-ne v8, v2, :cond_8
+
+    .line 134
+    .line 135
+    invoke-interface {v7}, Ljava/lang/CharSequence;->length()I
+
+    .line 136
+    .line 137
+    .line 138
+    move-result v3
+
+    .line 139
+    iput v4, p0, Lea/v;->y:I
+
+    .line 140
+    .line 141
+    :goto_7
+    if-le v3, v0, :cond_9
+
+    .line 142
+    .line 143
+    add-int/lit8 v4, v3, -0x1
+
+    .line 144
+    .line 145
+    invoke-interface {v7, v4}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 146
+    .line 147
+    .line 148
+    move-result v4
+
+    .line 149
+    invoke-virtual {v6, v4}, Lea/j;->c(C)Z
+
+    .line 150
+    .line 151
+    .line 152
+    move-result v4
+
+    .line 153
+    if-eqz v4, :cond_9
+
+    .line 154
+    .line 155
+    add-int/lit8 v3, v3, -0x1
+
+    .line 156
+    .line 157
+    goto :goto_7
+
+    .line 158
+    :cond_8
+    sub-int/2addr v8, v2
+
+    .line 159
+    iput v8, p0, Lea/v;->z:I
+
+    .line 160
+    .line 161
+    :cond_9
+    invoke-interface {v7, v0, v3}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+
+    .line 162
+    .line 163
+    .line 164
+    move-result-object v0
+
+    .line 165
+    invoke-interface {v0}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
+
+    .line 166
+    .line 167
+    .line 168
+    move-result-object v0
+
+    .line 169
+    goto :goto_8
+
+    .line 170
+    :cond_a
+    iput v5, p0, Lea/v;->u:I
+
+    .line 171
+    .line 172
     const/4 v0, 0x0
 
-    .line 2
-    return v0
+    .line 173
+    :goto_8
+    iput-object v0, p0, Lea/v;->v:Ljava/lang/String;
+
+    .line 174
+    .line 175
+    iget v0, p0, Lea/v;->u:I
+
+    .line 176
+    .line 177
+    if-eq v0, v5, :cond_b
+
+    .line 178
+    .line 179
+    iput v2, p0, Lea/v;->u:I
+
+    .line 180
+    .line 181
+    return v2
+
+    .line 182
+    :cond_b
+    return v1
+
+    .line 183
+    :cond_c
+    return v2
 .end method
 
-.method public final isDone()Z
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
+.method public final next()Ljava/lang/Object;
     .locals 2
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Lea/v;->hasNext()Z
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    const/4 v0, 0x2
+
+    .line 8
+    iput v0, p0, Lea/v;->u:I
+
+    .line 9
+    .line 10
+    iget-object v0, p0, Lea/v;->v:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    const/4 v1, 0x0
+
+    .line 13
+    iput-object v1, p0, Lea/v;->v:Ljava/lang/String;
+
+    .line 14
+    .line 15
+    return-object v0
+
+    .line 16
+    :cond_0
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    .line 17
+    .line 18
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    .line 19
+    .line 20
+    .line 21
+    throw v0
+.end method
+
+.method public final remove()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/UnsupportedOperationException;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v1
-
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, "[status=SUCCESS, result=["
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object v1, p0, Lea/v;->u:Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, "]]"
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v0
-
-    .line 32
-    return-object v0
+    throw v0
 .end method

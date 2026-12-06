@@ -1,182 +1,121 @@
-.class public final Lc/m;
-.super Lcom/bumptech/glide/d;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final synthetic Lc/m;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lne/a;
 
 
-# virtual methods
-.method public t(Lc/c0;Lc/c0;Landroid/view/Window;Landroid/view/View;ZZ)V
+# instance fields
+.field public final synthetic u:I
+
+.field public final synthetic v:Lc/n;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lc/n;I)V
     .locals 0
 
     .line 1
-    const-string p6, "statusBarStyle"
+    iput p2, p0, Lc/m;->u:I
 
     .line 2
     .line 3
-    invoke-static {p1, p6}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p1, p0, Lc/m;->v:Lc/n;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c()Ljava/lang/Object;
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lc/m;->u:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    const-string p6, "navigationBarStyle"
+    new-instance v0, Lc/g0;
 
     .line 7
     .line 8
-    invoke-static {p2, p6}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    new-instance v1, Laa/d;
 
     .line 9
     .line 10
+    const/16 v2, 0x8
+
     .line 11
-    const-string p6, "window"
-
     .line 12
-    .line 13
-    invoke-static {p3, p6}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v3, p0, Lc/m;->v:Lc/n;
 
+    .line 13
     .line 14
+    invoke-direct {v1, v2, v3}, Laa/d;-><init>(ILjava/lang/Object;)V
+
     .line 15
     .line 16
-    const-string p6, "view"
-
     .line 17
-    .line 18
-    invoke-static {p4, p6}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lc/g0;-><init>(Ljava/lang/Runnable;)V
 
+    .line 18
     .line 19
     .line 20
+    return-object v0
+
     .line 21
-    const/4 p6, 0x0
+    :pswitch_0
+    new-instance v0, Lm4/a;
 
     .line 22
-    invoke-static {p3, p6}, Lwa/t1;->y(Landroid/view/Window;Z)V
-
     .line 23
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 24
     .line 25
-    if-eqz p5, :cond_0
-
     .line 26
+    iget-object v1, p0, Lc/m;->v:Lc/n;
+
     .line 27
-    iget p1, p1, Lc/c0;->b:I
-
     .line 28
+    invoke-virtual {v1}, Lc/n;->c()Lc/g0;
+
     .line 29
-    goto :goto_0
-
     .line 30
-    :cond_0
-    iget p1, p1, Lc/c0;->a:I
-
     .line 31
+    move-result-object v1
+
     .line 32
-    :goto_0
-    invoke-virtual {p3, p1}, Landroid/view/Window;->setStatusBarColor(I)V
+    iget-object v1, v1, Lc/g0;->b:Lac/b0;
 
     .line 33
     .line 34
-    .line 35
-    iget p1, p2, Lc/c0;->b:I
+    invoke-virtual {v1, v0}, Lac/b0;->d(Lm4/d;)V
 
+    .line 35
     .line 36
     .line 37
-    invoke-virtual {p3, p1}, Landroid/view/Window;->setNavigationBarColor(I)V
+    return-object v0
 
     .line 38
+    nop
+
     .line 39
-    .line 40
-    new-instance p1, Lq4/a0;
-
-    .line 41
-    .line 42
-    invoke-direct {p1, p4}, Lq4/a0;-><init>(Landroid/view/View;)V
-
-    .line 43
-    .line 44
-    .line 45
-    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 46
-    .line 47
-    const/16 p4, 0x23
-
-    .line 48
-    .line 49
-    if-lt p2, p4, :cond_1
-
-    .line 50
-    .line 51
-    new-instance p2, Lr0/t1;
-
-    .line 52
-    .line 53
-    invoke-direct {p2, p3, p1}, Lr0/s1;-><init>(Landroid/view/Window;Lq4/a0;)V
-
-    .line 54
-    .line 55
-    .line 56
-    goto :goto_1
-
-    .line 57
-    :cond_1
-    const/16 p4, 0x1e
-
-    .line 58
-    .line 59
-    if-lt p2, p4, :cond_2
-
-    .line 60
-    .line 61
-    new-instance p2, Lr0/s1;
-
-    .line 62
-    .line 63
-    invoke-direct {p2, p3, p1}, Lr0/s1;-><init>(Landroid/view/Window;Lq4/a0;)V
-
-    .line 64
-    .line 65
-    .line 66
-    goto :goto_1
-
-    .line 67
-    :cond_2
-    const/16 p4, 0x1a
-
-    .line 68
-    .line 69
-    if-lt p2, p4, :cond_3
-
-    .line 70
-    .line 71
-    new-instance p2, Lr0/r1;
-
-    .line 72
-    .line 73
-    invoke-direct {p2, p3, p1}, Lr0/q1;-><init>(Landroid/view/Window;Lq4/a0;)V
-
-    .line 74
-    .line 75
-    .line 76
-    goto :goto_1
-
-    .line 77
-    :cond_3
-    new-instance p2, Lr0/q1;
-
-    .line 78
-    .line 79
-    invoke-direct {p2, p3, p1}, Lr0/q1;-><init>(Landroid/view/Window;Lq4/a0;)V
-
-    .line 80
-    .line 81
-    .line 82
-    :goto_1
-    xor-int/lit8 p1, p5, 0x1
-
-    .line 83
-    .line 84
-    invoke-virtual {p2, p1}, La/a;->D(Z)V
-
-    .line 85
-    .line 86
-    .line 87
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

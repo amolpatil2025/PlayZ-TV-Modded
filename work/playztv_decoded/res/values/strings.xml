@@ -50,7 +50,7 @@
     <string name="clear_data">Clear App Data</string>
     <string name="clear_text_end_icon_content_description">Clear text</string>
     <string name="close_drawer">Close</string>
-    <string name="com.google.firebase.crashlytics.mapping_file_id">f161a9562f234ce3973c00f6d36a6e97</string>
+    <string name="com.google.firebase.crashlytics.mapping_file_id">903bd9a082af4c53ad739e7dbb10525b</string>
     <string name="common_google_play_services_enable_button">Enable</string>
     <string name="common_google_play_services_enable_text">"%1$s won't work unless you enable Google Play services."</string>
     <string name="common_google_play_services_enable_title">Enable Google Play services</string>
@@ -181,6 +181,7 @@
     <string name="icon_content_description">Dialog Icon</string>
     <string name="item_view_role_description">Tab</string>
     <string name="join_channel">Join Channel</string>
+    <string name="latest_events_loading">Latest events loading…</string>
     <string name="live_events">Live Events</string>
     <string name="m3_exceed_max_badge_text_suffix">%1$s%2$s</string>
     <string name="m3_ref_typeface_brand_regular">sans-serif</string>

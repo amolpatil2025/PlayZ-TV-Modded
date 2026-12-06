@@ -1,391 +1,618 @@
 .class public final Lo/h0;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lo/z1;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/widget/AdapterView$OnItemClickListener;
+.implements Lo/j0;
 
 
 # instance fields
-.field public final synthetic u:I
+.field public X:Ljava/lang/CharSequence;
 
-.field public final synthetic v:Ljava/lang/Object;
+.field public Y:Lo/f0;
+
+.field public final Z:Landroid/graphics/Rect;
+
+.field public a0:I
+
+.field public final synthetic b0:Lo/k0;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
+.method public constructor <init>(Lo/k0;Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 1
 
     .line 1
-    iput p1, p0, Lo/h0;->u:I
+    iput-object p1, p0, Lo/h0;->b0:Lo/k0;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lo/h0;->v:Ljava/lang/Object;
+    const/4 v0, 0x0
 
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p2, p3, p4, v0}, Lo/z1;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
+    .line 5
     .line 6
     .line 7
+    new-instance p2, Landroid/graphics/Rect;
+
     .line 8
+    .line 9
+    invoke-direct {p2}, Landroid/graphics/Rect;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
+    iput-object p2, p0, Lo/h0;->Z:Landroid/graphics/Rect;
+
+    .line 13
+    .line 14
+    iput-object p1, p0, Lo/z1;->I:Landroid/view/View;
+
+    .line 15
+    .line 16
+    const/4 p1, 0x1
+
+    .line 17
+    iput-boolean p1, p0, Lo/z1;->S:Z
+
+    .line 18
+    .line 19
+    iget-object p2, p0, Lo/z1;->T:Lo/v;
+
+    .line 20
+    .line 21
+    invoke-virtual {p2, p1}, Landroid/widget/PopupWindow;->setFocusable(Z)V
+
+    .line 22
+    .line 23
+    .line 24
+    new-instance p1, Laa/y;
+
+    .line 25
+    .line 26
+    const/4 p2, 0x1
+
+    .line 27
+    invoke-direct {p1, p2, p0}, Laa/y;-><init>(ILjava/lang/Object;)V
+
+    .line 28
+    .line 29
+    .line 30
+    iput-object p1, p0, Lo/z1;->J:Landroid/widget/AdapterView$OnItemClickListener;
+
+    .line 31
+    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 9
+.method public final f(Ljava/lang/CharSequence;)V
+    .locals 0
 
     .line 1
-    iget p1, p0, Lo/h0;->u:I
+    iput-object p1, p0, Lo/h0;->X:Ljava/lang/CharSequence;
 
     .line 2
     .line 3
-    packed-switch p1, :pswitch_data_0
+    return-void
+.end method
+
+.method public final i(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lo/h0;->a0:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final k(II)V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lo/z1;->T:Lo/v;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/PopupWindow;->isShowing()Z
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p0, Lo/h0;->v:Ljava/lang/Object;
+    move-result v1
 
     .line 7
-    .line 8
-    check-cast p1, Lv9/s;
+    invoke-virtual {p0}, Lo/h0;->r()V
 
+    .line 8
     .line 9
     .line 10
-    iget-object v0, p1, Lv9/s;->y:Lo/b2;
+    const/4 v2, 0x2
 
     .line 11
+    invoke-virtual {v0, v2}, Landroid/widget/PopupWindow;->setInputMethodMode(I)V
+
     .line 12
-    const/4 v1, 0x0
-
     .line 13
-    if-gez p3, :cond_1
-
     .line 14
-    .line 15
-    iget-object v2, v0, Lo/b2;->T:Lo/w;
+    invoke-virtual {p0}, Lo/z1;->c()V
 
+    .line 15
     .line 16
     .line 17
-    invoke-virtual {v2}, Landroid/widget/PopupWindow;->isShowing()Z
+    iget-object v2, p0, Lo/z1;->w:Lo/n1;
 
     .line 18
     .line 19
+    const/4 v3, 0x1
+
     .line 20
-    move-result v2
+    invoke-virtual {v2, v3}, Landroid/widget/AbsListView;->setChoiceMode(I)V
 
     .line 21
-    if-nez v2, :cond_0
-
     .line 22
     .line 23
-    move-object v2, v1
+    invoke-virtual {v2, p1}, Landroid/view/View;->setTextDirection(I)V
 
     .line 24
+    .line 25
+    .line 26
+    invoke-virtual {v2, p2}, Landroid/view/View;->setTextAlignment(I)V
+
+    .line 27
+    .line 28
+    .line 29
+    iget-object p1, p0, Lo/h0;->b0:Lo/k0;
+
+    .line 30
+    .line 31
+    invoke-virtual {p1}, Landroid/widget/AdapterView;->getSelectedItemPosition()I
+
+    .line 32
+    .line 33
+    .line 34
+    move-result p2
+
+    .line 35
+    iget-object v2, p0, Lo/z1;->w:Lo/n1;
+
+    .line 36
+    .line 37
+    invoke-virtual {v0}, Landroid/widget/PopupWindow;->isShowing()Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result v4
+
+    .line 41
+    if-eqz v4, :cond_0
+
+    .line 42
+    .line 43
+    if-eqz v2, :cond_0
+
+    .line 44
+    .line 45
+    const/4 v4, 0x0
+
+    .line 46
+    invoke-virtual {v2, v4}, Lo/n1;->setListSelectionHidden(Z)V
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v2, p2}, Landroid/widget/AdapterView;->setSelection(I)V
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {v2}, Landroid/widget/AbsListView;->getChoiceMode()I
+
+    .line 53
+    .line 54
+    .line 55
+    move-result v4
+
+    .line 56
+    if-eqz v4, :cond_0
+
+    .line 57
+    .line 58
+    invoke-virtual {v2, p2, v3}, Landroid/widget/AbsListView;->setItemChecked(IZ)V
+
+    .line 59
+    .line 60
+    .line 61
+    :cond_0
+    if-eqz v1, :cond_1
+
+    .line 62
+    .line 63
     goto :goto_0
 
+    .line 64
+    :cond_1
+    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object p1
+
+    .line 68
+    if-eqz p1, :cond_2
+
+    .line 69
+    .line 70
+    new-instance p2, Ln/d;
+
+    .line 71
+    .line 72
+    const/4 v1, 0x3
+
+    .line 73
+    invoke-direct {p2, v1, p0}, Ln/d;-><init>(ILjava/lang/Object;)V
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {p1, p2}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+
+    .line 77
+    .line 78
+    .line 79
+    new-instance p1, Lo/g0;
+
+    .line 80
+    .line 81
+    invoke-direct {p1, p0, p2}, Lo/g0;-><init>(Lo/h0;Ln/d;)V
+
+    .line 82
+    .line 83
+    .line 84
+    invoke-virtual {v0, p1}, Landroid/widget/PopupWindow;->setOnDismissListener(Landroid/widget/PopupWindow$OnDismissListener;)V
+
+    .line 85
+    .line 86
+    .line 87
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public final n()Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lo/h0;->X:Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final o(Landroid/widget/ListAdapter;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1}, Lo/z1;->o(Landroid/widget/ListAdapter;)V
+
+    .line 2
+    .line 3
+    .line 4
+    check-cast p1, Lo/f0;
+
+    .line 5
+    .line 6
+    iput-object p1, p0, Lo/h0;->Y:Lo/f0;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public final r()V
+    .locals 10
+
+    .line 1
+    iget-object v0, p0, Lo/h0;->b0:Lo/k0;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, Lo/k0;->B:Landroid/graphics/Rect;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Lo/z1;->T:Lo/v;
+
+    .line 6
+    .line 7
+    invoke-virtual {v2}, Landroid/widget/PopupWindow;->getBackground()Landroid/graphics/drawable/Drawable;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v3
+
+    .line 11
+    const/4 v4, 0x1
+
+    .line 12
+    if-eqz v3, :cond_1
+
+    .line 13
+    .line 14
+    invoke-virtual {v3, v1}, Landroid/graphics/drawable/Drawable;->getPadding(Landroid/graphics/Rect;)Z
+
+    .line 15
+    .line 16
+    .line 17
+    sget-boolean v3, Lo/p3;->a:Z
+
+    .line 18
+    .line 19
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v3
+
+    .line 23
+    if-ne v3, v4, :cond_0
+
+    .line 24
     .line 25
-    :cond_0
-    iget-object v2, v0, Lo/b2;->w:Lo/q1;
+    iget v3, v1, Landroid/graphics/Rect;->right:I
 
     .line 26
     .line 27
-    invoke-virtual {v2}, Landroid/widget/AdapterView;->getSelectedItem()Ljava/lang/Object;
+    goto :goto_0
 
     .line 28
+    :cond_0
+    iget v3, v1, Landroid/graphics/Rect;->left:I
+
     .line 29
     .line 30
-    move-result-object v2
+    neg-int v3, v3
 
     .line 31
     goto :goto_0
 
     .line 32
     :cond_1
-    invoke-virtual {p1}, Landroid/widget/AutoCompleteTextView;->getAdapter()Landroid/widget/ListAdapter;
+    const/4 v3, 0x0
 
     .line 33
+    iput v3, v1, Landroid/graphics/Rect;->right:I
+
     .line 34
     .line 35
-    move-result-object v2
+    iput v3, v1, Landroid/graphics/Rect;->left:I
 
     .line 36
-    invoke-interface {v2, p3}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
-
     .line 37
+    :goto_0
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
+
     .line 38
     .line 39
-    move-result-object v2
-
     .line 40
-    :goto_0
-    invoke-static {p1, v2}, Lv9/s;->a(Lv9/s;Ljava/lang/Object;)V
+    move-result v5
 
     .line 41
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
+
     .line 42
     .line 43
-    invoke-virtual {p1}, Landroid/widget/AutoCompleteTextView;->getOnItemClickListener()Landroid/widget/AdapterView$OnItemClickListener;
-
     .line 44
+    move-result v6
+
     .line 45
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
     .line 46
-    move-result-object v3
-
     .line 47
-    if-eqz v3, :cond_7
-
     .line 48
+    move-result v7
+
     .line 49
-    if-eqz p2, :cond_3
+    iget v8, v0, Lo/k0;->A:I
 
     .line 50
     .line 51
-    if-gez p3, :cond_2
+    const/4 v9, -0x2
 
     .line 52
-    .line 53
-    goto :goto_2
+    if-ne v8, v9, :cond_3
 
+    .line 53
     .line 54
-    :cond_2
-    :goto_1
-    move-object v5, p2
+    iget-object v8, p0, Lo/h0;->Y:Lo/f0;
 
     .line 55
-    move v6, p3
-
     .line 56
-    move-wide v7, p4
+    invoke-virtual {v2}, Landroid/widget/PopupWindow;->getBackground()Landroid/graphics/drawable/Drawable;
 
     .line 57
-    goto :goto_6
-
     .line 58
-    :cond_3
-    :goto_2
-    iget-object p1, v0, Lo/b2;->T:Lo/w;
-
     .line 59
+    move-result-object v2
+
     .line 60
-    invoke-virtual {p1}, Landroid/widget/PopupWindow;->isShowing()Z
+    invoke-virtual {v0, v8, v2}, Lo/k0;->a(Landroid/widget/SpinnerAdapter;Landroid/graphics/drawable/Drawable;)I
 
     .line 61
     .line 62
     .line 63
-    move-result p1
+    move-result v2
 
     .line 64
-    if-nez p1, :cond_4
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 65
     .line 66
-    move-object p2, v1
-
     .line 67
-    goto :goto_3
+    move-result-object v8
 
     .line 68
-    :cond_4
-    iget-object p1, v0, Lo/b2;->w:Lo/q1;
+    invoke-virtual {v8}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     .line 69
     .line 70
-    invoke-virtual {p1}, Landroid/widget/AdapterView;->getSelectedView()Landroid/view/View;
-
     .line 71
+    move-result-object v8
+
     .line 72
+    invoke-virtual {v8}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
     .line 73
-    move-result-object p1
-
     .line 74
-    move-object p2, p1
-
     .line 75
-    :goto_3
-    iget-object p1, v0, Lo/b2;->T:Lo/w;
+    move-result-object v8
 
     .line 76
-    .line 77
-    invoke-virtual {p1}, Landroid/widget/PopupWindow;->isShowing()Z
+    iget v8, v8, Landroid/util/DisplayMetrics;->widthPixels:I
 
+    .line 77
     .line 78
+    iget v9, v1, Landroid/graphics/Rect;->left:I
+
     .line 79
     .line 80
-    move-result p1
+    sub-int/2addr v8, v9
 
     .line 81
-    if-nez p1, :cond_5
+    iget v1, v1, Landroid/graphics/Rect;->right:I
 
     .line 82
     .line 83
-    const/4 p1, -0x1
+    sub-int/2addr v8, v1
 
     .line 84
-    :goto_4
-    move p3, p1
+    if-le v2, v8, :cond_2
 
     .line 85
-    goto :goto_5
-
     .line 86
-    :cond_5
-    iget-object p1, v0, Lo/b2;->w:Lo/q1;
+    move v2, v8
 
     .line 87
+    :cond_2
+    sub-int v1, v7, v5
+
     .line 88
-    invoke-virtual {p1}, Landroid/widget/AdapterView;->getSelectedItemPosition()I
-
     .line 89
+    sub-int/2addr v1, v6
+
     .line 90
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
+
     .line 91
-    move-result p1
-
     .line 92
-    goto :goto_4
-
     .line 93
-    :goto_5
-    iget-object p1, v0, Lo/b2;->T:Lo/w;
+    move-result v1
 
     .line 94
-    .line 95
-    invoke-virtual {p1}, Landroid/widget/PopupWindow;->isShowing()Z
+    invoke-virtual {p0, v1}, Lo/z1;->q(I)V
 
+    .line 95
     .line 96
     .line 97
+    goto :goto_1
+
     .line 98
-    move-result p1
+    :cond_3
+    const/4 v1, -0x1
 
     .line 99
-    if-nez p1, :cond_6
+    if-ne v8, v1, :cond_4
 
     .line 100
     .line 101
-    const-wide/high16 p4, -0x8000000000000000L
+    sub-int v1, v7, v5
 
     .line 102
     .line 103
-    goto :goto_1
+    sub-int/2addr v1, v6
 
     .line 104
-    :cond_6
-    iget-object p1, v0, Lo/b2;->w:Lo/q1;
+    invoke-virtual {p0, v1}, Lo/z1;->q(I)V
 
     .line 105
     .line 106
-    invoke-virtual {p1}, Landroid/widget/AdapterView;->getSelectedItemId()J
-
     .line 107
-    .line 108
-    .line 109
-    move-result-wide p4
-
-    .line 110
     goto :goto_1
 
+    .line 108
+    :cond_4
+    invoke-virtual {p0, v8}, Lo/z1;->q(I)V
+
+    .line 109
+    .line 110
     .line 111
-    :goto_6
-    iget-object v4, v0, Lo/b2;->w:Lo/q1;
+    :goto_1
+    sget-boolean v1, Lo/p3;->a:Z
 
     .line 112
     .line 113
-    invoke-interface/range {v3 .. v8}, Landroid/widget/AdapterView$OnItemClickListener;->onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
 
     .line 114
     .line 115
     .line 116
-    :cond_7
-    invoke-virtual {v0}, Lo/b2;->dismiss()V
+    move-result v0
 
     .line 117
+    if-ne v0, v4, :cond_5
+
     .line 118
     .line 119
-    return-void
+    sub-int/2addr v7, v6
 
     .line 120
-    :pswitch_0
-    iget-object p1, p0, Lo/h0;->v:Ljava/lang/Object;
+    iget v0, p0, Lo/z1;->y:I
 
     .line 121
     .line 122
-    check-cast p1, Landroidx/appcompat/widget/SearchView;
+    sub-int/2addr v7, v0
 
     .line 123
-    .line 124
-    invoke-virtual {p1, p3}, Landroidx/appcompat/widget/SearchView;->n(I)V
+    iget v0, p0, Lo/h0;->a0:I
 
+    .line 124
     .line 125
+    sub-int/2addr v7, v0
+
     .line 126
+    add-int/2addr v7, v3
+
     .line 127
-    return-void
+    goto :goto_2
 
     .line 128
-    :pswitch_1
-    iget-object p1, p0, Lo/h0;->v:Ljava/lang/Object;
+    :cond_5
+    iget v0, p0, Lo/h0;->a0:I
 
     .line 129
     .line 130
-    check-cast p1, Lo/j0;
+    add-int/2addr v5, v0
 
     .line 131
+    add-int v7, v5, v3
+
     .line 132
-    iget-object p4, p1, Lo/j0;->b0:Lo/m0;
-
     .line 133
+    :goto_2
+    iput v7, p0, Lo/z1;->z:I
+
     .line 134
-    invoke-virtual {p4, p3}, Landroid/widget/AdapterView;->setSelection(I)V
-
     .line 135
-    .line 136
-    .line 137
-    invoke-virtual {p4}, Landroid/widget/AdapterView;->getOnItemClickListener()Landroid/widget/AdapterView$OnItemClickListener;
-
-    .line 138
-    .line 139
-    .line 140
-    move-result-object p5
-
-    .line 141
-    if-eqz p5, :cond_8
-
-    .line 142
-    .line 143
-    iget-object p5, p1, Lo/j0;->Y:Lo/g0;
-
-    .line 144
-    .line 145
-    invoke-virtual {p5, p3}, Lo/g0;->getItemId(I)J
-
-    .line 146
-    .line 147
-    .line 148
-    move-result-wide v0
-
-    .line 149
-    invoke-virtual {p4, p2, p3, v0, v1}, Landroid/widget/AdapterView;->performItemClick(Landroid/view/View;IJ)Z
-
-    .line 150
-    .line 151
-    .line 152
-    :cond_8
-    invoke-virtual {p1}, Lo/b2;->dismiss()V
-
-    .line 153
-    .line 154
-    .line 155
     return-void
-
-    .line 156
-    nop
-
-    .line 157
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

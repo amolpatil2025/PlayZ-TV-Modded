@@ -1,29 +1,23 @@
-.class public final Lr5/b;
-.super Lc3/e;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public interface abstract Lr5/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # virtual methods
-.method public final D0()Lo5/e;
-    .locals 2
+.method public abstract b()F
+.end method
 
-    .line 1
-    new-instance v0, Lo5/i;
+.method public abstract c(F)Z
+.end method
 
-    .line 2
-    .line 3
-    iget-object v1, p0, Lc3/e;->v:Ljava/lang/Object;
+.method public abstract d()F
+.end method
 
-    .line 4
-    .line 5
-    check-cast v1, Ljava/util/List;
+.method public abstract e()Lb6/a;
+.end method
 
-    .line 6
-    .line 7
-    invoke-direct {v0, v1}, Lo5/e;-><init>(Ljava/util/List;)V
+.method public abstract f(F)Z
+.end method
 
-    .line 8
-    .line 9
-    .line 10
-    return-object v0
+.method public abstract isEmpty()Z
 .end method

@@ -1,43 +1,51 @@
-.class public final Lo/x0;
-.super Lo/w0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-
-# instance fields
-.field public final synthetic x:Lo/y0;
+.class public Lo/x0;
+.super Lo/z0;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public constructor <init>(Lo/y0;)V
+.method public constructor <init>()V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lo/x0;->x:Lo/y0;
+    invoke-direct {p0}, Lo/z0;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, Lo/w0;-><init>(Lo/y0;)V
-
     .line 4
-    .line 5
-    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final G(IF)V
-    .locals 1
+.method public a(Landroid/text/StaticLayout$Builder;Landroid/widget/TextView;)V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, Lo/x0;->x:Lo/y0;
+    const-string v0, "getTextDirectionHeuristic"
 
     .line 2
     .line 3
-    invoke-static {v0, p1, p2}, Lo/y0;->f(Lo/y0;IF)V
+    sget-object v1, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
 
     .line 4
     .line 5
+    invoke-static {p2, v1, v0}, Lo/a1;->e(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
     .line 6
+    .line 7
+    .line 8
+    move-result-object p2
+
+    .line 9
+    check-cast p2, Landroid/text/TextDirectionHeuristic;
+
+    .line 10
+    .line 11
+    invoke-virtual {p1, p2}, Landroid/text/StaticLayout$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/StaticLayout$Builder;
+
+    .line 12
+    .line 13
+    .line 14
     return-void
 .end method

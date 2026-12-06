@@ -1,120 +1,139 @@
-.class public final synthetic Lv9/a;
+.class public final Lv9/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/view/View$OnFocusChangeListener;
+.implements Lv9/c;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Lv9/n;
+.field public final a:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lv9/n;I)V
+.method public constructor <init>(F)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lv9/a;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lv9/a;->b:Lv9/n;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lv9/a;->a:F
 
+    .line 5
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final onFocusChange(Landroid/view/View;Z)V
+.method public final a(Landroid/graphics/RectF;)F
     .locals 0
 
     .line 1
-    iget p1, p0, Lv9/a;->a:I
+    iget p1, p0, Lv9/a;->a:F
 
     .line 2
     .line 3
-    packed-switch p1, :pswitch_data_0
+    return p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lv9/a;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lv9/a;
+
+    .line 12
+    .line 13
+    iget v1, p0, Lv9/a;->a:F
+
+    .line 14
+    .line 15
+    iget p1, p1, Lv9/a;->a:F
+
+    .line 16
+    .line 17
+    cmpl-float p1, v1, p1
+
+    .line 18
+    .line 19
+    if-nez p1, :cond_2
+
+    .line 20
+    .line 21
+    return v0
+
+    .line 22
+    :cond_2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lv9/a;->a:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p0, Lv9/a;->b:Lv9/n;
+    move-result-object v0
 
     .line 7
+    const/4 v1, 0x1
+
     .line 8
-    check-cast p1, Lv9/j;
+    new-array v1, v1, [Ljava/lang/Object;
 
     .line 9
     .line 10
-    iput-boolean p2, p1, Lv9/j;->l:Z
+    const/4 v2, 0x0
 
     .line 11
-    .line 12
-    invoke-virtual {p1}, Lv9/n;->p()V
+    aput-object v0, v1, v2
 
+    .line 12
     .line 13
+    invoke-static {v1}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
+
     .line 14
     .line 15
-    if-nez p2, :cond_0
-
     .line 16
+    move-result v0
+
     .line 17
-    const/4 p2, 0x0
-
-    .line 18
-    invoke-virtual {p1, p2}, Lv9/j;->s(Z)V
-
-    .line 19
-    .line 20
-    .line 21
-    iput-boolean p2, p1, Lv9/j;->m:Z
-
-    .line 22
-    .line 23
-    :cond_0
-    return-void
-
-    .line 24
-    :pswitch_0
-    iget-object p1, p0, Lv9/a;->b:Lv9/n;
-
-    .line 25
-    .line 26
-    check-cast p1, Lv9/d;
-
-    .line 27
-    .line 28
-    invoke-virtual {p1}, Lv9/d;->t()Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result p2
-
-    .line 32
-    invoke-virtual {p1, p2}, Lv9/d;->s(Z)V
-
-    .line 33
-    .line 34
-    .line 35
-    return-void
-
-    .line 36
-    nop
-
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return v0
 .end method

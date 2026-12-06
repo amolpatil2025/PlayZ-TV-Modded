@@ -1,144 +1,138 @@
-.class public abstract Lv5/m;
+.class public final Lv5/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lv5/b;
 
 
-# static fields
-.field public static final a:Lq4/g1;
+# instance fields
+.field public final a:Ljava/lang/String;
 
-.field public static final b:Lq4/g1;
+.field public final b:Ljava/util/List;
 
-.field public static final c:Lq4/g1;
+.field public final c:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 12
+.method public constructor <init>(Ljava/lang/String;Ljava/util/List;Z)V
+    .locals 0
 
     .line 1
-    const-string v10, "hd"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v11, "d"
+    .line 4
+    iput-object p1, p0, Lv5/m;->a:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lv5/m;->b:Ljava/util/List;
+
+    .line 7
+    .line 8
+    iput-boolean p3, p0, Lv5/m;->c:Z
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lo5/v;Lo5/i;Lw5/b;)Lq5/c;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lq5/d;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1, p3, p0, p2}, Lq5/d;-><init>(Lo5/v;Lw5/b;Lv5/m;Lo5/i;)V
 
     .line 4
     .line 5
-    const-string v0, "nm"
+    .line 6
+    return-object v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "ShapeGroup{name=\'"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    const-string v1, "g"
-
     .line 8
+    iget-object v1, p0, Lv5/m;->a:Ljava/lang/String;
+
     .line 9
-    const-string v2, "o"
-
     .line 10
-    .line 11
-    const-string v3, "t"
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 11
     .line 12
     .line 13
-    const-string v4, "s"
+    const-string v1, "\' Shapes: "
 
     .line 14
     .line 15
-    const-string v5, "e"
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
-    const-string v6, "w"
-
     .line 18
+    iget-object v1, p0, Lv5/m;->b:Ljava/util/List;
+
     .line 19
-    const-string v7, "lc"
-
     .line 20
-    .line 21
-    const-string v8, "lj"
+    invoke-interface {v1}, Ljava/util/List;->toArray()[Ljava/lang/Object;
 
+    .line 21
     .line 22
     .line 23
-    const-string v9, "ml"
+    move-result-object v1
 
     .line 24
-    .line 25
-    filled-new-array/range {v0 .. v11}, [Ljava/lang/String;
+    invoke-static {v1}, Ljava/util/Arrays;->toString([Ljava/lang/Object;)Ljava/lang/String;
 
+    .line 25
     .line 26
     .line 27
+    move-result-object v1
+
     .line 28
-    move-result-object v0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 29
-    invoke-static {v0}, Lq4/g1;->n([Ljava/lang/String;)Lq4/g1;
-
     .line 30
     .line 31
-    .line 32
-    move-result-object v0
+    const/16 v1, 0x7d
 
+    .line 32
     .line 33
-    sput-object v0, Lv5/m;->a:Lq4/g1;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 34
     .line 35
-    const-string v0, "p"
-
     .line 36
-    .line 37
-    const-string v1, "k"
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 37
     .line 38
     .line 39
-    filled-new-array {v0, v1}, [Ljava/lang/String;
+    move-result-object v0
 
     .line 40
-    .line 41
-    .line 42
-    move-result-object v0
-
-    .line 43
-    invoke-static {v0}, Lq4/g1;->n([Ljava/lang/String;)Lq4/g1;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v0
-
-    .line 47
-    sput-object v0, Lv5/m;->b:Lq4/g1;
-
-    .line 48
-    .line 49
-    const-string v0, "n"
-
-    .line 50
-    .line 51
-    const-string v1, "v"
-
-    .line 52
-    .line 53
-    filled-new-array {v0, v1}, [Ljava/lang/String;
-
-    .line 54
-    .line 55
-    .line 56
-    move-result-object v0
-
-    .line 57
-    invoke-static {v0}, Lq4/g1;->n([Ljava/lang/String;)Lq4/g1;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object v0
-
-    .line 61
-    sput-object v0, Lv5/m;->c:Lq4/g1;
-
-    .line 62
-    .line 63
-    return-void
+    return-object v0
 .end method

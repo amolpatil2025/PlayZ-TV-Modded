@@ -1,6 +1,6 @@
 .class public final enum Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 .super Ljava/lang/Enum;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -437,7 +437,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lc6/d;->a:[I
+    sget-object v0, Lf6/c;->a:[I
 
     .line 2
     .line 3

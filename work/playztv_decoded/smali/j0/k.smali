@@ -1,10 +1,10 @@
 .class public final Lj0/k;
-.super Lb8/h;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lqf/d;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public static Q(Landroid/graphics/fonts/FontFamily;I)Landroid/graphics/fonts/Font;
+.method public static x(Landroid/graphics/fonts/FontFamily;I)Landroid/graphics/fonts/Font;
     .locals 5
 
     .line 1
@@ -79,7 +79,7 @@
     move-result-object v1
 
     .line 32
-    invoke-static {v0, v1}, Lj0/k;->S(Landroid/graphics/fonts/FontStyle;Landroid/graphics/fonts/FontStyle;)I
+    invoke-static {v0, v1}, Lj0/k;->z(Landroid/graphics/fonts/FontStyle;Landroid/graphics/fonts/FontStyle;)I
 
     .line 33
     .line 34
@@ -116,7 +116,7 @@
     move-result-object v4
 
     .line 50
-    invoke-static {v0, v4}, Lj0/k;->S(Landroid/graphics/fonts/FontStyle;Landroid/graphics/fonts/FontStyle;)I
+    invoke-static {v0, v4}, Lj0/k;->z(Landroid/graphics/fonts/FontStyle;Landroid/graphics/fonts/FontStyle;)I
 
     .line 51
     .line 52
@@ -146,7 +146,7 @@
     return-object p1
 .end method
 
-.method public static R([Lo0/j;Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
+.method public static y([Lo0/i;Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
     .locals 8
 
     .line 1
@@ -172,7 +172,7 @@
     .line 8
     .line 9
     :try_start_0
-    iget-object v5, v4, Lo0/j;->a:Landroid/net/Uri;
+    iget-object v5, v4, Lo0/i;->a:Landroid/net/Uri;
 
     .line 10
     .line 11
@@ -225,7 +225,7 @@
     .line 30
     .line 31
     .line 32
-    iget v7, v4, Lo0/j;->c:I
+    iget v7, v4, Lo0/i;->c:I
 
     .line 33
     .line 34
@@ -237,7 +237,7 @@
     move-result-object v6
 
     .line 38
-    iget-boolean v7, v4, Lo0/j;->d:Z
+    iget-boolean v7, v4, Lo0/i;->d:Z
 
     .line 39
     .line 40
@@ -249,7 +249,7 @@
     move-result-object v6
 
     .line 44
-    iget v4, v4, Lo0/j;->b:I
+    iget v4, v4, Lo0/i;->b:I
 
     .line 45
     .line 46
@@ -377,7 +377,7 @@
     return-object p0
 .end method
 
-.method public static S(Landroid/graphics/fonts/FontStyle;Landroid/graphics/fonts/FontStyle;)I
+.method public static z(Landroid/graphics/fonts/FontStyle;Landroid/graphics/fonts/FontStyle;)I
     .locals 2
 
     .line 1
@@ -451,7 +451,7 @@
 
 
 # virtual methods
-.method public final g(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
+.method public final e(Landroid/content/Context;Li0/e;Landroid/content/res/Resources;I)Landroid/graphics/Typeface;
     .locals 6
 
     .line 1
@@ -624,7 +624,7 @@
     .line 73
     .line 74
     .line 75
-    invoke-static {p2, p4}, Lj0/k;->Q(Landroid/graphics/fonts/FontFamily;I)Landroid/graphics/fonts/Font;
+    invoke-static {p2, p4}, Lj0/k;->x(Landroid/graphics/fonts/FontFamily;I)Landroid/graphics/fonts/Font;
 
     .line 76
     .line 77
@@ -678,7 +678,7 @@
     return-object p1
 .end method
 
-.method public final h(Landroid/content/Context;[Lo0/j;I)Landroid/graphics/Typeface;
+.method public final f(Landroid/content/Context;[Lo0/i;I)Landroid/graphics/Typeface;
     .locals 1
 
     .line 1
@@ -694,7 +694,7 @@
 
     .line 6
     :try_start_0
-    invoke-static {p2, p1}, Lj0/k;->R([Lo0/j;Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
+    invoke-static {p2, p1}, Lj0/k;->y([Lo0/i;Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
 
     .line 7
     .line 8
@@ -719,7 +719,7 @@
     .line 16
     .line 17
     .line 18
-    invoke-static {p1, p3}, Lj0/k;->Q(Landroid/graphics/fonts/FontFamily;I)Landroid/graphics/fonts/Font;
+    invoke-static {p1, p3}, Lj0/k;->x(Landroid/graphics/fonts/FontFamily;I)Landroid/graphics/fonts/Font;
 
     .line 19
     .line 20
@@ -776,7 +776,7 @@
     return-object v0
 .end method
 
-.method public final i(Landroid/content/Context;Ljava/util/List;I)Landroid/graphics/Typeface;
+.method public final g(Landroid/content/Context;Ljava/util/List;I)Landroid/graphics/Typeface;
     .locals 5
 
     .line 1
@@ -803,11 +803,11 @@
     move-result-object v0
 
     .line 11
-    check-cast v0, [Lo0/j;
+    check-cast v0, [Lo0/i;
 
     .line 12
     .line 13
-    invoke-static {v0, p1}, Lj0/k;->R([Lo0/j;Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
+    invoke-static {v0, p1}, Lj0/k;->y([Lo0/i;Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
 
     .line 14
     .line 15
@@ -856,11 +856,11 @@
     move-result-object v4
 
     .line 36
-    check-cast v4, [Lo0/j;
+    check-cast v4, [Lo0/i;
 
     .line 37
     .line 38
-    invoke-static {v4, p1}, Lj0/k;->R([Lo0/j;Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
+    invoke-static {v4, p1}, Lj0/k;->y([Lo0/i;Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
 
     .line 39
     .line 40
@@ -897,7 +897,7 @@
 
     .line 53
     :cond_2
-    invoke-static {v0, p3}, Lj0/k;->Q(Landroid/graphics/fonts/FontFamily;I)Landroid/graphics/fonts/Font;
+    invoke-static {v0, p3}, Lj0/k;->x(Landroid/graphics/fonts/FontFamily;I)Landroid/graphics/fonts/Font;
 
     .line 54
     .line 55
@@ -951,7 +951,7 @@
     return-object v1
 .end method
 
-.method public final j(Landroid/content/Context;Ljava/io/InputStream;)Landroid/graphics/Typeface;
+.method public final h(Landroid/content/Context;Ljava/io/InputStream;)Landroid/graphics/Typeface;
     .locals 0
 
     .line 1
@@ -971,7 +971,7 @@
     throw p1
 .end method
 
-.method public final k(Landroid/content/Context;Landroid/content/res/Resources;ILjava/lang/String;I)Landroid/graphics/Typeface;
+.method public final i(Landroid/content/Context;Landroid/content/res/Resources;ILjava/lang/String;I)Landroid/graphics/Typeface;
     .locals 0
 
     .line 1
@@ -1071,7 +1071,7 @@
     return-object p1
 .end method
 
-.method public final s([Lo0/j;I)Lo0/j;
+.method public final m([Lo0/i;I)Lo0/i;
     .locals 0
 
     .line 1

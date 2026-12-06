@@ -1,17 +1,17 @@
 .class public final Lcom/bumptech/glide/load/data/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lcom/bumptech/glide/load/data/f;
 
 
 # instance fields
-.field public final a:Lf6/f;
+.field public final a:Li6/f;
 
 
 # direct methods
-.method public constructor <init>(Lf6/f;)V
+.method public constructor <init>(Li6/f;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/bumptech/glide/load/data/m;->a:Lf6/f;
+    iput-object p1, p0, Lcom/bumptech/glide/load/data/m;->a:Li6/f;
 
     .line 5
     .line 6
@@ -52,11 +52,11 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, Lcom/bumptech/glide/load/data/m;->a:Lf6/f;
+    iget-object v1, p0, Lcom/bumptech/glide/load/data/m;->a:Li6/f;
 
     .line 6
     .line 7
-    invoke-direct {v0, p1, v1}, Lcom/bumptech/glide/load/data/i;-><init>(Ljava/io/InputStream;Lf6/f;)V
+    invoke-direct {v0, p1, v1}, Lcom/bumptech/glide/load/data/i;-><init>(Ljava/io/InputStream;Li6/f;)V
 
     .line 8
     .line 9

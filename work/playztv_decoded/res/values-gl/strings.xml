@@ -68,7 +68,7 @@
     <string name="error_message_not_supported">Esta aplicación non pode realizar a acción</string>
     <string name="error_message_parental_control_restricted">Ese contido está bloqueado</string>
     <string name="error_message_permission_denied">Acceso denegado</string>
-    <string name="error_message_premium_account_required">Requírese acceso premium</string>
+    <string name="error_message_premium_account_required">Requírese acceso prémium</string>
     <string name="error_message_setup_required">Configuración obrigatoria</string>
     <string name="error_message_skip_limit_reached">Non se poden saltar máis pistas</string>
     <string name="exo_controls_cc_disabled_description">Activa os subtítulos</string>

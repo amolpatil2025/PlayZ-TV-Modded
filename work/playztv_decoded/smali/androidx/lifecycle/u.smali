@@ -1,6 +1,6 @@
 .class public final Landroidx/lifecycle/u;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -20,10 +20,12 @@
 
 .field public final h:Ljava/util/ArrayList;
 
+.field public final i:Laf/o;
+
 
 # direct methods
 .method public constructor <init>(Landroidx/lifecycle/s;)V
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -35,65 +37,81 @@
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
+    const/4 v1, 0x0
 
     .line 7
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+
     .line 8
     .line 9
+    .line 10
     const/4 v0, 0x1
 
-    .line 10
+    .line 11
     iput-boolean v0, p0, Landroidx/lifecycle/u;->a:Z
 
-    .line 11
     .line 12
+    .line 13
     new-instance v0, Lq/a;
 
-    .line 13
     .line 14
+    .line 15
     invoke-direct {v0}, Lq/a;-><init>()V
 
-    .line 15
     .line 16
     .line 17
+    .line 18
     iput-object v0, p0, Landroidx/lifecycle/u;->b:Lq/a;
 
-    .line 18
     .line 19
+    .line 20
     sget-object v0, Landroidx/lifecycle/n;->v:Landroidx/lifecycle/n;
 
-    .line 20
     .line 21
+    .line 22
     iput-object v0, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
 
-    .line 22
     .line 23
-    new-instance v0, Ljava/util/ArrayList;
-
     .line 24
-    .line 25
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v1, Ljava/util/ArrayList;
 
+    .line 25
     .line 26
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
     .line 27
     .line 28
-    iput-object v0, p0, Landroidx/lifecycle/u;->h:Ljava/util/ArrayList;
-
     .line 29
+    iput-object v1, p0, Landroidx/lifecycle/u;->h:Ljava/util/ArrayList;
+
     .line 30
-    new-instance v0, Ljava/lang/ref/WeakReference;
-
     .line 31
-    .line 32
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+    new-instance v1, Ljava/lang/ref/WeakReference;
 
+    .line 32
     .line 33
+    invoke-direct {v1, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
     .line 34
     .line 35
-    iput-object v0, p0, Landroidx/lifecycle/u;->d:Ljava/lang/ref/WeakReference;
-
     .line 36
+    iput-object v1, p0, Landroidx/lifecycle/u;->d:Ljava/lang/ref/WeakReference;
+
     .line 37
+    .line 38
+    new-instance p1, Laf/o;
+
+    .line 39
+    .line 40
+    invoke-direct {p1, v0}, Laf/o;-><init>(Ljava/lang/Object;)V
+
+    .line 41
+    .line 42
+    .line 43
+    iput-object p1, p0, Landroidx/lifecycle/u;->i:Laf/o;
+
+    .line 44
+    .line 45
     return-void
 .end method
 
@@ -150,7 +168,7 @@
 
     .line 23
     .line 24
-    instance-of v3, p1, Landroidx/lifecycle/e;
+    instance-of v3, p1, Lf1/l;
 
     .line 25
     .line 26
@@ -174,14 +192,14 @@
 
     .line 33
     .line 34
-    new-instance v2, Landroidx/lifecycle/DefaultLifecycleObserverAdapter;
+    new-instance v2, Landroidx/lifecycle/f;
 
     .line 35
     .line 36
     move-object v3, p1
 
     .line 37
-    check-cast v3, Landroidx/lifecycle/e;
+    check-cast v3, Lf1/l;
 
     .line 38
     .line 39
@@ -192,7 +210,7 @@
 
     .line 41
     .line 42
-    invoke-direct {v2, v3, v8}, Landroidx/lifecycle/DefaultLifecycleObserverAdapter;-><init>(Landroidx/lifecycle/e;Landroidx/lifecycle/q;)V
+    invoke-direct {v2, v3, v8, v6}, Landroidx/lifecycle/f;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 43
     .line 44
@@ -205,18 +223,18 @@
 
     .line 47
     .line 48
-    new-instance v2, Landroidx/lifecycle/DefaultLifecycleObserverAdapter;
+    new-instance v2, Landroidx/lifecycle/f;
 
     .line 49
     .line 50
     move-object v3, p1
 
     .line 51
-    check-cast v3, Landroidx/lifecycle/e;
+    check-cast v3, Lf1/l;
 
     .line 52
     .line 53
-    invoke-direct {v2, v3, v5}, Landroidx/lifecycle/DefaultLifecycleObserverAdapter;-><init>(Landroidx/lifecycle/e;Landroidx/lifecycle/q;)V
+    invoke-direct {v2, v3, v5, v6}, Landroidx/lifecycle/f;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 54
     .line 55
@@ -272,7 +290,7 @@
     move-result-object v2
 
     .line 79
-    invoke-static {v2}, Lee/h;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, Loe/g;->b(Ljava/lang/Object;)V
 
     .line 80
     .line 81
@@ -309,11 +327,11 @@
 
     .line 97
     .line 98
-    new-instance v2, Landroidx/lifecycle/CompositeGeneratedAdaptersObserver;
+    new-instance v2, La5/c;
 
     .line 99
     .line 100
-    invoke-direct {v2, v8}, Landroidx/lifecycle/CompositeGeneratedAdaptersObserver;-><init>([Landroidx/lifecycle/h;)V
+    invoke-direct {v2, v7, v8}, La5/c;-><init>(ILjava/lang/Object;)V
 
     .line 101
     .line 102
@@ -364,11 +382,11 @@
 
     .line 124
     :cond_6
-    new-instance v2, Landroidx/lifecycle/ReflectiveGenericLifecycleObserver;
+    new-instance v2, Landroidx/lifecycle/f;
 
     .line 125
     .line 126
-    invoke-direct {v2, p1}, Landroidx/lifecycle/ReflectiveGenericLifecycleObserver;-><init>(Landroidx/lifecycle/r;)V
+    invoke-direct {v2, p1}, Landroidx/lifecycle/f;-><init>(Landroidx/lifecycle/r;)V
 
     .line 127
     .line 128
@@ -616,7 +634,7 @@
 
     .line 242
     .line 243
-    invoke-static {v8, v2}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, v2}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 244
     .line 245
@@ -875,7 +893,7 @@
     const/4 v1, 0x1
 
     .line 43
-    invoke-static {v1, v0}, Lef/b;->j(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v1, v0}, Li7/c;->g(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     .line 44
     .line 45
@@ -899,7 +917,7 @@
 
     .line 53
     .line 54
-    invoke-static {v0, v1}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 55
     .line 56
@@ -963,7 +981,7 @@
 
     .line 4
     .line 5
-    invoke-static {}, Lp/a;->I()Lp/a;
+    invoke-static {}, Lp/b;->Q()Lp/b;
 
     .line 6
     .line 7
@@ -971,7 +989,7 @@
     move-result-object v0
 
     .line 9
-    iget-object v0, v0, Lp/a;->e:Lp/c;
+    iget-object v0, v0, Lp/b;->c:Lp/d;
 
     .line 10
     .line 11
@@ -1020,7 +1038,7 @@
 
     .line 32
     .line 33
-    invoke-static {v0, p1, v1}, Lef/b;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v1}, Lo4/a;->m(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 34
     .line 35
@@ -1060,7 +1078,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1126,159 +1144,173 @@
 
     .line 15
     :cond_1
-    new-instance p1, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
-    const-string v0, "no event down from "
+    const-string v1, "State must be at least CREATED to move to "
 
     .line 18
     .line 19
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 20
     .line 21
     .line 22
-    iget-object v0, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 23
     .line 24
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
     .line 25
+    const-string p1, ", but was "
+
     .line 26
     .line 27
-    const-string v0, " in component "
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 28
     .line 29
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 30
+    iget-object p1, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
+
     .line 31
     .line 32
-    iget-object v0, p0, Landroidx/lifecycle/u;->d:Ljava/lang/ref/WeakReference;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 33
     .line 34
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
     .line 35
+    const-string p1, " in component "
+
     .line 36
     .line 37
-    move-result-object v0
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 38
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
     .line 39
     .line 40
-    .line 41
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object p1, p0, Landroidx/lifecycle/u;->d:Ljava/lang/ref/WeakReference;
 
+    .line 41
     .line 42
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
     .line 43
     .line 44
-    move-result-object p1
-
     .line 45
-    new-instance v0, Ljava/lang/IllegalStateException;
+    move-result-object p1
 
     .line 46
-    .line 47
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
+    .line 47
     .line 48
     .line 49
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     .line 50
+    .line 51
+    .line 52
     move-result-object p1
 
-    .line 51
+    .line 53
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 54
+    .line 55
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p1
+
+    .line 59
     invoke-direct {v0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    .line 52
-    .line 53
-    .line 54
+    .line 60
+    .line 61
+    .line 62
     throw v0
 
-    .line 55
+    .line 63
     :cond_2
     :goto_0
     iput-object p1, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
 
-    .line 56
-    .line 57
+    .line 64
+    .line 65
     iget-boolean p1, p0, Landroidx/lifecycle/u;->f:Z
 
-    .line 58
-    .line 59
+    .line 66
+    .line 67
     const/4 v0, 0x1
 
-    .line 60
+    .line 68
     if-nez p1, :cond_5
 
-    .line 61
-    .line 62
+    .line 69
+    .line 70
     iget p1, p0, Landroidx/lifecycle/u;->e:I
 
-    .line 63
-    .line 64
+    .line 71
+    .line 72
     if-eqz p1, :cond_3
 
-    .line 65
-    .line 66
+    .line 73
+    .line 74
     goto :goto_2
 
-    .line 67
+    .line 75
     :cond_3
     iput-boolean v0, p0, Landroidx/lifecycle/u;->f:Z
 
-    .line 68
-    .line 69
-    invoke-virtual {p0}, Landroidx/lifecycle/u;->h()V
-
-    .line 70
-    .line 71
-    .line 72
-    const/4 p1, 0x0
-
-    .line 73
-    iput-boolean p1, p0, Landroidx/lifecycle/u;->f:Z
-
-    .line 74
-    .line 75
-    iget-object p1, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
-
     .line 76
     .line 77
-    if-ne p1, v2, :cond_4
+    invoke-virtual {p0}, Landroidx/lifecycle/u;->h()V
 
     .line 78
     .line 79
-    new-instance p1, Lq/a;
-
     .line 80
+    const/4 p1, 0x0
+
     .line 81
-    invoke-direct {p1}, Lq/a;-><init>()V
+    iput-boolean p1, p0, Landroidx/lifecycle/u;->f:Z
 
     .line 82
     .line 83
+    iget-object p1, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
+
     .line 84
+    .line 85
+    if-ne p1, v2, :cond_4
+
+    .line 86
+    .line 87
+    new-instance p1, Lq/a;
+
+    .line 88
+    .line 89
+    invoke-direct {p1}, Lq/a;-><init>()V
+
+    .line 90
+    .line 91
+    .line 92
     iput-object p1, p0, Landroidx/lifecycle/u;->b:Lq/a;
 
-    .line 85
-    .line 86
+    .line 93
+    .line 94
     :cond_4
     :goto_1
     return-void
 
-    .line 87
+    .line 95
     :cond_5
     :goto_2
     iput-boolean v0, p0, Landroidx/lifecycle/u;->g:Z
 
-    .line 88
-    .line 89
+    .line 96
+    .line 97
     return-void
 .end method
 
@@ -1290,7 +1322,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1389,7 +1421,7 @@
 
     .line 20
     .line 21
-    invoke-static {v1}, Lee/h;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, Loe/g;->b(Ljava/lang/Object;)V
 
     .line 22
     .line 23
@@ -1414,7 +1446,7 @@
 
     .line 33
     .line 34
-    invoke-static {v2}, Lee/h;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, Loe/g;->b(Ljava/lang/Object;)V
 
     .line 35
     .line 36
@@ -1448,725 +1480,738 @@
 
     .line 50
     .line 51
-    return-void
+    iget-object v0, p0, Landroidx/lifecycle/u;->i:Laf/o;
 
     .line 52
+    .line 53
+    iget-object v1, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
+
+    .line 54
+    .line 55
+    invoke-virtual {v0, v1}, Laf/o;->f(Ljava/lang/Object;)V
+
+    .line 56
+    .line 57
+    .line 58
+    return-void
+
+    .line 59
     :cond_2
     iput-boolean v3, p0, Landroidx/lifecycle/u;->g:Z
 
-    .line 53
-    .line 54
+    .line 60
+    .line 61
     iget-object v1, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
 
-    .line 55
-    .line 56
-    iget-object v2, p0, Landroidx/lifecycle/u;->b:Lq/a;
-
-    .line 57
-    .line 58
-    iget-object v2, v2, Lq/f;->u:Lq/c;
-
-    .line 59
-    .line 60
-    invoke-static {v2}, Lee/h;->b(Ljava/lang/Object;)V
-
-    .line 61
     .line 62
     .line 63
-    iget-object v2, v2, Lq/c;->v:Ljava/lang/Object;
+    iget-object v2, p0, Landroidx/lifecycle/u;->b:Lq/a;
 
     .line 64
     .line 65
-    check-cast v2, Landroidx/lifecycle/t;
+    iget-object v2, v2, Lq/f;->u:Lq/c;
 
     .line 66
     .line 67
-    iget-object v2, v2, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
+    invoke-static {v2}, Loe/g;->b(Ljava/lang/Object;)V
 
     .line 68
     .line 69
-    invoke-virtual {v1, v2}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
-
     .line 70
+    iget-object v2, v2, Lq/c;->v:Ljava/lang/Object;
+
     .line 71
     .line 72
-    move-result v1
+    check-cast v2, Landroidx/lifecycle/t;
 
     .line 73
-    const/4 v2, 0x0
-
     .line 74
-    const/4 v3, 0x3
+    iget-object v2, v2, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
 
     .line 75
-    const/4 v4, 0x2
-
     .line 76
-    const-string v5, "state"
+    invoke-virtual {v1, v2}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
 
     .line 77
     .line 78
-    const/4 v6, 0x1
-
     .line 79
-    iget-object v7, p0, Landroidx/lifecycle/u;->h:Ljava/util/ArrayList;
+    move-result v1
 
     .line 80
+    const/4 v2, 0x0
+
     .line 81
-    if-gez v1, :cond_8
+    const/4 v3, 0x3
 
     .line 82
+    const/4 v4, 0x2
+
     .line 83
-    iget-object v1, p0, Landroidx/lifecycle/u;->b:Lq/a;
+    const-string v5, "state"
 
     .line 84
     .line 85
-    new-instance v8, Lq/b;
+    const/4 v6, 0x1
 
     .line 86
+    iget-object v7, p0, Landroidx/lifecycle/u;->h:Ljava/util/ArrayList;
+
     .line 87
-    iget-object v9, v1, Lq/f;->v:Lq/c;
-
     .line 88
+    if-gez v1, :cond_8
+
     .line 89
-    iget-object v10, v1, Lq/f;->u:Lq/c;
-
     .line 90
-    .line 91
-    const/4 v11, 0x1
+    iget-object v1, p0, Landroidx/lifecycle/u;->b:Lq/a;
 
+    .line 91
     .line 92
-    invoke-direct {v8, v9, v10, v11}, Lq/b;-><init>(Lq/c;Lq/c;I)V
+    new-instance v8, Lq/b;
 
     .line 93
     .line 94
+    iget-object v9, v1, Lq/f;->v:Lq/c;
+
     .line 95
-    iget-object v1, v1, Lq/f;->w:Ljava/util/WeakHashMap;
-
     .line 96
-    .line 97
-    sget-object v9, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    iget-object v10, v1, Lq/f;->u:Lq/c;
 
+    .line 97
     .line 98
+    const/4 v11, 0x1
+
     .line 99
-    invoke-virtual {v1, v8, v9}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {v8, v9, v10, v11}, Lq/b;-><init>(Lq/c;Lq/c;I)V
 
     .line 100
     .line 101
     .line 102
-    :cond_3
-    invoke-virtual {v8}, Lq/b;->hasNext()Z
+    iget-object v1, v1, Lq/f;->w:Ljava/util/WeakHashMap;
 
     .line 103
     .line 104
-    .line 105
-    move-result v1
+    sget-object v9, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
+    .line 105
     .line 106
-    if-eqz v1, :cond_8
+    invoke-virtual {v1, v8, v9}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 107
     .line 108
-    iget-boolean v1, p0, Landroidx/lifecycle/u;->g:Z
-
     .line 109
-    .line 110
-    if-nez v1, :cond_8
+    :cond_3
+    invoke-virtual {v8}, Lq/b;->hasNext()Z
 
+    .line 110
     .line 111
     .line 112
-    invoke-virtual {v8}, Lq/b;->next()Ljava/lang/Object;
+    move-result v1
 
     .line 113
+    if-eqz v1, :cond_8
+
     .line 114
     .line 115
-    move-result-object v1
+    iget-boolean v1, p0, Landroidx/lifecycle/u;->g:Z
 
     .line 116
-    check-cast v1, Ljava/util/Map$Entry;
-
     .line 117
+    if-nez v1, :cond_8
+
     .line 118
-    const-string v9, "next()"
-
     .line 119
-    .line 120
-    invoke-static {v1, v9}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v8}, Lq/b;->next()Ljava/lang/Object;
 
+    .line 120
     .line 121
     .line 122
+    move-result-object v1
+
     .line 123
-    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    check-cast v1, Ljava/util/Map$Entry;
 
     .line 124
     .line 125
-    .line 126
-    move-result-object v9
+    const-string v9, "next()"
 
+    .line 126
     .line 127
-    check-cast v9, Landroidx/lifecycle/r;
+    invoke-static {v1, v9}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 128
     .line 129
-    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
     .line 130
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
     .line 131
     .line 132
-    move-result-object v1
-
     .line 133
-    check-cast v1, Landroidx/lifecycle/t;
+    move-result-object v9
 
     .line 134
+    check-cast v9, Landroidx/lifecycle/r;
+
     .line 135
+    .line 136
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 137
+    .line 138
+    .line 139
+    move-result-object v1
+
+    .line 140
+    check-cast v1, Landroidx/lifecycle/t;
+
+    .line 141
+    .line 142
     :goto_1
     iget-object v10, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
 
-    .line 136
-    .line 137
+    .line 143
+    .line 144
     iget-object v11, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
 
-    .line 138
-    .line 139
+    .line 145
+    .line 146
     invoke-virtual {v10, v11}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
 
-    .line 140
-    .line 141
-    .line 142
-    move-result v10
-
-    .line 143
-    if-lez v10, :cond_3
-
-    .line 144
-    .line 145
-    iget-boolean v10, p0, Landroidx/lifecycle/u;->g:Z
-
-    .line 146
     .line 147
-    if-nez v10, :cond_3
-
     .line 148
     .line 149
-    iget-object v10, p0, Landroidx/lifecycle/u;->b:Lq/a;
-
-    .line 150
-    .line 151
-    iget-object v10, v10, Lq/a;->y:Ljava/util/HashMap;
-
-    .line 152
-    .line 153
-    invoke-virtual {v10, v9}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
-
-    .line 154
-    .line 155
-    .line 156
     move-result v10
 
+    .line 150
+    if-lez v10, :cond_3
+
+    .line 151
+    .line 152
+    iget-boolean v10, p0, Landroidx/lifecycle/u;->g:Z
+
+    .line 153
+    .line 154
+    if-nez v10, :cond_3
+
+    .line 155
+    .line 156
+    iget-object v10, p0, Landroidx/lifecycle/u;->b:Lq/a;
+
     .line 157
-    if-eqz v10, :cond_3
-
     .line 158
+    iget-object v10, v10, Lq/a;->y:Ljava/util/HashMap;
+
     .line 159
-    sget-object v10, Landroidx/lifecycle/m;->Companion:Landroidx/lifecycle/k;
-
     .line 160
-    .line 161
-    iget-object v11, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
+    invoke-virtual {v10, v9}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
+    .line 161
     .line 162
     .line 163
-    invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result v10
 
     .line 164
+    if-eqz v10, :cond_3
+
     .line 165
     .line 166
-    invoke-static {v11, v5}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    sget-object v10, Landroidx/lifecycle/m;->Companion:Landroidx/lifecycle/k;
 
     .line 167
     .line 168
-    .line 169
-    invoke-virtual {v11}, Ljava/lang/Enum;->ordinal()I
+    iget-object v11, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
 
+    .line 169
     .line 170
+    invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 171
     .line 172
-    move-result v10
-
     .line 173
-    if-eq v10, v4, :cond_6
+    invoke-static {v11, v5}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 174
     .line 175
-    if-eq v10, v3, :cond_5
-
     .line 176
+    invoke-virtual {v11}, Ljava/lang/Enum;->ordinal()I
+
     .line 177
-    const/4 v11, 0x4
-
     .line 178
-    if-eq v10, v11, :cond_4
-
     .line 179
+    move-result v10
+
     .line 180
-    move-object v10, v2
+    if-eq v10, v4, :cond_6
 
     .line 181
-    goto :goto_2
-
     .line 182
-    :cond_4
-    sget-object v10, Landroidx/lifecycle/m;->ON_PAUSE:Landroidx/lifecycle/m;
+    if-eq v10, v3, :cond_5
 
     .line 183
     .line 184
-    goto :goto_2
+    const/4 v11, 0x4
 
     .line 185
-    :cond_5
-    sget-object v10, Landroidx/lifecycle/m;->ON_STOP:Landroidx/lifecycle/m;
+    if-eq v10, v11, :cond_4
 
     .line 186
     .line 187
-    goto :goto_2
+    move-object v10, v2
 
     .line 188
-    :cond_6
-    sget-object v10, Landroidx/lifecycle/m;->ON_DESTROY:Landroidx/lifecycle/m;
+    goto :goto_2
 
     .line 189
-    .line 190
-    :goto_2
-    if-eqz v10, :cond_7
+    :cond_4
+    sget-object v10, Landroidx/lifecycle/m;->ON_PAUSE:Landroidx/lifecycle/m;
 
+    .line 190
     .line 191
+    goto :goto_2
+
     .line 192
-    invoke-virtual {v10}, Landroidx/lifecycle/m;->a()Landroidx/lifecycle/n;
+    :cond_5
+    sget-object v10, Landroidx/lifecycle/m;->ON_STOP:Landroidx/lifecycle/m;
 
     .line 193
     .line 194
+    goto :goto_2
+
     .line 195
-    move-result-object v11
+    :cond_6
+    sget-object v10, Landroidx/lifecycle/m;->ON_DESTROY:Landroidx/lifecycle/m;
 
     .line 196
-    invoke-virtual {v7, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 197
+    :goto_2
+    if-eqz v10, :cond_7
+
     .line 198
     .line 199
-    invoke-virtual {v1, v0, v10}, Landroidx/lifecycle/t;->a(Landroidx/lifecycle/s;Landroidx/lifecycle/m;)V
+    invoke-virtual {v10}, Landroidx/lifecycle/m;->a()Landroidx/lifecycle/n;
 
     .line 200
     .line 201
     .line 202
-    invoke-virtual {v7}, Ljava/util/ArrayList;->size()I
+    move-result-object v11
 
     .line 203
+    invoke-virtual {v7, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 204
     .line 205
-    move-result v10
-
     .line 206
-    sub-int/2addr v10, v6
+    invoke-virtual {v1, v0, v10}, Landroidx/lifecycle/t;->a(Landroidx/lifecycle/s;Landroidx/lifecycle/m;)V
 
     .line 207
-    invoke-virtual {v7, v10}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
     .line 208
     .line 209
+    invoke-virtual {v7}, Ljava/util/ArrayList;->size()I
+
     .line 210
+    .line 211
+    .line 212
+    move-result v10
+
+    .line 213
+    sub-int/2addr v10, v6
+
+    .line 214
+    invoke-virtual {v7, v10}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+
+    .line 215
+    .line 216
+    .line 217
     goto :goto_1
 
-    .line 211
+    .line 218
     :cond_7
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 212
-    .line 213
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 214
-    .line 215
-    const-string v3, "no event down from "
-
-    .line 216
-    .line 217
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 218
     .line 219
     .line 220
-    iget-object v1, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
+    new-instance v2, Ljava/lang/StringBuilder;
 
     .line 221
     .line 222
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    const-string v3, "no event down from "
 
     .line 223
     .line 224
-    .line 225
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 225
     .line 226
     .line 227
-    .line 228
-    move-result-object v1
+    iget-object v1, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
 
+    .line 228
     .line 229
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 230
     .line 231
     .line 232
-    throw v0
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 233
+    .line 234
+    .line 235
+    move-result-object v1
+
+    .line 236
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 237
+    .line 238
+    .line 239
+    throw v0
+
+    .line 240
     :cond_8
     iget-object v1, p0, Landroidx/lifecycle/u;->b:Lq/a;
 
-    .line 234
-    .line 235
+    .line 241
+    .line 242
     iget-object v1, v1, Lq/f;->v:Lq/c;
 
-    .line 236
-    .line 237
+    .line 243
+    .line 244
     iget-boolean v8, p0, Landroidx/lifecycle/u;->g:Z
 
-    .line 238
-    .line 239
+    .line 245
+    .line 246
     if-nez v8, :cond_0
 
-    .line 240
-    .line 241
+    .line 247
+    .line 248
     if-eqz v1, :cond_0
 
-    .line 242
-    .line 243
+    .line 249
+    .line 250
     iget-object v8, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
 
-    .line 244
-    .line 245
+    .line 251
+    .line 252
     iget-object v1, v1, Lq/c;->v:Ljava/lang/Object;
 
-    .line 246
-    .line 247
-    check-cast v1, Landroidx/lifecycle/t;
-
-    .line 248
-    .line 249
-    iget-object v1, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
-
-    .line 250
-    .line 251
-    invoke-virtual {v8, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
-
-    .line 252
     .line 253
     .line 254
-    move-result v1
+    check-cast v1, Landroidx/lifecycle/t;
 
     .line 255
-    if-lez v1, :cond_0
-
     .line 256
+    iget-object v1, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
+
     .line 257
-    iget-object v1, p0, Landroidx/lifecycle/u;->b:Lq/a;
-
     .line 258
-    .line 259
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v8, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
 
+    .line 259
     .line 260
     .line 261
+    move-result v1
+
     .line 262
-    new-instance v8, Lq/d;
+    if-lez v1, :cond_0
 
     .line 263
     .line 264
-    invoke-direct {v8, v1}, Lq/d;-><init>(Lq/f;)V
+    iget-object v1, p0, Landroidx/lifecycle/u;->b:Lq/a;
 
     .line 265
     .line 266
-    .line 267
-    iget-object v1, v1, Lq/f;->w:Ljava/util/WeakHashMap;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 267
     .line 268
     .line 269
-    sget-object v9, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    new-instance v8, Lq/d;
 
     .line 270
     .line 271
-    invoke-virtual {v1, v8, v9}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {v8, v1}, Lq/d;-><init>(Lq/f;)V
 
     .line 272
     .line 273
     .line 274
-    :cond_9
-    invoke-virtual {v8}, Lq/d;->hasNext()Z
+    iget-object v1, v1, Lq/f;->w:Ljava/util/WeakHashMap;
 
     .line 275
     .line 276
-    .line 277
-    move-result v1
+    sget-object v9, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
+    .line 277
     .line 278
-    if-eqz v1, :cond_0
+    invoke-virtual {v1, v8, v9}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 279
     .line 280
-    iget-boolean v1, p0, Landroidx/lifecycle/u;->g:Z
-
     .line 281
-    .line 282
-    if-nez v1, :cond_0
+    :cond_9
+    invoke-virtual {v8}, Lq/d;->hasNext()Z
 
+    .line 282
     .line 283
     .line 284
-    invoke-virtual {v8}, Lq/d;->next()Ljava/lang/Object;
+    move-result v1
 
     .line 285
+    if-eqz v1, :cond_0
+
     .line 286
     .line 287
-    move-result-object v1
+    iget-boolean v1, p0, Landroidx/lifecycle/u;->g:Z
 
     .line 288
-    check-cast v1, Ljava/util/Map$Entry;
-
     .line 289
-    .line 290
-    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    if-nez v1, :cond_0
 
+    .line 290
     .line 291
+    invoke-virtual {v8}, Lq/d;->next()Ljava/lang/Object;
+
     .line 292
     .line 293
-    move-result-object v9
-
     .line 294
-    check-cast v9, Landroidx/lifecycle/r;
-
-    .line 295
-    .line 296
-    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    .line 297
-    .line 298
-    .line 299
     move-result-object v1
 
+    .line 295
+    check-cast v1, Ljava/util/Map$Entry;
+
+    .line 296
+    .line 297
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 298
+    .line 299
     .line 300
-    check-cast v1, Landroidx/lifecycle/t;
+    move-result-object v9
 
     .line 301
+    check-cast v9, Landroidx/lifecycle/r;
+
     .line 302
+    .line 303
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 304
+    .line 305
+    .line 306
+    move-result-object v1
+
+    .line 307
+    check-cast v1, Landroidx/lifecycle/t;
+
+    .line 308
+    .line 309
     :goto_3
     iget-object v10, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
 
-    .line 303
-    .line 304
+    .line 310
+    .line 311
     iget-object v11, p0, Landroidx/lifecycle/u;->c:Landroidx/lifecycle/n;
 
-    .line 305
-    .line 306
+    .line 312
+    .line 313
     invoke-virtual {v10, v11}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
 
-    .line 307
-    .line 308
-    .line 309
-    move-result v10
-
-    .line 310
-    if-gez v10, :cond_9
-
-    .line 311
-    .line 312
-    iget-boolean v10, p0, Landroidx/lifecycle/u;->g:Z
-
-    .line 313
     .line 314
-    if-nez v10, :cond_9
-
     .line 315
     .line 316
-    iget-object v10, p0, Landroidx/lifecycle/u;->b:Lq/a;
-
-    .line 317
-    .line 318
-    iget-object v10, v10, Lq/a;->y:Ljava/util/HashMap;
-
-    .line 319
-    .line 320
-    invoke-virtual {v10, v9}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
-
-    .line 321
-    .line 322
-    .line 323
     move-result v10
 
+    .line 317
+    if-gez v10, :cond_9
+
+    .line 318
+    .line 319
+    iget-boolean v10, p0, Landroidx/lifecycle/u;->g:Z
+
+    .line 320
+    .line 321
+    if-nez v10, :cond_9
+
+    .line 322
+    .line 323
+    iget-object v10, p0, Landroidx/lifecycle/u;->b:Lq/a;
+
     .line 324
-    if-eqz v10, :cond_9
-
     .line 325
+    iget-object v10, v10, Lq/a;->y:Ljava/util/HashMap;
+
     .line 326
-    iget-object v10, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
-
     .line 327
-    .line 328
-    invoke-virtual {v7, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v9}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
+    .line 328
     .line 329
     .line 330
+    move-result v10
+
     .line 331
-    sget-object v10, Landroidx/lifecycle/m;->Companion:Landroidx/lifecycle/k;
+    if-eqz v10, :cond_9
 
     .line 332
     .line 333
-    iget-object v11, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
+    iget-object v10, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
 
     .line 334
     .line 335
-    invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v7, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 336
     .line 337
     .line 338
-    invoke-static {v11, v5}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    sget-object v10, Landroidx/lifecycle/m;->Companion:Landroidx/lifecycle/k;
 
     .line 339
     .line 340
-    .line 341
-    invoke-virtual {v11}, Ljava/lang/Enum;->ordinal()I
+    iget-object v11, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
 
+    .line 341
     .line 342
+    invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 343
     .line 344
-    move-result v10
-
     .line 345
-    if-eq v10, v6, :cond_c
+    invoke-static {v11, v5}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 346
     .line 347
-    if-eq v10, v4, :cond_b
-
     .line 348
-    .line 349
-    if-eq v10, v3, :cond_a
+    invoke-virtual {v11}, Ljava/lang/Enum;->ordinal()I
 
+    .line 349
     .line 350
     .line 351
-    move-object v10, v2
+    move-result v10
 
     .line 352
-    goto :goto_4
+    if-eq v10, v6, :cond_c
 
     .line 353
-    :cond_a
-    sget-object v10, Landroidx/lifecycle/m;->ON_RESUME:Landroidx/lifecycle/m;
-
     .line 354
-    .line 355
-    goto :goto_4
+    if-eq v10, v4, :cond_b
 
+    .line 355
     .line 356
-    :cond_b
-    sget-object v10, Landroidx/lifecycle/m;->ON_START:Landroidx/lifecycle/m;
+    if-eq v10, v3, :cond_a
 
     .line 357
     .line 358
-    goto :goto_4
+    move-object v10, v2
 
     .line 359
-    :cond_c
-    sget-object v10, Landroidx/lifecycle/m;->ON_CREATE:Landroidx/lifecycle/m;
+    goto :goto_4
 
     .line 360
-    .line 361
-    :goto_4
-    if-eqz v10, :cond_d
+    :cond_a
+    sget-object v10, Landroidx/lifecycle/m;->ON_RESUME:Landroidx/lifecycle/m;
 
+    .line 361
     .line 362
+    goto :goto_4
+
     .line 363
-    invoke-virtual {v1, v0, v10}, Landroidx/lifecycle/t;->a(Landroidx/lifecycle/s;Landroidx/lifecycle/m;)V
+    :cond_b
+    sget-object v10, Landroidx/lifecycle/m;->ON_START:Landroidx/lifecycle/m;
 
     .line 364
     .line 365
+    goto :goto_4
+
     .line 366
-    invoke-virtual {v7}, Ljava/util/ArrayList;->size()I
+    :cond_c
+    sget-object v10, Landroidx/lifecycle/m;->ON_CREATE:Landroidx/lifecycle/m;
 
     .line 367
     .line 368
-    .line 369
-    move-result v10
+    :goto_4
+    if-eqz v10, :cond_d
 
+    .line 369
     .line 370
-    sub-int/2addr v10, v6
+    invoke-virtual {v1, v0, v10}, Landroidx/lifecycle/t;->a(Landroidx/lifecycle/s;Landroidx/lifecycle/m;)V
 
     .line 371
-    invoke-virtual {v7, v10}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
-
     .line 372
     .line 373
+    invoke-virtual {v7}, Ljava/util/ArrayList;->size()I
+
     .line 374
+    .line 375
+    .line 376
+    move-result v10
+
+    .line 377
+    sub-int/2addr v10, v6
+
+    .line 378
+    invoke-virtual {v7, v10}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+
+    .line 379
+    .line 380
+    .line 381
     goto :goto_3
 
-    .line 375
+    .line 382
     :cond_d
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 376
-    .line 377
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 378
-    .line 379
-    const-string v3, "no event up from "
-
-    .line 380
-    .line 381
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 382
     .line 383
     .line 384
-    iget-object v1, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
+    new-instance v2, Ljava/lang/StringBuilder;
 
     .line 385
     .line 386
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    const-string v3, "no event up from "
 
     .line 387
     .line 388
-    .line 389
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 389
     .line 390
     .line 391
-    .line 392
-    move-result-object v1
+    iget-object v1, v1, Landroidx/lifecycle/t;->a:Landroidx/lifecycle/n;
 
+    .line 392
     .line 393
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 394
     .line 395
     .line 396
-    throw v0
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 397
+    .line 398
+    .line 399
+    move-result-object v1
+
+    .line 400
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 401
+    .line 402
+    .line 403
+    throw v0
+
+    .line 404
     :cond_e
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 398
-    .line 399
+    .line 405
+    .line 406
     const-string v1, "LifecycleOwner of this LifecycleRegistry is already garbage collected. It is too late to change lifecycle state."
 
-    .line 400
-    .line 401
+    .line 407
+    .line 408
     invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    .line 402
-    .line 403
-    .line 404
+    .line 409
+    .line 410
+    .line 411
     throw v0
 .end method

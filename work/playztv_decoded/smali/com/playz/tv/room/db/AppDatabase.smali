@@ -1,6 +1,6 @@
 .class public abstract Lcom/playz/tv/room/db/AppDatabase;
-.super Lr4/x;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lu4/w;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -12,7 +12,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lr4/x;-><init>()V
+    invoke-direct {p0}, Lu4/w;-><init>()V
 
     .line 2
     .line 3
@@ -64,7 +64,7 @@
 
     .line 19
     .line 20
-    invoke-static {p0, v1, v2}, Lr4/o;->a(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;)Lr4/t;
+    invoke-static {p0, v1, v2}, Lbd/f;->b(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;)Lu4/t;
 
     .line 21
     .line 22
@@ -75,18 +75,18 @@
     const/4 v1, 0x0
 
     .line 25
-    iput-boolean v1, p0, Lr4/t;->n:Z
+    iput-boolean v1, p0, Lu4/t;->n:Z
 
     .line 26
     .line 27
     const/4 v1, 0x1
 
     .line 28
-    iput-boolean v1, p0, Lr4/t;->o:Z
+    iput-boolean v1, p0, Lu4/t;->o:Z
 
     .line 29
     .line 30
-    invoke-virtual {p0}, Lr4/t;->a()Lr4/x;
+    invoke-virtual {p0}, Lu4/t;->a()Lu4/w;
 
     .line 31
     .line 32
@@ -140,5 +140,5 @@
 
 
 # virtual methods
-.method public abstract r()Ltc/c;
+.method public abstract r()Lbd/g;
 .end method

@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;
 .super Lcom/google/android/material/behavior/SwipeDismissBehavior;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # annotations
@@ -14,7 +14,7 @@
 
 
 # instance fields
-.field public final h:Lk8/z;
+.field public final h:Lw3/l;
 
 
 # direct methods
@@ -27,87 +27,83 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lk8/z;
+    new-instance v0, Lw3/l;
 
     .line 5
     .line 6
-    const/16 v1, 0x1b
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Lk8/z;-><init>(I)V
-
     .line 9
-    .line 10
-    .line 11
     const/4 v1, 0x0
 
-    .line 12
+    .line 10
     const v2, 0x3dcccccd    # 0.1f
 
+    .line 11
+    .line 12
     .line 13
-    .line 14
-    .line 15
     invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
 
+    .line 14
+    .line 15
     .line 16
-    .line 17
-    .line 18
     move-result v2
 
-    .line 19
+    .line 17
     const/high16 v3, 0x3f800000    # 1.0f
+
+    .line 18
+    .line 19
+    invoke-static {v2, v3}, Ljava/lang/Math;->min(FF)F
 
     .line 20
     .line 21
-    invoke-static {v2, v3}, Ljava/lang/Math;->min(FF)F
-
     .line 22
-    .line 23
-    .line 24
     move-result v2
 
-    .line 25
+    .line 23
     iput v2, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->e:F
+
+    .line 24
+    .line 25
+    const v2, 0x3f19999a    # 0.6f
 
     .line 26
     .line 27
-    const v2, 0x3f19999a    # 0.6f
-
     .line 28
-    .line 29
-    .line 30
     invoke-static {v1, v2}, Ljava/lang/Math;->max(FF)F
 
+    .line 29
+    .line 30
     .line 31
-    .line 32
-    .line 33
     move-result v1
 
-    .line 34
+    .line 32
     invoke-static {v1, v3}, Ljava/lang/Math;->min(FF)F
 
+    .line 33
+    .line 34
     .line 35
-    .line 36
-    .line 37
     move-result v1
 
-    .line 38
+    .line 36
     iput v1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->f:F
 
-    .line 39
-    .line 40
+    .line 37
+    .line 38
     const/4 v1, 0x0
 
-    .line 41
+    .line 39
     iput v1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->d:I
+
+    .line 40
+    .line 41
+    iput-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lw3/l;
 
     .line 42
     .line 43
-    iput-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lk8/z;
-
-    .line 44
-    .line 45
     return-void
 .end method
 
@@ -117,7 +113,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lk8/z;
+    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lw3/l;
 
     .line 2
     .line 3
@@ -156,7 +152,7 @@
 
     .line 19
     :cond_0
-    sget-object v0, Lqe/m;->v:Lqe/m;
+    sget-object v0, Ln9/c;->v:Ln9/c;
 
     .line 20
     .line 21
@@ -164,132 +160,134 @@
 
     .line 22
     .line 23
-    new-instance v0, Lqe/m;
+    new-instance v0, Ln9/c;
 
     .line 24
     .line 25
-    const/4 v1, 0x4
+    const/16 v1, 0x1c
 
     .line 26
-    invoke-direct {v0, v1}, Lqe/m;-><init>(I)V
-
     .line 27
+    invoke-direct {v0, v1}, Ln9/c;-><init>(I)V
+
     .line 28
     .line 29
-    sput-object v0, Lqe/m;->v:Lqe/m;
-
     .line 30
+    sput-object v0, Ln9/c;->v:Ln9/c;
+
     .line 31
-    :cond_1
-    sget-object v0, Lqe/m;->v:Lqe/m;
-
     .line 32
-    .line 33
-    iget-object v0, v0, Lqe/m;->u:Ljava/lang/Object;
+    :cond_1
+    sget-object v0, Ln9/c;->v:Ln9/c;
 
+    .line 33
     .line 34
+    iget-object v0, v0, Ln9/c;->u:Ljava/lang/Object;
+
     .line 35
+    .line 36
     monitor-enter v0
 
-    .line 36
+    .line 37
     :try_start_0
     monitor-exit v0
 
-    .line 37
+    .line 38
     goto :goto_0
 
-    .line 38
+    .line 39
     :catchall_0
     move-exception p1
 
-    .line 39
+    .line 40
     monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 40
+    .line 41
     throw p1
 
-    .line 41
+    .line 42
     :cond_2
     invoke-virtual {p3}, Landroid/view/MotionEvent;->getX()F
 
-    .line 42
     .line 43
     .line 44
-    move-result v0
-
     .line 45
-    float-to-int v0, v0
+    move-result v0
 
     .line 46
-    invoke-virtual {p3}, Landroid/view/MotionEvent;->getY()F
+    float-to-int v0, v0
 
     .line 47
+    invoke-virtual {p3}, Landroid/view/MotionEvent;->getY()F
+
     .line 48
     .line 49
+    .line 50
     move-result v1
 
-    .line 50
+    .line 51
     float-to-int v1, v1
 
-    .line 51
+    .line 52
     invoke-virtual {p1, p2, v0, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->p(Landroid/view/View;II)Z
 
-    .line 52
     .line 53
     .line 54
+    .line 55
     move-result v0
 
-    .line 55
+    .line 56
     if-eqz v0, :cond_4
 
-    .line 56
     .line 57
-    sget-object v0, Lqe/m;->v:Lqe/m;
-
     .line 58
+    sget-object v0, Ln9/c;->v:Ln9/c;
+
     .line 59
+    .line 60
     if-nez v0, :cond_3
 
-    .line 60
     .line 61
-    new-instance v0, Lqe/m;
-
     .line 62
-    .line 63
-    const/4 v1, 0x4
+    new-instance v0, Ln9/c;
 
+    .line 63
     .line 64
-    invoke-direct {v0, v1}, Lqe/m;-><init>(I)V
+    const/16 v1, 0x1c
 
     .line 65
     .line 66
-    .line 67
-    sput-object v0, Lqe/m;->v:Lqe/m;
+    invoke-direct {v0, v1}, Ln9/c;-><init>(I)V
 
+    .line 67
     .line 68
     .line 69
-    :cond_3
-    sget-object v0, Lqe/m;->v:Lqe/m;
+    sput-object v0, Ln9/c;->v:Ln9/c;
 
     .line 70
     .line 71
-    invoke-virtual {v0}, Lqe/m;->h()V
+    :cond_3
+    sget-object v0, Ln9/c;->v:Ln9/c;
 
     .line 72
     .line 73
+    invoke-virtual {v0}, Ln9/c;->W()V
+
     .line 74
+    .line 75
+    .line 76
     :cond_4
     :goto_0
     invoke-super {p0, p1, p2, p3}, Lcom/google/android/material/behavior/SwipeDismissBehavior;->g(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/MotionEvent;)Z
 
-    .line 75
-    .line 76
     .line 77
+    .line 78
+    .line 79
     move-result p1
 
-    .line 78
+    .line 80
     return p1
 .end method
 
@@ -297,7 +295,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lk8/z;
+    iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Behavior;->h:Lw3/l;
 
     .line 2
     .line 3
@@ -306,7 +304,7 @@
     .line 4
     .line 5
     .line 6
-    instance-of p1, p1, Ls9/b;
+    instance-of p1, p1, Lx9/b;
 
     .line 7
     .line 8

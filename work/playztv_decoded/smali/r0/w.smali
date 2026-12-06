@@ -1,115 +1,251 @@
-.class public abstract Lr0/w;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lr0/w;
+.super Lr0/u;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# direct methods
-.method public static a()Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
-    .locals 1
+# instance fields
+.field public b:Landroid/view/View;
+
+
+# virtual methods
+.method public final a()V
+    .locals 6
 
     .line 1
-    sget-object v0, Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;->ACTION_SCROLL_IN_DIRECTION:Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;
+    iget-object v0, p0, Lr0/w;->b:Landroid/view/View;
 
     .line 2
     .line 3
-    return-object v0
-.end method
+    if-eqz v0, :cond_0
 
-.method public static b(Landroid/view/VelocityTracker;I)F
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/VelocityTracker;->getAxisVelocity(I)F
-
-    .line 2
-    .line 3
     .line 4
-    move-result p0
-
     .line 5
-    return p0
-.end method
+    invoke-static {v0}, Lc2/j;->l(Landroid/view/View;)Landroid/view/WindowInsetsController;
 
-.method public static c(Landroid/view/accessibility/AccessibilityNodeInfo;Landroid/graphics/Rect;)V
-    .locals 0
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
 
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->getBoundsInWindow(Landroid/graphics/Rect;)V
+    .line 9
+    goto :goto_0
 
-    .line 2
-    .line 3
-    .line 4
+    .line 10
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 11
+    :goto_0
+    if-eqz v1, :cond_2
+
+    .line 12
+    .line 13
+    new-instance v2, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 14
+    .line 15
+    const/4 v3, 0x0
+
+    .line 16
+    invoke-direct {v2, v3}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+
+    .line 17
+    .line 18
+    .line 19
+    new-instance v4, Lr0/v;
+
+    .line 20
+    .line 21
+    invoke-direct {v4, v2}, Lr0/v;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;)V
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-static {v1, v4}, Lc2/j;->t(Landroid/view/WindowInsetsController;Lr0/v;)V
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v2
+
+    .line 31
+    if-nez v2, :cond_1
+
+    .line 32
+    .line 33
+    if-eqz v0, :cond_1
+
+    .line 34
+    .line 35
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v2
+
+    .line 39
+    const-string v5, "input_method"
+
+    .line 40
+    .line 41
+    invoke-virtual {v2, v5}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v2
+
+    .line 45
+    check-cast v2, Landroid/view/inputmethod/InputMethodManager;
+
+    .line 46
+    .line 47
+    invoke-virtual {v0}, Landroid/view/View;->getWindowToken()Landroid/os/IBinder;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v0
+
+    .line 51
+    invoke-virtual {v2, v0, v3}, Landroid/view/inputmethod/InputMethodManager;->hideSoftInputFromWindow(Landroid/os/IBinder;I)Z
+
+    .line 52
+    .line 53
+    .line 54
+    :cond_1
+    invoke-static {v1, v4}, Lc2/j;->A(Landroid/view/WindowInsetsController;Lr0/v;)V
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-static {}, Lc2/j;->D()I
+
+    .line 58
+    .line 59
+    .line 60
+    move-result v0
+
+    .line 61
+    invoke-static {v1, v0}, Lc2/j;->z(Landroid/view/WindowInsetsController;I)V
+
+    .line 62
+    .line 63
+    .line 64
+    return-void
+
+    .line 65
+    :cond_2
+    invoke-super {p0}, Lr0/u;->a()V
+
+    .line 66
+    .line 67
+    .line 68
     return-void
 .end method
 
-.method public static d(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/CharSequence;
-    .locals 0
+.method public final b()V
+    .locals 3
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getContainerTitle()Ljava/lang/CharSequence;
+    iget-object v0, p0, Lr0/w;->b:Landroid/view/View;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
+    if-eqz v0, :cond_0
 
+    .line 4
     .line 5
-    return-object p0
-.end method
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
 
-.method public static e(Landroid/view/ViewConfiguration;III)I
-    .locals 0
+    .line 6
+    .line 7
+    const/16 v2, 0x21
 
-    .line 1
-    invoke-virtual {p0, p1, p2, p3}, Landroid/view/ViewConfiguration;->getScaledMaximumFlingVelocity(III)I
+    .line 8
+    .line 9
+    if-ge v1, v2, :cond_0
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    .line 5
-    return p0
-.end method
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v1
 
-.method public static f(Landroid/view/ViewConfiguration;III)I
-    .locals 0
+    .line 15
+    const-string v2, "input_method"
 
-    .line 1
-    invoke-virtual {p0, p1, p2, p3}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity(III)I
+    .line 16
+    .line 17
+    invoke-virtual {v1, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v1
 
-    .line 5
-    return p0
-.end method
+    .line 21
+    check-cast v1, Landroid/view/inputmethod/InputMethodManager;
 
-.method public static g(Landroid/view/accessibility/AccessibilityNodeInfo;)Z
-    .locals 0
+    .line 22
+    .line 23
+    invoke-virtual {v1}, Landroid/view/inputmethod/InputMethodManager;->isActive()Z
 
-    .line 1
-    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isAccessibilityDataSensitive()Z
+    .line 24
+    .line 25
+    .line 26
+    :cond_0
+    if-eqz v0, :cond_1
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    .line 27
+    .line 28
+    invoke-static {v0}, Lc2/j;->l(Landroid/view/View;)Landroid/view/WindowInsetsController;
 
-    .line 5
-    return p0
-.end method
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
 
-.method public static h(Landroid/widget/TextView;IF)V
-    .locals 0
+    .line 32
+    goto :goto_0
 
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/widget/TextView;->setLineHeight(IF)V
+    .line 33
+    :cond_1
+    const/4 v0, 0x0
 
-    .line 2
-    .line 3
-    .line 4
+    .line 34
+    :goto_0
+    if-eqz v0, :cond_2
+
+    .line 35
+    .line 36
+    invoke-static {}, Lc2/j;->D()I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v1
+
+    .line 40
+    invoke-static {v0, v1}, Lc2/j;->s(Landroid/view/WindowInsetsController;I)V
+
+    .line 41
+    .line 42
+    .line 43
+    :cond_2
+    invoke-super {p0}, Lr0/u;->b()V
+
+    .line 44
+    .line 45
+    .line 46
     return-void
 .end method

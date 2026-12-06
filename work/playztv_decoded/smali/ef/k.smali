@@ -1,257 +1,208 @@
-.class public final Lef/k;
-.super Laf/a;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public abstract Lef/k;
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# instance fields
-.field public final synthetic e:I
+# static fields
+.field public static final a:Ljava/lang/String;
 
-.field public final synthetic f:Lef/p;
+.field public static final b:J
 
-.field public final synthetic g:I
+.field public static final c:I
 
-.field public final synthetic h:I
+.field public static final d:I
+
+.field public static final e:J
+
+.field public static final f:Lef/g;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;Lef/p;III)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 8
 
     .line 1
-    iput p5, p0, Lef/k;->e:I
+    const-string v0, "kotlinx.coroutines.scheduler.default.name"
 
     .line 2
     .line 3
-    iput-object p2, p0, Lef/k;->f:Lef/p;
+    sget v1, Lcf/u;->a:I
 
     .line 4
     .line 5
-    iput p3, p0, Lef/k;->g:I
-
-    .line 6
-    .line 7
-    iput p4, p0, Lef/k;->h:I
-
-    .line 8
-    .line 9
-    const/4 p2, 0x1
-
-    .line 10
-    invoke-direct {p0, p1, p2}, Laf/a;-><init>(Ljava/lang/String;Z)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()J
-    .locals 5
-
-    .line 1
-    iget v0, p0, Lef/k;->e:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lef/k;->f:Lef/p;
-
-    .line 7
-    .line 8
     :try_start_0
-    iget v1, p0, Lef/k;->g:I
+    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 9
+    goto :goto_0
+
     .line 10
-    iget v2, p0, Lef/k;->h:I
+    :catch_0
+    const/4 v0, 0x0
 
     .line 11
+    :goto_0
+    if-nez v0, :cond_0
+
     .line 12
-    const-string v3, "statusCode"
-
     .line 13
-    .line 14
-    invoke-static {v3, v2}, Ll4/a;->t(Ljava/lang/String;I)V
+    const-string v0, "DefaultDispatcher"
 
+    .line 14
     .line 15
+    :cond_0
+    sput-object v0, Lef/k;->a:Ljava/lang/String;
+
     .line 16
     .line 17
-    iget-object v3, v0, Lef/p;->Q:Lef/y;
+    const-wide/16 v4, 0x1
 
     .line 18
     .line 19
-    invoke-virtual {v3, v1, v2}, Lef/y;->y(II)V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    const-wide v6, 0x7fffffffffffffffL
 
     .line 20
     .line 21
     .line 22
-    goto :goto_0
-
     .line 23
-    :catch_0
-    move-exception v1
-
     .line 24
-    const/4 v2, 0x2
+    const-string v1, "kotlinx.coroutines.scheduler.resolution.ns"
 
     .line 25
-    invoke-virtual {v0, v2, v2, v1}, Lef/p;->a(IILjava/io/IOException;)V
-
     .line 26
+    const-wide/32 v2, 0x186a0
+
     .line 27
     .line 28
-    :goto_0
-    const-wide/16 v0, -0x1
-
     .line 29
+    invoke-static/range {v1 .. v7}, Lcf/a;->i(Ljava/lang/String;JJJ)J
+
     .line 30
-    return-wide v0
-
     .line 31
-    :pswitch_0
-    iget-object v0, p0, Lef/k;->f:Lef/p;
-
     .line 32
+    move-result-wide v0
+
     .line 33
-    iget-object v0, v0, Lef/p;->E:Lef/a0;
+    sput-wide v0, Lef/k;->b:J
 
     .line 34
     .line 35
-    iget v1, p0, Lef/k;->h:I
+    sget v0, Lcf/u;->a:I
 
     .line 36
     .line 37
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v1, 0x2
 
     .line 38
+    if-ge v0, v1, :cond_1
+
     .line 39
     .line 40
-    const-string v0, "errorCode"
+    move v0, v1
 
     .line 41
-    .line 42
-    invoke-static {v0, v1}, Ll4/a;->t(Ljava/lang/String;I)V
+    :cond_1
+    const/16 v1, 0x8
 
+    .line 42
     .line 43
+    const-string v2, "kotlinx.coroutines.scheduler.core.pool.size"
+
     .line 44
     .line 45
-    iget-object v0, p0, Lef/k;->f:Lef/p;
+    invoke-static {v0, v1, v2}, Lcf/a;->j(IILjava/lang/String;)I
 
     .line 46
     .line 47
-    monitor-enter v0
-
     .line 48
-    :try_start_1
-    iget-object v1, p0, Lef/k;->f:Lef/p;
+    move-result v0
 
     .line 49
+    sput v0, Lef/k;->c:I
+
     .line 50
-    iget-object v1, v1, Lef/p;->S:Ljava/util/LinkedHashSet;
-
     .line 51
-    .line 52
-    iget v2, p0, Lef/k;->g:I
+    const v0, 0x1ffffe
 
+    .line 52
     .line 53
     .line 54
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    const/4 v1, 0x4
 
     .line 55
+    const-string v2, "kotlinx.coroutines.scheduler.max.pool.size"
+
     .line 56
     .line 57
-    move-result-object v2
+    invoke-static {v0, v1, v2}, Lcf/a;->j(IILjava/lang/String;)I
 
     .line 58
-    invoke-interface {v1, v2}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
     .line 59
     .line 60
+    move-result v0
+
     .line 61
-    monitor-exit v0
+    sput v0, Lef/k;->d:I
 
     .line 62
-    const-wide/16 v0, -0x1
-
     .line 63
-    .line 64
-    return-wide v0
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
+    .line 64
     .line 65
-    :catchall_0
-    move-exception v1
+    const-wide/16 v4, 0x1
 
     .line 66
-    monitor-exit v0
-
     .line 67
-    throw v1
+    const-wide v6, 0x7fffffffffffffffL
 
     .line 68
-    :pswitch_1
-    iget-object v0, p0, Lef/k;->f:Lef/p;
-
     .line 69
     .line 70
-    iget v1, p0, Lef/k;->g:I
-
     .line 71
     .line 72
-    iget v2, p0, Lef/k;->h:I
+    const-string v1, "kotlinx.coroutines.scheduler.keep.alive.sec"
 
     .line 73
     .line 74
-    :try_start_2
-    iget-object v3, v0, Lef/p;->Q:Lef/y;
+    const-wide/16 v2, 0x3c
 
     .line 75
     .line 76
-    const/4 v4, 0x1
+    invoke-static/range {v1 .. v7}, Lcf/a;->i(Ljava/lang/String;JJJ)J
 
     .line 77
-    invoke-virtual {v3, v1, v2, v4}, Lef/y;->v(IIZ)V
-    :try_end_2
-    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
-
     .line 78
     .line 79
+    move-result-wide v1
+
     .line 80
-    goto :goto_1
+    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
 
     .line 81
-    :catch_1
-    move-exception v1
-
     .line 82
-    const/4 v2, 0x2
-
     .line 83
-    invoke-virtual {v0, v2, v2, v1}, Lef/p;->a(IILjava/io/IOException;)V
+    move-result-wide v0
 
     .line 84
+    sput-wide v0, Lef/k;->e:J
+
     .line 85
     .line 86
-    :goto_1
-    const-wide/16 v0, -0x1
+    sget-object v0, Lef/g;->a:Lef/g;
 
     .line 87
     .line 88
-    return-wide v0
+    sput-object v0, Lef/k;->f:Lef/g;
 
     .line 89
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 90
+    return-void
 .end method

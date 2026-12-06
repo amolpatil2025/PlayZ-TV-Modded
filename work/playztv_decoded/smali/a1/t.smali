@@ -1,9 +1,9 @@
 .class public final La1/t;
-.super Lee/i;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Loe/h;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lde/a;
+.implements Lne/a;
 
 
 # instance fields
@@ -23,33 +23,33 @@
 
     const/4 p1, 0x0
 
-    invoke-direct {p0, p1}, Lee/i;-><init>(I)V
+    invoke-direct {p0, p1}, Loe/h;-><init>(I)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lde/a;)V
+.method public constructor <init>(Lne/a;)V
     .locals 1
 
-    const/4 v0, 0x5
+    const/4 v0, 0x4
 
     iput v0, p0, La1/t;->v:I
 
     .line 2
-    check-cast p1, Lee/i;
+    check-cast p1, Loe/h;
 
     iput-object p1, p0, La1/t;->w:Ljava/lang/Object;
 
     const/4 p1, 0x0
 
-    invoke-direct {p0, p1}, Lee/i;-><init>(I)V
+    invoke-direct {p0, p1}, Loe/h;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()Ljava/lang/Object;
+.method public final c()Ljava/lang/Object;
     .locals 6
 
     .line 1
@@ -62,69 +62,69 @@
     .line 4
     .line 5
     .line 6
-    :try_start_0
-    iget-object v0, p0, La1/t;->w:Ljava/lang/Object;
+    new-instance v0, Lkc/l;
 
     .line 7
     .line 8
-    check-cast v0, Lee/i;
+    iget-object v1, p0, La1/t;->w:Ljava/lang/Object;
 
     .line 9
     .line 10
-    invoke-interface {v0}, Lde/a;->b()Ljava/lang/Object;
+    check-cast v1, La1/g;
 
     .line 11
     .line 12
+    invoke-direct {v0, v1}, Lkc/l;-><init>(La1/g;)V
+
     .line 13
+    .line 14
+    .line 15
+    return-object v0
+
+    .line 16
+    :pswitch_0
+    :try_start_0
+    iget-object v0, p0, La1/t;->w:Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    check-cast v0, Loe/h;
+
+    .line 19
+    .line 20
+    invoke-interface {v0}, Lne/a;->c()Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    .line 23
     move-result-object v0
 
-    .line 14
+    .line 24
     check-cast v0, Ljava/util/List;
     :try_end_0
     .catch Ljavax/net/ssl/SSLPeerUnverifiedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 15
-    .line 16
+    .line 25
+    .line 26
     goto :goto_0
 
-    .line 17
-    :catch_0
-    sget-object v0, Lrd/q;->u:Lrd/q;
-
-    .line 18
-    .line 19
-    :goto_0
-    return-object v0
-
-    .line 20
-    :pswitch_0
-    iget-object v0, p0, La1/t;->w:Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    check-cast v0, Ljava/util/List;
-
-    .line 23
-    .line 24
-    return-object v0
-
-    .line 25
-    :pswitch_1
-    new-instance v0, Lec/l;
-
-    .line 26
     .line 27
-    iget-object v1, p0, La1/t;->w:Ljava/lang/Object;
+    :catch_0
+    sget-object v0, Lbe/t;->u:Lbe/t;
 
     .line 28
     .line 29
-    check-cast v1, La1/g;
+    :goto_0
+    return-object v0
 
     .line 30
-    .line 31
-    invoke-direct {v0, v1}, Lec/l;-><init>(La1/g;)V
+    :pswitch_1
+    iget-object v0, p0, La1/t;->w:Ljava/lang/Object;
 
+    .line 31
     .line 32
+    check-cast v0, Ljava/util/List;
+
     .line 33
     .line 34
     return-object v0
@@ -139,7 +139,7 @@
 
     .line 38
     .line 39
-    invoke-virtual {v0}, Lc1/b;->b()Ljava/lang/Object;
+    invoke-virtual {v0}, Lc1/b;->c()Ljava/lang/Object;
 
     .line 40
     .line 41
@@ -151,7 +151,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {v0}, Ljava/io/File;->getName()Ljava/lang/String;
+    invoke-static {v0}, Lke/a;->X(Ljava/io/File;)Ljava/lang/String;
 
     .line 46
     .line 47
@@ -159,274 +159,256 @@
     move-result-object v1
 
     .line 49
-    const-string v2, "getName(...)"
+    const-string v2, "preferences_pb"
 
     .line 50
     .line 51
-    invoke-static {v1, v2}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 52
     .line 53
     .line 54
-    const-string v2, ""
+    move-result v1
 
     .line 55
+    if-eqz v1, :cond_0
+
     .line 56
-    invoke-static {v1, v2}, Lle/e;->V(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
     .line 57
-    .line 58
-    .line 59
-    move-result-object v1
+    return-object v0
 
+    .line 58
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 59
     .line 60
-    const-string v2, "preferences_pb"
+    const-string v2, "File extension for file: "
 
     .line 61
     .line 62
-    invoke-virtual {v1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 63
     .line 64
     .line 65
-    move-result v1
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 66
-    if-eqz v1, :cond_0
-
     .line 67
     .line 68
-    return-object v0
+    const-string v0, " does not match required extension for Preferences file: preferences_pb"
 
     .line 69
-    :cond_0
-    new-instance v1, Ljava/lang/StringBuilder;
-
     .line 70
-    .line 71
-    const-string v2, "File extension for file: "
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 71
     .line 72
     .line 73
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 74
     .line 75
     .line 76
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result-object v0
 
     .line 77
+    new-instance v1, Ljava/lang/IllegalStateException;
+
     .line 78
     .line 79
-    const-string v0, " does not match required extension for Preferences file: preferences_pb"
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 80
     .line 81
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 82
+    move-result-object v0
+
     .line 83
-    .line 84
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 85
-    .line 86
-    .line 87
-    move-result-object v0
-
-    .line 88
-    new-instance v1, Ljava/lang/IllegalStateException;
-
-    .line 89
-    .line 90
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 91
-    .line 92
-    .line 93
-    move-result-object v0
-
-    .line 94
     invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    .line 95
-    .line 96
-    .line 97
+    .line 84
+    .line 85
+    .line 86
     throw v1
 
-    .line 98
+    .line 87
     :pswitch_3
     iget-object v0, p0, La1/t;->w:Ljava/lang/Object;
 
-    .line 99
-    .line 100
-    check-cast v0, Landroidx/lifecycle/v0;
+    .line 88
+    .line 89
+    check-cast v0, Landroidx/lifecycle/w0;
 
-    .line 101
-    .line 102
-    invoke-static {v0}, Landroidx/lifecycle/k0;->e(Landroidx/lifecycle/v0;)Landroidx/lifecycle/m0;
+    .line 90
+    .line 91
+    invoke-static {v0}, Landroidx/lifecycle/n0;->e(Landroidx/lifecycle/w0;)Landroidx/lifecycle/p0;
 
-    .line 103
-    .line 104
-    .line 105
+    .line 92
+    .line 93
+    .line 94
     move-result-object v0
 
-    .line 106
+    .line 95
     return-object v0
 
-    .line 107
+    .line 96
     :pswitch_4
     const-string v0, "There are multiple DataStores active for the same file: "
 
-    .line 108
-    .line 109
+    .line 97
+    .line 98
     iget-object v1, p0, La1/t;->w:Ljava/lang/Object;
 
-    .line 110
-    .line 111
+    .line 99
+    .line 100
     check-cast v1, La1/e0;
 
-    .line 112
-    .line 113
+    .line 101
+    .line 102
     iget-object v1, v1, La1/e0;->u:La1/t;
 
-    .line 114
-    .line 115
-    invoke-virtual {v1}, La1/t;->b()Ljava/lang/Object;
+    .line 103
+    .line 104
+    invoke-virtual {v1}, La1/t;->c()Ljava/lang/Object;
 
-    .line 116
-    .line 117
-    .line 118
+    .line 105
+    .line 106
+    .line 107
     move-result-object v1
 
-    .line 119
+    .line 108
     check-cast v1, Ljava/io/File;
 
-    .line 120
-    .line 121
+    .line 109
+    .line 110
     invoke-virtual {v1}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
 
-    .line 122
-    .line 123
-    .line 124
+    .line 111
+    .line 112
+    .line 113
     move-result-object v2
 
-    .line 125
+    .line 114
     sget-object v3, La1/e0;->D:Ljava/lang/Object;
 
-    .line 126
-    .line 127
+    .line 115
+    .line 116
     monitor-enter v3
 
-    .line 128
+    .line 117
     :try_start_1
     sget-object v4, La1/e0;->C:Ljava/util/LinkedHashSet;
 
-    .line 129
-    .line 130
+    .line 118
+    .line 119
     invoke-interface {v4, v2}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
 
-    .line 131
-    .line 132
-    .line 133
+    .line 120
+    .line 121
+    .line 122
     move-result v5
 
-    .line 134
+    .line 123
     if-nez v5, :cond_1
 
-    .line 135
-    .line 136
+    .line 124
+    .line 125
     const-string v0, "it"
 
-    .line 137
-    .line 138
-    invoke-static {v2, v0}, Lee/h;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 126
+    .line 127
+    invoke-static {v2, v0}, Loe/g;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 139
-    .line 140
-    .line 141
+    .line 128
+    .line 129
+    .line 130
     invoke-interface {v4, v2}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 142
-    .line 143
-    .line 144
+    .line 131
+    .line 132
+    .line 133
     monitor-exit v3
 
-    .line 145
+    .line 134
     return-object v1
 
-    .line 146
+    .line 135
     :catchall_0
     move-exception v0
 
-    .line 147
+    .line 136
     goto :goto_1
 
-    .line 148
+    .line 137
     :cond_1
     :try_start_2
     new-instance v2, Ljava/lang/StringBuilder;
 
+    .line 138
+    .line 139
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 140
+    .line 141
+    .line 142
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 143
+    .line 144
+    .line 145
+    const-string v0, ". You should either maintain your DataStore as a singleton or confirm that there is no two DataStore\'s active on the same file (by confirming that the scope is cancelled)."
+
+    .line 146
+    .line 147
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 148
     .line 149
     .line 150
-    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 151
     .line 152
     .line 153
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result-object v0
 
     .line 154
+    new-instance v1, Ljava/lang/IllegalStateException;
+
     .line 155
     .line 156
-    const-string v0, ". You should either maintain your DataStore as a singleton or confirm that there is no two DataStore\'s active on the same file (by confirming that the scope is cancelled)."
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 157
     .line 158
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 159
+    move-result-object v0
+
     .line 160
-    .line 161
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 162
-    .line 163
-    .line 164
-    move-result-object v0
-
-    .line 165
-    new-instance v1, Ljava/lang/IllegalStateException;
-
-    .line 166
-    .line 167
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 168
-    .line 169
-    .line 170
-    move-result-object v0
-
-    .line 171
     invoke-direct {v1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    .line 172
-    .line 173
-    .line 174
+    .line 161
+    .line 162
+    .line 163
     throw v1
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 175
+    .line 164
     :goto_1
     monitor-exit v3
 
-    .line 176
+    .line 165
     throw v0
 
-    .line 177
+    .line 166
+    nop
+
+    .line 167
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_4

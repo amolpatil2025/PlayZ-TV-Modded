@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/material/appbar/b;
 .super Lr0/b;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -148,11 +148,11 @@
     move-result-object v4
 
     .line 52
-    check-cast v4, Lr8/b;
+    check-cast v4, Lw8/b;
 
     .line 53
     .line 54
-    iget v4, v4, Lr8/b;->a:I
+    iget v4, v4, Lw8/b;->a:I
 
     .line 55
     .line 56

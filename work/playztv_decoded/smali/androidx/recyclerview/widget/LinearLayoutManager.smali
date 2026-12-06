@@ -1,15 +1,15 @@
 .class public Landroidx/recyclerview/widget/LinearLayoutManager;
-.super Lq4/j0;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lt4/h0;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lq4/u0;
+.implements Lt4/r0;
 
 
 # instance fields
-.field public final A:La2/u0;
+.field public final A:Lc2/p0;
 
-.field public final B:Lq4/r;
+.field public final B:Le2/n;
 
 .field public final C:I
 
@@ -17,9 +17,9 @@
 
 .field public p:I
 
-.field public q:Lq4/s;
+.field public q:Lt4/q;
 
-.field public r:Landroidx/emoji2/text/h;
+.field public r:Lf1/g;
 
 .field public s:Z
 
@@ -35,7 +35,7 @@
 
 .field public y:I
 
-.field public z:Lq4/t;
+.field public z:Lt4/r;
 
 
 # direct methods
@@ -43,7 +43,7 @@
     .locals 3
 
     .line 1
-    invoke-direct {p0}, Lq4/j0;-><init>()V
+    invoke-direct {p0}, Lt4/h0;-><init>()V
 
     const/4 v0, 0x1
 
@@ -77,23 +77,23 @@
     const/4 v0, 0x0
 
     .line 9
-    iput-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iput-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 10
-    new-instance v2, La2/u0;
+    new-instance v2, Lc2/p0;
 
-    invoke-direct {v2}, La2/u0;-><init>()V
+    invoke-direct {v2}, Lc2/p0;-><init>()V
 
-    iput-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:La2/u0;
+    iput-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:Lc2/p0;
 
     .line 11
-    new-instance v2, Lq4/r;
+    new-instance v2, Le2/n;
 
     .line 12
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
     .line 13
-    iput-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->B:Lq4/r;
+    iput-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->B:Le2/n;
 
     const/4 v2, 0x2
 
@@ -123,7 +123,7 @@
     iput-boolean v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->t:Z
 
     .line 20
-    invoke-virtual {p0}, Lq4/j0;->p0()V
+    invoke-virtual {p0}, Lt4/h0;->p0()V
 
     return-void
 .end method
@@ -137,7 +137,7 @@
     .end annotation
 
     .line 21
-    invoke-direct {p0}, Lq4/j0;-><init>()V
+    invoke-direct {p0}, Lt4/h0;-><init>()V
 
     const/4 v0, 0x1
 
@@ -171,23 +171,23 @@
     const/4 v0, 0x0
 
     .line 29
-    iput-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iput-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 30
-    new-instance v1, La2/u0;
+    new-instance v1, Lc2/p0;
 
-    invoke-direct {v1}, La2/u0;-><init>()V
+    invoke-direct {v1}, Lc2/p0;-><init>()V
 
-    iput-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:La2/u0;
+    iput-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:Lc2/p0;
 
     .line 31
-    new-instance v1, Lq4/r;
+    new-instance v1, Le2/n;
 
     .line 32
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     .line 33
-    iput-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->B:Lq4/r;
+    iput-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->B:Le2/n;
 
     const/4 v1, 0x2
 
@@ -200,17 +200,17 @@
     iput-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->D:[I
 
     .line 36
-    invoke-static {p1, p2, p3, p4}, Lq4/j0;->H(Landroid/content/Context;Landroid/util/AttributeSet;II)Lq4/i0;
+    invoke-static {p1, p2, p3, p4}, Lt4/h0;->H(Landroid/content/Context;Landroid/util/AttributeSet;II)Lt4/g0;
 
     move-result-object p1
 
     .line 37
-    iget p2, p1, Lq4/i0;->a:I
+    iget p2, p1, Lt4/g0;->a:I
 
     invoke-virtual {p0, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->d1(I)V
 
     .line 38
-    iget-boolean p2, p1, Lq4/i0;->c:Z
+    iget-boolean p2, p1, Lt4/g0;->c:Z
 
     .line 39
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->c(Ljava/lang/String;)V
@@ -227,11 +227,11 @@
     iput-boolean p2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->t:Z
 
     .line 42
-    invoke-virtual {p0}, Lq4/j0;->p0()V
+    invoke-virtual {p0}, Lt4/h0;->p0()V
 
     .line 43
     :goto_0
-    iget-boolean p1, p1, Lq4/i0;->d:Z
+    iget-boolean p1, p1, Lt4/g0;->d:Z
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->e1(Z)V
 
@@ -244,7 +244,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lq4/u;
+    new-instance v0, Lt4/s;
 
     .line 2
     .line 3
@@ -256,16 +256,16 @@
     move-result-object p1
 
     .line 7
-    invoke-direct {v0, p1}, Lq4/u;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p1}, Lt4/s;-><init>(Landroid/content/Context;)V
 
     .line 8
     .line 9
     .line 10
-    iput p2, v0, Lq4/u;->a:I
+    iput p2, v0, Lt4/s;->a:I
 
     .line 11
     .line 12
-    invoke-virtual {p0, v0}, Lq4/j0;->C0(Lq4/u;)V
+    invoke-virtual {p0, v0}, Lt4/h0;->C0(Lt4/s;)V
 
     .line 13
     .line 14
@@ -277,7 +277,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 2
     .line 3
@@ -310,11 +310,11 @@
     return v0
 .end method
 
-.method public E0(Lq4/v0;[I)V
+.method public E0(Lt4/s0;[I)V
     .locals 3
 
     .line 1
-    iget p1, p1, Lq4/v0;->a:I
+    iget p1, p1, Lt4/s0;->a:I
 
     .line 2
     .line 3
@@ -328,11 +328,11 @@
 
     .line 6
     .line 7
-    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 8
     .line 9
-    invoke-virtual {p1}, Landroidx/emoji2/text/h;->n()I
+    invoke-virtual {p1}, Lf1/g;->n()I
 
     .line 10
     .line 11
@@ -348,11 +348,11 @@
 
     .line 15
     :goto_0
-    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 16
     .line 17
-    iget v2, v2, Lq4/s;->f:I
+    iget v2, v2, Lt4/q;->f:I
 
     .line 18
     .line 19
@@ -388,11 +388,11 @@
     return-void
 .end method
 
-.method public F0(Lq4/v0;Lq4/s;Lq4/l;)V
+.method public F0(Lt4/s0;Lt4/q;Lt4/k;)V
     .locals 1
 
     .line 1
-    iget v0, p2, Lq4/s;->d:I
+    iget v0, p2, Lt4/q;->d:I
 
     .line 2
     .line 3
@@ -400,7 +400,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p1}, Lq4/v0;->b()I
+    invoke-virtual {p1}, Lt4/s0;->b()I
 
     .line 6
     .line 7
@@ -415,7 +415,7 @@
     const/4 p1, 0x0
 
     .line 12
-    iget p2, p2, Lq4/s;->g:I
+    iget p2, p2, Lt4/q;->g:I
 
     .line 13
     .line 14
@@ -427,7 +427,7 @@
     move-result p1
 
     .line 18
-    invoke-virtual {p3, v0, p1}, Lq4/l;->b(II)V
+    invoke-virtual {p3, v0, p1}, Lt4/k;->b(II)V
 
     .line 19
     .line 20
@@ -436,11 +436,11 @@
     return-void
 .end method
 
-.method public final G0(Lq4/v0;)I
+.method public final G0(Lt4/s0;)I
     .locals 6
 
     .line 1
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 2
     .line 3
@@ -464,7 +464,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 13
     .line 14
@@ -502,7 +502,7 @@
     move-object v0, p1
 
     .line 30
-    invoke-static/range {v0 .. v5}, Lwa/t1;->f(Lq4/v0;Landroidx/emoji2/text/h;Landroid/view/View;Landroid/view/View;Lq4/j0;Z)I
+    invoke-static/range {v0 .. v5}, Lcb/t1;->n(Lt4/s0;Lf1/g;Landroid/view/View;Landroid/view/View;Lt4/h0;Z)I
 
     .line 31
     .line 32
@@ -513,11 +513,11 @@
     return p1
 .end method
 
-.method public final H0(Lq4/v0;)I
+.method public final H0(Lt4/s0;)I
     .locals 7
 
     .line 1
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 2
     .line 3
@@ -541,7 +541,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 13
     .line 14
@@ -583,7 +583,7 @@
     move-object v0, p1
 
     .line 32
-    invoke-static/range {v0 .. v6}, Lwa/t1;->g(Lq4/v0;Landroidx/emoji2/text/h;Landroid/view/View;Landroid/view/View;Lq4/j0;ZZ)I
+    invoke-static/range {v0 .. v6}, Lcb/t1;->o(Lt4/s0;Lf1/g;Landroid/view/View;Landroid/view/View;Lt4/h0;ZZ)I
 
     .line 33
     .line 34
@@ -594,11 +594,11 @@
     return p1
 .end method
 
-.method public final I0(Lq4/v0;)I
+.method public final I0(Lt4/s0;)I
     .locals 6
 
     .line 1
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 2
     .line 3
@@ -622,7 +622,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 13
     .line 14
@@ -660,7 +660,7 @@
     move-object v0, p1
 
     .line 30
-    invoke-static/range {v0 .. v5}, Lwa/t1;->h(Lq4/v0;Landroidx/emoji2/text/h;Landroid/view/View;Landroid/view/View;Lq4/j0;Z)I
+    invoke-static/range {v0 .. v5}, Lcb/t1;->p(Lt4/s0;Lf1/g;Landroid/view/View;Landroid/view/View;Lt4/h0;Z)I
 
     .line 31
     .line 32
@@ -873,7 +873,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 2
     .line 3
@@ -881,7 +881,7 @@
 
     .line 4
     .line 5
-    new-instance v0, Lq4/s;
+    new-instance v0, Lt4/q;
 
     .line 6
     .line 7
@@ -893,29 +893,29 @@
     const/4 v1, 0x1
 
     .line 11
-    iput-boolean v1, v0, Lq4/s;->a:Z
+    iput-boolean v1, v0, Lt4/q;->a:Z
 
     .line 12
     .line 13
     const/4 v1, 0x0
 
     .line 14
-    iput v1, v0, Lq4/s;->h:I
+    iput v1, v0, Lt4/q;->h:I
 
     .line 15
     .line 16
-    iput v1, v0, Lq4/s;->i:I
+    iput v1, v0, Lt4/q;->i:I
 
     .line 17
     .line 18
     const/4 v1, 0x0
 
     .line 19
-    iput-object v1, v0, Lq4/s;->k:Ljava/util/List;
+    iput-object v1, v0, Lt4/q;->k:Ljava/util/List;
 
     .line 20
     .line 21
-    iput-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iput-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 22
     .line 23
@@ -934,15 +934,15 @@
     return v0
 .end method
 
-.method public final L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+.method public final L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
     .locals 7
 
     .line 1
-    iget v0, p2, Lq4/s;->c:I
+    iget v0, p2, Lt4/q;->c:I
 
     .line 2
     .line 3
-    iget v1, p2, Lq4/s;->g:I
+    iget v1, p2, Lt4/q;->g:I
 
     .line 4
     .line 5
@@ -961,22 +961,22 @@
     add-int/2addr v1, v0
 
     .line 12
-    iput v1, p2, Lq4/s;->g:I
+    iput v1, p2, Lt4/q;->g:I
 
     .line 13
     .line 14
     :cond_0
-    invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->Z0(Lq4/p0;Lq4/s;)V
+    invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->Z0(Le2/p0;Lt4/q;)V
 
     .line 15
     .line 16
     .line 17
     :cond_1
-    iget v1, p2, Lq4/s;->c:I
+    iget v1, p2, Lt4/q;->c:I
 
     .line 18
     .line 19
-    iget v3, p2, Lq4/s;->h:I
+    iget v3, p2, Lt4/q;->h:I
 
     .line 20
     .line 21
@@ -984,7 +984,7 @@
 
     .line 22
     :cond_2
-    iget-boolean v3, p2, Lq4/s;->l:Z
+    iget-boolean v3, p2, Lt4/q;->l:Z
 
     .line 23
     .line 24
@@ -997,7 +997,7 @@
     .line 27
     .line 28
     :cond_3
-    iget v3, p2, Lq4/s;->d:I
+    iget v3, p2, Lt4/q;->d:I
 
     .line 29
     .line 30
@@ -1005,7 +1005,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {p3}, Lq4/v0;->b()I
+    invoke-virtual {p3}, Lt4/s0;->b()I
 
     .line 33
     .line 34
@@ -1017,35 +1017,35 @@
 
     .line 37
     .line 38
-    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->B:Lq4/r;
+    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->B:Le2/n;
 
     .line 39
     .line 40
     const/4 v4, 0x0
 
     .line 41
-    iput v4, v3, Lq4/r;->a:I
+    iput v4, v3, Le2/n;->a:I
 
     .line 42
     .line 43
-    iput-boolean v4, v3, Lq4/r;->b:Z
+    iput-boolean v4, v3, Le2/n;->b:Z
 
     .line 44
     .line 45
-    iput-boolean v4, v3, Lq4/r;->c:Z
+    iput-boolean v4, v3, Le2/n;->c:Z
 
     .line 46
     .line 47
-    iput-boolean v4, v3, Lq4/r;->d:Z
+    iput-boolean v4, v3, Le2/n;->d:Z
 
     .line 48
     .line 49
-    invoke-virtual {p0, p1, p3, p2, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->X0(Lq4/p0;Lq4/v0;Lq4/s;Lq4/r;)V
+    invoke-virtual {p0, p1, p3, p2, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->X0(Le2/p0;Lt4/s0;Lt4/q;Le2/n;)V
 
     .line 50
     .line 51
     .line 52
-    iget-boolean v4, v3, Lq4/r;->b:Z
+    iget-boolean v4, v3, Le2/n;->b:Z
 
     .line 53
     .line 54
@@ -1057,15 +1057,15 @@
 
     .line 57
     :cond_4
-    iget v4, p2, Lq4/s;->b:I
+    iget v4, p2, Lt4/q;->b:I
 
     .line 58
     .line 59
-    iget v5, v3, Lq4/r;->a:I
+    iget v5, v3, Le2/n;->a:I
 
     .line 60
     .line 61
-    iget v6, p2, Lq4/s;->f:I
+    iget v6, p2, Lt4/q;->f:I
 
     .line 62
     .line 63
@@ -1075,11 +1075,11 @@
     add-int/2addr v6, v4
 
     .line 65
-    iput v6, p2, Lq4/s;->b:I
+    iput v6, p2, Lt4/q;->b:I
 
     .line 66
     .line 67
-    iget-boolean v4, v3, Lq4/r;->c:Z
+    iget-boolean v4, v3, Le2/n;->c:Z
 
     .line 68
     .line 69
@@ -1087,7 +1087,7 @@
 
     .line 70
     .line 71
-    iget-object v4, p2, Lq4/s;->k:Ljava/util/List;
+    iget-object v4, p2, Lt4/q;->k:Ljava/util/List;
 
     .line 72
     .line 73
@@ -1095,7 +1095,7 @@
 
     .line 74
     .line 75
-    iget-boolean v4, p3, Lq4/v0;->g:Z
+    iget-boolean v4, p3, Lt4/s0;->g:Z
 
     .line 76
     .line 77
@@ -1104,14 +1104,14 @@
     .line 78
     .line 79
     :cond_5
-    iget v4, p2, Lq4/s;->c:I
+    iget v4, p2, Lt4/q;->c:I
 
     .line 80
     .line 81
     sub-int/2addr v4, v5
 
     .line 82
-    iput v4, p2, Lq4/s;->c:I
+    iput v4, p2, Lt4/q;->c:I
 
     .line 83
     .line 84
@@ -1119,7 +1119,7 @@
 
     .line 85
     :cond_6
-    iget v4, p2, Lq4/s;->g:I
+    iget v4, p2, Lt4/q;->g:I
 
     .line 86
     .line 87
@@ -1130,11 +1130,11 @@
     add-int/2addr v4, v5
 
     .line 90
-    iput v4, p2, Lq4/s;->g:I
+    iput v4, p2, Lt4/q;->g:I
 
     .line 91
     .line 92
-    iget v5, p2, Lq4/s;->c:I
+    iget v5, p2, Lt4/q;->c:I
 
     .line 93
     .line 94
@@ -1145,12 +1145,12 @@
     add-int/2addr v4, v5
 
     .line 97
-    iput v4, p2, Lq4/s;->g:I
+    iput v4, p2, Lt4/q;->g:I
 
     .line 98
     .line 99
     :cond_7
-    invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->Z0(Lq4/p0;Lq4/s;)V
+    invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->Z0(Le2/p0;Lt4/q;)V
 
     .line 100
     .line 101
@@ -1160,7 +1160,7 @@
 
     .line 103
     .line 104
-    iget-boolean v3, v3, Lq4/r;->d:Z
+    iget-boolean v3, v3, Le2/n;->d:Z
 
     .line 105
     .line 106
@@ -1170,7 +1170,7 @@
     .line 108
     :cond_9
     :goto_0
-    iget p1, p2, Lq4/s;->c:I
+    iget p1, p2, Lt4/q;->c:I
 
     .line 109
     .line 110
@@ -1195,7 +1195,7 @@
     const/4 v0, 0x0
 
     .line 6
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 7
     .line 8
@@ -1215,7 +1215,7 @@
 
     .line 15
     :cond_0
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 16
     .line 17
@@ -1253,7 +1253,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 6
     .line 7
@@ -1283,7 +1283,7 @@
     const/4 v0, 0x0
 
     .line 18
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 19
     .line 20
@@ -1306,7 +1306,7 @@
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 2
     .line 3
@@ -1340,7 +1340,7 @@
 
     .line 16
     :cond_0
-    invoke-static {v0}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v0}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 17
     .line 18
@@ -1373,11 +1373,11 @@
     .line 8
     .line 9
     :goto_0
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 10
     .line 11
-    invoke-virtual {p0, p1}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, p1}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 12
     .line 13
@@ -1385,7 +1385,7 @@
     move-result-object v1
 
     .line 15
-    invoke-virtual {v0, v1}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v0, v1}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 16
     .line 17
@@ -1393,11 +1393,11 @@
     move-result v0
 
     .line 19
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 20
     .line 21
-    invoke-virtual {v1}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v1}, Lf1/g;->m()I
 
     .line 22
     .line 23
@@ -1438,11 +1438,11 @@
 
     .line 39
     .line 40
-    iget-object v2, p0, Lq4/j0;->c:Lob/b;
+    iget-object v2, p0, Lt4/h0;->c:Lr2/c;
 
     .line 41
     .line 42
-    invoke-virtual {v2, p1, p2, v0, v1}, Lob/b;->d(IIII)Landroid/view/View;
+    invoke-virtual {v2, p1, p2, v0, v1}, Lr2/c;->g(IIII)Landroid/view/View;
 
     .line 43
     .line 44
@@ -1454,11 +1454,11 @@
 
     .line 47
     :cond_2
-    iget-object v2, p0, Lq4/j0;->d:Lob/b;
+    iget-object v2, p0, Lt4/h0;->d:Lr2/c;
 
     .line 48
     .line 49
-    invoke-virtual {v2, p1, p2, v0, v1}, Lob/b;->d(IIII)Landroid/view/View;
+    invoke-virtual {v2, p1, p2, v0, v1}, Lr2/c;->g(IIII)Landroid/view/View;
 
     .line 50
     .line 51
@@ -1470,7 +1470,7 @@
 
     .line 54
     :cond_3
-    invoke-virtual {p0, p1}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, p1}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 55
     .line 56
@@ -1518,11 +1518,11 @@
 
     .line 15
     .line 16
-    iget-object v1, p0, Lq4/j0;->c:Lob/b;
+    iget-object v1, p0, Lt4/h0;->c:Lr2/c;
 
     .line 17
     .line 18
-    invoke-virtual {v1, p1, p2, p3, v0}, Lob/b;->d(IIII)Landroid/view/View;
+    invoke-virtual {v1, p1, p2, p3, v0}, Lr2/c;->g(IIII)Landroid/view/View;
 
     .line 19
     .line 20
@@ -1534,11 +1534,11 @@
 
     .line 23
     :cond_1
-    iget-object v1, p0, Lq4/j0;->d:Lob/b;
+    iget-object v1, p0, Lt4/h0;->d:Lr2/c;
 
     .line 24
     .line 25
-    invoke-virtual {v1, p1, p2, p3, v0}, Lob/b;->d(IIII)Landroid/view/View;
+    invoke-virtual {v1, p1, p2, p3, v0}, Lr2/c;->g(IIII)Landroid/view/View;
 
     .line 26
     .line 27
@@ -1549,7 +1549,7 @@
     return-object p1
 .end method
 
-.method public R0(Lq4/p0;Lq4/v0;ZZ)Landroid/view/View;
+.method public R0(Le2/p0;Lt4/s0;ZZ)Landroid/view/View;
     .locals 16
 
     .line 1
@@ -1562,7 +1562,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {v0}, Lq4/j0;->v()I
+    invoke-virtual {v0}, Lt4/h0;->v()I
 
     .line 7
     .line 8
@@ -1580,7 +1580,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v0}, Lq4/j0;->v()I
+    invoke-virtual {v0}, Lt4/h0;->v()I
 
     .line 15
     .line 16
@@ -1611,7 +1611,7 @@
 
     .line 25
     :goto_0
-    invoke-virtual/range {p2 .. p2}, Lq4/v0;->b()I
+    invoke-virtual/range {p2 .. p2}, Lt4/s0;->b()I
 
     .line 26
     .line 27
@@ -1619,11 +1619,11 @@
     move-result v6
 
     .line 29
-    iget-object v7, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v7, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 30
     .line 31
-    invoke-virtual {v7}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v7}, Lf1/g;->m()I
 
     .line 32
     .line 33
@@ -1631,11 +1631,11 @@
     move-result v7
 
     .line 35
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 36
     .line 37
-    invoke-virtual {v8}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v8}, Lf1/g;->i()I
 
     .line 38
     .line 39
@@ -1657,7 +1657,7 @@
 
     .line 45
     .line 46
-    invoke-virtual {v0, v1}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {v0, v1}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 47
     .line 48
@@ -1665,7 +1665,7 @@
     move-result-object v12
 
     .line 50
-    invoke-static {v12}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v12}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 51
     .line 52
@@ -1673,11 +1673,11 @@
     move-result v13
 
     .line 54
-    iget-object v14, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v14, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 55
     .line 56
-    invoke-virtual {v14, v12}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v14, v12}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 57
     .line 58
@@ -1685,11 +1685,11 @@
     move-result v14
 
     .line 60
-    iget-object v15, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v15, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 61
     .line 62
-    invoke-virtual {v15, v12}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v15, v12}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 63
     .line 64
@@ -1713,15 +1713,15 @@
     move-result-object v13
 
     .line 74
-    check-cast v13, Lq4/k0;
+    check-cast v13, Lt4/i0;
 
     .line 75
     .line 76
-    iget-object v13, v13, Lq4/k0;->a:Lq4/z0;
+    iget-object v13, v13, Lt4/i0;->a:Lt4/w0;
 
     .line 77
     .line 78
-    invoke-virtual {v13}, Lq4/z0;->h()Z
+    invoke-virtual {v13}, Lt4/w0;->h()Z
 
     .line 79
     .line 80
@@ -1874,15 +1874,15 @@
     return-void
 .end method
 
-.method public final S0(ILq4/p0;Lq4/v0;Z)I
+.method public final S0(ILe2/p0;Lt4/s0;Z)I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v0}, Lf1/g;->i()I
 
     .line 4
     .line 5
@@ -1900,7 +1900,7 @@
     neg-int v0, v0
 
     .line 11
-    invoke-virtual {p0, v0, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->c1(ILq4/p0;Lq4/v0;)I
+    invoke-virtual {p0, v0, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->c1(ILe2/p0;Lt4/s0;)I
 
     .line 12
     .line 13
@@ -1918,11 +1918,11 @@
 
     .line 18
     .line 19
-    iget-object p3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 20
     .line 21
-    invoke-virtual {p3}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {p3}, Lf1/g;->i()I
 
     .line 22
     .line 23
@@ -1937,11 +1937,11 @@
 
     .line 27
     .line 28
-    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 29
     .line 30
-    invoke-virtual {p1, p3}, Landroidx/emoji2/text/h;->q(I)V
+    invoke-virtual {p1, p3}, Lf1/g;->q(I)V
 
     .line 31
     .line 32
@@ -1963,7 +1963,7 @@
     return p1
 .end method
 
-.method public T(Landroid/view/View;ILq4/p0;Lq4/v0;)Landroid/view/View;
+.method public T(Landroid/view/View;ILe2/p0;Lt4/s0;)Landroid/view/View;
     .locals 2
 
     .line 1
@@ -1972,7 +1972,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 5
     .line 6
@@ -2013,11 +2013,11 @@
     .line 21
     .line 22
     .line 23
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 24
     .line 25
-    invoke-virtual {v0}, Landroidx/emoji2/text/h;->n()I
+    invoke-virtual {v0}, Lf1/g;->n()I
 
     .line 26
     .line 27
@@ -2042,27 +2042,27 @@
     const/4 v1, 0x0
 
     .line 36
-    invoke-virtual {p0, p1, v0, v1, p4}, Landroidx/recyclerview/widget/LinearLayoutManager;->f1(IIZLq4/v0;)V
+    invoke-virtual {p0, p1, v0, v1, p4}, Landroidx/recyclerview/widget/LinearLayoutManager;->f1(IIZLt4/s0;)V
 
     .line 37
     .line 38
     .line 39
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 40
     .line 41
-    iput p2, v0, Lq4/s;->g:I
+    iput p2, v0, Lt4/q;->g:I
 
     .line 42
     .line 43
-    iput-boolean v1, v0, Lq4/s;->a:Z
+    iput-boolean v1, v0, Lt4/q;->a:Z
 
     .line 44
     .line 45
     const/4 p2, 0x1
 
     .line 46
-    invoke-virtual {p0, p3, v0, p4, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    invoke-virtual {p0, p3, v0, p4, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
 
     .line 47
     .line 48
@@ -2082,7 +2082,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 57
     .line 58
@@ -2105,7 +2105,7 @@
 
     .line 66
     :cond_2
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 67
     .line 68
@@ -2133,7 +2133,7 @@
 
     .line 78
     .line 79
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 80
     .line 81
@@ -2153,7 +2153,7 @@
 
     .line 88
     :cond_4
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 89
     .line 90
@@ -2226,15 +2226,15 @@
     return-object p2
 .end method
 
-.method public final T0(ILq4/p0;Lq4/v0;Z)I
+.method public final T0(ILe2/p0;Lt4/s0;Z)I
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v0}, Lf1/g;->m()I
 
     .line 4
     .line 5
@@ -2250,7 +2250,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {p0, v0, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->c1(ILq4/p0;Lq4/v0;)I
+    invoke-virtual {p0, v0, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->c1(ILe2/p0;Lt4/s0;)I
 
     .line 12
     .line 13
@@ -2268,11 +2268,11 @@
 
     .line 18
     .line 19
-    iget-object p3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 20
     .line 21
-    invoke-virtual {p3}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {p3}, Lf1/g;->m()I
 
     .line 22
     .line 23
@@ -2287,14 +2287,14 @@
 
     .line 27
     .line 28
-    iget-object p3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 29
     .line 30
     neg-int p4, p1
 
     .line 31
-    invoke-virtual {p3, p4}, Landroidx/emoji2/text/h;->q(I)V
+    invoke-virtual {p3, p4}, Lf1/g;->q(I)V
 
     .line 32
     .line 33
@@ -2317,12 +2317,12 @@
     .locals 2
 
     .line 1
-    invoke-super {p0, p1}, Lq4/j0;->U(Landroid/view/accessibility/AccessibilityEvent;)V
+    invoke-super {p0, p1}, Lt4/h0;->U(Landroid/view/accessibility/AccessibilityEvent;)V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 5
     .line 6
@@ -2337,7 +2337,7 @@
     const/4 v0, 0x0
 
     .line 11
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 12
     .line 13
@@ -2364,7 +2364,7 @@
 
     .line 23
     :cond_0
-    invoke-static {v0}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v0}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 24
     .line 25
@@ -2414,7 +2414,7 @@
 
     .line 7
     :cond_0
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 8
     .line 9
@@ -2427,7 +2427,7 @@
     .line 12
     .line 13
     :goto_0
-    invoke-virtual {p0, v0}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 14
     .line 15
@@ -2438,20 +2438,20 @@
     return-object v0
 .end method
 
-.method public V(Lq4/p0;Lq4/v0;Ls0/e;)V
+.method public V(Le2/p0;Lt4/s0;Ls0/e;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2, p3}, Lq4/j0;->V(Lq4/p0;Lq4/v0;Ls0/e;)V
+    invoke-super {p0, p1, p2, p3}, Lt4/h0;->V(Le2/p0;Lt4/s0;Ls0/e;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lq4/j0;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lt4/h0;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 5
     .line 6
-    iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView;->G:Lq4/b0;
+    iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView;->G:Lt4/z;
 
     .line 7
     .line 8
@@ -2459,7 +2459,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p1}, Lq4/b0;->a()I
+    invoke-virtual {p1}, Lt4/z;->a()I
 
     .line 11
     .line 12
@@ -2496,7 +2496,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 6
     .line 7
@@ -2516,7 +2516,7 @@
 
     .line 13
     :goto_0
-    invoke-virtual {p0, v0}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 14
     .line 15
@@ -2531,7 +2531,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lq4/j0;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, p0, Lt4/h0;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 2
     .line 3
@@ -2560,11 +2560,11 @@
     return v0
 .end method
 
-.method public X0(Lq4/p0;Lq4/v0;Lq4/s;Lq4/r;)V
+.method public X0(Le2/p0;Lt4/s0;Lt4/q;Le2/n;)V
     .locals 10
 
     .line 1
-    invoke-virtual {p3, p1}, Lq4/s;->b(Lq4/p0;)Landroid/view/View;
+    invoke-virtual {p3, p1}, Lt4/q;->b(Le2/p0;)Landroid/view/View;
 
     .line 2
     .line 3
@@ -2579,7 +2579,7 @@
 
     .line 7
     .line 8
-    iput-boolean p2, p4, Lq4/r;->b:Z
+    iput-boolean p2, p4, Le2/n;->b:Z
 
     .line 9
     .line 10
@@ -2595,11 +2595,11 @@
     move-result-object v0
 
     .line 15
-    check-cast v0, Lq4/k0;
+    check-cast v0, Lt4/i0;
 
     .line 16
     .line 17
-    iget-object v1, p3, Lq4/s;->k:Ljava/util/List;
+    iget-object v1, p3, Lt4/q;->k:Ljava/util/List;
 
     .line 18
     .line 19
@@ -2617,7 +2617,7 @@
 
     .line 24
     .line 25
-    iget v4, p3, Lq4/s;->f:I
+    iget v4, p3, Lt4/q;->f:I
 
     .line 26
     .line 27
@@ -2640,7 +2640,7 @@
 
     .line 33
     .line 34
-    invoke-virtual {p0, p1, v2, v3}, Lq4/j0;->b(Landroid/view/View;IZ)V
+    invoke-virtual {p0, p1, v2, v3}, Lt4/h0;->b(Landroid/view/View;IZ)V
 
     .line 35
     .line 36
@@ -2649,7 +2649,7 @@
 
     .line 38
     :cond_2
-    invoke-virtual {p0, p1, v3, v3}, Lq4/j0;->b(Landroid/view/View;IZ)V
+    invoke-virtual {p0, p1, v3, v3}, Lt4/h0;->b(Landroid/view/View;IZ)V
 
     .line 39
     .line 40
@@ -2662,7 +2662,7 @@
 
     .line 43
     .line 44
-    iget v4, p3, Lq4/s;->f:I
+    iget v4, p3, Lt4/q;->f:I
 
     .line 45
     .line 46
@@ -2685,7 +2685,7 @@
 
     .line 52
     .line 53
-    invoke-virtual {p0, p1, v2, p2}, Lq4/j0;->b(Landroid/view/View;IZ)V
+    invoke-virtual {p0, p1, v2, p2}, Lt4/h0;->b(Landroid/view/View;IZ)V
 
     .line 54
     .line 55
@@ -2694,7 +2694,7 @@
 
     .line 57
     :cond_5
-    invoke-virtual {p0, p1, v3, p2}, Lq4/j0;->b(Landroid/view/View;IZ)V
+    invoke-virtual {p0, p1, v3, p2}, Lt4/h0;->b(Landroid/view/View;IZ)V
 
     .line 58
     .line 59
@@ -2708,11 +2708,11 @@
     move-result-object v1
 
     .line 64
-    check-cast v1, Lq4/k0;
+    check-cast v1, Lt4/i0;
 
     .line 65
     .line 66
-    iget-object v3, p0, Lq4/j0;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, p0, Lt4/h0;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 67
     .line 68
@@ -2746,15 +2746,15 @@
     add-int/2addr v5, v3
 
     .line 82
-    iget v3, p0, Lq4/j0;->n:I
+    iget v3, p0, Lt4/h0;->n:I
 
     .line 83
     .line 84
-    iget v6, p0, Lq4/j0;->l:I
+    iget v6, p0, Lt4/h0;->l:I
 
     .line 85
     .line 86
-    invoke-virtual {p0}, Lq4/j0;->D()I
+    invoke-virtual {p0}, Lt4/h0;->D()I
 
     .line 87
     .line 88
@@ -2762,7 +2762,7 @@
     move-result v7
 
     .line 90
-    invoke-virtual {p0}, Lq4/j0;->E()I
+    invoke-virtual {p0}, Lt4/h0;->E()I
 
     .line 91
     .line 92
@@ -2802,7 +2802,7 @@
     move-result v7
 
     .line 108
-    invoke-static {v7, v3, v6, v8, v4}, Lq4/j0;->w(ZIIII)I
+    invoke-static {v7, v3, v6, v8, v4}, Lt4/h0;->w(ZIIII)I
 
     .line 109
     .line 110
@@ -2810,15 +2810,15 @@
     move-result v3
 
     .line 112
-    iget v4, p0, Lq4/j0;->o:I
+    iget v4, p0, Lt4/h0;->o:I
 
     .line 113
     .line 114
-    iget v6, p0, Lq4/j0;->m:I
+    iget v6, p0, Lt4/h0;->m:I
 
     .line 115
     .line 116
-    invoke-virtual {p0}, Lq4/j0;->F()I
+    invoke-virtual {p0}, Lt4/h0;->F()I
 
     .line 117
     .line 118
@@ -2826,7 +2826,7 @@
     move-result v7
 
     .line 120
-    invoke-virtual {p0}, Lq4/j0;->C()I
+    invoke-virtual {p0}, Lt4/h0;->C()I
 
     .line 121
     .line 122
@@ -2866,7 +2866,7 @@
     move-result v7
 
     .line 138
-    invoke-static {v7, v4, v6, v8, v5}, Lq4/j0;->w(ZIIII)I
+    invoke-static {v7, v4, v6, v8, v5}, Lt4/h0;->w(ZIIII)I
 
     .line 139
     .line 140
@@ -2874,7 +2874,7 @@
     move-result v4
 
     .line 142
-    invoke-virtual {p0, p1, v3, v4, v1}, Lq4/j0;->y0(Landroid/view/View;IILq4/k0;)Z
+    invoke-virtual {p0, p1, v3, v4, v1}, Lt4/h0;->y0(Landroid/view/View;IILt4/i0;)Z
 
     .line 143
     .line 144
@@ -2892,11 +2892,11 @@
     .line 150
     .line 151
     :cond_6
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 152
     .line 153
-    invoke-virtual {v1, p1}, Landroidx/emoji2/text/h;->e(Landroid/view/View;)I
+    invoke-virtual {v1, p1}, Lf1/g;->e(Landroid/view/View;)I
 
     .line 154
     .line 155
@@ -2904,7 +2904,7 @@
     move-result v1
 
     .line 157
-    iput v1, p4, Lq4/r;->a:I
+    iput v1, p4, Le2/n;->a:I
 
     .line 158
     .line 159
@@ -2928,11 +2928,11 @@
 
     .line 168
     .line 169
-    iget v1, p0, Lq4/j0;->n:I
+    iget v1, p0, Lt4/h0;->n:I
 
     .line 170
     .line 171
-    invoke-virtual {p0}, Lq4/j0;->E()I
+    invoke-virtual {p0}, Lt4/h0;->E()I
 
     .line 172
     .line 173
@@ -2943,11 +2943,11 @@
     sub-int/2addr v1, v3
 
     .line 176
-    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 177
     .line 178
-    invoke-virtual {v3, p1}, Landroidx/emoji2/text/h;->f(Landroid/view/View;)I
+    invoke-virtual {v3, p1}, Lf1/g;->f(Landroid/view/View;)I
 
     .line 179
     .line 180
@@ -2963,7 +2963,7 @@
 
     .line 185
     :cond_7
-    invoke-virtual {p0}, Lq4/j0;->D()I
+    invoke-virtual {p0}, Lt4/h0;->D()I
 
     .line 186
     .line 187
@@ -2971,11 +2971,11 @@
     move-result v3
 
     .line 189
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 190
     .line 191
-    invoke-virtual {v1, p1}, Landroidx/emoji2/text/h;->f(Landroid/view/View;)I
+    invoke-virtual {v1, p1}, Lf1/g;->f(Landroid/view/View;)I
 
     .line 192
     .line 193
@@ -2987,7 +2987,7 @@
 
     .line 196
     :goto_3
-    iget v4, p3, Lq4/s;->f:I
+    iget v4, p3, Lt4/q;->f:I
 
     .line 197
     .line 198
@@ -2995,11 +2995,11 @@
 
     .line 199
     .line 200
-    iget p3, p3, Lq4/s;->b:I
+    iget p3, p3, Lt4/q;->b:I
 
     .line 201
     .line 202
-    iget v2, p4, Lq4/r;->a:I
+    iget v2, p4, Le2/n;->a:I
 
     .line 203
     .line 204
@@ -3011,11 +3011,11 @@
 
     .line 207
     :cond_8
-    iget v2, p3, Lq4/s;->b:I
+    iget v2, p3, Lt4/q;->b:I
 
     .line 208
     .line 209
-    iget p3, p4, Lq4/r;->a:I
+    iget p3, p4, Le2/n;->a:I
 
     .line 210
     .line 211
@@ -3026,7 +3026,7 @@
 
     .line 213
     :cond_9
-    invoke-virtual {p0}, Lq4/j0;->F()I
+    invoke-virtual {p0}, Lt4/h0;->F()I
 
     .line 214
     .line 215
@@ -3034,11 +3034,11 @@
     move-result v1
 
     .line 217
-    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 218
     .line 219
-    invoke-virtual {v3, p1}, Landroidx/emoji2/text/h;->f(Landroid/view/View;)I
+    invoke-virtual {v3, p1}, Lf1/g;->f(Landroid/view/View;)I
 
     .line 220
     .line 221
@@ -3049,7 +3049,7 @@
     add-int/2addr v3, v1
 
     .line 224
-    iget v4, p3, Lq4/s;->f:I
+    iget v4, p3, Lt4/q;->f:I
 
     .line 225
     .line 226
@@ -3057,11 +3057,11 @@
 
     .line 227
     .line 228
-    iget p3, p3, Lq4/s;->b:I
+    iget p3, p3, Lt4/q;->b:I
 
     .line 229
     .line 230
-    iget v2, p4, Lq4/r;->a:I
+    iget v2, p4, Le2/n;->a:I
 
     .line 231
     .line 232
@@ -3088,11 +3088,11 @@
 
     .line 240
     :cond_a
-    iget p3, p3, Lq4/s;->b:I
+    iget p3, p3, Lt4/q;->b:I
 
     .line 241
     .line 242
-    iget v2, p4, Lq4/r;->a:I
+    iget v2, p4, Le2/n;->a:I
 
     .line 243
     .line 244
@@ -3118,16 +3118,16 @@
 
     .line 251
     :goto_4
-    invoke-static {p1, v3, v2, v1, p3}, Lq4/j0;->N(Landroid/view/View;IIII)V
+    invoke-static {p1, v3, v2, v1, p3}, Lt4/h0;->N(Landroid/view/View;IIII)V
 
     .line 252
     .line 253
     .line 254
-    iget-object p3, v0, Lq4/k0;->a:Lq4/z0;
+    iget-object p3, v0, Lt4/i0;->a:Lt4/w0;
 
     .line 255
     .line 256
-    invoke-virtual {p3}, Lq4/z0;->h()Z
+    invoke-virtual {p3}, Lt4/w0;->h()Z
 
     .line 257
     .line 258
@@ -3139,11 +3139,11 @@
 
     .line 261
     .line 262
-    iget-object p3, v0, Lq4/k0;->a:Lq4/z0;
+    iget-object p3, v0, Lt4/i0;->a:Lt4/w0;
 
     .line 263
     .line 264
-    invoke-virtual {p3}, Lq4/z0;->k()Z
+    invoke-virtual {p3}, Lt4/w0;->k()Z
 
     .line 265
     .line 266
@@ -3156,7 +3156,7 @@
     .line 269
     .line 270
     :cond_b
-    iput-boolean p2, p4, Lq4/r;->c:Z
+    iput-boolean p2, p4, Le2/n;->c:Z
 
     .line 271
     .line 272
@@ -3169,25 +3169,25 @@
     move-result p1
 
     .line 276
-    iput-boolean p1, p4, Lq4/r;->d:Z
+    iput-boolean p1, p4, Le2/n;->d:Z
 
     .line 277
     .line 278
     return-void
 .end method
 
-.method public Y0(Lq4/p0;Lq4/v0;La2/u0;I)V
+.method public Y0(Le2/p0;Lt4/s0;Lc2/p0;I)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public final Z0(Lq4/p0;Lq4/s;)V
+.method public final Z0(Le2/p0;Lt4/q;)V
     .locals 5
 
     .line 1
-    iget-boolean v0, p2, Lq4/s;->a:Z
+    iget-boolean v0, p2, Lt4/q;->a:Z
 
     .line 2
     .line 3
@@ -3195,7 +3195,7 @@
 
     .line 4
     .line 5
-    iget-boolean v0, p2, Lq4/s;->l:Z
+    iget-boolean v0, p2, Lt4/q;->l:Z
 
     .line 6
     .line 7
@@ -3208,15 +3208,15 @@
     .line 10
     .line 11
     :cond_0
-    iget v0, p2, Lq4/s;->g:I
+    iget v0, p2, Lt4/q;->g:I
 
     .line 12
     .line 13
-    iget v1, p2, Lq4/s;->i:I
+    iget v1, p2, Lt4/q;->i:I
 
     .line 14
     .line 15
-    iget p2, p2, Lq4/s;->f:I
+    iget p2, p2, Lt4/q;->f:I
 
     .line 16
     .line 17
@@ -3230,7 +3230,7 @@
 
     .line 20
     .line 21
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 22
     .line 23
@@ -3247,11 +3247,11 @@
     .line 28
     .line 29
     :cond_1
-    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 30
     .line 31
-    invoke-virtual {v3}, Landroidx/emoji2/text/h;->h()I
+    invoke-virtual {v3}, Lf1/g;->h()I
 
     .line 32
     .line 33
@@ -3281,7 +3281,7 @@
 
     .line 43
     .line 44
-    invoke-virtual {p0, v0}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 45
     .line 46
@@ -3289,11 +3289,11 @@
     move-result-object v1
 
     .line 48
-    iget-object v4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 49
     .line 50
-    invoke-virtual {v4, v1}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v4, v1}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 51
     .line 52
@@ -3305,11 +3305,11 @@
 
     .line 55
     .line 56
-    iget-object v4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 57
     .line 58
-    invoke-virtual {v4, v1}, Landroidx/emoji2/text/h;->p(Landroid/view/View;)I
+    invoke-virtual {v4, v1}, Lf1/g;->p(Landroid/view/View;)I
 
     .line 59
     .line 60
@@ -3334,7 +3334,7 @@
     .line 68
     :cond_3
     :goto_1
-    invoke-virtual {p0, p1, v2, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->a1(Lq4/p0;II)V
+    invoke-virtual {p0, p1, v2, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->a1(Le2/p0;II)V
 
     .line 69
     .line 70
@@ -3355,7 +3355,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {p0, v0}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 78
     .line 79
@@ -3363,11 +3363,11 @@
     move-result-object v1
 
     .line 81
-    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 82
     .line 83
-    invoke-virtual {v2, v1}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v2, v1}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 84
     .line 85
@@ -3379,11 +3379,11 @@
 
     .line 88
     .line 89
-    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 90
     .line 91
-    invoke-virtual {v2, v1}, Landroidx/emoji2/text/h;->p(Landroid/view/View;)I
+    invoke-virtual {v2, v1}, Lf1/g;->p(Landroid/view/View;)I
 
     .line 92
     .line 93
@@ -3408,7 +3408,7 @@
     .line 101
     :cond_6
     :goto_3
-    invoke-virtual {p0, p1, p2, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->a1(Lq4/p0;II)V
+    invoke-virtual {p0, p1, p2, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->a1(Le2/p0;II)V
 
     .line 102
     .line 103
@@ -3428,7 +3428,7 @@
     sub-int/2addr v0, v1
 
     .line 109
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 110
     .line 111
@@ -3456,7 +3456,7 @@
 
     .line 121
     .line 122
-    invoke-virtual {p0, v1}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v1}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 123
     .line 124
@@ -3464,11 +3464,11 @@
     move-result-object v2
 
     .line 126
-    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 127
     .line 128
-    invoke-virtual {v3, v2}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v3, v2}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 129
     .line 130
@@ -3480,11 +3480,11 @@
 
     .line 133
     .line 134
-    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 135
     .line 136
-    invoke-virtual {v3, v2}, Landroidx/emoji2/text/h;->o(Landroid/view/View;)I
+    invoke-virtual {v3, v2}, Lf1/g;->o(Landroid/view/View;)I
 
     .line 137
     .line 138
@@ -3509,7 +3509,7 @@
     .line 146
     :cond_a
     :goto_5
-    invoke-virtual {p0, p1, p2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->a1(Lq4/p0;II)V
+    invoke-virtual {p0, p1, p2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->a1(Le2/p0;II)V
 
     .line 147
     .line 148
@@ -3526,7 +3526,7 @@
 
     .line 152
     .line 153
-    invoke-virtual {p0, v1}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v1}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 154
     .line 155
@@ -3534,11 +3534,11 @@
     move-result-object v3
 
     .line 157
-    iget-object v4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 158
     .line 159
-    invoke-virtual {v4, v3}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v4, v3}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 160
     .line 161
@@ -3550,11 +3550,11 @@
 
     .line 164
     .line 165
-    iget-object v4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 166
     .line 167
-    invoke-virtual {v4, v3}, Landroidx/emoji2/text/h;->o(Landroid/view/View;)I
+    invoke-virtual {v4, v3}, Lf1/g;->o(Landroid/view/View;)I
 
     .line 168
     .line 169
@@ -3579,7 +3579,7 @@
     .line 177
     :cond_d
     :goto_7
-    invoke-virtual {p0, p1, v2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->a1(Lq4/p0;II)V
+    invoke-virtual {p0, p1, v2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->a1(Le2/p0;II)V
 
     .line 178
     .line 179
@@ -3593,7 +3593,7 @@
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 2
     .line 3
@@ -3615,7 +3615,7 @@
     const/4 v0, 0x0
 
     .line 10
-    invoke-virtual {p0, v0}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 11
     .line 12
@@ -3623,7 +3623,7 @@
     move-result-object v1
 
     .line 14
-    invoke-static {v1}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v1}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 15
     .line 16
@@ -3696,7 +3696,7 @@
     return-object p1
 .end method
 
-.method public final a1(Lq4/p0;II)V
+.method public final a1(Le2/p0;II)V
     .locals 1
 
     .line 1
@@ -3721,7 +3721,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p0, p3}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, p3}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 11
     .line 12
@@ -3729,12 +3729,12 @@
     move-result-object v0
 
     .line 14
-    invoke-virtual {p0, p3}, Lq4/j0;->n0(I)V
+    invoke-virtual {p0, p3}, Lt4/h0;->n0(I)V
 
     .line 15
     .line 16
     .line 17
-    invoke-virtual {p1, v0}, Lq4/p0;->h(Landroid/view/View;)V
+    invoke-virtual {p1, v0}, Le2/p0;->j(Landroid/view/View;)V
 
     .line 18
     .line 19
@@ -3752,7 +3752,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p0, p2}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, p2}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 26
     .line 27
@@ -3760,12 +3760,12 @@
     move-result-object v0
 
     .line 29
-    invoke-virtual {p0, p2}, Lq4/j0;->n0(I)V
+    invoke-virtual {p0, p2}, Lt4/h0;->n0(I)V
 
     .line 30
     .line 31
     .line 32
-    invoke-virtual {p1, v0}, Lq4/p0;->h(Landroid/view/View;)V
+    invoke-virtual {p1, v0}, Le2/p0;->j(Landroid/view/View;)V
 
     .line 33
     .line 34
@@ -3844,7 +3844,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 2
     .line 3
@@ -3852,7 +3852,7 @@
 
     .line 4
     .line 5
-    invoke-super {p0, p1}, Lq4/j0;->c(Ljava/lang/String;)V
+    invoke-super {p0, p1}, Lt4/h0;->c(Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -3861,11 +3861,11 @@
     return-void
 .end method
 
-.method public final c1(ILq4/p0;Lq4/v0;)I
+.method public final c1(ILe2/p0;Lt4/s0;)I
     .locals 5
 
     .line 1
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 2
     .line 3
@@ -3893,14 +3893,14 @@
     .line 12
     .line 13
     .line 14
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 15
     .line 16
     const/4 v2, 0x1
 
     .line 17
-    iput-boolean v2, v0, Lq4/s;->a:Z
+    iput-boolean v2, v0, Lt4/q;->a:Z
 
     .line 18
     .line 19
@@ -3927,20 +3927,20 @@
     move-result v3
 
     .line 28
-    invoke-virtual {p0, v0, v3, v2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->f1(IIZLq4/v0;)V
+    invoke-virtual {p0, v0, v3, v2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->f1(IIZLt4/s0;)V
 
     .line 29
     .line 30
     .line 31
-    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 32
     .line 33
-    iget v4, v2, Lq4/s;->g:I
+    iget v4, v2, Lt4/q;->g:I
 
     .line 34
     .line 35
-    invoke-virtual {p0, p2, v2, p3, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    invoke-virtual {p0, p2, v2, p3, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
 
     .line 36
     .line 37
@@ -3968,23 +3968,23 @@
     .line 46
     .line 47
     :cond_3
-    iget-object p2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 48
     .line 49
     neg-int p3, p1
 
     .line 50
-    invoke-virtual {p2, p3}, Landroidx/emoji2/text/h;->q(I)V
+    invoke-virtual {p2, p3}, Lf1/g;->q(I)V
 
     .line 51
     .line 52
     .line 53
-    iget-object p2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object p2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 54
     .line 55
-    iput p1, p2, Lq4/s;->j:I
+    iput p1, p2, Lt4/q;->j:I
 
     .line 56
     .line 57
@@ -4048,7 +4048,7 @@
 
     .line 10
     .line 11
-    invoke-static {v1, p1}, Lef/b;->m(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, p1}, Li7/c;->j(Ljava/lang/String;I)Ljava/lang/String;
 
     .line 12
     .line 13
@@ -4082,7 +4082,7 @@
 
     .line 26
     .line 27
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 28
     .line 29
@@ -4099,7 +4099,7 @@
     .line 33
     :cond_3
     :goto_1
-    invoke-static {p0, p1}, Landroidx/emoji2/text/h;->b(Lq4/j0;I)Landroidx/emoji2/text/h;
+    invoke-static {p0, p1}, Lf1/g;->b(Lt4/h0;I)Lf1/g;
 
     .line 34
     .line 35
@@ -4107,15 +4107,15 @@
     move-result-object v0
 
     .line 37
-    iput-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iput-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 38
     .line 39
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:La2/u0;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:Lc2/p0;
 
     .line 40
     .line 41
-    iput-object v0, v1, La2/u0;->f:Ljava/lang/Object;
+    iput-object v0, v1, Lc2/p0;->f:Ljava/lang/Object;
 
     .line 42
     .line 43
@@ -4123,7 +4123,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {p0}, Lq4/j0;->p0()V
+    invoke-virtual {p0}, Lt4/h0;->p0()V
 
     .line 46
     .line 47
@@ -4156,7 +4156,7 @@
     return v0
 .end method
 
-.method public e0(Lq4/p0;Lq4/v0;)V
+.method public e0(Le2/p0;Lt4/s0;)V
     .locals 17
 
     .line 1
@@ -4172,7 +4172,7 @@
 
     .line 6
     .line 7
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 8
     .line 9
@@ -4192,7 +4192,7 @@
     .line 15
     .line 16
     :cond_0
-    invoke-virtual {v2}, Lq4/v0;->b()I
+    invoke-virtual {v2}, Lt4/s0;->b()I
 
     .line 17
     .line 18
@@ -4204,7 +4204,7 @@
 
     .line 21
     .line 22
-    invoke-virtual/range {p0 .. p1}, Lq4/j0;->k0(Lq4/p0;)V
+    invoke-virtual/range {p0 .. p1}, Lt4/h0;->k0(Le2/p0;)V
 
     .line 23
     .line 24
@@ -4213,7 +4213,7 @@
 
     .line 26
     :cond_1
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 27
     .line 28
@@ -4221,7 +4221,7 @@
 
     .line 29
     .line 30
-    iget v3, v3, Lq4/t;->u:I
+    iget v3, v3, Lt4/r;->u:I
 
     .line 31
     .line 32
@@ -4239,14 +4239,14 @@
     .line 37
     .line 38
     .line 39
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 40
     .line 41
     const/4 v5, 0x0
 
     .line 42
-    iput-boolean v5, v3, Lq4/s;->a:Z
+    iput-boolean v5, v3, Lt4/q;->a:Z
 
     .line 43
     .line 44
@@ -4255,7 +4255,7 @@
     .line 45
     .line 46
     .line 47
-    iget-object v3, v0, Lq4/j0;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, v0, Lt4/h0;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 48
     .line 49
@@ -4279,11 +4279,11 @@
 
     .line 57
     .line 58
-    iget-object v7, v0, Lq4/j0;->a:Ld4/e0;
+    iget-object v7, v0, Lt4/h0;->a:Lg4/e0;
 
     .line 59
     .line 60
-    iget-object v7, v7, Ld4/e0;->y:Ljava/lang/Cloneable;
+    iget-object v7, v7, Lg4/e0;->y:Ljava/lang/Cloneable;
 
     .line 61
     .line 62
@@ -4309,11 +4309,11 @@
 
     .line 71
     :cond_5
-    iget-object v7, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:La2/u0;
+    iget-object v7, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:Lc2/p0;
 
     .line 72
     .line 73
-    iget-boolean v8, v7, La2/u0;->d:Z
+    iget-boolean v8, v7, Lc2/p0;->d:Z
 
     .line 74
     .line 75
@@ -4336,7 +4336,7 @@
 
     .line 83
     .line 84
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 85
     .line 86
@@ -4352,11 +4352,11 @@
 
     .line 90
     .line 91
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 92
     .line 93
-    invoke-virtual {v8, v3}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v8, v3}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 94
     .line 95
@@ -4364,11 +4364,11 @@
     move-result v8
 
     .line 97
-    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 98
     .line 99
-    invoke-virtual {v11}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v11}, Lf1/g;->i()I
 
     .line 100
     .line 101
@@ -4380,11 +4380,11 @@
 
     .line 104
     .line 105
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 106
     .line 107
-    invoke-virtual {v8, v3}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v8, v3}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 108
     .line 109
@@ -4392,11 +4392,11 @@
     move-result v8
 
     .line 111
-    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 112
     .line 113
-    invoke-virtual {v11}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v11}, Lf1/g;->m()I
 
     .line 114
     .line 115
@@ -4409,7 +4409,7 @@
     .line 118
     .line 119
     :cond_7
-    invoke-static {v3}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v3}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 120
     .line 121
@@ -4417,7 +4417,7 @@
     move-result v8
 
     .line 123
-    invoke-virtual {v7, v3, v8}, La2/u0;->d(Landroid/view/View;I)V
+    invoke-virtual {v7, v3, v8}, Lc2/p0;->d(Landroid/view/View;I)V
 
     .line 124
     .line 125
@@ -4428,7 +4428,7 @@
     .line 128
     :cond_8
     :goto_1
-    invoke-virtual {v7}, La2/u0;->g()V
+    invoke-virtual {v7}, Lc2/p0;->g()V
 
     .line 129
     .line 130
@@ -4444,11 +4444,11 @@
     xor-int/2addr v3, v8
 
     .line 136
-    iput-boolean v3, v7, La2/u0;->c:Z
+    iput-boolean v3, v7, Lc2/p0;->c:Z
 
     .line 137
     .line 138
-    iget-boolean v3, v2, Lq4/v0;->g:Z
+    iget-boolean v3, v2, Lt4/s0;->g:Z
 
     .line 139
     .line 140
@@ -4473,7 +4473,7 @@
 
     .line 149
     .line 150
-    invoke-virtual {v2}, Lq4/v0;->b()I
+    invoke-virtual {v2}, Lt4/s0;->b()I
 
     .line 151
     .line 152
@@ -4494,11 +4494,11 @@
 
     .line 159
     .line 160
-    iput v3, v7, La2/u0;->b:I
+    iput v3, v7, Lc2/p0;->b:I
 
     .line 161
     .line 162
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 163
     .line 164
@@ -4506,7 +4506,7 @@
 
     .line 165
     .line 166
-    iget v11, v8, Lq4/t;->u:I
+    iget v11, v8, Lt4/r;->u:I
 
     .line 167
     .line 168
@@ -4514,11 +4514,11 @@
 
     .line 169
     .line 170
-    iget-boolean v3, v8, Lq4/t;->w:Z
+    iget-boolean v3, v8, Lt4/r;->w:Z
 
     .line 171
     .line 172
-    iput-boolean v3, v7, La2/u0;->c:Z
+    iput-boolean v3, v7, Lc2/p0;->c:Z
 
     .line 173
     .line 174
@@ -4526,11 +4526,11 @@
 
     .line 175
     .line 176
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 177
     .line 178
-    invoke-virtual {v3}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v3}, Lf1/g;->i()I
 
     .line 179
     .line 180
@@ -4538,18 +4538,18 @@
     move-result v3
 
     .line 182
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 183
     .line 184
-    iget v8, v8, Lq4/t;->v:I
+    iget v8, v8, Lt4/r;->v:I
 
     .line 185
     .line 186
     sub-int/2addr v3, v8
 
     .line 187
-    iput v3, v7, La2/u0;->e:I
+    iput v3, v7, Lc2/p0;->e:I
 
     .line 188
     .line 189
@@ -4558,11 +4558,11 @@
     .line 190
     .line 191
     :cond_b
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 192
     .line 193
-    invoke-virtual {v3}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v3}, Lf1/g;->m()I
 
     .line 194
     .line 195
@@ -4570,18 +4570,18 @@
     move-result v3
 
     .line 197
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 198
     .line 199
-    iget v8, v8, Lq4/t;->v:I
+    iget v8, v8, Lt4/r;->v:I
 
     .line 200
     .line 201
     add-int/2addr v3, v8
 
     .line 202
-    iput v3, v7, La2/u0;->e:I
+    iput v3, v7, Lc2/p0;->e:I
 
     .line 203
     .line 204
@@ -4610,11 +4610,11 @@
 
     .line 215
     .line 216
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 217
     .line 218
-    invoke-virtual {v8, v3}, Landroidx/emoji2/text/h;->e(Landroid/view/View;)I
+    invoke-virtual {v8, v3}, Lf1/g;->e(Landroid/view/View;)I
 
     .line 219
     .line 220
@@ -4622,11 +4622,11 @@
     move-result v8
 
     .line 222
-    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 223
     .line 224
-    invoke-virtual {v11}, Landroidx/emoji2/text/h;->n()I
+    invoke-virtual {v11}, Lf1/g;->n()I
 
     .line 225
     .line 226
@@ -4638,7 +4638,7 @@
 
     .line 229
     .line 230
-    invoke-virtual {v7}, La2/u0;->b()V
+    invoke-virtual {v7}, Lc2/p0;->b()V
 
     .line 231
     .line 232
@@ -4648,11 +4648,11 @@
     .line 234
     .line 235
     :cond_d
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 236
     .line 237
-    invoke-virtual {v8, v3}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v8, v3}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 238
     .line 239
@@ -4660,11 +4660,11 @@
     move-result v8
 
     .line 241
-    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 242
     .line 243
-    invoke-virtual {v11}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v11}, Lf1/g;->m()I
 
     .line 244
     .line 245
@@ -4679,11 +4679,11 @@
 
     .line 249
     .line 250
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 251
     .line 252
-    invoke-virtual {v3}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v3}, Lf1/g;->m()I
 
     .line 253
     .line 254
@@ -4691,11 +4691,11 @@
     move-result v3
 
     .line 256
-    iput v3, v7, La2/u0;->e:I
+    iput v3, v7, Lc2/p0;->e:I
 
     .line 257
     .line 258
-    iput-boolean v5, v7, La2/u0;->c:Z
+    iput-boolean v5, v7, Lc2/p0;->c:Z
 
     .line 259
     .line 260
@@ -4704,11 +4704,11 @@
     .line 261
     .line 262
     :cond_e
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 263
     .line 264
-    invoke-virtual {v8}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v8}, Lf1/g;->i()I
 
     .line 265
     .line 266
@@ -4716,11 +4716,11 @@
     move-result v8
 
     .line 268
-    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 269
     .line 270
-    invoke-virtual {v11, v3}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v11, v3}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 271
     .line 272
@@ -4735,11 +4735,11 @@
 
     .line 276
     .line 277
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 278
     .line 279
-    invoke-virtual {v3}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v3}, Lf1/g;->i()I
 
     .line 280
     .line 281
@@ -4747,11 +4747,11 @@
     move-result v3
 
     .line 283
-    iput v3, v7, La2/u0;->e:I
+    iput v3, v7, Lc2/p0;->e:I
 
     .line 284
     .line 285
-    iput-boolean v10, v7, La2/u0;->c:Z
+    iput-boolean v10, v7, Lc2/p0;->c:Z
 
     .line 286
     .line 287
@@ -4760,7 +4760,7 @@
     .line 288
     .line 289
     :cond_f
-    iget-boolean v8, v7, La2/u0;->c:Z
+    iget-boolean v8, v7, Lc2/p0;->c:Z
 
     .line 290
     .line 291
@@ -4768,11 +4768,11 @@
 
     .line 292
     .line 293
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 294
     .line 295
-    invoke-virtual {v8, v3}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v8, v3}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 296
     .line 297
@@ -4780,11 +4780,11 @@
     move-result v3
 
     .line 299
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 300
     .line 301
-    iget v11, v8, Landroidx/emoji2/text/h;->a:I
+    iget v11, v8, Lf1/g;->a:I
 
     .line 302
     .line 303
@@ -4799,7 +4799,7 @@
 
     .line 307
     :cond_10
-    invoke-virtual {v8}, Landroidx/emoji2/text/h;->n()I
+    invoke-virtual {v8}, Lf1/g;->n()I
 
     .line 308
     .line 309
@@ -4807,7 +4807,7 @@
     move-result v11
 
     .line 311
-    iget v8, v8, Landroidx/emoji2/text/h;->a:I
+    iget v8, v8, Lf1/g;->a:I
 
     .line 312
     .line 313
@@ -4822,11 +4822,11 @@
 
     .line 316
     :cond_11
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 317
     .line 318
-    invoke-virtual {v8, v3}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v8, v3}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 319
     .line 320
@@ -4835,7 +4835,7 @@
 
     .line 322
     :goto_3
-    iput v11, v7, La2/u0;->e:I
+    iput v11, v7, Lc2/p0;->e:I
 
     .line 323
     .line 324
@@ -4844,7 +4844,7 @@
     .line 325
     .line 326
     :cond_12
-    invoke-virtual {v0}, Lq4/j0;->v()I
+    invoke-virtual {v0}, Lt4/h0;->v()I
 
     .line 327
     .line 328
@@ -4856,7 +4856,7 @@
 
     .line 331
     .line 332
-    invoke-virtual {v0, v5}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {v0, v5}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 333
     .line 334
@@ -4864,7 +4864,7 @@
     move-result-object v3
 
     .line 336
-    invoke-static {v3}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v3}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 337
     .line 338
@@ -4910,12 +4910,12 @@
 
     .line 354
     :goto_5
-    iput-boolean v3, v7, La2/u0;->c:Z
+    iput-boolean v3, v7, Lc2/p0;->c:Z
 
     .line 355
     .line 356
     :cond_15
-    invoke-virtual {v7}, La2/u0;->b()V
+    invoke-virtual {v7}, Lc2/p0;->b()V
 
     .line 357
     .line 358
@@ -4929,7 +4929,7 @@
 
     .line 362
     .line 363
-    iput-boolean v3, v7, La2/u0;->c:Z
+    iput-boolean v3, v7, Lc2/p0;->c:Z
 
     .line 364
     .line 365
@@ -4937,11 +4937,11 @@
 
     .line 366
     .line 367
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 368
     .line 369
-    invoke-virtual {v3}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v3}, Lf1/g;->i()I
 
     .line 370
     .line 371
@@ -4956,7 +4956,7 @@
     sub-int/2addr v3, v8
 
     .line 376
-    iput v3, v7, La2/u0;->e:I
+    iput v3, v7, Lc2/p0;->e:I
 
     .line 377
     .line 378
@@ -4965,11 +4965,11 @@
     .line 379
     .line 380
     :cond_17
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 381
     .line 382
-    invoke-virtual {v3}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v3}, Lf1/g;->m()I
 
     .line 383
     .line 384
@@ -4984,7 +4984,7 @@
     add-int/2addr v3, v8
 
     .line 389
-    iput v3, v7, La2/u0;->e:I
+    iput v3, v7, Lc2/p0;->e:I
 
     .line 390
     .line 391
@@ -5004,7 +5004,7 @@
     .line 397
     :cond_19
     :goto_7
-    invoke-virtual {v0}, Lq4/j0;->v()I
+    invoke-virtual {v0}, Lt4/h0;->v()I
 
     .line 398
     .line 399
@@ -5021,7 +5021,7 @@
     .line 404
     .line 405
     :cond_1a
-    iget-object v3, v0, Lq4/j0;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, v0, Lt4/h0;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 406
     .line 407
@@ -5045,11 +5045,11 @@
 
     .line 415
     .line 416
-    iget-object v8, v0, Lq4/j0;->a:Ld4/e0;
+    iget-object v8, v0, Lt4/h0;->a:Lg4/e0;
 
     .line 417
     .line 418
-    iget-object v8, v8, Ld4/e0;->y:Ljava/lang/Cloneable;
+    iget-object v8, v8, Lg4/e0;->y:Ljava/lang/Cloneable;
 
     .line 419
     .line 420
@@ -5087,15 +5087,15 @@
     move-result-object v8
 
     .line 435
-    check-cast v8, Lq4/k0;
+    check-cast v8, Lt4/i0;
 
     .line 436
     .line 437
-    iget-object v11, v8, Lq4/k0;->a:Lq4/z0;
+    iget-object v11, v8, Lt4/i0;->a:Lt4/w0;
 
     .line 438
     .line 439
-    invoke-virtual {v11}, Lq4/z0;->h()Z
+    invoke-virtual {v11}, Lt4/w0;->h()Z
 
     .line 440
     .line 441
@@ -5107,11 +5107,11 @@
 
     .line 444
     .line 445
-    iget-object v11, v8, Lq4/k0;->a:Lq4/z0;
+    iget-object v11, v8, Lt4/i0;->a:Lt4/w0;
 
     .line 446
     .line 447
-    invoke-virtual {v11}, Lq4/z0;->b()I
+    invoke-virtual {v11}, Lt4/w0;->b()I
 
     .line 448
     .line 449
@@ -5123,11 +5123,11 @@
 
     .line 452
     .line 453
-    iget-object v8, v8, Lq4/k0;->a:Lq4/z0;
+    iget-object v8, v8, Lt4/i0;->a:Lt4/w0;
 
     .line 454
     .line 455
-    invoke-virtual {v8}, Lq4/z0;->b()I
+    invoke-virtual {v8}, Lt4/w0;->b()I
 
     .line 456
     .line 457
@@ -5135,7 +5135,7 @@
     move-result v8
 
     .line 459
-    invoke-virtual {v2}, Lq4/v0;->b()I
+    invoke-virtual {v2}, Lt4/s0;->b()I
 
     .line 460
     .line 461
@@ -5147,7 +5147,7 @@
 
     .line 464
     .line 465
-    invoke-static {v3}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v3}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 466
     .line 467
@@ -5155,7 +5155,7 @@
     move-result v8
 
     .line 469
-    invoke-virtual {v7, v3, v8}, La2/u0;->d(Landroid/view/View;I)V
+    invoke-virtual {v7, v3, v8}, Lc2/p0;->d(Landroid/view/View;I)V
 
     .line 470
     .line 471
@@ -5181,11 +5181,11 @@
 
     .line 481
     :cond_1f
-    iget-boolean v3, v7, La2/u0;->c:Z
+    iget-boolean v3, v7, Lc2/p0;->c:Z
 
     .line 482
     .line 483
-    invoke-virtual {v0, v1, v2, v3, v8}, Landroidx/recyclerview/widget/LinearLayoutManager;->R0(Lq4/p0;Lq4/v0;ZZ)Landroid/view/View;
+    invoke-virtual {v0, v1, v2, v3, v8}, Landroidx/recyclerview/widget/LinearLayoutManager;->R0(Le2/p0;Lt4/s0;ZZ)Landroid/view/View;
 
     .line 484
     .line 485
@@ -5197,7 +5197,7 @@
 
     .line 488
     .line 489
-    invoke-static {v3}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v3}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 490
     .line 491
@@ -5205,12 +5205,12 @@
     move-result v8
 
     .line 493
-    invoke-virtual {v7, v3, v8}, La2/u0;->c(Landroid/view/View;I)V
+    invoke-virtual {v7, v3, v8}, Lc2/p0;->c(Landroid/view/View;I)V
 
     .line 494
     .line 495
     .line 496
-    iget-boolean v8, v2, Lq4/v0;->g:Z
+    iget-boolean v8, v2, Lt4/s0;->g:Z
 
     .line 497
     .line 498
@@ -5230,11 +5230,11 @@
 
     .line 505
     .line 506
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 507
     .line 508
-    invoke-virtual {v8, v3}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v8, v3}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 509
     .line 510
@@ -5242,11 +5242,11 @@
     move-result v8
 
     .line 512
-    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 513
     .line 514
-    invoke-virtual {v11, v3}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v11, v3}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 515
     .line 516
@@ -5254,11 +5254,11 @@
     move-result v3
 
     .line 518
-    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 519
     .line 520
-    invoke-virtual {v11}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v11}, Lf1/g;->m()I
 
     .line 521
     .line 522
@@ -5266,11 +5266,11 @@
     move-result v11
 
     .line 524
-    iget-object v12, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v12, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 525
     .line 526
-    invoke-virtual {v12}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v12}, Lf1/g;->i()I
 
     .line 527
     .line 528
@@ -5325,7 +5325,7 @@
     .line 547
     .line 548
     :cond_22
-    iget-boolean v3, v7, La2/u0;->c:Z
+    iget-boolean v3, v7, Lc2/p0;->c:Z
 
     .line 549
     .line 550
@@ -5337,7 +5337,7 @@
 
     .line 553
     :cond_23
-    iput v11, v7, La2/u0;->e:I
+    iput v11, v7, Lc2/p0;->e:I
 
     .line 554
     .line 555
@@ -5346,7 +5346,7 @@
     .line 556
     :cond_24
     :goto_b
-    invoke-virtual {v7}, La2/u0;->b()V
+    invoke-virtual {v7}, Lc2/p0;->b()V
 
     .line 557
     .line 558
@@ -5359,7 +5359,7 @@
 
     .line 562
     .line 563
-    invoke-virtual {v2}, Lq4/v0;->b()I
+    invoke-virtual {v2}, Lt4/s0;->b()I
 
     .line 564
     .line 565
@@ -5378,23 +5378,23 @@
 
     .line 570
     :goto_c
-    iput v3, v7, La2/u0;->b:I
+    iput v3, v7, Lc2/p0;->b:I
 
     .line 571
     .line 572
     :cond_26
     :goto_d
-    iput-boolean v10, v7, La2/u0;->d:Z
+    iput-boolean v10, v7, Lc2/p0;->d:Z
 
     .line 573
     .line 574
     :cond_27
     :goto_e
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 575
     .line 576
-    iget v8, v3, Lq4/s;->j:I
+    iget v8, v3, Lt4/q;->j:I
 
     .line 577
     .line 578
@@ -5413,7 +5413,7 @@
 
     .line 583
     :goto_f
-    iput v8, v3, Lq4/s;->f:I
+    iput v8, v3, Lt4/q;->f:I
 
     .line 584
     .line 585
@@ -5429,7 +5429,7 @@
 
     .line 590
     .line 591
-    invoke-virtual {v0, v2, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->E0(Lq4/v0;[I)V
+    invoke-virtual {v0, v2, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->E0(Lt4/s0;[I)V
 
     .line 592
     .line 593
@@ -5446,11 +5446,11 @@
     move-result v8
 
     .line 600
-    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v11, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 601
     .line 602
-    invoke-virtual {v11}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v11}, Lf1/g;->m()I
 
     .line 603
     .line 604
@@ -5473,11 +5473,11 @@
     move-result v3
 
     .line 613
-    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v8, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 614
     .line 615
-    invoke-virtual {v8}, Landroidx/emoji2/text/h;->j()I
+    invoke-virtual {v8}, Lf1/g;->j()I
 
     .line 616
     .line 617
@@ -5488,7 +5488,7 @@
     add-int/2addr v8, v3
 
     .line 620
-    iget-boolean v3, v2, Lq4/v0;->g:Z
+    iget-boolean v3, v2, Lt4/s0;->g:Z
 
     .line 621
     .line 622
@@ -5532,11 +5532,11 @@
 
     .line 641
     .line 642
-    iget-object v9, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v9, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 643
     .line 644
-    invoke-virtual {v9}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v9}, Lf1/g;->i()I
 
     .line 645
     .line 646
@@ -5544,11 +5544,11 @@
     move-result v9
 
     .line 648
-    iget-object v12, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v12, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 649
     .line 650
-    invoke-virtual {v12, v3}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v12, v3}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 651
     .line 652
@@ -5571,11 +5571,11 @@
 
     .line 659
     :cond_29
-    iget-object v9, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v9, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 660
     .line 661
-    invoke-virtual {v9, v3}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v9, v3}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 662
     .line 663
@@ -5583,11 +5583,11 @@
     move-result v3
 
     .line 665
-    iget-object v9, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v9, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 666
     .line 667
-    invoke-virtual {v9}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v9}, Lf1/g;->m()I
 
     .line 668
     .line 669
@@ -5622,7 +5622,7 @@
     .line 680
     :cond_2b
     :goto_12
-    iget-boolean v3, v7, La2/u0;->c:Z
+    iget-boolean v3, v7, Lc2/p0;->c:Z
 
     .line 681
     .line 682
@@ -5656,25 +5656,25 @@
     .line 694
     :cond_2e
     :goto_13
-    invoke-virtual {v0, v1, v2, v7, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->Y0(Lq4/p0;Lq4/v0;La2/u0;I)V
+    invoke-virtual {v0, v1, v2, v7, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->Y0(Le2/p0;Lt4/s0;Lc2/p0;I)V
 
     .line 695
     .line 696
     .line 697
-    invoke-virtual/range {p0 .. p1}, Lq4/j0;->p(Lq4/p0;)V
+    invoke-virtual/range {p0 .. p1}, Lt4/h0;->p(Le2/p0;)V
 
     .line 698
     .line 699
     .line 700
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 701
     .line 702
-    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 703
     .line 704
-    invoke-virtual {v4}, Landroidx/emoji2/text/h;->k()I
+    invoke-virtual {v4}, Lf1/g;->k()I
 
     .line 705
     .line 706
@@ -5686,11 +5686,11 @@
 
     .line 709
     .line 710
-    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 711
     .line 712
-    invoke-virtual {v4}, Landroidx/emoji2/text/h;->h()I
+    invoke-virtual {v4}, Lf1/g;->h()I
 
     .line 713
     .line 714
@@ -5713,11 +5713,11 @@
 
     .line 721
     :goto_14
-    iput-boolean v4, v3, Lq4/s;->l:Z
+    iput-boolean v4, v3, Lt4/q;->l:Z
 
     .line 722
     .line 723
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 724
     .line 725
@@ -5726,15 +5726,15 @@
     .line 726
     .line 727
     .line 728
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 729
     .line 730
-    iput v5, v3, Lq4/s;->i:I
+    iput v5, v3, Lt4/q;->i:I
 
     .line 731
     .line 732
-    iget-boolean v3, v7, La2/u0;->c:Z
+    iget-boolean v3, v7, Lc2/p0;->c:Z
 
     .line 733
     .line 734
@@ -5742,11 +5742,11 @@
 
     .line 735
     .line 736
-    iget v3, v7, La2/u0;->b:I
+    iget v3, v7, Lc2/p0;->b:I
 
     .line 737
     .line 738
-    iget v4, v7, La2/u0;->e:I
+    iget v4, v7, Lc2/p0;->e:I
 
     .line 739
     .line 740
@@ -5755,32 +5755,32 @@
     .line 741
     .line 742
     .line 743
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 744
     .line 745
-    iput v11, v3, Lq4/s;->h:I
+    iput v11, v3, Lt4/q;->h:I
 
     .line 746
     .line 747
-    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
 
     .line 748
     .line 749
     .line 750
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 751
     .line 752
-    iget v4, v3, Lq4/s;->b:I
+    iget v4, v3, Lt4/q;->b:I
 
     .line 753
     .line 754
-    iget v9, v3, Lq4/s;->d:I
+    iget v9, v3, Lt4/q;->d:I
 
     .line 755
     .line 756
-    iget v3, v3, Lq4/s;->c:I
+    iget v3, v3, Lt4/q;->c:I
 
     .line 757
     .line 758
@@ -5792,11 +5792,11 @@
 
     .line 761
     :cond_30
-    iget v3, v7, La2/u0;->b:I
+    iget v3, v7, Lc2/p0;->b:I
 
     .line 762
     .line 763
-    iget v11, v7, La2/u0;->e:I
+    iget v11, v7, Lc2/p0;->e:I
 
     .line 764
     .line 765
@@ -5805,43 +5805,43 @@
     .line 766
     .line 767
     .line 768
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 769
     .line 770
-    iput v8, v3, Lq4/s;->h:I
+    iput v8, v3, Lt4/q;->h:I
 
     .line 771
     .line 772
-    iget v8, v3, Lq4/s;->d:I
+    iget v8, v3, Lt4/q;->d:I
 
     .line 773
     .line 774
-    iget v11, v3, Lq4/s;->e:I
+    iget v11, v3, Lt4/q;->e:I
 
     .line 775
     .line 776
     add-int/2addr v8, v11
 
     .line 777
-    iput v8, v3, Lq4/s;->d:I
+    iput v8, v3, Lt4/q;->d:I
 
     .line 778
     .line 779
-    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
 
     .line 780
     .line 781
     .line 782
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 783
     .line 784
-    iget v8, v3, Lq4/s;->b:I
+    iget v8, v3, Lt4/q;->b:I
 
     .line 785
     .line 786
-    iget v3, v3, Lq4/s;->c:I
+    iget v3, v3, Lt4/q;->c:I
 
     .line 787
     .line 788
@@ -5854,24 +5854,24 @@
     .line 791
     .line 792
     .line 793
-    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 794
     .line 795
-    iput v3, v4, Lq4/s;->h:I
+    iput v3, v4, Lt4/q;->h:I
 
     .line 796
     .line 797
-    invoke-virtual {v0, v1, v4, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    invoke-virtual {v0, v1, v4, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
 
     .line 798
     .line 799
     .line 800
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 801
     .line 802
-    iget v4, v3, Lq4/s;->b:I
+    iget v4, v3, Lt4/q;->b:I
 
     .line 803
     .line 804
@@ -5879,11 +5879,11 @@
 
     .line 805
     :cond_31
-    iget v3, v7, La2/u0;->b:I
+    iget v3, v7, Lc2/p0;->b:I
 
     .line 806
     .line 807
-    iget v4, v7, La2/u0;->e:I
+    iget v4, v7, Lc2/p0;->e:I
 
     .line 808
     .line 809
@@ -5892,32 +5892,32 @@
     .line 810
     .line 811
     .line 812
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 813
     .line 814
-    iput v8, v3, Lq4/s;->h:I
+    iput v8, v3, Lt4/q;->h:I
 
     .line 815
     .line 816
-    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
 
     .line 817
     .line 818
     .line 819
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 820
     .line 821
-    iget v8, v3, Lq4/s;->b:I
+    iget v8, v3, Lt4/q;->b:I
 
     .line 822
     .line 823
-    iget v4, v3, Lq4/s;->d:I
+    iget v4, v3, Lt4/q;->d:I
 
     .line 824
     .line 825
-    iget v3, v3, Lq4/s;->c:I
+    iget v3, v3, Lt4/q;->c:I
 
     .line 826
     .line 827
@@ -5929,11 +5929,11 @@
 
     .line 830
     :cond_32
-    iget v3, v7, La2/u0;->b:I
+    iget v3, v7, Lc2/p0;->b:I
 
     .line 831
     .line 832
-    iget v9, v7, La2/u0;->e:I
+    iget v9, v7, Lc2/p0;->e:I
 
     .line 833
     .line 834
@@ -5942,43 +5942,43 @@
     .line 835
     .line 836
     .line 837
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 838
     .line 839
-    iput v11, v3, Lq4/s;->h:I
+    iput v11, v3, Lt4/q;->h:I
 
     .line 840
     .line 841
-    iget v9, v3, Lq4/s;->d:I
+    iget v9, v3, Lt4/q;->d:I
 
     .line 842
     .line 843
-    iget v11, v3, Lq4/s;->e:I
+    iget v11, v3, Lt4/q;->e:I
 
     .line 844
     .line 845
     add-int/2addr v9, v11
 
     .line 846
-    iput v9, v3, Lq4/s;->d:I
+    iput v9, v3, Lt4/q;->d:I
 
     .line 847
     .line 848
-    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
 
     .line 849
     .line 850
     .line 851
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 852
     .line 853
-    iget v9, v3, Lq4/s;->b:I
+    iget v9, v3, Lt4/q;->b:I
 
     .line 854
     .line 855
-    iget v3, v3, Lq4/s;->c:I
+    iget v3, v3, Lt4/q;->c:I
 
     .line 856
     .line 857
@@ -5991,24 +5991,24 @@
     .line 860
     .line 861
     .line 862
-    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 863
     .line 864
-    iput v3, v4, Lq4/s;->h:I
+    iput v3, v4, Lt4/q;->h:I
 
     .line 865
     .line 866
-    invoke-virtual {v0, v1, v4, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    invoke-virtual {v0, v1, v4, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
 
     .line 867
     .line 868
     .line 869
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 870
     .line 871
-    iget v8, v3, Lq4/s;->b:I
+    iget v8, v3, Lt4/q;->b:I
 
     .line 872
     .line 873
@@ -6018,7 +6018,7 @@
     .line 874
     :cond_34
     :goto_15
-    invoke-virtual {v0}, Lq4/j0;->v()I
+    invoke-virtual {v0}, Lt4/h0;->v()I
 
     .line 875
     .line 876
@@ -6045,7 +6045,7 @@
 
     .line 886
     .line 887
-    invoke-virtual {v0, v8, v1, v2, v10}, Landroidx/recyclerview/widget/LinearLayoutManager;->S0(ILq4/p0;Lq4/v0;Z)I
+    invoke-virtual {v0, v8, v1, v2, v10}, Landroidx/recyclerview/widget/LinearLayoutManager;->S0(ILe2/p0;Lt4/s0;Z)I
 
     .line 888
     .line 889
@@ -6059,7 +6059,7 @@
     add-int/2addr v8, v3
 
     .line 893
-    invoke-virtual {v0, v4, v1, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->T0(ILq4/p0;Lq4/v0;Z)I
+    invoke-virtual {v0, v4, v1, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->T0(ILe2/p0;Lt4/s0;Z)I
 
     .line 894
     .line 895
@@ -6078,7 +6078,7 @@
 
     .line 900
     :cond_35
-    invoke-virtual {v0, v4, v1, v2, v10}, Landroidx/recyclerview/widget/LinearLayoutManager;->T0(ILq4/p0;Lq4/v0;Z)I
+    invoke-virtual {v0, v4, v1, v2, v10}, Landroidx/recyclerview/widget/LinearLayoutManager;->T0(ILe2/p0;Lt4/s0;Z)I
 
     .line 901
     .line 902
@@ -6092,7 +6092,7 @@
     add-int/2addr v8, v3
 
     .line 906
-    invoke-virtual {v0, v8, v1, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->S0(ILq4/p0;Lq4/v0;Z)I
+    invoke-virtual {v0, v8, v1, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->S0(ILe2/p0;Lt4/s0;Z)I
 
     .line 907
     .line 908
@@ -6105,7 +6105,7 @@
     .line 911
     :cond_36
     :goto_17
-    iget-boolean v3, v2, Lq4/v0;->k:Z
+    iget-boolean v3, v2, Lt4/s0;->k:Z
 
     .line 912
     .line 913
@@ -6113,7 +6113,7 @@
 
     .line 914
     .line 915
-    invoke-virtual {v0}, Lq4/j0;->v()I
+    invoke-virtual {v0}, Lt4/h0;->v()I
 
     .line 916
     .line 917
@@ -6125,7 +6125,7 @@
 
     .line 920
     .line 921
-    iget-boolean v3, v2, Lq4/v0;->g:Z
+    iget-boolean v3, v2, Lt4/s0;->g:Z
 
     .line 922
     .line 923
@@ -6150,334 +6150,338 @@
     .line 932
     .line 933
     :cond_37
-    iget-object v3, v1, Lq4/p0;->d:Ljava/util/List;
+    iget-object v3, v1, Le2/p0;->f:Ljava/lang/Object;
 
     .line 934
     .line 935
-    invoke-interface {v3}, Ljava/util/List;->size()I
+    check-cast v3, Ljava/util/List;
 
     .line 936
     .line 937
+    invoke-interface {v3}, Ljava/util/List;->size()I
+
     .line 938
+    .line 939
+    .line 940
     move-result v9
 
-    .line 939
-    invoke-virtual {v0, v5}, Lq4/j0;->u(I)Landroid/view/View;
-
-    .line 940
     .line 941
+    invoke-virtual {v0, v5}, Lt4/h0;->u(I)Landroid/view/View;
+
     .line 942
+    .line 943
+    .line 944
     move-result-object v11
 
-    .line 943
-    invoke-static {v11}, Lq4/j0;->G(Landroid/view/View;)I
-
-    .line 944
     .line 945
+    invoke-static {v11}, Lt4/h0;->G(Landroid/view/View;)I
+
     .line 946
+    .line 947
+    .line 948
     move-result v11
 
-    .line 947
+    .line 949
     move v12, v5
 
-    .line 948
+    .line 950
     move v13, v12
 
-    .line 949
+    .line 951
     move v14, v13
 
-    .line 950
+    .line 952
     :goto_18
     if-ge v12, v9, :cond_3b
 
-    .line 951
-    .line 952
-    invoke-interface {v3, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
     .line 953
     .line 954
+    invoke-interface {v3, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
     .line 955
+    .line 956
+    .line 957
     move-result-object v15
 
-    .line 956
-    check-cast v15, Lq4/z0;
-
-    .line 957
     .line 958
-    invoke-virtual {v15}, Lq4/z0;->h()Z
+    check-cast v15, Lt4/w0;
 
     .line 959
     .line 960
+    invoke-virtual {v15}, Lt4/w0;->h()Z
+
     .line 961
+    .line 962
+    .line 963
     move-result v16
 
-    .line 962
-    iget-object v10, v15, Lq4/z0;->a:Landroid/view/View;
-
-    .line 963
     .line 964
-    if-eqz v16, :cond_38
+    iget-object v10, v15, Lt4/w0;->a:Landroid/view/View;
 
     .line 965
     .line 966
-    goto :goto_1a
+    if-eqz v16, :cond_38
 
     .line 967
-    :cond_38
-    invoke-virtual {v15}, Lq4/z0;->b()I
-
     .line 968
+    goto :goto_1a
+
     .line 969
+    :cond_38
+    invoke-virtual {v15}, Lt4/w0;->b()I
+
     .line 970
+    .line 971
+    .line 972
     move-result v15
 
-    .line 971
+    .line 973
     if-ge v15, v11, :cond_39
 
-    .line 972
-    .line 973
+    .line 974
+    .line 975
     const/4 v15, 0x1
 
-    .line 974
+    .line 976
     goto :goto_19
 
-    .line 975
+    .line 977
     :cond_39
     move v15, v5
 
-    .line 976
+    .line 978
     :goto_19
     iget-boolean v6, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->u:Z
 
-    .line 977
-    .line 978
-    if-eq v15, v6, :cond_3a
-
     .line 979
     .line 980
-    iget-object v6, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    if-eq v15, v6, :cond_3a
 
     .line 981
     .line 982
-    invoke-virtual {v6, v10}, Landroidx/emoji2/text/h;->e(Landroid/view/View;)I
+    iget-object v6, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 983
     .line 984
+    invoke-virtual {v6, v10}, Lf1/g;->e(Landroid/view/View;)I
+
     .line 985
+    .line 986
+    .line 987
     move-result v6
 
-    .line 986
+    .line 988
     add-int/2addr v13, v6
 
-    .line 987
+    .line 989
     goto :goto_1a
 
-    .line 988
-    :cond_3a
-    iget-object v6, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
-
-    .line 989
     .line 990
-    invoke-virtual {v6, v10}, Landroidx/emoji2/text/h;->e(Landroid/view/View;)I
+    :cond_3a
+    iget-object v6, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 991
     .line 992
+    invoke-virtual {v6, v10}, Lf1/g;->e(Landroid/view/View;)I
+
     .line 993
+    .line 994
+    .line 995
     move-result v6
 
-    .line 994
+    .line 996
     add-int/2addr v14, v6
 
-    .line 995
+    .line 997
     :goto_1a
     add-int/lit8 v12, v12, 0x1
 
-    .line 996
-    .line 997
+    .line 998
+    .line 999
     const/4 v10, 0x1
 
-    .line 998
+    .line 1000
     goto :goto_18
 
-    .line 999
-    :cond_3b
-    iget-object v6, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
-
-    .line 1000
     .line 1001
-    iput-object v3, v6, Lq4/s;->k:Ljava/util/List;
+    :cond_3b
+    iget-object v6, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 1002
     .line 1003
-    if-lez v13, :cond_3c
+    iput-object v3, v6, Lt4/q;->k:Ljava/util/List;
 
     .line 1004
     .line 1005
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->V0()Landroid/view/View;
+    if-lez v13, :cond_3c
 
     .line 1006
     .line 1007
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->V0()Landroid/view/View;
+
     .line 1008
+    .line 1009
+    .line 1010
     move-result-object v3
 
-    .line 1009
-    invoke-static {v3}, Lq4/j0;->G(Landroid/view/View;)I
-
-    .line 1010
     .line 1011
+    invoke-static {v3}, Lt4/h0;->G(Landroid/view/View;)I
+
     .line 1012
+    .line 1013
+    .line 1014
     move-result v3
 
-    .line 1013
+    .line 1015
     invoke-virtual {v0, v3, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->h1(II)V
 
-    .line 1014
-    .line 1015
     .line 1016
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
-
     .line 1017
     .line 1018
-    iput v13, v3, Lq4/s;->h:I
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 1019
     .line 1020
-    iput v5, v3, Lq4/s;->c:I
+    iput v13, v3, Lt4/q;->h:I
 
     .line 1021
     .line 1022
-    const/4 v4, 0x0
+    iput v5, v3, Lt4/q;->c:I
 
     .line 1023
-    invoke-virtual {v3, v4}, Lq4/s;->a(Landroid/view/View;)V
-
     .line 1024
-    .line 1025
-    .line 1026
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    const/4 v4, 0x0
 
+    .line 1025
+    invoke-virtual {v3, v4}, Lt4/q;->a(Landroid/view/View;)V
+
+    .line 1026
     .line 1027
     .line 1028
-    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 1029
     .line 1030
+    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
+
     .line 1031
+    .line 1032
+    .line 1033
     :cond_3c
     if-lez v14, :cond_3d
 
-    .line 1032
-    .line 1033
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->U0()Landroid/view/View;
-
     .line 1034
     .line 1035
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->U0()Landroid/view/View;
+
     .line 1036
+    .line 1037
+    .line 1038
     move-result-object v3
 
-    .line 1037
-    invoke-static {v3}, Lq4/j0;->G(Landroid/view/View;)I
-
-    .line 1038
     .line 1039
+    invoke-static {v3}, Lt4/h0;->G(Landroid/view/View;)I
+
     .line 1040
+    .line 1041
+    .line 1042
     move-result v3
 
-    .line 1041
+    .line 1043
     invoke-virtual {v0, v3, v8}, Landroidx/recyclerview/widget/LinearLayoutManager;->g1(II)V
 
-    .line 1042
-    .line 1043
     .line 1044
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
-
     .line 1045
     .line 1046
-    iput v14, v3, Lq4/s;->h:I
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 1047
     .line 1048
-    iput v5, v3, Lq4/s;->c:I
+    iput v14, v3, Lt4/q;->h:I
 
     .line 1049
     .line 1050
-    const/4 v4, 0x0
+    iput v5, v3, Lt4/q;->c:I
 
     .line 1051
-    invoke-virtual {v3, v4}, Lq4/s;->a(Landroid/view/View;)V
-
     .line 1052
-    .line 1053
-    .line 1054
-    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    const/4 v4, 0x0
 
+    .line 1053
+    invoke-virtual {v3, v4}, Lt4/q;->a(Landroid/view/View;)V
+
+    .line 1054
     .line 1055
     .line 1056
-    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Lq4/p0;Lq4/s;Lq4/v0;Z)I
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 1057
     .line 1058
+    invoke-virtual {v0, v1, v3, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->L0(Le2/p0;Lt4/q;Lt4/s0;Z)I
+
     .line 1059
+    .line 1060
+    .line 1061
     goto :goto_1b
 
-    .line 1060
+    .line 1062
     :cond_3d
     const/4 v4, 0x0
 
-    .line 1061
-    :goto_1b
-    iget-object v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
-
-    .line 1062
     .line 1063
-    iput-object v4, v1, Lq4/s;->k:Ljava/util/List;
+    :goto_1b
+    iget-object v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 1064
     .line 1065
-    :cond_3e
-    :goto_1c
-    iget-boolean v1, v2, Lq4/v0;->g:Z
+    iput-object v4, v1, Lt4/q;->k:Ljava/util/List;
 
     .line 1066
     .line 1067
-    if-nez v1, :cond_3f
+    :cond_3e
+    :goto_1c
+    iget-boolean v1, v2, Lt4/s0;->g:Z
 
     .line 1068
     .line 1069
-    iget-object v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    if-nez v1, :cond_3f
 
     .line 1070
     .line 1071
-    invoke-virtual {v1}, Landroidx/emoji2/text/h;->n()I
+    iget-object v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 1072
     .line 1073
+    invoke-virtual {v1}, Lf1/g;->n()I
+
     .line 1074
+    .line 1075
+    .line 1076
     move-result v2
 
-    .line 1075
-    iput v2, v1, Landroidx/emoji2/text/h;->a:I
-
-    .line 1076
     .line 1077
-    goto :goto_1d
+    iput v2, v1, Lf1/g;->a:I
 
     .line 1078
-    :cond_3f
-    invoke-virtual {v7}, La2/u0;->g()V
-
     .line 1079
+    goto :goto_1d
+
     .line 1080
+    :cond_3f
+    invoke-virtual {v7}, Lc2/p0;->g()V
+
     .line 1081
+    .line 1082
+    .line 1083
     :goto_1d
     iget-boolean v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->v:Z
 
-    .line 1082
-    .line 1083
-    iput-boolean v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->s:Z
-
     .line 1084
     .line 1085
+    iput-boolean v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->s:Z
+
+    .line 1086
+    .line 1087
     return-void
 .end method
 
@@ -6509,7 +6513,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Lq4/j0;->p0()V
+    invoke-virtual {p0}, Lt4/h0;->p0()V
 
     .line 13
     .line 14
@@ -6517,14 +6521,14 @@
     return-void
 .end method
 
-.method public f0(Lq4/v0;)V
+.method public f0(Lt4/s0;)V
     .locals 0
 
     .line 1
     const/4 p1, 0x0
 
     .line 2
-    iput-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iput-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 3
     .line 4
@@ -6543,11 +6547,11 @@
 
     .line 10
     .line 11
-    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:La2/u0;
+    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->A:Lc2/p0;
 
     .line 12
     .line 13
-    invoke-virtual {p1}, La2/u0;->g()V
+    invoke-virtual {p1}, Lc2/p0;->g()V
 
     .line 14
     .line 15
@@ -6555,19 +6559,19 @@
     return-void
 .end method
 
-.method public final f1(IIZLq4/v0;)V
+.method public final f1(IIZLt4/s0;)V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 2
     .line 3
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 4
     .line 5
-    invoke-virtual {v1}, Landroidx/emoji2/text/h;->k()I
+    invoke-virtual {v1}, Lf1/g;->k()I
 
     .line 6
     .line 7
@@ -6585,11 +6589,11 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 14
     .line 15
-    invoke-virtual {v1}, Landroidx/emoji2/text/h;->h()I
+    invoke-virtual {v1}, Lf1/g;->h()I
 
     .line 16
     .line 17
@@ -6612,15 +6616,15 @@
 
     .line 24
     :goto_0
-    iput-boolean v1, v0, Lq4/s;->l:Z
+    iput-boolean v1, v0, Lt4/q;->l:Z
 
     .line 25
     .line 26
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 27
     .line 28
-    iput p1, v0, Lq4/s;->f:I
+    iput p1, v0, Lt4/q;->f:I
 
     .line 29
     .line 30
@@ -6636,7 +6640,7 @@
 
     .line 35
     .line 36
-    invoke-virtual {p0, p4, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->E0(Lq4/v0;[I)V
+    invoke-virtual {p0, p4, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->E0(Lt4/s0;[I)V
 
     .line 37
     .line 38
@@ -6673,7 +6677,7 @@
 
     .line 54
     :cond_1
-    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 55
     .line 56
@@ -6692,7 +6696,7 @@
 
     .line 61
     :goto_1
-    iput v1, p1, Lq4/s;->h:I
+    iput v1, p1, Lt4/q;->h:I
 
     .line 62
     .line 63
@@ -6708,7 +6712,7 @@
 
     .line 67
     :goto_2
-    iput p4, p1, Lq4/s;->i:I
+    iput p4, p1, Lt4/q;->i:I
 
     .line 68
     .line 69
@@ -6719,11 +6723,11 @@
 
     .line 71
     .line 72
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 73
     .line 74
-    invoke-virtual {v0}, Landroidx/emoji2/text/h;->j()I
+    invoke-virtual {v0}, Lf1/g;->j()I
 
     .line 75
     .line 76
@@ -6734,7 +6738,7 @@
     add-int/2addr v0, v1
 
     .line 79
-    iput v0, p1, Lq4/s;->h:I
+    iput v0, p1, Lt4/q;->h:I
 
     .line 80
     .line 81
@@ -6746,7 +6750,7 @@
     move-result-object p1
 
     .line 85
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 86
     .line 87
@@ -6762,11 +6766,11 @@
 
     .line 92
     :cond_4
-    iput v3, v0, Lq4/s;->e:I
+    iput v3, v0, Lt4/q;->e:I
 
     .line 93
     .line 94
-    invoke-static {p1}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {p1}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 95
     .line 96
@@ -6774,26 +6778,26 @@
     move-result p4
 
     .line 98
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 99
     .line 100
-    iget v2, v1, Lq4/s;->e:I
+    iget v2, v1, Lt4/q;->e:I
 
     .line 101
     .line 102
     add-int/2addr p4, v2
 
     .line 103
-    iput p4, v0, Lq4/s;->d:I
+    iput p4, v0, Lt4/q;->d:I
 
     .line 104
     .line 105
-    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 106
     .line 107
-    invoke-virtual {p4, p1}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {p4, p1}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 108
     .line 109
@@ -6801,15 +6805,15 @@
     move-result p4
 
     .line 111
-    iput p4, v1, Lq4/s;->b:I
+    iput p4, v1, Lt4/q;->b:I
 
     .line 112
     .line 113
-    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 114
     .line 115
-    invoke-virtual {p4, p1}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {p4, p1}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 116
     .line 117
@@ -6817,11 +6821,11 @@
     move-result p1
 
     .line 119
-    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 120
     .line 121
-    invoke-virtual {p4}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {p4}, Lf1/g;->i()I
 
     .line 122
     .line 123
@@ -6844,19 +6848,19 @@
     move-result-object p1
 
     .line 131
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 132
     .line 133
-    iget v1, v0, Lq4/s;->h:I
+    iget v1, v0, Lt4/q;->h:I
 
     .line 134
     .line 135
-    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 136
     .line 137
-    invoke-virtual {v2}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v2}, Lf1/g;->m()I
 
     .line 138
     .line 139
@@ -6867,11 +6871,11 @@
     add-int/2addr v2, v1
 
     .line 142
-    iput v2, v0, Lq4/s;->h:I
+    iput v2, v0, Lt4/q;->h:I
 
     .line 143
     .line 144
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 145
     .line 146
@@ -6891,11 +6895,11 @@
 
     .line 152
     :goto_3
-    iput v3, v0, Lq4/s;->e:I
+    iput v3, v0, Lt4/q;->e:I
 
     .line 153
     .line 154
-    invoke-static {p1}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {p1}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 155
     .line 156
@@ -6903,26 +6907,26 @@
     move-result p4
 
     .line 158
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 159
     .line 160
-    iget v2, v1, Lq4/s;->e:I
+    iget v2, v1, Lt4/q;->e:I
 
     .line 161
     .line 162
     add-int/2addr p4, v2
 
     .line 163
-    iput p4, v0, Lq4/s;->d:I
+    iput p4, v0, Lt4/q;->d:I
 
     .line 164
     .line 165
-    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 166
     .line 167
-    invoke-virtual {p4, p1}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {p4, p1}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 168
     .line 169
@@ -6930,15 +6934,15 @@
     move-result p4
 
     .line 171
-    iput p4, v1, Lq4/s;->b:I
+    iput p4, v1, Lt4/q;->b:I
 
     .line 172
     .line 173
-    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 174
     .line 175
-    invoke-virtual {p4, p1}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {p4, p1}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 176
     .line 177
@@ -6949,11 +6953,11 @@
     neg-int p1, p1
 
     .line 180
-    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 181
     .line 182
-    invoke-virtual {p4}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {p4}, Lf1/g;->m()I
 
     .line 183
     .line 184
@@ -6965,11 +6969,11 @@
 
     .line 187
     :goto_4
-    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object p4, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 188
     .line 189
-    iput p2, p4, Lq4/s;->c:I
+    iput p2, p4, Lt4/q;->c:I
 
     .line 190
     .line 191
@@ -6980,12 +6984,12 @@
     sub-int/2addr p2, p1
 
     .line 194
-    iput p2, p4, Lq4/s;->c:I
+    iput p2, p4, Lt4/q;->c:I
 
     .line 195
     .line 196
     :cond_7
-    iput p1, p4, Lq4/s;->g:I
+    iput p1, p4, Lt4/q;->g:I
 
     .line 197
     .line 198
@@ -6996,7 +7000,7 @@
     .locals 2
 
     .line 1
-    instance-of v0, p1, Lq4/t;
+    instance-of v0, p1, Lt4/r;
 
     .line 2
     .line 3
@@ -7004,11 +7008,11 @@
 
     .line 4
     .line 5
-    check-cast p1, Lq4/t;
+    check-cast p1, Lt4/r;
 
     .line 6
     .line 7
-    iput-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iput-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 8
     .line 9
@@ -7023,12 +7027,12 @@
 
     .line 13
     .line 14
-    iput v1, p1, Lq4/t;->u:I
+    iput v1, p1, Lt4/r;->u:I
 
     .line 15
     .line 16
     :cond_0
-    invoke-virtual {p0}, Lq4/j0;->p0()V
+    invoke-virtual {p0}, Lt4/h0;->p0()V
 
     .line 17
     .line 18
@@ -7041,15 +7045,15 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 2
     .line 3
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 4
     .line 5
-    invoke-virtual {v1}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v1}, Lf1/g;->i()I
 
     .line 6
     .line 7
@@ -7060,11 +7064,11 @@
     sub-int/2addr v1, p2
 
     .line 10
-    iput v1, v0, Lq4/s;->c:I
+    iput v1, v0, Lt4/q;->c:I
 
     .line 11
     .line 12
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 13
     .line 14
@@ -7090,19 +7094,19 @@
 
     .line 22
     :goto_0
-    iput v1, v0, Lq4/s;->e:I
+    iput v1, v0, Lt4/q;->e:I
 
     .line 23
     .line 24
-    iput p1, v0, Lq4/s;->d:I
+    iput p1, v0, Lt4/q;->d:I
 
     .line 25
     .line 26
-    iput v2, v0, Lq4/s;->f:I
+    iput v2, v0, Lt4/q;->f:I
 
     .line 27
     .line 28
-    iput p2, v0, Lq4/s;->b:I
+    iput p2, v0, Lt4/q;->b:I
 
     .line 29
     .line 30
@@ -7110,14 +7114,14 @@
 
     .line 31
     .line 32
-    iput p1, v0, Lq4/s;->g:I
+    iput p1, v0, Lt4/q;->g:I
 
     .line 33
     .line 34
     return-void
 .end method
 
-.method public final h(IILq4/v0;Lq4/l;)V
+.method public final h(IILt4/s0;Lt4/k;)V
     .locals 1
 
     .line 1
@@ -7137,7 +7141,7 @@
 
     .line 7
     :goto_0
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 8
     .line 9
@@ -7188,16 +7192,16 @@
     move-result p1
 
     .line 29
-    invoke-virtual {p0, v0, p1, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->f1(IIZLq4/v0;)V
+    invoke-virtual {p0, v0, p1, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->f1(IIZLt4/s0;)V
 
     .line 30
     .line 31
     .line 32
-    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 33
     .line 34
-    invoke-virtual {p0, p3, p1, p4}, Landroidx/recyclerview/widget/LinearLayoutManager;->F0(Lq4/v0;Lq4/s;Lq4/l;)V
+    invoke-virtual {p0, p3, p1, p4}, Landroidx/recyclerview/widget/LinearLayoutManager;->F0(Lt4/s0;Lt4/q;Lt4/k;)V
 
     .line 35
     .line 36
@@ -7211,7 +7215,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 2
     .line 3
@@ -7219,7 +7223,7 @@
 
     .line 4
     .line 5
-    new-instance v1, Lq4/t;
+    new-instance v1, Lt4/r;
 
     .line 6
     .line 7
@@ -7228,27 +7232,27 @@
     .line 8
     .line 9
     .line 10
-    iget v2, v0, Lq4/t;->u:I
+    iget v2, v0, Lt4/r;->u:I
 
     .line 11
     .line 12
-    iput v2, v1, Lq4/t;->u:I
+    iput v2, v1, Lt4/r;->u:I
 
     .line 13
     .line 14
-    iget v2, v0, Lq4/t;->v:I
+    iget v2, v0, Lt4/r;->v:I
 
     .line 15
     .line 16
-    iput v2, v1, Lq4/t;->v:I
+    iput v2, v1, Lt4/r;->v:I
 
     .line 17
     .line 18
-    iget-boolean v0, v0, Lq4/t;->w:Z
+    iget-boolean v0, v0, Lt4/r;->w:Z
 
     .line 19
     .line 20
-    iput-boolean v0, v1, Lq4/t;->w:Z
+    iput-boolean v0, v1, Lt4/r;->w:Z
 
     .line 21
     .line 22
@@ -7256,7 +7260,7 @@
 
     .line 23
     :cond_0
-    new-instance v0, Lq4/t;
+    new-instance v0, Lt4/r;
 
     .line 24
     .line 25
@@ -7265,7 +7269,7 @@
     .line 26
     .line 27
     .line 28
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 29
     .line 30
@@ -7293,7 +7297,7 @@
     xor-int/2addr v1, v2
 
     .line 42
-    iput-boolean v1, v0, Lq4/t;->w:Z
+    iput-boolean v1, v0, Lt4/r;->w:Z
 
     .line 43
     .line 44
@@ -7309,11 +7313,11 @@
     move-result-object v1
 
     .line 50
-    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 51
     .line 52
-    invoke-virtual {v2}, Landroidx/emoji2/text/h;->i()I
+    invoke-virtual {v2}, Lf1/g;->i()I
 
     .line 53
     .line 54
@@ -7321,11 +7325,11 @@
     move-result v2
 
     .line 56
-    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v3, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 57
     .line 58
-    invoke-virtual {v3, v1}, Landroidx/emoji2/text/h;->d(Landroid/view/View;)I
+    invoke-virtual {v3, v1}, Lf1/g;->d(Landroid/view/View;)I
 
     .line 59
     .line 60
@@ -7336,11 +7340,11 @@
     sub-int/2addr v2, v3
 
     .line 63
-    iput v2, v0, Lq4/t;->v:I
+    iput v2, v0, Lt4/r;->v:I
 
     .line 64
     .line 65
-    invoke-static {v1}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v1}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 66
     .line 67
@@ -7348,7 +7352,7 @@
     move-result v1
 
     .line 69
-    iput v1, v0, Lq4/t;->u:I
+    iput v1, v0, Lt4/r;->u:I
 
     .line 70
     .line 71
@@ -7364,7 +7368,7 @@
     move-result-object v1
 
     .line 76
-    invoke-static {v1}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v1}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 77
     .line 78
@@ -7372,15 +7376,15 @@
     move-result v2
 
     .line 80
-    iput v2, v0, Lq4/t;->u:I
+    iput v2, v0, Lt4/r;->u:I
 
     .line 81
     .line 82
-    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 83
     .line 84
-    invoke-virtual {v2, v1}, Landroidx/emoji2/text/h;->g(Landroid/view/View;)I
+    invoke-virtual {v2, v1}, Lf1/g;->g(Landroid/view/View;)I
 
     .line 85
     .line 86
@@ -7388,11 +7392,11 @@
     move-result v1
 
     .line 88
-    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v2, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 89
     .line 90
-    invoke-virtual {v2}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v2}, Lf1/g;->m()I
 
     .line 91
     .line 92
@@ -7403,7 +7407,7 @@
     sub-int/2addr v1, v2
 
     .line 95
-    iput v1, v0, Lq4/t;->v:I
+    iput v1, v0, Lt4/r;->v:I
 
     .line 96
     .line 97
@@ -7414,7 +7418,7 @@
     const/4 v1, -0x1
 
     .line 99
-    iput v1, v0, Lq4/t;->u:I
+    iput v1, v0, Lt4/r;->u:I
 
     .line 100
     .line 101
@@ -7425,15 +7429,15 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 2
     .line 3
-    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Landroidx/emoji2/text/h;
+    iget-object v1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->r:Lf1/g;
 
     .line 4
     .line 5
-    invoke-virtual {v1}, Landroidx/emoji2/text/h;->m()I
+    invoke-virtual {v1}, Lf1/g;->m()I
 
     .line 6
     .line 7
@@ -7445,15 +7449,15 @@
 
     .line 10
     .line 11
-    iput v1, v0, Lq4/s;->c:I
+    iput v1, v0, Lt4/q;->c:I
 
     .line 12
     .line 13
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lq4/s;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->q:Lt4/q;
 
     .line 14
     .line 15
-    iput p1, v0, Lq4/s;->d:I
+    iput p1, v0, Lt4/q;->d:I
 
     .line 16
     .line 17
@@ -7479,15 +7483,15 @@
 
     .line 25
     :goto_0
-    iput p1, v0, Lq4/s;->e:I
+    iput p1, v0, Lt4/q;->e:I
 
     .line 26
     .line 27
-    iput v1, v0, Lq4/s;->f:I
+    iput v1, v0, Lt4/q;->f:I
 
     .line 28
     .line 29
-    iput p2, v0, Lq4/s;->b:I
+    iput p2, v0, Lt4/q;->b:I
 
     .line 30
     .line 31
@@ -7495,18 +7499,18 @@
 
     .line 32
     .line 33
-    iput p1, v0, Lq4/s;->g:I
+    iput p1, v0, Lt4/q;->g:I
 
     .line 34
     .line 35
     return-void
 .end method
 
-.method public final i(ILq4/l;)V
+.method public final i(ILt4/k;)V
     .locals 5
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object v0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 2
     .line 3
@@ -7520,7 +7524,7 @@
 
     .line 6
     .line 7
-    iget v3, v0, Lq4/t;->u:I
+    iget v3, v0, Lt4/r;->u:I
 
     .line 8
     .line 9
@@ -7528,7 +7532,7 @@
 
     .line 10
     .line 11
-    iget-boolean v0, v0, Lq4/t;->w:Z
+    iget-boolean v0, v0, Lt4/r;->w:Z
 
     .line 12
     .line 13
@@ -7602,7 +7606,7 @@
 
     .line 41
     .line 42
-    invoke-virtual {p2, v3, v2}, Lq4/l;->b(II)V
+    invoke-virtual {p2, v3, v2}, Lt4/k;->b(II)V
 
     .line 43
     .line 44
@@ -7621,11 +7625,11 @@
     return-void
 .end method
 
-.method public final j(Lq4/v0;)I
+.method public final j(Lt4/s0;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->G0(Lq4/v0;)I
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->G0(Lt4/s0;)I
 
     .line 2
     .line 3
@@ -7640,7 +7644,7 @@
     .locals 4
 
     .line 1
-    invoke-super {p0, p1, p2}, Lq4/j0;->j0(ILandroid/os/Bundle;)Z
+    invoke-super {p0, p1, p2}, Lt4/h0;->j0(ILandroid/os/Bundle;)Z
 
     .line 2
     .line 3
@@ -7706,19 +7710,19 @@
 
     .line 31
     :cond_1
-    iget-object p2, p0, Lq4/j0;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p2, p0, Lt4/h0;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 32
     .line 33
-    iget-object v3, p2, Landroidx/recyclerview/widget/RecyclerView;->w:Lq4/p0;
+    iget-object v3, p2, Landroidx/recyclerview/widget/RecyclerView;->w:Le2/p0;
 
     .line 34
     .line 35
-    iget-object p2, p2, Landroidx/recyclerview/widget/RecyclerView;->A0:Lq4/v0;
+    iget-object p2, p2, Landroidx/recyclerview/widget/RecyclerView;->A0:Lt4/s0;
 
     .line 36
     .line 37
-    invoke-virtual {p0, v3, p2}, Lq4/j0;->I(Lq4/p0;Lq4/v0;)I
+    invoke-virtual {p0, v3, p2}, Lt4/h0;->I(Le2/p0;Lt4/s0;)I
 
     .line 38
     .line 39
@@ -7761,19 +7765,19 @@
 
     .line 56
     :cond_3
-    iget-object p2, p0, Lq4/j0;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p2, p0, Lt4/h0;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 57
     .line 58
-    iget-object v3, p2, Landroidx/recyclerview/widget/RecyclerView;->w:Lq4/p0;
+    iget-object v3, p2, Landroidx/recyclerview/widget/RecyclerView;->w:Le2/p0;
 
     .line 59
     .line 60
-    iget-object p2, p2, Landroidx/recyclerview/widget/RecyclerView;->A0:Lq4/v0;
+    iget-object p2, p2, Landroidx/recyclerview/widget/RecyclerView;->A0:Lt4/s0;
 
     .line 61
     .line 62
-    invoke-virtual {p0, v3, p2}, Lq4/j0;->x(Lq4/p0;Lq4/v0;)I
+    invoke-virtual {p0, v3, p2}, Lt4/h0;->x(Le2/p0;Lt4/s0;)I
 
     .line 63
     .line 64
@@ -7805,7 +7809,7 @@
 
     .line 76
     .line 77
-    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 78
     .line 79
@@ -7813,12 +7817,12 @@
 
     .line 80
     .line 81
-    iput v0, p1, Lq4/t;->u:I
+    iput v0, p1, Lt4/r;->u:I
 
     .line 82
     .line 83
     :cond_4
-    invoke-virtual {p0}, Lq4/j0;->p0()V
+    invoke-virtual {p0}, Lt4/h0;->p0()V
 
     .line 84
     .line 85
@@ -7831,11 +7835,11 @@
     return v2
 .end method
 
-.method public k(Lq4/v0;)I
+.method public k(Lt4/s0;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->H0(Lq4/v0;)I
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->H0(Lt4/s0;)I
 
     .line 2
     .line 3
@@ -7846,11 +7850,11 @@
     return p1
 .end method
 
-.method public l(Lq4/v0;)I
+.method public l(Lt4/s0;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->I0(Lq4/v0;)I
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->I0(Lt4/s0;)I
 
     .line 2
     .line 3
@@ -7861,11 +7865,11 @@
     return p1
 .end method
 
-.method public final m(Lq4/v0;)I
+.method public final m(Lt4/s0;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->G0(Lq4/v0;)I
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->G0(Lt4/s0;)I
 
     .line 2
     .line 3
@@ -7876,11 +7880,11 @@
     return p1
 .end method
 
-.method public n(Lq4/v0;)I
+.method public n(Lt4/s0;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->H0(Lq4/v0;)I
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->H0(Lt4/s0;)I
 
     .line 2
     .line 3
@@ -7891,11 +7895,11 @@
     return p1
 .end method
 
-.method public o(Lq4/v0;)I
+.method public o(Lt4/s0;)I
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->I0(Lq4/v0;)I
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/LinearLayoutManager;->I0(Lt4/s0;)I
 
     .line 2
     .line 3
@@ -7910,7 +7914,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 2
     .line 3
@@ -7932,7 +7936,7 @@
     const/4 v1, 0x0
 
     .line 10
-    invoke-virtual {p0, v1}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v1}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 11
     .line 12
@@ -7940,7 +7944,7 @@
     move-result-object v1
 
     .line 14
-    invoke-static {v1}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v1}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 15
     .line 16
@@ -7960,7 +7964,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p0, v1}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v1}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 25
     .line 26
@@ -7968,7 +7972,7 @@
     move-result-object v0
 
     .line 28
-    invoke-static {v0}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {v0}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 29
     .line 30
@@ -7984,7 +7988,7 @@
 
     .line 35
     :cond_1
-    invoke-super {p0, p1}, Lq4/j0;->q(I)Landroid/view/View;
+    invoke-super {p0, p1}, Lt4/h0;->q(I)Landroid/view/View;
 
     .line 36
     .line 37
@@ -7995,7 +7999,7 @@
     return-object p1
 .end method
 
-.method public q0(ILq4/p0;Lq4/v0;)I
+.method public q0(ILe2/p0;Lt4/s0;)I
     .locals 2
 
     .line 1
@@ -8017,7 +8021,7 @@
 
     .line 8
     :cond_0
-    invoke-virtual {p0, p1, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->c1(ILq4/p0;Lq4/v0;)I
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->c1(ILe2/p0;Lt4/s0;)I
 
     .line 9
     .line 10
@@ -8028,18 +8032,18 @@
     return p1
 .end method
 
-.method public r()Lq4/k0;
+.method public r()Lt4/i0;
     .locals 2
 
     .line 1
-    new-instance v0, Lq4/k0;
+    new-instance v0, Lt4/i0;
 
     .line 2
     .line 3
     const/4 v1, -0x2
 
     .line 4
-    invoke-direct {v0, v1, v1}, Lq4/k0;-><init>(II)V
+    invoke-direct {v0, v1, v1}, Lt4/i0;-><init>(II)V
 
     .line 5
     .line 6
@@ -8063,7 +8067,7 @@
 
     .line 6
     .line 7
-    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lq4/t;
+    iget-object p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->z:Lt4/r;
 
     .line 8
     .line 9
@@ -8074,12 +8078,12 @@
     const/4 v0, -0x1
 
     .line 12
-    iput v0, p1, Lq4/t;->u:I
+    iput v0, p1, Lt4/r;->u:I
 
     .line 13
     .line 14
     :cond_0
-    invoke-virtual {p0}, Lq4/j0;->p0()V
+    invoke-virtual {p0}, Lt4/h0;->p0()V
 
     .line 15
     .line 16
@@ -8087,7 +8091,7 @@
     return-void
 .end method
 
-.method public s0(ILq4/p0;Lq4/v0;)I
+.method public s0(ILe2/p0;Lt4/s0;)I
     .locals 1
 
     .line 1
@@ -8106,7 +8110,7 @@
 
     .line 7
     :cond_0
-    invoke-virtual {p0, p1, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->c1(ILq4/p0;Lq4/v0;)I
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/recyclerview/widget/LinearLayoutManager;->c1(ILe2/p0;Lt4/s0;)I
 
     .line 8
     .line 9
@@ -8121,7 +8125,7 @@
     .locals 5
 
     .line 1
-    iget v0, p0, Lq4/j0;->m:I
+    iget v0, p0, Lt4/h0;->m:I
 
     .line 2
     .line 3
@@ -8136,7 +8140,7 @@
 
     .line 7
     .line 8
-    iget v0, p0, Lq4/j0;->l:I
+    iget v0, p0, Lt4/h0;->l:I
 
     .line 9
     .line 10
@@ -8144,7 +8148,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p0}, Lq4/j0;->v()I
+    invoke-virtual {p0}, Lt4/h0;->v()I
 
     .line 13
     .line 14
@@ -8160,7 +8164,7 @@
 
     .line 18
     .line 19
-    invoke-virtual {p0, v2}, Lq4/j0;->u(I)Landroid/view/View;
+    invoke-virtual {p0, v2}, Lt4/h0;->u(I)Landroid/view/View;
 
     .line 20
     .line 21

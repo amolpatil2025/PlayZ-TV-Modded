@@ -1,6 +1,6 @@
 .class public final Lc1/f;
 .super Landroidx/datastore/preferences/protobuf/w;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -283,11 +283,11 @@
 
     .line 66
     :cond_1
-    new-instance p0, La2/y0;
+    new-instance p0, Lae/e;
 
     .line 67
     .line 68
-    invoke-direct {p0}, La2/y0;-><init>()V
+    invoke-direct {p0}, Lae/e;-><init>()V
 
     .line 69
     .line 70

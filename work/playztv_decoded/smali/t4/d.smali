@@ -1,89 +1,161 @@
 .class public final Lt4/d;
-.super Lwd/c;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public A:Lee/n;
+.field public final synthetic a:Lt4/w0;
 
-.field public B:Lud/h;
+.field public final synthetic b:I
 
-.field public C:Lee/n;
+.field public final synthetic c:Landroid/view/View;
 
-.field public D:Z
+.field public final synthetic d:I
 
-.field public synthetic E:Ljava/lang/Object;
+.field public final synthetic e:Landroid/view/ViewPropertyAnimator;
 
-.field public final synthetic F:Lt4/e;
-
-.field public G:I
-
-.field public x:Ljava/lang/Object;
-
-.field public y:Ljava/io/Serializable;
-
-.field public z:Lt4/h;
+.field public final synthetic f:Lt4/h;
 
 
 # direct methods
-.method public constructor <init>(Lt4/e;Lwd/c;)V
+.method public constructor <init>(Lt4/h;Lt4/w0;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lt4/d;->F:Lt4/e;
+    iput-object p1, p0, Lt4/d;->f:Lt4/h;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, Lwd/c;-><init>(Lud/c;)V
+    iput-object p2, p0, Lt4/d;->a:Lt4/w0;
 
     .line 4
     .line 5
+    iput p3, p0, Lt4/d;->b:I
+
     .line 6
+    .line 7
+    iput-object p4, p0, Lt4/d;->c:Landroid/view/View;
+
+    .line 8
+    .line 9
+    iput p5, p0, Lt4/d;->d:I
+
+    .line 10
+    .line 11
+    iput-object p6, p0, Lt4/d;->e:Landroid/view/ViewPropertyAnimator;
+
+    .line 12
+    .line 13
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final o(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
     .locals 2
 
     .line 1
-    iput-object p1, p0, Lt4/d;->E:Ljava/lang/Object;
+    iget p1, p0, Lt4/d;->b:I
 
     .line 2
     .line 3
-    iget p1, p0, Lt4/d;->G:I
+    const/4 v0, 0x0
 
     .line 4
+    iget-object v1, p0, Lt4/d;->c:Landroid/view/View;
+
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
-    .line 7
-    or-int/2addr p1, v0
+    if-eqz p1, :cond_0
 
+    .line 7
     .line 8
-    iput p1, p0, Lt4/d;->G:I
+    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationX(F)V
 
     .line 9
     .line 10
-    const/4 p1, 0x0
-
     .line 11
-    const/4 v0, 0x0
+    :cond_0
+    iget p1, p0, Lt4/d;->d:I
 
     .line 12
-    iget-object v1, p0, Lt4/d;->F:Lt4/e;
+    .line 13
+    if-eqz p1, :cond_1
 
+    .line 14
+    .line 15
+    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationY(F)V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_1
+    return-void
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 2
+
+    .line 1
+    iget-object p1, p0, Lt4/d;->e:Landroid/view/ViewPropertyAnimator;
+
+    .line 2
+    .line 3
+    const/4 v0, 0x0
+
+    .line 4
+    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p1, p0, Lt4/d;->f:Lt4/h;
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lt4/d;->a:Lt4/w0;
+
+    .line 10
+    .line 11
+    invoke-virtual {p1, v0}, Lt4/e0;->c(Lt4/w0;)V
+
+    .line 12
     .line 13
     .line 14
-    invoke-virtual {v1, p1, v0, p0}, Lt4/e;->u(ZLde/p;Lwd/c;)Ljava/lang/Object;
+    iget-object v1, p1, Lt4/h;->p:Ljava/util/ArrayList;
 
     .line 15
     .line 16
-    .line 17
-    move-result-object p1
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
+    .line 17
     .line 18
-    return-object p1
+    .line 19
+    invoke-virtual {p1}, Lt4/h;->i()V
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
+.end method
+
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lt4/d;->f:Lt4/h;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

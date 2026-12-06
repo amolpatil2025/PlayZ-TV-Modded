@@ -1,6 +1,6 @@
 .class public Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lcom/google/firebase/components/ComponentRegistrar;
@@ -11,9 +11,9 @@
 
 
 # instance fields
-.field public final a:Lna/r;
+.field public final a:Lta/p;
 
-.field public final b:Lna/r;
+.field public final b:Lta/p;
 
 
 # direct methods
@@ -21,11 +21,11 @@
     .locals 6
 
     .line 1
-    sget-object v0, Ldc/c;->b:Ljava/util/Map;
+    sget-object v0, Ljc/c;->b:Ljava/util/Map;
 
     .line 2
     .line 3
-    sget-object v1, Ldc/d;->u:Ldc/d;
+    sget-object v1, Ljc/d;->u:Ljc/d;
 
     .line 4
     .line 5
@@ -89,23 +89,23 @@
 
     .line 36
     :cond_0
-    new-instance v2, Ldc/a;
+    new-instance v2, Ljc/a;
 
     .line 37
     .line 38
-    new-instance v4, Lve/c;
+    new-instance v4, Lff/d;
 
     .line 39
     .line 40
     const/4 v5, 0x1
 
     .line 41
-    invoke-direct {v4, v5}, Lve/c;-><init>(Z)V
+    invoke-direct {v4, v5}, Lff/d;-><init>(Z)V
 
     .line 42
     .line 43
     .line 44
-    invoke-direct {v2, v4}, Ldc/a;-><init>(Lve/c;)V
+    invoke-direct {v2, v4}, Ljc/a;-><init>(Lff/d;)V
 
     .line 45
     .line 46
@@ -167,11 +167,11 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lna/r;
+    new-instance v0, Lta/p;
 
     .line 5
     .line 6
-    const-class v1, Lma/a;
+    const-class v1, Lsa/a;
 
     .line 7
     .line 8
@@ -179,29 +179,29 @@
 
     .line 9
     .line 10
-    invoke-direct {v0, v1, v2}, Lna/r;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    invoke-direct {v0, v1, v2}, Lta/p;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
     .line 11
     .line 12
     .line 13
-    iput-object v0, p0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->a:Lna/r;
+    iput-object v0, p0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->a:Lta/p;
 
     .line 14
     .line 15
-    new-instance v0, Lna/r;
+    new-instance v0, Lta/p;
 
     .line 16
     .line 17
-    const-class v1, Lma/b;
+    const-class v1, Lsa/b;
 
     .line 18
     .line 19
-    invoke-direct {v0, v1, v2}, Lna/r;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
+    invoke-direct {v0, v1, v2}, Lta/p;-><init>(Ljava/lang/Class;Ljava/lang/Class;)V
 
     .line 20
     .line 21
     .line 22
-    iput-object v0, p0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->b:Lna/r;
+    iput-object v0, p0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->b:Lta/p;
 
     .line 23
     .line 24
@@ -214,11 +214,11 @@
     .locals 7
 
     .line 1
-    const-class v0, Lpa/b;
+    const-class v0, Lva/b;
 
     .line 2
     .line 3
-    invoke-static {v0}, Lna/b;->a(Ljava/lang/Class;)Lna/a;
+    invoke-static {v0}, Lta/a;->a(Ljava/lang/Class;)Ls1/j0;
 
     .line 4
     .line 5
@@ -230,15 +230,15 @@
 
     .line 8
     .line 9
-    iput-object v1, v0, Lna/a;->a:Ljava/lang/String;
+    iput-object v1, v0, Ls1/j0;->a:Ljava/lang/String;
 
     .line 10
     .line 11
-    const-class v2, Lga/g;
+    const-class v2, Lma/g;
 
     .line 12
     .line 13
-    invoke-static {v2}, Lna/j;->a(Ljava/lang/Class;)Lna/j;
+    invoke-static {v2}, Lta/h;->a(Ljava/lang/Class;)Lta/h;
 
     .line 14
     .line 15
@@ -246,16 +246,16 @@
     move-result-object v2
 
     .line 17
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 18
     .line 19
     .line 20
-    const-class v2, Lob/e;
+    const-class v2, Lub/d;
 
     .line 21
     .line 22
-    invoke-static {v2}, Lna/j;->a(Ljava/lang/Class;)Lna/j;
+    invoke-static {v2}, Lta/h;->a(Ljava/lang/Class;)Lta/h;
 
     .line 23
     .line 24
@@ -263,16 +263,16 @@
     move-result-object v2
 
     .line 26
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 27
     .line 28
     .line 29
-    new-instance v2, Lna/j;
+    new-instance v2, Lta/h;
 
     .line 30
     .line 31
-    iget-object v3, p0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->a:Lna/r;
+    iget-object v3, p0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->a:Lta/p;
 
     .line 32
     .line 33
@@ -282,151 +282,152 @@
     const/4 v5, 0x0
 
     .line 35
-    invoke-direct {v2, v3, v4, v5}, Lna/j;-><init>(Lna/r;II)V
+    invoke-direct {v2, v3, v4, v5}, Lta/h;-><init>(Lta/p;II)V
 
     .line 36
     .line 37
     .line 38
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 39
     .line 40
     .line 41
-    new-instance v2, Lna/j;
+    new-instance v2, Lta/h;
 
     .line 42
     .line 43
-    iget-object v3, p0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->b:Lna/r;
+    iget-object v3, p0, Lcom/google/firebase/crashlytics/CrashlyticsRegistrar;->b:Lta/p;
 
     .line 44
     .line 45
-    invoke-direct {v2, v3, v4, v5}, Lna/j;-><init>(Lna/r;II)V
+    invoke-direct {v2, v3, v4, v5}, Lta/h;-><init>(Lta/p;II)V
 
     .line 46
     .line 47
     .line 48
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 49
     .line 50
     .line 51
-    new-instance v2, Lna/j;
+    new-instance v2, Lta/h;
 
     .line 52
     .line 53
     const/4 v3, 0x2
 
     .line 54
-    const-class v6, Lqa/a;
+    const-class v6, Lwa/a;
 
     .line 55
     .line 56
-    invoke-direct {v2, v5, v3, v6}, Lna/j;-><init>(IILjava/lang/Class;)V
+    invoke-direct {v2, v5, v3, v6}, Lta/h;-><init>(IILjava/lang/Class;)V
 
     .line 57
     .line 58
     .line 59
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 60
     .line 61
     .line 62
-    new-instance v2, Lna/j;
+    new-instance v2, Lta/h;
 
     .line 63
     .line 64
-    const-class v6, Lka/b;
+    const-class v6, Lqa/b;
 
     .line 65
     .line 66
-    invoke-direct {v2, v5, v3, v6}, Lna/j;-><init>(IILjava/lang/Class;)V
+    invoke-direct {v2, v5, v3, v6}, Lta/h;-><init>(IILjava/lang/Class;)V
 
     .line 67
     .line 68
     .line 69
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 70
     .line 71
     .line 72
-    new-instance v2, Lna/j;
+    new-instance v2, Lta/h;
 
     .line 73
     .line 74
-    const-class v6, Lac/a;
+    const-class v6, Lgc/a;
 
     .line 75
     .line 76
-    invoke-direct {v2, v5, v3, v6}, Lna/j;-><init>(IILjava/lang/Class;)V
+    invoke-direct {v2, v5, v3, v6}, Lta/h;-><init>(IILjava/lang/Class;)V
 
     .line 77
     .line 78
     .line 79
-    invoke-virtual {v0, v2}, Lna/a;->a(Lna/j;)V
+    invoke-virtual {v0, v2}, Ls1/j0;->a(Lta/h;)V
 
     .line 80
     .line 81
     .line 82
-    new-instance v2, Llc/k;
+    new-instance v2, Li2/j;
 
     .line 83
     .line 84
-    const/4 v6, 0x4
+    const/16 v6, 0x19
 
     .line 85
-    invoke-direct {v2, v6, p0}, Llc/k;-><init>(ILjava/lang/Object;)V
-
     .line 86
+    invoke-direct {v2, v6, p0}, Li2/j;-><init>(ILjava/lang/Object;)V
+
     .line 87
     .line 88
-    iput-object v2, v0, Lna/a;->g:Ljava/lang/Object;
-
     .line 89
-    .line 90
-    invoke-virtual {v0, v3}, Lna/a;->c(I)V
+    iput-object v2, v0, Ls1/j0;->f:Ljava/lang/Object;
 
+    .line 90
     .line 91
+    invoke-virtual {v0, v3}, Ls1/j0;->c(I)V
+
     .line 92
     .line 93
-    invoke-virtual {v0}, Lna/a;->b()Lna/b;
-
     .line 94
+    invoke-virtual {v0}, Ls1/j0;->b()Lta/a;
+
     .line 95
     .line 96
-    move-result-object v0
-
     .line 97
-    const-string v2, "19.2.0"
+    move-result-object v0
 
     .line 98
-    .line 99
-    invoke-static {v1, v2}, Landroid/support/v4/media/session/b;->p(Ljava/lang/String;Ljava/lang/String;)Lna/b;
+    const-string v2, "19.2.0"
 
+    .line 99
     .line 100
+    invoke-static {v1, v2}, Lma/b;->v(Ljava/lang/String;Ljava/lang/String;)Lta/a;
+
     .line 101
     .line 102
+    .line 103
     move-result-object v1
 
-    .line 103
-    new-array v2, v3, [Lna/b;
-
     .line 104
+    new-array v2, v3, [Lta/a;
+
     .line 105
+    .line 106
     aput-object v0, v2, v5
 
-    .line 106
     .line 107
+    .line 108
     aput-object v1, v2, v4
 
-    .line 108
     .line 109
+    .line 110
     invoke-static {v2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
-    .line 110
     .line 111
     .line 112
+    .line 113
     move-result-object v0
 
-    .line 113
+    .line 114
     return-object v0
 .end method

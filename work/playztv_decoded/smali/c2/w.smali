@@ -1,233 +1,246 @@
-.class public abstract synthetic Lc2/w;
+.class public final synthetic Lc2/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lv1/p;
+.implements Lea/l;
+.implements Lv1/j;
+
+
+# instance fields
+.field public final synthetic u:I
+
+.field public final synthetic v:I
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/window/BackEvent;)F
+.method public synthetic constructor <init>(II)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/window/BackEvent;->getTouchX()F
+    iput p2, p0, Lc2/w;->u:I
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
+    iput p1, p0, Lc2/w;->v:I
 
-    .line 5
-    return p0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
 .end method
 
-.method public static bridge synthetic b()I
-    .locals 1
-
-    .line 1
-    invoke-static {}, Landroid/view/WindowInsets$Type;->systemOverlays()I
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    return v0
-.end method
-
-.method public static bridge synthetic c(Landroid/content/Context;)I
+.method public synthetic constructor <init>(Ld2/a;ILs1/a1;Ls1/a1;)V
     .locals 0
 
-    .line 1
-    invoke-virtual {p0}, Landroid/content/Context;->getDeviceId()I
-
     .line 2
-    .line 3
-    .line 4
-    move-result p0
+    const/4 p1, 0x3
 
-    .line 5
-    return p0
+    iput p1, p0, Lc2/w;->u:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p2, p0, Lc2/w;->v:I
+
+    return-void
 .end method
 
-.method public static bridge synthetic d(Landroid/window/BackEvent;)I
-    .locals 0
+
+# virtual methods
+.method public a(Ljava/lang/Object;)V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Landroid/window/BackEvent;->getSwipeEdge()I
+    iget v0, p0, Lc2/w;->u:I
 
     .line 2
     .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static bridge synthetic e(Ljava/lang/Object;)Landroid/adservices/measurement/MeasurementManager;
-    .locals 0
-
-    .line 1
-    check-cast p0, Landroid/adservices/measurement/MeasurementManager;
-
-    .line 2
-    .line 3
-    return-object p0
-.end method
-
-.method public static bridge synthetic f(Landroid/content/Context;I)Landroid/content/Context;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/content/Context;->createDeviceContext(I)Landroid/content/Context;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static bridge synthetic g()Ljava/lang/Class;
-    .locals 1
-
-    .line 1
-    const-class v0, Landroid/adservices/measurement/MeasurementManager;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public static synthetic h()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/adservices/measurement/DeletionRequest$Builder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Landroid/adservices/measurement/DeletionRequest$Builder;-><init>()V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
+    check-cast p1, Ld2/k;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    iget v0, p0, Lc2/w;->v:I
+
+    .line 12
+    .line 13
+    const/4 v1, 0x1
+
+    .line 14
+    if-ne v0, v1, :cond_0
+
+    .line 15
+    .line 16
+    iput-boolean v1, p1, Ld2/k;->v:Z
+
+    .line 17
+    .line 18
+    :cond_0
+    iput v0, p1, Ld2/k;->l:I
+
+    .line 19
+    .line 20
     return-void
+
+    .line 21
+    :pswitch_0
+    iget v0, p0, Lc2/w;->v:I
+
+    .line 22
+    .line 23
+    check-cast p1, Ls1/z0;
+
+    .line 24
+    .line 25
+    invoke-interface {p1, v0}, Ls1/z0;->d(I)V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+
+    .line 29
+    :pswitch_1
+    iget v0, p0, Lc2/w;->v:I
+
+    .line 30
+    .line 31
+    check-cast p1, Ls1/z0;
+
+    .line 32
+    .line 33
+    invoke-interface {p1, v0}, Ls1/z0;->c(I)V
+
+    .line 34
+    .line 35
+    .line 36
+    return-void
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public static bridge synthetic i(Landroid/adservices/measurement/MeasurementManager;Landroid/net/Uri;Landroid/view/InputEvent;Ln4/b;Landroid/os/OutcomeReceiver;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/adservices/measurement/MeasurementManager;->registerSource(Landroid/net/Uri;Landroid/view/InputEvent;Ljava/util/concurrent/Executor;Landroid/os/OutcomeReceiver;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic j(Landroid/adservices/measurement/MeasurementManager;Landroid/net/Uri;Ln4/b;Landroid/os/OutcomeReceiver;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2, p3}, Landroid/adservices/measurement/MeasurementManager;->registerTrigger(Landroid/net/Uri;Ljava/util/concurrent/Executor;Landroid/os/OutcomeReceiver;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic k(Landroid/adservices/measurement/MeasurementManager;Ln4/b;Landroid/os/OutcomeReceiver;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/adservices/measurement/MeasurementManager;->getMeasurementApiStatus(Ljava/util/concurrent/Executor;Landroid/os/OutcomeReceiver;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic l(Landroid/media/AudioTrack$Builder;Landroid/content/Context;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/media/AudioTrack$Builder;->setContext(Landroid/content/Context;)Landroid/media/AudioTrack$Builder;
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic m(Landroid/view/SurfaceView;)V
+.method public accept(Ljava/lang/Object;)V
     .locals 1
 
     .line 1
-    const/4 v0, 0x2
+    iget v0, p0, Lc2/w;->u:I
 
     .line 2
-    invoke-virtual {p0, v0}, Landroid/view/SurfaceView;->setSurfaceLifecycle(I)V
-
     .line 3
+    packed-switch v0, :pswitch_data_0
+
     .line 4
     .line 5
+    .line 6
+    iget v0, p0, Lc2/w;->v:I
+
+    .line 7
+    .line 8
+    check-cast p1, Lj4/c2;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1, v0}, Lj4/c2;->M0(I)V
+
+    .line 11
+    .line 12
+    .line 13
     return-void
+
+    .line 14
+    :pswitch_0
+    iget v0, p0, Lc2/w;->v:I
+
+    .line 15
+    .line 16
+    check-cast p1, Lj4/c2;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1, v0}, Lj4/c2;->j0(I)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    :pswitch_1
+    iget v0, p0, Lc2/w;->v:I
+
+    .line 23
+    .line 24
+    check-cast p1, Lj4/c2;
+
+    .line 25
+    .line 26
+    invoke-virtual {p1, v0}, Lj4/c2;->m0(I)V
+
+    .line 27
+    .line 28
+    .line 29
+    return-void
+
+    .line 30
+    :pswitch_2
+    iget v0, p0, Lc2/w;->v:I
+
+    .line 31
+    .line 32
+    check-cast p1, Lj4/c2;
+
+    .line 33
+    .line 34
+    invoke-virtual {p1, v0}, Lj4/c2;->M(I)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+
+    .line 38
+    nop
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x4
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public static bridge synthetic n(Landroid/window/BackEvent;)F
+.method public apply(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/window/BackEvent;->getTouchY()F
+    check-cast p1, Ljava/lang/Integer;
 
     .line 2
     .line 3
+    iget p1, p0, Lc2/w;->v:I
+
     .line 4
-    move-result p0
-
     .line 5
-    return p0
-.end method
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-.method public static synthetic o()V
-    .locals 1
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
 
-    .line 1
-    new-instance v0, Landroid/adservices/measurement/WebSourceRegistrationRequest$Builder;
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public static bridge synthetic p(Landroid/window/BackEvent;)F
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/window/BackEvent;->getProgress()F
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static synthetic q()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Landroid/adservices/measurement/WebTriggerRegistrationRequest$Builder;
-
-    .line 2
-    .line 3
-    return-void
+    .line 9
+    return-object p1
 .end method

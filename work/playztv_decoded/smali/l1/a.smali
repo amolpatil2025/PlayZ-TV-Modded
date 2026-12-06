@@ -1,36 +1,32 @@
-.class public abstract Ll1/a;
-.super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Ll1/a;
+.super Ljava/lang/RuntimeException;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final a:Landroid/util/SparseArray;
-
-.field public static b:I
+# instance fields
+.field public final u:Lk1/t;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Lk1/t;Ljava/lang/String;)V
     .locals 1
 
     .line 1
-    new-instance v0, Landroid/util/SparseArray;
+    const-string v0, "fragment"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
+    invoke-static {p1, v0}, Loe/g;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Ll1/a;->a:Landroid/util/SparseArray;
+    invoke-direct {p0, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
     .line 7
     .line 8
-    const/4 v0, 0x1
-
     .line 9
-    sput v0, Ll1/a;->b:I
+    iput-object p1, p0, Ll1/a;->u:Lk1/t;
 
     .line 10
     .line 11

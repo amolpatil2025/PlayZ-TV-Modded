@@ -1,82 +1,72 @@
 .class public final Ln/p;
-.super Landroid/widget/FrameLayout;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Lm/b;
+.implements Landroid/view/ActionProvider$VisibilityListener;
 
 
 # instance fields
-.field public final u:Landroid/view/CollapsibleActionView;
+.field public a:Lcc/c;
+
+.field public final b:Landroid/view/ActionProvider;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 1
+.method public constructor <init>(Ln/t;Landroid/view/ActionProvider;)V
+    .locals 0
 
     .line 1
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    iput-object p2, p0, Ln/p;->b:Landroid/view/ActionProvider;
 
     .line 5
-    invoke-direct {p0, v0}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
-
     .line 6
-    .line 7
-    .line 8
-    move-object v0, p1
-
-    .line 9
-    check-cast v0, Landroid/view/CollapsibleActionView;
-
-    .line 10
-    .line 11
-    iput-object v0, p0, Ln/p;->u:Landroid/view/CollapsibleActionView;
-
-    .line 12
-    .line 13
-    invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
-    .line 14
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final onActionViewCollapsed()V
+.method public final onActionProviderVisibilityChanged(Z)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ln/p;->u:Landroid/view/CollapsibleActionView;
+    iget-object p1, p0, Ln/p;->a:Lcc/c;
 
     .line 2
     .line 3
-    invoke-interface {v0}, Landroid/view/CollapsibleActionView;->onActionViewCollapsed()V
+    if-eqz p1, :cond_0
 
     .line 4
     .line 5
+    iget-object p1, p1, Lcc/c;->u:Ljava/lang/Object;
+
     .line 6
-    return-void
-.end method
+    .line 7
+    check-cast p1, Ln/o;
 
-.method public final onActionViewExpanded()V
-    .locals 1
+    .line 8
+    .line 9
+    iget-object p1, p1, Ln/o;->n:Ln/m;
 
-    .line 1
-    iget-object v0, p0, Ln/p;->u:Landroid/view/CollapsibleActionView;
+    .line 10
+    .line 11
+    const/4 v0, 0x1
 
-    .line 2
-    .line 3
-    invoke-interface {v0}, Landroid/view/CollapsibleActionView;->onActionViewExpanded()V
+    .line 12
+    iput-boolean v0, p1, Ln/m;->h:Z
 
-    .line 4
-    .line 5
-    .line 6
+    .line 13
+    .line 14
+    invoke-virtual {p1, v0}, Ln/m;->p(Z)V
+
+    .line 15
+    .line 16
+    .line 17
+    :cond_0
     return-void
 .end method

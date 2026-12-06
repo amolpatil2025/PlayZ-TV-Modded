@@ -1,332 +1,312 @@
 .class public final Lwa/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Lgb/d;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
-# static fields
-.field public static final a:Lwa/b;
-
-.field public static final b:Lgb/c;
-
-.field public static final c:Lgb/c;
-
-.field public static final d:Lgb/c;
-
-.field public static final e:Lgb/c;
-
-.field public static final f:Lgb/c;
-
-.field public static final g:Lgb/c;
-
-.field public static final h:Lgb/c;
-
-.field public static final i:Lgb/c;
-
-.field public static final j:Lgb/c;
+# instance fields
+.field public final a:Lfb/d;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Lfb/d;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lwa/b;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lwa/b;->a:Lfb/d;
+
     .line 5
     .line 6
-    sput-object v0, Lwa/b;->a:Lwa/b;
-
-    .line 7
-    .line 8
-    const-string v0, "pid"
-
-    .line 9
-    .line 10
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
-
-    .line 14
-    sput-object v0, Lwa/b;->b:Lgb/c;
-
-    .line 15
-    .line 16
-    const-string v0, "processName"
-
-    .line 17
-    .line 18
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    sput-object v0, Lwa/b;->c:Lgb/c;
-
-    .line 23
-    .line 24
-    const-string v0, "reasonCode"
-
-    .line 25
-    .line 26
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v0
-
-    .line 30
-    sput-object v0, Lwa/b;->d:Lgb/c;
-
-    .line 31
-    .line 32
-    const-string v0, "importance"
-
-    .line 33
-    .line 34
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    sput-object v0, Lwa/b;->e:Lgb/c;
-
-    .line 39
-    .line 40
-    const-string v0, "pss"
-
-    .line 41
-    .line 42
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v0
-
-    .line 46
-    sput-object v0, Lwa/b;->f:Lgb/c;
-
-    .line 47
-    .line 48
-    const-string v0, "rss"
-
-    .line 49
-    .line 50
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object v0
-
-    .line 54
-    sput-object v0, Lwa/b;->g:Lgb/c;
-
-    .line 55
-    .line 56
-    const-string v0, "timestamp"
-
-    .line 57
-    .line 58
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object v0
-
-    .line 62
-    sput-object v0, Lwa/b;->h:Lgb/c;
-
-    .line 63
-    .line 64
-    const-string v0, "traceFile"
-
-    .line 65
-    .line 66
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v0
-
-    .line 70
-    sput-object v0, Lwa/b;->i:Lgb/c;
-
-    .line 71
-    .line 72
-    const-string v0, "buildIdMappingForArch"
-
-    .line 73
-    .line 74
-    invoke-static {v0}, Lgb/c;->a(Ljava/lang/String;)Lgb/c;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object v0
-
-    .line 78
-    sput-object v0, Lwa/b;->j:Lgb/c;
-
-    .line 79
-    .line 80
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 3
+.method public final a(Lhc/d;)V
+    .locals 10
 
     .line 1
-    check-cast p1, Lwa/p1;
+    iget-object v0, p0, Lwa/b;->a:Lfb/d;
 
     .line 2
     .line 3
-    check-cast p2, Lgb/e;
+    iget-object p1, p1, Lhc/d;->a:Ljava/util/HashSet;
 
     .line 4
     .line 5
-    check-cast p1, Lwa/d0;
+    new-instance v1, Ljava/util/ArrayList;
 
     .line 6
     .line 7
-    iget v0, p1, Lwa/d0;->a:I
+    invoke-static {p1}, Lbe/m;->c0(Ljava/lang/Iterable;)I
 
     .line 8
     .line 9
-    sget-object v1, Lwa/b;->b:Lgb/c;
-
     .line 10
+    move-result v2
+
     .line 11
-    invoke-interface {p2, v1, v0}, Lgb/e;->b(Lgb/c;I)Lgb/e;
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
 
     .line 12
     .line 13
     .line 14
-    sget-object v0, Lwa/b;->c:Lgb/c;
+    invoke-virtual {p1}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
 
     .line 15
     .line 16
-    iget-object v1, p1, Lwa/d0;->b:Ljava/lang/String;
-
     .line 17
+    move-result-object p1
+
     .line 18
-    invoke-interface {p2, v0, v1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 19
     .line 20
     .line 21
-    sget-object v0, Lwa/b;->d:Lgb/c;
+    move-result v2
 
     .line 22
+    if-eqz v2, :cond_1
+
     .line 23
-    iget v1, p1, Lwa/d0;->c:I
-
     .line 24
-    .line 25
-    invoke-interface {p2, v0, v1}, Lgb/e;->b(Lgb/c;I)Lgb/e;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 25
     .line 26
     .line 27
+    move-result-object v2
+
     .line 28
-    sget-object v0, Lwa/b;->e:Lgb/c;
+    check-cast v2, Lhc/e;
 
     .line 29
     .line 30
-    iget v1, p1, Lwa/d0;->d:I
+    check-cast v2, Lhc/c;
 
     .line 31
     .line 32
-    invoke-interface {p2, v0, v1}, Lgb/e;->b(Lgb/c;I)Lgb/e;
+    iget-object v4, v2, Lhc/c;->b:Ljava/lang/String;
 
     .line 33
     .line 34
+    iget-object v5, v2, Lhc/c;->d:Ljava/lang/String;
+
     .line 35
-    sget-object v0, Lwa/b;->f:Lgb/c;
-
     .line 36
+    iget-object v3, v2, Lhc/c;->e:Ljava/lang/String;
+
     .line 37
-    iget-wide v1, p1, Lwa/d0;->e:J
-
     .line 38
-    .line 39
-    invoke-interface {p2, v0, v1, v2}, Lgb/e;->d(Lgb/c;J)Lgb/e;
+    iget-object v7, v2, Lhc/c;->c:Ljava/lang/String;
 
+    .line 39
     .line 40
+    iget-wide v8, v2, Lhc/c;->f:J
+
     .line 41
     .line 42
-    sget-object v0, Lwa/b;->g:Lgb/c;
+    sget-object v2, Lbb/m;->a:Ln9/c;
 
     .line 43
     .line 44
-    iget-wide v1, p1, Lwa/d0;->f:J
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
 
     .line 45
     .line 46
-    invoke-interface {p2, v0, v1, v2}, Lgb/e;->d(Lgb/c;J)Lgb/e;
-
     .line 47
+    move-result v2
+
     .line 48
+    const/16 v6, 0x100
+
     .line 49
-    sget-object v0, Lwa/b;->h:Lgb/c;
-
     .line 50
-    .line 51
-    iget-wide v1, p1, Lwa/d0;->g:J
+    if-le v2, v6, :cond_0
 
+    .line 51
     .line 52
+    const/4 v2, 0x0
+
     .line 53
-    invoke-interface {p2, v0, v1, v2}, Lgb/e;->d(Lgb/c;J)Lgb/e;
+    invoke-virtual {v3, v2, v6}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     .line 54
     .line 55
     .line 56
-    sget-object v0, Lwa/b;->i:Lgb/c;
+    move-result-object v3
 
     .line 57
+    :cond_0
+    move-object v6, v3
+
     .line 58
-    iget-object v1, p1, Lwa/d0;->h:Ljava/lang/String;
+    new-instance v3, Lbb/b;
 
     .line 59
     .line 60
-    invoke-interface {p2, v0, v1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    invoke-direct/range {v3 .. v9}, Lbb/b;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)V
 
     .line 61
     .line 62
     .line 63
-    sget-object v0, Lwa/b;->j:Lgb/c;
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 64
     .line 65
-    iget-object p1, p1, Lwa/d0;->i:Ljava/util/List;
-
     .line 66
+    goto :goto_0
+
     .line 67
-    invoke-interface {p2, v0, p1}, Lgb/e;->g(Lgb/c;Ljava/lang/Object;)Lgb/e;
+    :cond_1
+    iget-object p1, v0, Lfb/d;->f:Ljava/lang/Object;
 
     .line 68
     .line 69
+    check-cast p1, Lbb/n;
+
     .line 70
+    .line 71
+    monitor-enter p1
+
+    .line 72
+    :try_start_0
+    iget-object v2, v0, Lfb/d;->f:Ljava/lang/Object;
+
+    .line 73
+    .line 74
+    check-cast v2, Lbb/n;
+
+    .line 75
+    .line 76
+    invoke-virtual {v2, v1}, Lbb/n;->c(Ljava/util/List;)Z
+
+    .line 77
+    .line 78
+    .line 79
+    move-result v1
+
+    .line 80
+    if-nez v1, :cond_2
+
+    .line 81
+    .line 82
+    monitor-exit p1
+
+    .line 83
+    goto :goto_1
+
+    .line 84
+    :catchall_0
+    move-exception v0
+
+    .line 85
+    goto :goto_2
+
+    .line 86
+    :cond_2
+    iget-object v1, v0, Lfb/d;->f:Ljava/lang/Object;
+
+    .line 87
+    .line 88
+    check-cast v1, Lbb/n;
+
+    .line 89
+    .line 90
+    invoke-virtual {v1}, Lbb/n;->a()Ljava/util/List;
+
+    .line 91
+    .line 92
+    .line 93
+    move-result-object v1
+
+    .line 94
+    iget-object v2, v0, Lfb/d;->c:Ljava/lang/Object;
+
+    .line 95
+    .line 96
+    check-cast v2, Lab/d;
+
+    .line 97
+    .line 98
+    iget-object v2, v2, Lab/d;->b:Lab/c;
+
+    .line 99
+    .line 100
+    new-instance v3, Lac/m;
+
+    .line 101
+    .line 102
+    const/4 v4, 0x2
+
+    .line 103
+    invoke-direct {v3, v0, v1, v4}, Lac/m;-><init>(Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 104
+    .line 105
+    .line 106
+    invoke-virtual {v2, v3}, Lab/c;->a(Ljava/lang/Runnable;)Lt8/n;
+
+    .line 107
+    .line 108
+    .line 109
+    monitor-exit p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 110
+    :goto_1
+    const-string p1, "Updated Crashlytics Rollout State"
+
+    .line 111
+    .line 112
+    const/4 v0, 0x3
+
+    .line 113
+    const-string v1, "FirebaseCrashlytics"
+
+    .line 114
+    .line 115
+    invoke-static {v1, v0}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    .line 116
+    .line 117
+    .line 118
+    move-result v0
+
+    .line 119
+    if-eqz v0, :cond_3
+
+    .line 120
+    .line 121
+    const-string v0, "FirebaseCrashlytics"
+
+    .line 122
+    .line 123
+    const/4 v1, 0x0
+
+    .line 124
+    invoke-static {v0, p1, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 125
+    .line 126
+    .line 127
+    :cond_3
     return-void
+
+    .line 128
+    :goto_2
+    :try_start_1
+    monitor-exit p1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 129
+    throw v0
 .end method

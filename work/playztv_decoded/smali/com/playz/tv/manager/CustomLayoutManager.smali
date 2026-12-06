@@ -1,10 +1,10 @@
 .class public Lcom/playz/tv/manager/CustomLayoutManager;
 .super Landroidx/recyclerview/widget/GridLayoutManager;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public constructor <init>(ILic/b;)V
+.method public constructor <init>(ILoc/b;)V
     .locals 1
 
     .line 1
@@ -17,16 +17,16 @@
 
     .line 5
     .line 6
-    new-instance v0, Lpc/a;
+    new-instance v0, Lxc/a;
 
     .line 7
     .line 8
-    invoke-direct {v0, p1, p2}, Lpc/a;-><init>(ILic/b;)V
+    invoke-direct {v0, p1, p2}, Lxc/a;-><init>(ILoc/b;)V
 
     .line 9
     .line 10
     .line 11
-    iput-object v0, p0, Landroidx/recyclerview/widget/GridLayoutManager;->K:Landroidx/fragment/app/g;
+    iput-object v0, p0, Landroidx/recyclerview/widget/GridLayoutManager;->K:Lh/y;
 
     .line 12
     .line 13
@@ -41,7 +41,7 @@
 
     .line 1
     :try_start_0
-    invoke-static {p1}, Lq4/j0;->G(Landroid/view/View;)I
+    invoke-static {p1}, Lt4/h0;->G(Landroid/view/View;)I
 
     .line 2
     .line 3
@@ -49,7 +49,7 @@
     move-result p1
 
     .line 5
-    invoke-virtual {p0}, Lq4/j0;->B()I
+    invoke-virtual {p0}, Lt4/h0;->B()I
 
     .line 6
     .line 7

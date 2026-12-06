@@ -1,6 +1,6 @@
 .class public final Lcom/bumptech/glide/load/data/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
 .implements Lcom/bumptech/glide/load/data/g;
@@ -80,7 +80,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/io/InputStream;Lf6/f;)V
+.method public constructor <init>(Ljava/io/InputStream;Li6/f;)V
     .locals 1
 
     const/4 v0, 0x3
@@ -91,16 +91,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    new-instance v0, Ll6/w;
+    new-instance v0, Lo6/x;
 
-    invoke-direct {v0, p1, p2}, Ll6/w;-><init>(Ljava/io/InputStream;Lf6/f;)V
+    invoke-direct {v0, p1, p2}, Lo6/x;-><init>(Ljava/io/InputStream;Li6/f;)V
 
     iput-object v0, p0, Lcom/bumptech/glide/load/data/i;->v:Ljava/lang/Object;
 
     const/high16 p1, 0x500000
 
     .line 5
-    invoke-virtual {v0, p1}, Ll6/w;->mark(I)V
+    invoke-virtual {v0, p1}, Lo6/x;->mark(I)V
 
     return-void
 .end method
@@ -128,7 +128,7 @@
     return-void
 .end method
 
-.method private final d()V
+.method private final b()V
     .locals 0
 
     .line 1
@@ -137,7 +137,30 @@
 
 
 # virtual methods
-.method public b()V
+.method public c()Landroid/os/ParcelFileDescriptor;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/bumptech/glide/load/data/i;->v:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder$InternalRewinder;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder$InternalRewinder;->rewind()Landroid/os/ParcelFileDescriptor;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public d()V
     .locals 1
 
     .line 1
@@ -154,11 +177,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Ll6/w;
+    check-cast v0, Lo6/x;
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Ll6/w;->l()V
+    invoke-virtual {v0}, Lo6/x;->k()V
 
     .line 11
     .line 12
@@ -177,7 +200,7 @@
     .end packed-switch
 .end method
 
-.method public c()Ljava/lang/Object;
+.method public s()Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -194,11 +217,11 @@
 
     .line 7
     .line 8
-    check-cast v0, Ll6/w;
+    check-cast v0, Lo6/x;
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Ll6/w;->reset()V
+    invoke-virtual {v0}, Lo6/x;->reset()V
 
     .line 11
     .line 12
@@ -242,27 +265,4 @@
         :pswitch_1
         :pswitch_0
     .end packed-switch
-.end method
-
-.method public e()Landroid/os/ParcelFileDescriptor;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lcom/bumptech/glide/load/data/i;->v:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder$InternalRewinder;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder$InternalRewinder;->rewind()Landroid/os/ParcelFileDescriptor;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    return-object v0
 .end method

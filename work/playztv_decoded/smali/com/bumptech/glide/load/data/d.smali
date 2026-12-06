@@ -1,11 +1,11 @@
 .class public interface abstract Lcom/bumptech/glide/load/data/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # virtual methods
-.method public abstract m(Ljava/lang/Exception;)V
+.method public abstract e(Ljava/lang/Exception;)V
 .end method
 
-.method public abstract q(Ljava/lang/Object;)V
+.method public abstract g(Ljava/lang/Object;)V
 .end method

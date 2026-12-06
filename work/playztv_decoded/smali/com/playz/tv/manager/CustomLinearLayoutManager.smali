@@ -1,6 +1,6 @@
 .class public Lcom/playz/tv/manager/CustomLinearLayoutManager;
 .super Landroidx/recyclerview/widget/LinearLayoutManager;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
@@ -53,7 +53,7 @@
 
     .line 10
     :try_start_0
-    invoke-virtual {p1, p2}, Landroidx/recyclerview/widget/RecyclerView;->H(I)Lq4/z0;
+    invoke-virtual {p1, p2}, Landroidx/recyclerview/widget/RecyclerView;->H(I)Lt4/w0;
 
     .line 11
     .line 12
@@ -65,7 +65,7 @@
 
     .line 15
     .line 16
-    iget-object p1, p1, Lq4/z0;->a:Landroid/view/View;
+    iget-object p1, p1, Lt4/w0;->a:Landroid/view/View;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

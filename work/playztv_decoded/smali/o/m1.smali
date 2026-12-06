@@ -1,186 +1,63 @@
 .class public abstract Lo/m1;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
-.field public static final a:Ljava/lang/reflect/Method;
-
-.field public static final b:Ljava/lang/reflect/Method;
-
-.field public static final c:Ljava/lang/reflect/Method;
-
-.field public static final d:Z
+.field public static final a:Ljava/lang/reflect/Field;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 9
+    .locals 3
 
     .line 1
-    const-class v0, Landroid/widget/AdapterView;
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
     :try_start_0
     const-class v1, Landroid/widget/AbsListView;
 
+    .line 3
     .line 4
+    const-string v2, "mIsChildViewEnabled"
+
     .line 5
-    const-string v2, "positionSelector"
-
     .line 6
-    .line 7
-    sget-object v3, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
+    .line 7
     .line 8
     .line 9
-    const/4 v4, 0x5
-
-    .line 10
-    new-array v4, v4, [Ljava/lang/Class;
-
-    .line 11
-    .line 12
-    const/4 v5, 0x0
-
-    .line 13
-    aput-object v3, v4, v5
-
-    .line 14
-    .line 15
-    const-class v6, Landroid/view/View;
-
-    .line 16
-    .line 17
-    const/4 v7, 0x1
-
-    .line 18
-    aput-object v6, v4, v7
-
-    .line 19
-    .line 20
-    sget-object v6, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
-
-    .line 21
-    .line 22
-    const/4 v8, 0x2
-
-    .line 23
-    aput-object v6, v4, v8
-
-    .line 24
-    .line 25
-    sget-object v6, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
-
-    .line 26
-    .line 27
-    const/4 v8, 0x3
-
-    .line 28
-    aput-object v6, v4, v8
-
-    .line 29
-    .line 30
-    const/4 v8, 0x4
-
-    .line 31
-    aput-object v6, v4, v8
-
-    .line 32
-    .line 33
-    invoke-virtual {v1, v2, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v1
-
-    .line 37
-    sput-object v1, Lo/m1;->a:Ljava/lang/reflect/Method;
-
-    .line 38
-    .line 39
-    invoke-virtual {v1, v7}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
-    .line 40
-    .line 41
-    .line 42
-    const-string v1, "setSelectedPositionInt"
-
-    .line 43
-    .line 44
-    new-array v2, v7, [Ljava/lang/Class;
-
-    .line 45
-    .line 46
-    aput-object v3, v2, v5
-
-    .line 47
-    .line 48
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v1
-
-    .line 52
-    sput-object v1, Lo/m1;->b:Ljava/lang/reflect/Method;
-
-    .line 53
-    .line 54
-    invoke-virtual {v1, v7}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
-    .line 55
-    .line 56
-    .line 57
-    const-string v1, "setNextSelectedPositionInt"
-
-    .line 58
-    .line 59
-    new-array v2, v7, [Ljava/lang/Class;
-
-    .line 60
-    .line 61
-    aput-object v3, v2, v5
-
-    .line 62
-    .line 63
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 64
-    .line 65
-    .line 66
     move-result-object v0
 
-    .line 67
-    sput-object v0, Lo/m1;->c:Ljava/lang/reflect/Method;
+    .line 10
+    const/4 v1, 0x1
 
-    .line 68
-    .line 69
-    invoke-virtual {v0, v7}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
-    .line 70
-    .line 71
-    .line 72
-    sput-boolean v7, Lo/m1;->d:Z
+    .line 11
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
     :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 73
-    .line 74
-    return-void
+    .line 12
+    .line 13
+    .line 14
+    goto :goto_0
 
-    .line 75
+    .line 15
     :catch_0
-    move-exception v0
+    move-exception v1
 
-    .line 76
-    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+    .line 16
+    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
 
-    .line 77
-    .line 78
-    .line 79
+    .line 17
+    .line 18
+    .line 19
+    :goto_0
+    sput-object v0, Lo/m1;->a:Ljava/lang/reflect/Field;
+
+    .line 20
+    .line 21
     return-void
 .end method

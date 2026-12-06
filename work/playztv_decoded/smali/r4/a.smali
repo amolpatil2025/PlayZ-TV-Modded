@@ -1,170 +1,254 @@
 .class public final Lr4/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # instance fields
-.field public final a:Landroid/content/Context;
+.field public final a:Ljava/util/concurrent/Executor;
 
-.field public final b:Ljava/lang/String;
+.field public final b:Lr4/c;
 
-.field public final c:Lpa/b;
+.field public final c:[B
 
-.field public final d:Lr4/v;
+.field public final d:Ljava/io/File;
 
-.field public final e:Ljava/util/List;
+.field public final e:Ljava/lang/String;
 
-.field public final f:Z
+.field public f:Z
 
-.field public final g:Lr4/u;
+.field public g:[Lr4/b;
 
-.field public final h:Ljava/util/concurrent/Executor;
-
-.field public final i:Ljava/util/concurrent/Executor;
-
-.field public final j:Landroid/content/Intent;
-
-.field public final k:Z
-
-.field public final l:Z
-
-.field public final m:Ljava/util/Set;
-
-.field public final n:Ljava/lang/String;
-
-.field public final o:Ljava/io/File;
-
-.field public final p:Ljava/util/concurrent/Callable;
-
-.field public final q:Ljava/util/List;
-
-.field public final r:Ljava/util/List;
-
-.field public final s:Z
-
-.field public final t:Ly4/b;
-
-.field public final u:Lud/h;
-
-.field public v:Z
+.field public h:[B
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lpa/b;Lr4/v;Ljava/util/List;ZLr4/u;Ljava/util/concurrent/Executor;Ljava/util/concurrent/Executor;Landroid/content/Intent;ZZLjava/util/Set;Ljava/lang/String;Ljava/io/File;Ljava/util/concurrent/Callable;Ljava/util/List;Ljava/util/List;ZLy4/b;Lud/h;)V
-    .locals 3
-
-    move-object/from16 v0, p17
-
-    move-object/from16 v1, p18
-
-    const-string v2, "context"
-
-    invoke-static {p1, v2}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "migrationContainer"
-
-    invoke-static {p4, v2}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "queryExecutor"
-
-    invoke-static {p8, v2}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "transactionExecutor"
-
-    invoke-static {p9, v2}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "typeConverters"
-
-    invoke-static {v0, v2}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v2, "autoMigrationSpecs"
-
-    invoke-static {v1, v2}, Lee/h;->e(Ljava/lang/Object;Ljava/lang/String;)V
+.method public constructor <init>(Landroid/content/res/AssetManager;Ljava/util/concurrent/Executor;Lr4/c;Ljava/lang/String;Ljava/io/File;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Lr4/a;->a:Landroid/content/Context;
-
     .line 3
-    iput-object p2, p0, Lr4/a;->b:Ljava/lang/String;
-
     .line 4
-    iput-object p3, p0, Lr4/a;->c:Lpa/b;
+    const/4 p1, 0x0
 
     .line 5
-    iput-object p4, p0, Lr4/a;->d:Lr4/v;
+    iput-boolean p1, p0, Lr4/a;->f:Z
 
     .line 6
-    iput-object p5, p0, Lr4/a;->e:Ljava/util/List;
-
     .line 7
-    iput-boolean p6, p0, Lr4/a;->f:Z
+    iput-object p2, p0, Lr4/a;->a:Ljava/util/concurrent/Executor;
 
     .line 8
-    iput-object p7, p0, Lr4/a;->g:Lr4/u;
-
     .line 9
-    iput-object p8, p0, Lr4/a;->h:Ljava/util/concurrent/Executor;
+    iput-object p3, p0, Lr4/a;->b:Lr4/c;
 
     .line 10
-    iput-object p9, p0, Lr4/a;->i:Ljava/util/concurrent/Executor;
-
     .line 11
-    iput-object p10, p0, Lr4/a;->j:Landroid/content/Intent;
+    iput-object p4, p0, Lr4/a;->e:Ljava/lang/String;
 
     .line 12
-    iput-boolean p11, p0, Lr4/a;->k:Z
-
     .line 13
-    iput-boolean p12, p0, Lr4/a;->l:Z
-
-    move-object/from16 p1, p13
+    iput-object p5, p0, Lr4/a;->d:Ljava/io/File;
 
     .line 14
-    iput-object p1, p0, Lr4/a;->m:Ljava/util/Set;
-
-    move-object/from16 p1, p14
-
     .line 15
-    iput-object p1, p0, Lr4/a;->n:Ljava/lang/String;
-
-    move-object/from16 p1, p15
+    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 16
-    iput-object p1, p0, Lr4/a;->o:Ljava/io/File;
-
-    move-object/from16 p1, p16
-
     .line 17
-    iput-object p1, p0, Lr4/a;->p:Ljava/util/concurrent/Callable;
+    const/16 p2, 0x18
 
     .line 18
-    iput-object v0, p0, Lr4/a;->q:Ljava/util/List;
-
     .line 19
-    iput-object v1, p0, Lr4/a;->r:Ljava/util/List;
-
-    move/from16 p1, p19
+    const/4 p3, 0x0
 
     .line 20
-    iput-boolean p1, p0, Lr4/a;->s:Z
-
-    move-object/from16 p1, p20
+    if-ge p1, p2, :cond_0
 
     .line 21
-    iput-object p1, p0, Lr4/a;->t:Ly4/b;
-
-    move-object/from16 p1, p21
-
     .line 22
-    iput-object p1, p0, Lr4/a;->u:Lud/h;
-
-    const/4 p1, 0x1
+    goto :goto_0
 
     .line 23
-    iput-boolean p1, p0, Lr4/a;->v:Z
+    :cond_0
+    const/16 p2, 0x1f
 
+    .line 24
+    .line 25
+    if-lt p1, p2, :cond_1
+
+    .line 26
+    .line 27
+    sget-object p3, Lr4/d;->d:[B
+
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_1
+    packed-switch p1, :pswitch_data_0
+
+    .line 31
+    .line 32
+    .line 33
+    goto :goto_0
+
+    .line 34
+    :pswitch_0
+    sget-object p3, Lr4/d;->e:[B
+
+    .line 35
+    .line 36
+    goto :goto_0
+
+    .line 37
+    :pswitch_1
+    sget-object p3, Lr4/d;->f:[B
+
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :pswitch_2
+    sget-object p3, Lr4/d;->g:[B
+
+    .line 41
+    .line 42
+    goto :goto_0
+
+    .line 43
+    :pswitch_3
+    sget-object p3, Lr4/d;->h:[B
+
+    .line 44
+    .line 45
+    :goto_0
+    iput-object p3, p0, Lr4/a;->c:[B
+
+    .line 46
+    .line 47
+    return-void
+
+    .line 48
+    nop
+
+    .line 49
+    :pswitch_data_0
+    .packed-switch 0x18
+        :pswitch_3
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/content/res/AssetManager;Ljava/lang/String;)Ljava/io/FileInputStream;
+    .locals 0
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p1, p2}, Landroid/content/res/AssetManager;->openFd(Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    invoke-virtual {p1}, Landroid/content/res/AssetFileDescriptor;->createInputStream()Ljava/io/FileInputStream;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 9
+    return-object p1
+
+    .line 10
+    :catch_0
+    move-exception p1
+
+    .line 11
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    if-eqz p1, :cond_0
+
+    .line 16
+    .line 17
+    const-string p2, "compressed"
+
+    .line 18
+    .line 19
+    invoke-virtual {p1, p2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result p1
+
+    .line 23
+    if-eqz p1, :cond_0
+
+    .line 24
+    .line 25
+    iget-object p1, p0, Lr4/a;->b:Lr4/c;
+
+    .line 26
+    .line 27
+    invoke-interface {p1}, Lr4/c;->n()V
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 31
+    return-object p1
+.end method
+
+.method public final b(ILjava/io/Serializable;)V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lc/j;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x5
+
+    .line 4
+    invoke-direct {v0, p0, p1, p2, v1}, Lc/j;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
+
+    .line 5
+    .line 6
+    .line 7
+    iget-object p1, p0, Lr4/a;->a:Ljava/util/concurrent/Executor;
+
+    .line 8
+    .line 9
+    invoke-interface {p1, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method

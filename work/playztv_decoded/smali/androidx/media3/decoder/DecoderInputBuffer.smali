@@ -1,6 +1,6 @@
 .class public Landroidx/media3/decoder/DecoderInputBuffer;
-.super Ly1/a;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.super Lb2/a;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # static fields
@@ -14,11 +14,11 @@
 # instance fields
 .field private final bufferReplacementMode:I
 
-.field public final cryptoInfo:Ly1/c;
+.field public final cryptoInfo:Lb2/d;
 
 .field public data:Ljava/nio/ByteBuffer;
 
-.field public format:Lp1/q;
+.field public format:Ls1/t;
 
 .field private final paddingSize:I
 
@@ -38,7 +38,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lp1/h0;->a(Ljava/lang/String;)V
+    invoke-static {v0}, Ls1/m0;->a(Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -64,11 +64,11 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, Ly1/c;
+    new-instance v0, Lb2/d;
 
-    invoke-direct {v0}, Ly1/c;-><init>()V
+    invoke-direct {v0}, Lb2/d;-><init>()V
 
-    iput-object v0, p0, Landroidx/media3/decoder/DecoderInputBuffer;->cryptoInfo:Ly1/c;
+    iput-object v0, p0, Landroidx/media3/decoder/DecoderInputBuffer;->cryptoInfo:Lb2/d;
 
     .line 3
     iput p1, p0, Landroidx/media3/decoder/DecoderInputBuffer;->bufferReplacementMode:I
@@ -149,7 +149,7 @@
 
     .line 29
     :goto_0
-    new-instance v1, Ly1/f;
+    new-instance v1, Lb2/h;
 
     .line 30
     .line 31
@@ -235,7 +235,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0}, Ly1/a;->clear()V
+    invoke-super {p0}, Lb2/a;->clear()V
 
     .line 2
     .line 3
@@ -430,7 +430,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, v0}, Ly1/a;->getFlag(I)Z
+    invoke-virtual {p0, v0}, Lb2/a;->getFlag(I)Z
 
     .line 4
     .line 5

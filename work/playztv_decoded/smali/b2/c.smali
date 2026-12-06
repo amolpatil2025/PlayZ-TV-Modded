@@ -1,563 +1,526 @@
-.class public final synthetic Lb2/c;
+.class public abstract synthetic Lb2/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
-
-# interfaces
-.implements Ls1/m;
-.implements Lg4/e1;
-.implements Lg4/g1;
-.implements Ls1/h;
-
-
-# instance fields
-.field public final synthetic u:I
-
-.field public final synthetic v:J
-
-.field public final synthetic w:Ljava/lang/Object;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 
 # direct methods
-.method public synthetic constructor <init>(IJLjava/lang/Object;)V
+.method public static bridge synthetic A(Ljava/lang/Object;Landroid/os/LocaleList;)Z
     .locals 0
 
     .line 1
-    iput-object p4, p0, Lb2/c;->w:Ljava/lang/Object;
-
-    iput p1, p0, Lb2/c;->u:I
-
-    iput-wide p2, p0, Lb2/c;->v:J
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lb2/a;IJJ)V
-    .locals 0
+    invoke-virtual {p1, p0}, Landroid/os/LocaleList;->equals(Ljava/lang/Object;)Z
 
     .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lb2/c;->w:Ljava/lang/Object;
-
-    iput p2, p0, Lb2/c;->u:I
-
-    iput-wide p3, p0, Lb2/c;->v:J
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Lt3/n;JI)V
-    .locals 0
-
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 4
+    move-result p0
 
-    iput-object p1, p0, Lb2/c;->w:Ljava/lang/Object;
-
-    iput-wide p2, p0, Lb2/c;->v:J
-
-    iput p4, p0, Lb2/c;->u:I
-
-    return-void
+    .line 5
+    return p0
 .end method
 
-
-# virtual methods
-.method public a(Ljava/lang/Object;)V
-    .locals 10
+.method public static bridge synthetic B(Le2/h;)Ljava/util/Comparator;
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lb2/c;->w:Ljava/lang/Object;
+    invoke-static {p0}, Ljava/util/Comparator;->comparing(Ljava/util/function/Function;)Ljava/util/Comparator;
 
     .line 2
     .line 3
-    check-cast v0, Lb2/a;
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic C(Ljava/lang/CharSequence;)Ljava/util/stream/IntStream;
+    .locals 0
+
+    .line 1
+    invoke-interface {p0}, Ljava/lang/CharSequence;->chars()Ljava/util/stream/IntStream;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic a(Landroid/media/AudioTrack;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/media/AudioTrack;->getUnderrunCount()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic b(Ljava/lang/String;Ljava/util/Locale;)Landroid/icu/text/DateFormat;
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Landroid/icu/text/DateFormat;->getInstanceForSkeleton(Ljava/lang/String;Ljava/util/Locale;)Landroid/icu/text/DateFormat;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic c()Landroid/icu/text/DisplayContext;
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroid/icu/text/DisplayContext;->CAPITALIZATION_FOR_STANDALONE:Landroid/icu/text/DisplayContext;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static bridge synthetic d()Landroid/icu/util/TimeZone;
+    .locals 1
+
+    .line 1
+    const-string v0, "UTC"
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Landroid/icu/util/TimeZone;->getTimeZone(Ljava/lang/String;)Landroid/icu/util/TimeZone;
 
     .line 4
     .line 5
-    check-cast p1, Lb2/n;
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public static bridge synthetic e(Landroid/media/AudioRouting;)Landroid/media/AudioDeviceInfo;
+    .locals 0
+
+    .line 1
+    invoke-interface {p0}, Landroid/media/AudioRouting;->getRoutedDevice()Landroid/media/AudioDeviceInfo;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic f()Landroid/media/MediaCodec$CryptoInfo$Pattern;
+    .locals 2
+
+    .line 1
+    new-instance v0, Landroid/media/MediaCodec$CryptoInfo$Pattern;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1, v1}, Landroid/media/MediaCodec$CryptoInfo$Pattern;-><init>(II)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-object v0
+.end method
+
+.method public static bridge synthetic g(Landroid/content/res/Configuration;)Landroid/os/LocaleList;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/res/Configuration;->getLocales()Landroid/os/LocaleList;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic h(Ljava/lang/String;)Landroid/os/LocaleList;
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Landroid/os/LocaleList;->forLanguageTags(Ljava/lang/String;)Landroid/os/LocaleList;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic i(Landroid/icu/text/DateFormat;Ljava/util/Date;)Ljava/lang/String;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/icu/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic j(Le2/h;)Ljava/util/Comparator;
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Ljava/util/Comparator;->comparing(Ljava/util/function/Function;)Ljava/util/Comparator;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic k(Ljava/util/Comparator;)Ljava/util/Comparator;
+    .locals 0
+
+    .line 1
+    invoke-interface {p0}, Ljava/util/Comparator;->reversed()Ljava/util/Comparator;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic l(Lfa/i0;)Ljava/util/Spliterator;
+    .locals 1
+
+    .line 1
+    const/16 v0, 0x510
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Ljava/util/Spliterators;->spliterator(Ljava/util/Collection;I)Ljava/util/Spliterator;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
+
+.method public static bridge synthetic m(Ljava/lang/CharSequence;)Ljava/util/stream/IntStream;
+    .locals 0
+
+    .line 1
+    invoke-interface {p0}, Ljava/lang/CharSequence;->codePoints()Ljava/util/stream/IntStream;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic n(Landroid/content/res/Configuration;Landroid/os/LocaleList;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/content/res/Configuration;->setLocales(Landroid/os/LocaleList;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic o(Landroid/icu/text/DateFormat;)V
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroid/icu/text/DisplayContext;->CAPITALIZATION_FOR_STANDALONE:Landroid/icu/text/DisplayContext;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Landroid/icu/text/DateFormat;->setContext(Landroid/icu/text/DisplayContext;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public static bridge synthetic p(Landroid/icu/text/DateFormat;Landroid/icu/util/TimeZone;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/icu/text/DateFormat;->setTimeZone(Landroid/icu/util/TimeZone;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic q(Landroid/media/AudioTrack;Landroid/media/AudioRouting$OnRoutingChangedListener;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/media/AudioTrack;->removeOnRoutingChangedListener(Landroid/media/AudioRouting$OnRoutingChangedListener;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic r(Landroid/media/AudioTrack;Le2/e0;Landroid/os/Handler;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/media/AudioTrack;->addOnRoutingChangedListener(Landroid/media/AudioRouting$OnRoutingChangedListener;Landroid/os/Handler;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic s(Landroid/media/MediaCodec$CryptoInfo$Pattern;II)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Landroid/media/MediaCodec$CryptoInfo$Pattern;->set(II)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic t(Landroid/media/MediaCodec$CryptoInfo;Landroid/media/MediaCodec$CryptoInfo$Pattern;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/media/MediaCodec$CryptoInfo;->setPattern(Landroid/media/MediaCodec$CryptoInfo$Pattern;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic u(Landroid/os/LocaleList;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Landroid/os/LocaleList;->setDefault(Landroid/os/LocaleList;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic v(Landroid/widget/EditText;Landroid/os/LocaleList;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/widget/EditText;->setImeHintLocales(Landroid/os/LocaleList;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic w(Ljava/util/ArrayList;Le2/g;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->sort(Ljava/util/Comparator;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic x(Ljava/util/concurrent/ExecutorService;)V
+    .locals 5
+
+    .line 1
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 2
+    .line 3
+    const/16 v1, 0x17
+
+    .line 4
+    .line 5
+    if-le v0, v1, :cond_0
 
     .line 6
     .line 7
-    iget-object v1, p1, Lb2/n;->h:Ljava/util/HashMap;
+    invoke-static {}, Ljava/util/concurrent/ForkJoinPool;->commonPool()Ljava/util/concurrent/ForkJoinPool;
 
     .line 8
     .line 9
-    iget-object v2, p1, Lb2/n;->i:Ljava/util/HashMap;
-
     .line 10
+    move-result-object v0
+
     .line 11
-    iget-object v3, v0, Lb2/a;->d:Lo2/d0;
+    if-ne p0, v0, :cond_0
 
     .line 12
     .line 13
-    if-eqz v3, :cond_2
+    goto :goto_1
 
     .line 14
-    .line 15
-    iget-object p1, p1, Lb2/n;->c:Lb2/j;
+    :cond_0
+    invoke-interface {p0}, Ljava/util/concurrent/ExecutorService;->isTerminated()Z
 
+    .line 15
     .line 16
     .line 17
-    iget-object v0, v0, Lb2/a;->b:Lp1/f1;
+    move-result v0
 
     .line 18
-    .line 19
-    invoke-virtual {p1, v0, v3}, Lb2/j;->d(Lp1/f1;Lo2/d0;)Ljava/lang/String;
+    if-nez v0, :cond_3
 
+    .line 19
     .line 20
+    invoke-interface {p0}, Ljava/util/concurrent/ExecutorService;->shutdown()V
+
     .line 21
     .line 22
-    move-result-object p1
-
     .line 23
-    invoke-virtual {v2, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v1, 0x0
 
     .line 24
+    :cond_1
+    :goto_0
+    if-nez v0, :cond_2
+
     .line 25
     .line 26
-    move-result-object v0
+    :try_start_0
+    sget-object v2, Ljava/util/concurrent/TimeUnit;->DAYS:Ljava/util/concurrent/TimeUnit;
 
     .line 27
-    check-cast v0, Ljava/lang/Long;
-
     .line 28
-    .line 29
-    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const-wide/16 v3, 0x1
 
+    .line 29
     .line 30
+    invoke-interface {p0, v3, v4, v2}, Ljava/util/concurrent/ExecutorService;->awaitTermination(JLjava/util/concurrent/TimeUnit;)Z
+
     .line 31
     .line 32
-    move-result-object v3
-
     .line 33
-    check-cast v3, Ljava/lang/Long;
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 34
+    goto :goto_0
+
     .line 35
-    const-wide/16 v4, 0x0
+    :catch_0
+    if-nez v1, :cond_1
 
     .line 36
     .line 37
-    if-nez v0, :cond_0
+    invoke-interface {p0}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
 
     .line 38
     .line 39
-    move-wide v6, v4
-
     .line 40
-    goto :goto_0
+    const/4 v1, 0x1
 
     .line 41
-    :cond_0
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+    goto :goto_0
 
     .line 42
+    :cond_2
+    if-eqz v1, :cond_3
+
     .line 43
     .line 44
-    move-result-wide v6
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
     .line 45
-    :goto_0
-    iget-wide v8, p0, Lb2/c;->v:J
-
     .line 46
     .line 47
-    add-long/2addr v6, v8
+    move-result-object p0
 
     .line 48
-    invoke-static {v6, v7}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
 
     .line 49
     .line 50
     .line 51
-    move-result-object v0
-
-    .line 52
-    invoke-virtual {v2, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 53
-    .line 54
-    .line 55
-    if-nez v3, :cond_1
-
-    .line 56
-    .line 57
-    goto :goto_1
-
-    .line 58
-    :cond_1
-    invoke-virtual {v3}, Ljava/lang/Long;->longValue()J
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-wide v4
-
-    .line 62
+    :cond_3
     :goto_1
-    iget v0, p0, Lb2/c;->u:I
-
-    .line 63
-    .line 64
-    int-to-long v2, v0
-
-    .line 65
-    add-long/2addr v4, v2
-
-    .line 66
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v0
-
-    .line 70
-    invoke-virtual {v1, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 71
-    .line 72
-    .line 73
-    :cond_2
     return-void
 .end method
 
-.method public accept(Ljava/lang/Object;)V
-    .locals 14
+.method public static bridge synthetic y(Landroid/content/Context;)Z
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lb2/c;->w:Ljava/lang/Object;
+    invoke-virtual {p0}, Landroid/content/Context;->isDeviceProtectedStorage()Z
 
     .line 2
     .line 3
-    check-cast v0, Lt3/n;
-
     .line 4
+    move-result p0
+
     .line 5
-    check-cast p1, Lt3/a;
-
-    .line 6
-    .line 7
-    iget-object v1, v0, Lt3/n;->h:Lp1/q;
-
-    .line 8
-    .line 9
-    invoke-static {v1}, Ls1/d;->h(Ljava/lang/Object;)V
-
-    .line 10
-    .line 11
-    .line 12
-    iget-object v1, p1, Lt3/a;->a:Laa/j0;
-
-    .line 13
-    .line 14
-    iget-wide v2, p1, Lt3/a;->c:J
-
-    .line 15
-    .line 16
-    invoke-static {v1, v2, v3}, Lk8/z;->d(Laa/j0;J)[B
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v1
-
-    .line 20
-    iget-object v2, v0, Lt3/n;->c:Ls1/u;
-
-    .line 21
-    .line 22
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 23
-    .line 24
-    .line 25
-    array-length v3, v1
-
-    .line 26
-    invoke-virtual {v2, v3, v1}, Ls1/u;->H(I[B)V
-
-    .line 27
-    .line 28
-    .line 29
-    iget-object v3, v0, Lt3/n;->a:Lw2/g0;
-
-    .line 30
-    .line 31
-    array-length v4, v1
-
-    .line 32
-    invoke-interface {v3, v4, v2}, Lw2/g0;->f(ILs1/u;)V
-
-    .line 33
-    .line 34
-    .line 35
-    iget-wide v2, p1, Lt3/a;->b:J
-
-    .line 36
-    .line 37
-    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
-
-    .line 38
-    .line 39
-    .line 40
-    .line 41
-    .line 42
-    cmp-long p1, v2, v4
-
-    .line 43
-    .line 44
-    iget-wide v4, p0, Lb2/c;->v:J
-
-    .line 45
-    .line 46
-    const/4 v6, 0x1
-
-    .line 47
-    const-wide v7, 0x7fffffffffffffffL
-
-    .line 48
-    .line 49
-    .line 50
-    .line 51
-    .line 52
-    if-nez p1, :cond_1
-
-    .line 53
-    .line 54
-    iget-object p1, v0, Lt3/n;->h:Lp1/q;
-
-    .line 55
-    .line 56
-    iget-wide v2, p1, Lp1/q;->s:J
-
-    .line 57
-    .line 58
-    cmp-long p1, v2, v7
-
-    .line 59
-    .line 60
-    if-nez p1, :cond_0
-
-    .line 61
-    .line 62
-    move p1, v6
-
-    .line 63
-    goto :goto_0
-
-    .line 64
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 65
-    :goto_0
-    invoke-static {p1}, Ls1/d;->g(Z)V
-
-    .line 66
-    .line 67
-    .line 68
-    :goto_1
-    move-wide v8, v4
-
-    .line 69
-    goto :goto_2
-
-    .line 70
-    :cond_1
-    iget-object p1, v0, Lt3/n;->h:Lp1/q;
-
-    .line 71
-    .line 72
-    iget-wide v9, p1, Lp1/q;->s:J
-
-    .line 73
-    .line 74
-    cmp-long p1, v9, v7
-
-    .line 75
-    .line 76
-    if-nez p1, :cond_2
-
-    .line 77
-    .line 78
-    add-long/2addr v4, v2
-
-    .line 79
-    goto :goto_1
-
-    .line 80
-    :cond_2
-    add-long v4, v2, v9
-
-    .line 81
-    .line 82
-    goto :goto_1
-
-    .line 83
-    :goto_2
-    iget-object v7, v0, Lt3/n;->a:Lw2/g0;
-
-    .line 84
-    .line 85
-    iget p1, p0, Lb2/c;->u:I
-
-    .line 86
-    .line 87
-    or-int/lit8 v10, p1, 0x1
-
-    .line 88
-    .line 89
-    array-length v11, v1
-
-    .line 90
-    const/4 v12, 0x0
-
-    .line 91
-    const/4 v13, 0x0
-
-    .line 92
-    invoke-interface/range {v7 .. v13}, Lw2/g0;->a(JIIILw2/f0;)V
-
-    .line 93
-    .line 94
-    .line 95
-    return-void
+    return p0
 .end method
 
-.method public e(Lg4/b0;Lg4/s;I)Ljava/lang/Object;
-    .locals 6
+.method public static bridge synthetic z(Landroid/os/UserManager;)Z
+    .locals 0
 
     .line 1
-    iget-object p3, p0, Lb2/c;->w:Ljava/lang/Object;
+    invoke-virtual {p0}, Landroid/os/UserManager;->isUserUnlocked()Z
 
     .line 2
     .line 3
-    move-object v2, p3
-
     .line 4
-    check-cast v2, Ljava/util/List;
+    move-result p0
 
     .line 5
-    .line 6
-    iget p3, p0, Lb2/c;->u:I
-
-    .line 7
-    .line 8
-    const/4 v0, -0x1
-
-    .line 9
-    if-ne p3, v0, :cond_0
-
-    .line 10
-    .line 11
-    iget-object v1, p1, Lg4/b0;->t:Lg4/l1;
-
-    .line 12
-    .line 13
-    invoke-virtual {v1}, Lg4/l1;->d0()I
-
-    .line 14
-    .line 15
-    .line 16
-    move-result v1
-
-    .line 17
-    move v3, v1
-
-    .line 18
-    goto :goto_0
-
-    .line 19
-    :cond_0
-    move v3, p3
-
-    .line 20
-    :goto_0
-    if-ne p3, v0, :cond_1
-
-    .line 21
-    .line 22
-    iget-object p3, p1, Lg4/b0;->t:Lg4/l1;
-
-    .line 23
-    .line 24
-    invoke-virtual {p3}, Lg4/l1;->T0()J
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-wide v0
-
-    .line 28
-    :goto_1
-    move-wide v4, v0
-
-    .line 29
-    move-object v0, p1
-
-    .line 30
-    move-object v1, p2
-
-    .line 31
-    goto :goto_2
-
-    .line 32
-    :cond_1
-    iget-wide v0, p0, Lb2/c;->v:J
-
-    .line 33
-    .line 34
-    goto :goto_1
-
-    .line 35
-    :goto_2
-    invoke-virtual/range {v0 .. v5}, Lg4/b0;->q(Lg4/s;Ljava/util/List;IJ)Lea/e0;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p1
-
-    .line 39
-    return-object p1
-.end method
-
-.method public j(Lg4/l1;Lg4/s;)V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lb2/c;->w:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Lg4/h1;
-
-    .line 4
-    .line 5
-    iget-wide v1, p0, Lb2/c;->v:J
-
-    .line 6
-    .line 7
-    iget v3, p0, Lb2/c;->u:I
-
-    .line 8
-    .line 9
-    invoke-virtual {v0, p2, p1, v3}, Lg4/h1;->G(Lg4/s;Lg4/l1;I)I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result p2
-
-    .line 13
-    invoke-virtual {p1, p2, v1, v2}, Lg4/l1;->u(IJ)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
+    return p0
 .end method

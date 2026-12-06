@@ -1,17 +1,159 @@
-.class public abstract Lo/e2;
-.super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.class public final Lo/e2;
+.super Lo/z1;
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
+
+# interfaces
+.implements Lo/a2;
+
+
+# static fields
+.field public static final Y:Ljava/lang/reflect/Method;
+
+
+# instance fields
+.field public X:Lx5/d;
 
 
 # direct methods
-.method public static a(Landroid/widget/PopupWindow;Z)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    invoke-virtual {p0, p1}, Landroid/widget/PopupWindow;->setTouchModal(Z)V
+    :try_start_0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
+    const/16 v1, 0x1c
+
     .line 4
+    .line 5
+    if-gt v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    const-class v0, Landroid/widget/PopupWindow;
+
+    .line 8
+    .line 9
+    const-string v1, "setTouchModal"
+
+    .line 10
+    .line 11
+    const/4 v2, 0x1
+
+    .line 12
+    new-array v2, v2, [Ljava/lang/Class;
+
+    .line 13
+    .line 14
+    sget-object v3, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    .line 15
+    .line 16
+    const/4 v4, 0x0
+
+    .line 17
+    aput-object v3, v2, v4
+
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    sput-object v0, Lo/e2;->Y:Ljava/lang/reflect/Method;
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 24
+    .line 25
+    :cond_0
+    return-void
+
+    .line 26
+    :catch_0
+    const-string v0, "MenuPopupWindow"
+
+    .line 27
+    .line 28
+    const-string v1, "Could not find method setTouchModal() on PopupWindow. Oh well."
+
+    .line 29
+    .line 30
+    invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 31
+    .line 32
+    .line 33
+    return-void
+.end method
+
+
+# virtual methods
+.method public final l(Ln/m;Landroid/view/MenuItem;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lo/e2;->X:Lx5/d;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Lx5/d;->l(Ln/m;Landroid/view/MenuItem;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public final p(Landroid/content/Context;Z)Lo/n1;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lo/d2;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1, p2}, Lo/d2;-><init>(Landroid/content/Context;Z)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {v0, p0}, Lo/d2;->setHoverListener(Lo/a2;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+.method public final u(Ln/m;Ln/o;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lo/e2;->X:Lx5/d;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Lx5/d;->u(Ln/m;Ln/o;)V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
     return-void
 .end method

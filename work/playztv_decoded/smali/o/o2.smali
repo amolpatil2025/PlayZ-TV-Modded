@@ -1,9 +1,9 @@
 .class public final Lo/o2;
 .super Ljava/lang/Object;
-.source "r8-map-id-5487e3a952043c16a1f0e72280d7dda20d1e055338f26aa838ec3eeeaee64728"
+.source "r8-map-id-9a266d3b13e19a9732da780f8cbede6e4116d8102329c85dfe9a214a954a8c0c"
 
 # interfaces
-.implements Landroid/view/View$OnFocusChangeListener;
+.implements Landroid/widget/TextView$OnEditorActionListener;
 
 
 # instance fields
@@ -29,27 +29,21 @@
 
 
 # virtual methods
-.method public final onFocusChange(Landroid/view/View;Z)V
-    .locals 1
+.method public final onEditorAction(Landroid/widget/TextView;ILandroid/view/KeyEvent;)Z
+    .locals 0
 
     .line 1
     iget-object p1, p0, Lo/o2;->a:Landroidx/appcompat/widget/SearchView;
 
     .line 2
     .line 3
-    iget-object v0, p1, Landroidx/appcompat/widget/SearchView;->i0:Landroid/view/View$OnFocusChangeListener;
+    invoke-virtual {p1}, Landroidx/appcompat/widget/SearchView;->q()V
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
-
     .line 6
-    .line 7
-    invoke-interface {v0, p1, p2}, Landroid/view/View$OnFocusChangeListener;->onFocusChange(Landroid/view/View;Z)V
+    const/4 p1, 0x1
 
-    .line 8
-    .line 9
-    .line 10
-    :cond_0
-    return-void
+    .line 7
+    return p1
 .end method
