@@ -47,7 +47,9 @@
 
     .line 4
     .line 5
-    iget-boolean v1, v0, Lyc/c;->i:Z
+    # g is set only on favourite rows. i is VPN detection and must stay false
+    # or a click is blocked on devices that have a tun interface.
+    iget-boolean v1, v0, Lyc/c;->g:Z
 
     .line 6
     .line 7

@@ -184,11 +184,11 @@ invoke-static {p0}, Lcom/playz/tv/utils/FavouritesStore;->bindHost(Ljava/lang/Ob
 
 `attachToolbar` adds Export / Import / Clear all. It only attaches to a `RelativeLayout`.
 
-Long-click listener: if channel favourite flag `i` is true, call `FavouritesStore.onFavouriteLongPress(activityContext, channelName)` and goto the method’s return label. Skip the stock add-to-favourites executor for that case. The activity context on 2.5 is `Loc/g;->e` (`Lh/i`). The name is `Lyc/c;->a`.
+Long-click listener: if channel flag `g` is true, call `FavouritesStore.onFavouriteLongPress(activityContext, channelName)` and goto the method’s return label. Skip the stock add-to-favourites executor for that case. The activity context on 2.5 is `Loc/g;->e` (`Lh/i`). The name is `Lyc/c;->a`. `g` is already set only by the favourites list builder. Do not use `i`. `i` is VPN detection. A click on a channel with `i` set shows “Access blocked while a vpn connected” whenever `ProApplication.O` is true. That flag is true on this TV because a down `tunl0` interface still matches the name check, so forcing `i` makes every favourite fail while the same channel still plays from the category.
 
 In the channel row binder, immediately after `StreamStatus.checkChannelJson`, call `FavouritesStore.markSelection(rowView, channelName)` so selected favourites show a green title. On 2.5 the row view is the register passed to `checkChannelJson` and the name is `Lyc/c;->a`.
 
-DB list builder that already does `iput-boolean 1, channel.g`: also `iput-boolean 1, channel.i` so long-press treats saved favourites as favourites. Only the builder that reads the fav entity (`Lbd/h` on 2.5).
+DB list builder that already does `iput-boolean 1, channel.g` is enough for the long-press menu. Do not set `channel.i`.
 
 That same builder injects the saved playlist URL into the first link object when the playlist column is not empty. Skip that inject when the link object already has a non-empty `link` other than `https://error.m3u8`. Category playback uses that stored link (with api, scheme, and header flags). Forcing a playlist re-fetch drops the category headers, so JioTV channels such as Nick Hindi play from the category and fail from Favourites. Channels with an empty link still use the playlist so Hotstar-style token refresh keeps working.
 

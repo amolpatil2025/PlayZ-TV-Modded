@@ -1964,7 +1964,8 @@
 
     move-result v10
 
-    if-nez v10, :cond_10
+    # equals returned false: this is a real stream link, keep it
+    if-eqz v10, :cond_10
 
     :inject_playlist
     const-string v10, "channel"
@@ -2060,9 +2061,6 @@
 
     .line 831
     iput-boolean v15, v5, Lyc/c;->g:Z
-
-    # Mark as favourite so long-press opens move/export/remove menu
-    iput-boolean v15, v5, Lyc/c;->i:Z
 
     .line 832
     .line 833
