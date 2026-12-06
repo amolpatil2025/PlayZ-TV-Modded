@@ -603,6 +603,8 @@
     move-result-object v0
 
     .line 10
+    invoke-static {v0}, Lcom/playz/tv/utils/SignatureSpoof;->install(Landroid/content/Context;)V
+
     invoke-static {v0}, Lcom/playz/tv/utils/Px;->check(Landroid/content/Context;)V
 
     .line 11

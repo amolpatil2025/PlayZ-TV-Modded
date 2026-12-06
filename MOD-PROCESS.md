@@ -8,11 +8,14 @@ Durable sources (keep these; they are not inside the official APK):
 
 - `work/helper/src/com/playz/tv/utils/FavouritesStore.java`
 - `work/helper/src/com/playz/tv/utils/StreamStatus.java`
+- `work/helper/src/com/playz/tv/utils/SignatureSpoof.java`
+- `work/helper/src/com/playz/tv/utils/OrigCert.java` (official X.509 DER)
+- `work/helper/src/com/playz/tv/utils/CertRsa.java` (official `META-INF/CERT.RSA`)
 - `work/patch_native_check.py`
 - `tools/apktool.jar` (2.11.1)
 - `tools/playztv-debug.keystore` (alias `playztv`, storepass and keypass `playztv`)
 
-`SignatureSpoof.java` is not in the shipped `classes2.dex`. The native stub below is what lets the re-signed APK run. Do not compile `SignatureSpoof.java` against `android-34`/`android-35` (it fails). Compile only `FavouritesStore.java` and `StreamStatus.java`.
+`classes2.dex` must include `SignatureSpoof`, `OrigCert`, and `CertRsa`. Catalog decrypt reads the official signing certificate. A debug signature leaves Categories and Live Events blank.
 
 ## What the mod must do
 
@@ -24,9 +27,9 @@ Durable sources (keep these; they are not inside the official APK):
 6. Favourites page buttons: **Export**, **Import**, **Clear all**. Export writes `Download/AmolTV/favourites.json`. Import lists every `.json` in AmolTV folders.
 7. Long-press a favourite: **Move left / Move right / Export all / Remove**.
 8. Do not show the full-screen “newer update” gate on splash or in the player. Show that sentence under Settings → **Application**.
-9. Website and download URL are always `http://patilweb.com`, even after Firebase or JSON overwrites them. Telegram default `https://t.me/patilweb`. Offline `api_url` default `https://patilweb.com/`.
-10. Do not replace the live streaming API host. Leave `player_user_agent` and the server `api_url` JSON field alone.
-11. `Java_com_playz_tv_utils_Px_check` in every `libnative-lib.so` returns immediately so the debug signature is accepted.
+9. Website and download URL are always `http://patilweb.com`, even after Firebase or JSON overwrites them. Telegram default `https://t.me/patilweb`.
+10. Do not replace the live streaming API host with patilweb.com. `api_url` and `proxy_url` must stay the channel host (the host that serves `app.txt`, `categories.txt`, and `events.txt`). Leave `player_user_agent` and the server `api_url` JSON field alone. A website default makes Categories and Live Events blank; Favourites still shows because it is local.
+11. Stub `Px.check` so startup does not abort, and make `Px.app` decrypt with the official certificate (section 8). Stubbing `check` alone is not enough: the catalog stays ciphertext and the lists stay blank.
 12. Import with no storage permission opens the system permission screen directly (all-files access on API 30+, otherwise app details). No runtime permission dialog.
 
 ## 2.5 name map (re-find these; do not hard-code on the next APK)
@@ -88,8 +91,8 @@ targetSdk 36 ignores legacy storage. Listing `Download/AmolTV` needs All files a
 
 - `web_url` = `http://patilweb.com`
 - `telegram_url` = `https://t.me/patilweb`
-- `api_url` = `https://patilweb.com/`
-- Leave `player_user_agent` and `backup_config` as the official APK shipped them.
+- Leave `api_url`, `proxy_url`, `player_user_agent`, and `backup_config` as the official APK shipped them. Do not point `api_url` at patilweb.com.
+- If a device already saved `api_host` as `patilweb.com`, `error_pro.com`, `hey-lookme.shop`, or `tourniquest.site`, `Lzc/m;->c` rewrites it to the current catalog host before building `categories.txt` / `events.txt` URLs. Re-find that host from Firebase remote config `api_url` when porting; on the 2.5 port it is `https://p2882ads991.shop/`.
 
 Config model constructor: telegram field `https://t.me/patilweb`, web field and download field `http://patilweb.com`.
 
@@ -209,17 +212,25 @@ In `FavouritesStore.java`, after you identify the new obfuscated methods, update
 
 Confirm each with javap/smali before building. Wrong names make import write the file but the list does not refresh.
 
-## 8. Native signature check
+## 8. Native signature check and catalog decrypt
 
-Run `python work/patch_native_check.py` on the decoded `lib/*/libnative-lib.so` before `apktool b` (apktool copies `lib/` into the APK).
+`app.txt`, `categories.txt`, `events.txt`, `event_cats.txt`, `sports.txt`, and `highlights.txt` are encrypted. The Java AES keys in the catalog helper do not decrypt this generation. Native `Px.app` does. It derives the key from the official PlayZ certificate. `Px.check` calls `Px.app` with a probe string and `abort()`s unless that probe returns the three bytes `hll`. On a re-signed APK that abort kills the process on startup.
 
-It stubs `Java_com_playz_tv_utils_Px_check`:
+1. Run `python work/patch_native_check.py` before `apktool b`. It stubs `Java_com_playz_tv_utils_Px_check` so the process can start:
+   - armeabi-v7a thumb: `70 47 00 bf`
+   - arm64-v8a: `c0 03 5f d6`
+   - x86 and x86_64: first byte `C3`
+   2.5 file offsets (they will move next release): armeabi-v7a `0x8984`, arm64 `0x14c04`, x86 `0xe740`, x86_64 `0x140b0`.
+2. In `Application.onCreate`, call `SignatureSpoof.install(context)` before any catalog fetch. It does two things:
+   - `getPackageInfo("com.playz.tv", GET_SIGNATURES)` returns `signatures` set to `OrigCert.BYTES` (official X.509, SHA-256 `05ecca660d7656ce2c65a878c9e49a169558c2a44976f26c369393eccf9dc44b`).
+   - Writes `filesDir/origsig.zip` containing `META-INF/CERT.RSA` (`CertRsa.BYTES`, the official PKCS7) and makes `getPackageCodePath()` / `getPackageResourcePath()` return that zip. `Px.app` opens `getPackageCodePath()` as a `ZipFile` and reads the `.RSA` entry. The debug APK's own cert makes `Px.app` return an empty array, the Java helper keeps the ciphertext, and Categories / Live stay blank.
+3. On the 32-bit MiTV, `Px.app` still skipped decrypt until three gates in armeabi-v7a `Java_com_playz_tv_utils_Px_app` were patched (2.5 file offsets):
+   - `0x8594`: `20 b9` → `00 bf` (do not bail when the hash compare fails)
+   - `0x859e`: `58 b3` → `2b e0` (always continue into decrypt)
+   - `0x8604`: `65 d1` → `00 bf` (do not require exactly 4 files in `nativeLibraryDir`)
+   Re-find these on the next APK: the `cmp #4` after the `nativeLibraryDir` walk, and the two branches just above it that jump to `NewByteArray(0)`.
 
-- armeabi-v7a thumb: `70 47 00 bf` (`bx lr; nop`)
-- arm64-v8a: `c0 03 5f d6` (`ret`)
-- x86 and x86_64: first byte `C3` (`ret`)
-
-2.5 results (do not expect the same file offsets next time): armeabi-v7a va `0x8985`, arm64 va `0x14c04`, x86 va `0xe740`, x86_64 va `0x140b0`.
+Confirmed on `192.168.1.36`: logcat `EVENT_CACHE` saves `categories.txt`, `events.txt`, and `event_cats.txt`, and `Parse complete` reports models. A `JSONException` whose value starts with the ciphertext means decrypt still failed.
 
 ## 9. Build, inject helper dex, sign
 
@@ -235,8 +246,7 @@ OUT="$HELPER/out"
 rm -rf "$OUT/classes"
 mkdir -p "$OUT/classes"
 javac --release 8 -classpath "$JAR" -d "$OUT/classes" \
-  "$HELPER/src/com/playz/tv/utils/FavouritesStore.java" \
-  "$HELPER/src/com/playz/tv/utils/StreamStatus.java"
+  "$HELPER/src/com/playz/tv/utils/"*.java
 find "$OUT/classes" -name '*.class' > "$OUT/classlist.txt"
 "$BT/d8.bat" --lib "$JAR" --output "$OUT" @"$OUT/classlist.txt"
 ```

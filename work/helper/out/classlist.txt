@@ -1,3 +1,4 @@
+C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/CertRsa.class
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/FavouritesStore$1.class
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/FavouritesStore$10.class
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/FavouritesStore$11$1$1.class
@@ -19,6 +20,11 @@ C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/util
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/FavouritesStore$9.class
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/FavouritesStore$Fav.class
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/FavouritesStore.class
+C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/OrigCert.class
+C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/SignatureSpoof$1.class
+C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/SignatureSpoof$2.class
+C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/SignatureSpoof$PackageManagerWrapper.class
+C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/SignatureSpoof.class
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/StreamStatus$1$1.class
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/StreamStatus$1.class
 C:/Users/amolp/Documents/other/playzTv/work/helper/out/classes/com/playz/tv/utils/StreamStatus$ParsedTarget.class

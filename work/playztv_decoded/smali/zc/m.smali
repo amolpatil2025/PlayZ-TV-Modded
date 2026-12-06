@@ -660,7 +660,7 @@
 .end method
 
 .method public static c(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
-    .locals 3
+    .locals 4
 
     .line 1
     new-instance v0, Ljava/lang/StringBuilder;
@@ -693,10 +693,68 @@
     .line 15
     .line 16
     .line 17
+    move-result-object v3
+
+    # Website / failed hosts do not serve categories.txt or events.txt.
+    const-string v1, "https://p2882ads991.shop/"
+
+    if-eqz v3, :bad_host
+
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    if-eqz v2, :bad_host
+
+    const-string v2, "error_pro.com"
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :bad_host
+
+    const-string v2, "patilweb.com"
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :bad_host
+
+    const-string v2, "hey-lookme.shop"
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :bad_host
+
+    const-string v2, "tourniquest.site"
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :host_ok
+
+    :bad_host
+    move-object v3, v1
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
     move-result-object p0
 
-    .line 18
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v2, "api_host"
+
+    invoke-interface {p0, v2, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    :host_ok
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 19
     .line 20
