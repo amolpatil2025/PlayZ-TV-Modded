@@ -22,6 +22,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.RelativeLayout;
+import android.widget.TextView;
 import android.widget.Toast;
 import java.io.BufferedReader;
 import java.io.File;
@@ -32,6 +33,7 @@ import java.io.OutputStreamWriter;
 import java.nio.charset.Charset;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -50,6 +52,8 @@ public final class FavouritesStore {
     private static final Charset UTF8 = Charset.forName("UTF-8");
     /** Favourites fragment (nc.m) — used to reload Room LiveData after DB writes. */
     private static WeakReference<Object> hostRef;
+    /** Channel names chosen with long-press Select. Moved as a group. */
+    private static final LinkedHashSet<String> selected = new LinkedHashSet<String>();
 
     private FavouritesStore() {}
 
@@ -233,37 +237,173 @@ public final class FavouritesStore {
         clearBtn.setOnFocusChangeListener(focusGlow(clearBtn));
     }
 
+    /** Green title marks a favourite that is part of the multi-select group. */
+    public static void markSelection(View item, String name) {
+        if (item == null) {
+            return;
+        }
+        int id = item.getResources().getIdentifier(
+                "channel_text_view", "id", item.getContext().getPackageName());
+        if (id == 0) {
+            return;
+        }
+        View found = item.findViewById(id);
+        if (!(found instanceof TextView)) {
+            return;
+        }
+        boolean on;
+        synchronized (selected) {
+            on = name != null && selected.contains(name);
+        }
+        ((TextView) found).setTextColor(on ? 0xFF4ADE80 : Color.WHITE);
+    }
+
     public static void onFavouriteLongPress(final Context ctx, final String name) {
         if (ctx == null || name == null || name.length() == 0) {
             return;
         }
-        final CharSequence[] items = new CharSequence[] {
-                "Move left",
-                "Move right",
-                "Export all",
-                "Remove from favourites",
-                "Delete all favourites"
-        };
+        final ArrayList<String> actions = new ArrayList<String>();
+        boolean canMove;
+        int count;
+        boolean already;
+        synchronized (selected) {
+            already = selected.contains(name);
+            count = selected.size();
+            canMove = false;
+            for (String s : selected) {
+                if (!s.equals(name)) {
+                    canMove = true;
+                    break;
+                }
+            }
+        }
+        actions.add(already ? "Unselect" : "Select");
+        if (canMove) {
+            actions.add("Move here");
+        }
+        if (count > 0) {
+            actions.add("Clear selection");
+        }
+        actions.add("Move left");
+        actions.add("Move right");
+        actions.add("Export all");
+        actions.add("Remove from favourites");
+        actions.add("Delete all favourites");
+        final CharSequence[] items = actions.toArray(new CharSequence[actions.size()]);
+        String title = count == 0 ? name : count + " selected";
         new AlertDialog.Builder(ctx)
-                .setTitle(name)
+                .setTitle(title)
                 .setItems(items, new android.content.DialogInterface.OnClickListener() {
                     @Override
                     public void onClick(android.content.DialogInterface dialog, int which) {
-                        if (which == 0) {
+                        String action = actions.get(which);
+                        if ("Select".equals(action) || "Unselect".equals(action)) {
+                            toggleSelected(ctx, name);
+                        } else if ("Move here".equals(action)) {
+                            moveSelectedNextTo(ctx, name);
+                        } else if ("Clear selection".equals(action)) {
+                            clearSelection(ctx);
+                        } else if ("Move left".equals(action)) {
                             moveAsync(ctx, name, -1);
-                        } else if (which == 1) {
+                        } else if ("Move right".equals(action)) {
                             moveAsync(ctx, name, 1);
-                        } else if (which == 2) {
+                        } else if ("Export all".equals(action)) {
                             exportAsync(ctx);
-                        } else if (which == 3) {
+                        } else if ("Remove from favourites".equals(action)) {
                             removeAsync(ctx, name);
-                        } else if (which == 4) {
+                        } else if ("Delete all favourites".equals(action)) {
                             confirmClearAll(ctx);
                         }
                     }
                 })
                 .setNegativeButton("Cancel", null)
                 .show();
+    }
+
+    private static void toggleSelected(Context ctx, String name) {
+        boolean on;
+        int count;
+        synchronized (selected) {
+            if (selected.contains(name)) {
+                selected.remove(name);
+                on = false;
+            } else {
+                selected.add(name);
+                on = true;
+            }
+            count = selected.size();
+        }
+        toast(ctx, on ? "Selected " + name + " (" + count + ")" : "Unselected " + name);
+        refreshFavouritesUi();
+    }
+
+    private static void clearSelection(Context ctx) {
+        synchronized (selected) {
+            selected.clear();
+        }
+        toast(ctx, "Selection cleared");
+        refreshFavouritesUi();
+    }
+
+    /** Place every selected channel, except the held one, immediately after it. */
+    private static void moveSelectedNextTo(final Context ctx, final String anchor) {
+        final ArrayList<String> names = new ArrayList<String>();
+        synchronized (selected) {
+            for (String s : selected) {
+                if (!s.equals(anchor)) {
+                    names.add(s);
+                }
+            }
+        }
+        if (names.isEmpty()) {
+            toast(ctx, "Select channels, then hold the spot and choose Move here");
+            return;
+        }
+        EXEC.execute(new Runnable() {
+            @Override public void run() {
+                String msg;
+                boolean ok = false;
+                try {
+                    List<Fav> list = loadList(ctx);
+                    java.util.HashSet<String> want = new java.util.HashSet<String>(names);
+                    List<Fav> moving = new ArrayList<Fav>();
+                    List<Fav> rest = new ArrayList<Fav>();
+                    for (int i = 0; i < list.size(); i++) {
+                        Fav f = list.get(i);
+                        if (want.contains(f.name)) {
+                            moving.add(f);
+                        } else {
+                            rest.add(f);
+                        }
+                    }
+                    int at = indexOf(rest, anchor);
+                    if (at < 0) {
+                        msg = "Hold a favourite to choose the spot";
+                    } else if (moving.isEmpty()) {
+                        msg = "Those channels are not in favourites";
+                    } else {
+                        for (int i = 0; i < moving.size(); i++) {
+                            rest.add(at + 1 + i, moving.get(i));
+                        }
+                        writeList(ctx, rest);
+                        try {
+                            writeJson(exportFile(ctx), toJson(rest));
+                        } catch (Throwable ignored) {}
+                        synchronized (selected) {
+                            selected.clear();
+                        }
+                        msg = "Moved " + moving.size() + " next to " + anchor;
+                        ok = true;
+                    }
+                } catch (Throwable t) {
+                    msg = "Move failed: " + t.getMessage();
+                }
+                toast(ctx, msg);
+                if (ok) {
+                    refreshFavouritesUi();
+                }
+            }
+        });
     }
 
     public static void confirmClearAll(final Context ctx) {
@@ -295,6 +435,9 @@ public final class FavouritesStore {
                     try {
                         writeJson(exportFile(ctx), new JSONArray());
                     } catch (Throwable ignored) {}
+                    synchronized (selected) {
+                        selected.clear();
+                    }
                     msg = "Deleted " + n + " favourites";
                     ok = true;
                 } catch (Throwable t) {
@@ -540,6 +683,9 @@ public final class FavouritesStore {
                         msg = "Not in favourites";
                     } else {
                         list.remove(idx);
+                        synchronized (selected) {
+                            selected.remove(name);
+                        }
                         writeList(ctx, list);
                         try {
                             writeJson(exportFile(ctx), toJson(list));

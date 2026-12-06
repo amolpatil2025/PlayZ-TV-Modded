@@ -25,7 +25,7 @@ Durable sources (keep these; they are not inside the official APK):
 4. Phone bottom bar: Categories before Live Events (then Sports, H, Settings).
 5. Green / red / gray status dot on channel logos and category logos.
 6. Favourites page buttons: **Export**, **Import**, **Clear all**. Export writes `Download/AmolTV/favourites.json`. Import lists every `.json` in AmolTV folders.
-7. Long-press a favourite: **Move left / Move right / Export all / Remove**.
+7. Long-press a favourite: **Select** (repeat to select several; the title turns green), then hold the destination and choose **Move here**. The selected channels are inserted immediately after that held item. Also **Move left / Move right / Export all / Remove**. After the channel logo status check in the channel binder, call `FavouritesStore.markSelection(itemView, channelName)`.
 8. Do not show the full-screen “newer update” gate on splash or in the player. Show that sentence under Settings → **Application**.
 9. Website and download URL are always `http://patilweb.com`, even after Firebase or JSON overwrites them. Telegram default `https://t.me/patilweb`.
 10. Do not replace the live streaming API host with patilweb.com. `api_url` and `proxy_url` must stay the channel host (the host that serves `app.txt`, `categories.txt`, and `events.txt`). Leave `player_user_agent` and the server `api_url` JSON field alone. A website default makes Categories and Live Events blank; Favourites still shows because it is local.
@@ -186,7 +186,11 @@ invoke-static {p0}, Lcom/playz/tv/utils/FavouritesStore;->bindHost(Ljava/lang/Ob
 
 Long-click listener: if channel favourite flag `i` is true, call `FavouritesStore.onFavouriteLongPress(activityContext, channelName)` and goto the method’s return label. Skip the stock add-to-favourites executor for that case. The activity context on 2.5 is `Loc/g;->e` (`Lh/i`). The name is `Lyc/c;->a`.
 
+In the channel row binder, immediately after `StreamStatus.checkChannelJson`, call `FavouritesStore.markSelection(rowView, channelName)` so selected favourites show a green title. On 2.5 the row view is the register passed to `checkChannelJson` and the name is `Lyc/c;->a`.
+
 DB list builder that already does `iput-boolean 1, channel.g`: also `iput-boolean 1, channel.i` so long-press treats saved favourites as favourites. Only the builder that reads the fav entity (`Lbd/h` on 2.5).
+
+That same builder injects the saved playlist URL into the first link object when the playlist column is not empty. Skip that inject when the link object already has a non-empty `link` other than `https://error.m3u8`. Category playback uses that stored link (with api, scheme, and header flags). Forcing a playlist re-fetch drops the category headers, so JioTV channels such as Nick Hindi play from the category and fail from Favourites. Channels with an empty link still use the playlist so Hotstar-style token refresh keeps working.
 
 Playlist resolver at the `https://error.m3u8` fallback: if the URL is still `https://error.m3u8`, call `Lzc/m;->h(callback, false, url)` and return. Otherwise call it with `true`. This avoids the missing-channel JSON toast.
 

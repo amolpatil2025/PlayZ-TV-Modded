@@ -14,7 +14,7 @@ Modified Android TV APK based on Live TV, rebranded as **Amol TV**.
 - Top tabs order: Categories → Favourites → Live Events → Sports → H → Settings
 - Green / red online–offline status dots on channel logos
 - Favourites **Export / Import** buttons (saves to `Download/AmolTV/favourites.json`, with app-files fallback)
-- Long-press a favourite → **Move left / Move right / Export all / Remove**
+- Long-press a favourite → **Select** several, hold the destination, **Move here** (they land next to that channel). Also **Move left / Move right / Export all / Remove**
 
 ## Screenshots
 

@@ -252,6 +252,10 @@
 
     invoke-static {v0, p1}, Lcom/playz/tv/utils/StreamStatus;->checkChannelJson(Landroid/view/View;Ljava/lang/String;)V
 
+    iget-object p1, p2, Lyc/c;->a:Ljava/lang/String;
+
+    invoke-static {v0, p1}, Lcom/playz/tv/utils/FavouritesStore;->markSelection(Landroid/view/View;Ljava/lang/String;)V
+
     new-instance p1, Led/b;
 
     .line 74

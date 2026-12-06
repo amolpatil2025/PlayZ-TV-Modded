@@ -1942,7 +1942,31 @@
     .line 787
     move-result-object v9
 
-    .line 788
+    # A saved direct link already plays from the category. Re-fetching the
+    # playlist drops category headers and fails channels such as JioTV.
+    const-string v10, "link"
+
+    invoke-virtual {v9, v10}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    if-eqz v11, :inject_playlist
+
+    invoke-virtual {v11}, Ljava/lang/String;->length()I
+
+    move-result v10
+
+    if-eqz v10, :inject_playlist
+
+    const-string v10, "https://error.m3u8"
+
+    invoke-virtual {v11, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_10
+
+    :inject_playlist
     const-string v10, "channel"
 
     .line 789
