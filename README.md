@@ -80,5 +80,6 @@ adb shell am start -n com.playz.tv/com.playz.tv.activities.SplashActivity
 ## Notes
 
 - Files:
-  - `AmolTV.apk` — installable build
+  - `AmolTV.apk` — installable build (`playztv-modded.apk` is the same file)
+  - `MOD-PROCESS.md` — full checklist to port every Amol TV change onto a newer official PlayZ APK
   - `pic/` — screenshots used above
